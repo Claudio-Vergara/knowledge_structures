@@ -15,12 +15,56 @@ Open http://localhost:5173
 
 ```
 ethics.json            — single source of truth: every element and its dependencies
+ethics_corpus.json     — the complete English text, structured for re-assembly (generated)
 src/
   App.jsx              — root component, mounts SpinozaEthics
   SpinozaEthics.jsx    — visualization (derives the graph from ethics.json + rendering)
+  book.js              — builds the HTML (or Markdown) book from a subset of the corpus
+  causalLayout.js      — pyramid layout, shared by the causal view and the HTML book
   main.jsx             — React entry point
+scripts/
+  build_corpus.mjs     — parses the Gutenberg text into ethics_corpus.json
+  make_book.mjs        — writes one element's book from the command line
 index.html             — full-viewport shell
 ```
+
+## Full text and books
+
+`ethics.json` holds only each element's statement and first proof. The book export needs
+the rest of the text: every proof, the corollaries' proofs, the scholia (Elwes's "Notes"),
+the definitions' explanations, the Part prefaces, the Part II digression on bodies and the
+Part III postulates. [`scripts/build_corpus.mjs`](scripts/build_corpus.mjs) parses the
+Elwes translation (`../spinoza-ethics-dependencies/Spinoza_Ethics.txt`) into
+`ethics_corpus.json`: each paragraph becomes part of an ordered block (statement, proof,
+corollary, scholium, explanation…) tagged with the element id it belongs to, using the same
+ids as `ethics.json`. The script checks every id and statement against `ethics.json` and
+fails on any mismatch. Rerun it after changing the parser:
+
+```bash
+node scripts/build_corpus.mjs
+node scripts/make_book.mjs V.P42              # → spinoza-ethics-V.42.html
+node scripts/make_book.mjs V.P42 v42.md       # the same text as Markdown
+```
+
+[`src/book.js`](src/book.js) assembles the corpus and a set of ids into a book. The book
+contains:
+- front matter explaining the selection, and a contents list
+- each contributing Part with its preface and its selected elements, in Spinoza's order and
+  with their original numbering, so citations in the proofs still resolve
+- a *From* line linking each result to what it relies on
+- the footnotes that are used
+
+Scholia are included with their proposition. The digression and the Part III postulates are
+included when the selected text cites them.
+
+The book is rendered as one standalone HTML page (no network needed). The left third shows
+the causal sub-graph, laid out by [`src/causalLayout.js`](src/causalLayout.js) as in the
+app's causal view. It has its own pan, zoom and pinch. Click a node for its gist; right-click
+it (or press and hold) for **Find in text**, which scrolls the right two thirds to that
+element. The text pane scrolls independently and never moves the graph.
+
+In the app, right-click a node and choose **Open book**, or use **↗ Open book** in the ancestry
+box. The book opens in a new tab (Ctrl+S saves it as a file).
 
 ## Source of truth
 
@@ -63,6 +107,9 @@ which keeps hybrid machines (touchscreen laptops) correct.
 | Reposition a node | Drag the node | Drag the node |
 | Show only one Part | Part filter buttons | Part filter buttons (scroll the row) |
 | Reset node positions | ↺ | ↺, in the ⚙ sheet |
+| Causal (pyramid) view of an ancestry | Right-click node → Causal view | Ancestry box → Open causal view |
+| Open the ancestry as an HTML book (graph + text) in a new tab | Right-click node → Open book | Ancestry box → Open book |
+| Leave the causal view | ← Full graph, or Esc | ← Full graph |
 
 Node labels are hidden below 30% zoom — at 7–8px in graph coordinates they are illegible
 there anyway, and dropping them takes ~420 text elements out of every panned frame.

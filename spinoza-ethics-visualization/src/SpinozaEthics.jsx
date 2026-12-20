@@ -1,5 +1,6 @@
 import { useState, useEffect, useLayoutEffect, useRef, useCallback, useMemo } from "react";
 import ETHICS from "../ethics.json";
+import { buildCausalLayout } from "./causalLayout.js";
 // Spanish statements per element id, extracted from docs/etica_spanish.txt by
 // scripts/parse_spanish.mjs. Keys are ethics.json element ids ("I.P16", "III.DE12").
 // Coverage is ~99% — any id missing from this file falls back to the English text.
@@ -78,6 +79,18 @@ const L18N = {
     reload_hint: "Rebuilds nodes, edges & both layouts from the file.",
     zoom_out: "Zoom out", zoom_in: "Zoom in", zoom_level: "Zoom level",
     fit_view: "Fit to view", reset_positions: "Reset node positions",
+    nav_right_click: "Right-click for a causal view",
+    causal: "Causal view",
+    causal_from: (label) => `Causal view from ${label}`,
+    causal_sub: (n, root) => root ? `${n} elements · traced apex` : `${n} elements`,
+    causal_meta: (n, layers) => `${n} elements · ${layers} layers`,
+    causal_open: "Open causal view",
+    causal_back: "← Full graph",
+    book_from: (label) => `Open book of ${label}`,
+    book_sub: "New tab · graph beside the full text",
+    book_btn: "Open book",
+    book_preparing: "Preparing the book…",
+    book_failed: "Could not build the book",
   },
   es: {
     header_author: "Benedicto de Spinoza — 1677",
@@ -144,6 +157,18 @@ const L18N = {
     reload_hint: "Reconstruye nodos, aristas y ambas disposiciones desde el archivo.",
     zoom_out: "Alejar", zoom_in: "Acercar", zoom_level: "Nivel de zoom",
     fit_view: "Ajustar a la vista", reset_positions: "Restablecer posiciones",
+    nav_right_click: "Clic derecho para la vista causal",
+    causal: "Vista causal",
+    causal_from: (label) => `Vista causal desde ${label}`,
+    causal_sub: (n, root) => root ? `${n} elementos · cúspide rastreada` : `${n} elementos`,
+    causal_meta: (n, layers) => `${n} elementos · ${layers} capas`,
+    causal_open: "Abrir vista causal",
+    causal_back: "← Grafo completo",
+    book_from: (label) => `Abrir libro de ${label}`,
+    book_sub: "Pestaña nueva · grafo junto al texto completo (en inglés)",
+    book_btn: "Abrir libro",
+    book_preparing: "Preparando el libro…",
+    book_failed: "No se pudo generar el libro",
   },
 };
 
@@ -710,6 +735,20 @@ function NodeShape({ type, color, active, dim, t }) {
   return <circle r={18} {...common} />;
 }
 
+// One entry in the right-click menu: a label and an optional muted second line.
+function MenuItem({ t, onClick, label, sub, color }) {
+  return (
+    <button onClick={onClick}
+      onPointerEnter={e => { e.currentTarget.style.background = t.tint; }}
+      onPointerLeave={e => { e.currentTarget.style.background = "transparent"; }}
+      style={{ display:"block", width:"100%", textAlign:"left", padding:"7px 12px", border:"none",
+        background:"transparent", cursor:"pointer", fontFamily:"inherit" }}>
+      <div style={{ color: color || t.textBright, fontSize:12 }}>{label}</div>
+      {sub && <div style={{ color:t.t5, fontSize:9.5, marginTop:2, letterSpacing:0.5 }}>{sub}</div>}
+    </button>
+  );
+}
+
 // Live size of the canvas element. Measured from the <svg> itself rather than from
 // `window`, for two reasons: worldX/worldY live in the svg's own coordinate system, so
 // its box is the definitionally correct source; and it tracks rotation plus iOS Safari's
@@ -789,7 +828,13 @@ export default function SpinozaEthics() {
   const [infoExpanded, setInfoExpanded] = useState(false); // mobile info sheet: peek vs full
   const [settingsOpen, setSettingsOpen] = useState(false); // mobile settings sheet
   const [layoutMode, setLayoutMode] = useState("sequential"); // "force" | "sequential" | "physical"
-  const [overrides, setOverrides] = useState({ force: {}, sequential: {}, physical: {} }); // manual node moves per layout
+  const [overrides, setOverrides] = useState({ force: {}, sequential: {}, physical: {}, causal: {} }); // manual node moves per layout
+  // Causal view: a pyramid of one node's ancestry, opened from the right-click menu.
+  // {root, pos, size, layers} while open; null shows the full graph in `layoutMode`.
+  const [causal, setCausal] = useState(null);
+  const [ctxMenu, setCtxMenu] = useState(null); // {x, y, nodeId} — svg-local coordinates
+  const savedViewRef = useRef(null);            // full-graph transform/filter to restore on exit
+  const lastPointerTypeRef = useRef("mouse");
   const [theme, setTheme] = useState("light"); // "dark" | "light"
   const [lang, setLang] = useState("en"); // "en" | "es" — swaps statement text (proofs stay English)
   const [showAll, setShowAll] = useState(false); // keep everything fully visible (no dimming on focus)
@@ -819,16 +864,23 @@ export default function SpinozaEthics() {
   const canvasClickRef = useRef({ time: 0 });
 
   // Layout positions: a base layout per mode, with manual per-node overrides on top.
+  // `viewKey` is the active position set: one of the three full-graph layouts, or "causal"
+  // while the pyramid view is open (which only has positions for the apex's ancestry).
+  const viewKey = causal ? "causal" : layoutMode;
   const layoutBase = { force: FORCE_LAYOUT, sequential: SEQUENTIAL_LAYOUT, physical: PHYSICAL_LAYOUT };
-  const baseLayout = layoutBase[layoutMode] || FORCE_LAYOUT;
+  const baseLayout = causal ? causal.pos : (layoutBase[layoutMode] || FORCE_LAYOUT);
   const getPosMap = useCallback((mode, ov) => {
-    const base = { force: FORCE_LAYOUT, sequential: SEQUENTIAL_LAYOUT, physical: PHYSICAL_LAYOUT }[mode] || FORCE_LAYOUT;
     const o = ov[mode] || {};
     const m = {};
+    if (mode === "causal") {
+      if (causal) Object.keys(causal.pos).forEach(id => { m[id] = o[id] || causal.pos[id]; });
+      return m;
+    }
+    const base = { force: FORCE_LAYOUT, sequential: SEQUENTIAL_LAYOUT, physical: PHYSICAL_LAYOUT }[mode] || FORCE_LAYOUT;
     RAW_NODES.forEach(n => { m[n.id] = o[n.id] || base[n.id]; });
     return m;
-  }, [RAW_NODES, FORCE_LAYOUT, SEQUENTIAL_LAYOUT, PHYSICAL_LAYOUT]);
-  const posMap = useMemo(() => getPosMap(layoutMode, overrides), [getPosMap, layoutMode, overrides]);
+  }, [RAW_NODES, FORCE_LAYOUT, SEQUENTIAL_LAYOUT, PHYSICAL_LAYOUT, causal]);
+  const posMap = useMemo(() => getPosMap(viewKey, overrides), [getPosMap, viewKey, overrides]);
 
   // Refs so the window pointer listeners (bound once) see current values.
   const tfRef = useRef(transform);
@@ -839,14 +891,16 @@ export default function SpinozaEthics() {
   const tracedRef = useRef(traced);
   useEffect(() => {
     tfRef.current = transform;
-    layoutModeRef.current = layoutMode;
+    layoutModeRef.current = viewKey; // node drags write overrides for the active view
     baseLayoutRef.current = baseLayout;
     overridesRef.current = overrides;
     vpRef.current = vp;
     tracedRef.current = traced;
   });
 
-  const visNodes = activePart ? RAW_NODES.filter(n => n.part === activePart) : RAW_NODES;
+  const visNodes = (activePart || causal)
+    ? RAW_NODES.filter(n => (!causal || causal.pos[n.id]) && (!activePart || n.part === activePart))
+    : RAW_NODES;
   const visIds = new Set(visNodes.map(n => n.id));
   const visEdges = RAW_EDGES.filter(([a,b]) => visIds.has(a) && visIds.has(b));
 
@@ -900,7 +954,12 @@ export default function SpinozaEthics() {
   }, []);
 
   // ── Pointer down ──────────────────────────────────────────────────────────
+  // Only the primary mouse button drives taps, drags and pans. A right-click must not reach
+  // the tap logic — a "tap" on another node would clear the very trace the menu acts on.
+  const isSecondaryMouse = (e) => e.pointerType === "mouse" && e.button !== 0;
+
   const notePointer = (e) => {
+    lastPointerTypeRef.current = e.pointerType;
     pointersRef.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
     if (pointersRef.current.size === 1) multiTouchRef.current = false;
     if (e.pointerType !== "mouse") { setCoarse(true); setHovered(null); }
@@ -925,6 +984,7 @@ export default function SpinozaEthics() {
   };
 
   const onPointerDown = (e) => {
+    if (isSecondaryMouse(e)) return;
     notePointer(e);
     if (pointersRef.current.size === 2) { beginPinch(); return; }
     if (pointersRef.current.size > 2) return;
@@ -936,6 +996,7 @@ export default function SpinozaEthics() {
 
   const handleNodePointerDown = (e, nodeId) => {
     e.stopPropagation();
+    if (isSecondaryMouse(e)) { lastPointerTypeRef.current = "mouse"; return; } // contextmenu owns it
     notePointer(e);
     if (pointersRef.current.size === 2) { beginPinch(); return; }
     if (pointersRef.current.size > 2) return;
@@ -1019,6 +1080,7 @@ export default function SpinozaEthics() {
     // pointercancel is treated exactly like pointerup — iOS fires it when it decides a
     // gesture belongs to the browser.
     const onUp = e => {
+      if (e.pointerType === "mouse" && e.button !== 0) return; // right/middle release: not a tap
       const pts = pointersRef.current;
       pts.delete(e.pointerId);
 
@@ -1149,10 +1211,110 @@ export default function SpinozaEthics() {
     setTransform({ x: -focus.x * scale, y: targetY - vp.h / 2 - focus.y * scale, scale });
   }, [fitView, getPosMap, vp.measured, vp.h, chrome.top, chrome.bottom, isMobile]);
 
+  // Picking a full-graph layout also leaves the causal view.
   const switchLayout = useCallback((mode) => {
+    setCausal(null);
     setLayoutMode(mode);
     fitView(getPosMap(mode, overridesRef.current));
   }, [fitView, getPosMap]);
+
+  // ── Causal view ───────────────────────────────────────────────────────────
+  // Re-lay the apex's ancestry as a pyramid and show only that. The apex stays traced, so
+  // the whole pyramid is highlighted. Opening from inside a causal view (a sub-pyramid)
+  // keeps the original full-graph view as the one to return to.
+  const openCausalView = useCallback((rootId) => {
+    const layout = buildCausalLayout(rootId, RAW_EDGES, nodeMap);
+    if (!causal) savedViewRef.current = { transform: tfRef.current, activePart };
+    setCausal({ root: rootId, ...layout });
+    setOverrides(prev => ({ ...prev, causal: {} }));
+    setActivePart(null);
+    setTraced(rootId);
+    setAncestry(computeAncestors(rootId, RAW_EDGES));
+    setSelected(rootId);
+    setHovered(null);
+    setCtxMenu(null);
+    if (isMobile) { setTreeOpen(false); setInfoExpanded(false); }
+    fitView(layout.pos);
+  }, [RAW_EDGES, nodeMap, causal, activePart, isMobile, fitView]);
+
+  // Back to the full graph, where it was left. The apex stays traced there too.
+  const closeCausalView = useCallback(() => {
+    setCausal(null);
+    setCtxMenu(null);
+    const saved = savedViewRef.current;
+    savedViewRef.current = null;
+    if (saved) { setTransform(saved.transform); setActivePart(saved.activePart); }
+    else fitView(getPosMap(layoutMode, overridesRef.current));
+  }, [fitView, getPosMap, layoutMode]);
+
+  // ── Book export ───────────────────────────────────────────────────────────
+  // Open the apex's ancestry as a standalone HTML book (src/book.js) in a new tab: its
+  // causal graph beside the full text. The full-text corpus (~0.6 MB) and the builder load
+  // on first use, so the graph's own bundle does not grow.
+  //
+  // Browsers only allow a new tab straight from the click, so the tab is opened before the
+  // build is awaited, shows a placeholder, and is then pointed at the finished page (a blob
+  // URL, which also lets the reader save it with Ctrl+S). If a pop-up blocker refuses the
+  // tab anyway, the book is downloaded instead.
+  const openBook = useCallback(async (apexId) => {
+    setCtxMenu(null);
+    const tab = window.open("", "_blank");
+    if (tab) {
+      try {
+        tab.document.title = L.book_preparing;
+        tab.document.body.style.cssText = "margin:0;display:grid;place-items:center;height:100vh;"
+          + "background:#f6f2ea;color:#6f604a;font:italic 16px 'Palatino Linotype',Palatino,Georgia,serif";
+        tab.document.body.textContent = L.book_preparing;
+      } catch { /* placeholder is cosmetic */ }
+    }
+    try {
+      const [{ buildBookHtml }, corpus] = await Promise.all([
+        import("./book.js"), import("../ethics_corpus.json").then(m => m.default)]);
+      const parents = {};
+      RAW_EDGES.forEach(([a, b]) => (parents[b] ||= []).push(a));
+      RAW_NODES.forEach(n => { parents[n.id] ||= []; });
+      const { filename, html } = buildBookHtml(corpus, apexId, computeAncestors(apexId, RAW_EDGES).nodeSet, parents);
+      // Not revoked: the tab needs the URL for as long as it is open (and to reload).
+      const url = URL.createObjectURL(new Blob([html], { type: "text/html;charset=utf-8" }));
+      if (tab && !tab.closed) {
+        tab.location.href = url;
+      } else {
+        const a = document.createElement("a");
+        a.href = url; a.download = filename;
+        document.body.appendChild(a); a.click(); a.remove();
+      }
+    } catch (err) {
+      console.error(err);
+      if (tab && !tab.closed) tab.close();
+      window.alert(`${L.book_failed}: ${err.message}`);
+    }
+  }, [RAW_EDGES, RAW_NODES, L]);
+
+  // Escape closes the menu first, then the causal view.
+  useEffect(() => {
+    const onKey = (e) => {
+      if (e.key !== "Escape") return;
+      if (e.target && /^(INPUT|SELECT|TEXTAREA)$/.test(e.target.tagName)) return;
+      if (ctxMenu) setCtxMenu(null);
+      else if (causal) closeCausalView();
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [ctxMenu, causal, closeCausalView]);
+
+  // Right-click on a node. Touch long-press is already "trace ancestry" (and Android fires
+  // contextmenu for it), so touch reaches the causal view via the info-panel button instead.
+  const onNodeContextMenu = (e, nodeId) => {
+    e.preventDefault();
+    e.stopPropagation();
+    if (lastPointerTypeRef.current !== "mouse") return;
+    setHovered(null);
+    setCtxMenu({ x: e.clientX - rectRef.current.left, y: e.clientY - rectRef.current.top, nodeId });
+  };
+
+  // Dismissing click on the menu backdrop. Forgetting the pan pointer stops the matching
+  // pointerup from counting as a canvas tap (two quick ones would clear the trace).
+  const dismissMenu = () => { dragRef.current.pid = null; setCtxMenu(null); };
 
   // Centre the view on a node and lock it as the selection
   const FOCUS_SCALE = 0.7;
@@ -1162,12 +1324,14 @@ export default function SpinozaEthics() {
     setSelected(node.id);
     setHovered(null);
     if (isMobile) { setTreeOpen(false); setInfoExpanded(false); } // the sheet was covering the graph
-    const p = posMap[node.id];
+    // A contents entry outside the pyramid drops back to the full graph to show it.
+    let p = posMap[node.id];
+    if (!p) { setCausal(null); savedViewRef.current = null; p = getPosMap(layoutMode, overridesRef.current)[node.id]; }
     const band = Math.max(120, vp.h - chrome.top - chrome.bottom);
     const targetY = chrome.top + band / 2;
     setTransform({ x: -p.x * FOCUS_SCALE,
                    y: targetY - vp.h / 2 - p.y * FOCUS_SCALE, scale: FOCUS_SCALE });
-  }, [posMap, isMobile, vp.h, chrome.top, chrome.bottom]);
+  }, [posMap, getPosMap, layoutMode, isMobile, vp.h, chrome.top, chrome.bottom]);
 
   const TYPE_GLYPH = { prop:"○", coroll:"◇", def:"▢", axiom:"▭" };
 
@@ -1252,10 +1416,39 @@ export default function SpinozaEthics() {
       ))}
     </div>
   );
+  // "Open causal view" for the traced node — the touch route to the pyramid (no right-click
+  // on a phone), and a visible affordance on a desktop. Hidden when it is already the apex.
+  const smallBtn = (node) => ({ marginTop:8, padding: isMobile ? "8px 12px" : "4px 10px", fontFamily:"inherit",
+    fontSize: isMobile ? 12 : 10, letterSpacing:1, cursor:"pointer", background:"transparent",
+    color:pc(node.part), border:`1px solid ${pc(node.part)}66`, borderRadius:3 });
+  const causalBtn = (node) => (
+    <div style={{ display:"flex", gap:6, flexWrap:"wrap" }}>
+      {!(causal && causal.root === node.id) && (
+        <button onClick={() => openCausalView(node.id)} style={smallBtn(node)}>△ {L.causal_open}</button>
+      )}
+      <button onClick={() => openBook(node.id)} style={smallBtn(node)}>↗ {L.book_btn}</button>
+    </div>
+  );
   // Bottom-sheet skin, shared by the mobile info and settings sheets.
   const sheetSkin = { background:t.panel, borderTopLeftRadius:12, borderTopRightRadius:12,
     backdropFilter:"blur(12px)" };
   const sheetLabel = { color:t.t3, fontSize:10, letterSpacing:2.5, textTransform:"uppercase" };
+
+  // Right-click menu contents. Inside an active trace the menu acts on the traced apex —
+  // the "top node" the reader just built — and offers the clicked node as a second apex.
+  const MENU_W = 252;
+  let menu = null;
+  if (ctxMenu && nodeMap[ctxMenu.nodeId]) {
+    const n = nodeMap[ctxMenu.nodeId];
+    const tracedApex = inTraceMode && ancestry.nodeSet.has(n.id) ? traced : null;
+    const ids = tracedApex && tracedApex !== n.id ? [tracedApex, n.id] : [n.id];
+    const apexes = ids.map(id => ({ id, traced: id === tracedApex,
+      size: id === tracedApex ? ancestry.nodeSet.size : computeAncestors(id, RAW_EDGES).nodeSet.size }));
+    const h = (apexes.length * 2 + (causal ? 1 : 0)) * 46 + 40;
+    menu = { node: n, apexes,
+      left: Math.max(8, Math.min(ctxMenu.x, vp.w - MENU_W - 8)),
+      top:  Math.max(8, Math.min(ctxMenu.y, vp.h - h)) };
+  }
 
   return (
     <div style={{ width:"100%", height:"100dvh", background:t.bg, position:"relative", overflow:"hidden",
@@ -1453,6 +1646,7 @@ export default function SpinozaEthics() {
           panels above stay scrollable. The callout/select suppression stops a long press on
           a node from popping iOS's share menu. */}
       <svg ref={svgRef} onPointerDown={onPointerDown}
+        onContextMenu={e => { e.preventDefault(); setCtxMenu(null); }}
         style={{ width:"100%", height:"100%", display:"block", cursor:"grab",
           touchAction:"none", userSelect:"none", WebkitUserSelect:"none", WebkitTouchCallout:"none" }}>
         <defs>
@@ -1524,6 +1718,7 @@ export default function SpinozaEthics() {
                 <g key={node.id} transform={`translate(${p.x},${p.y})`}
                   style={{ cursor:"grab" }} data-node="1"
                   onPointerDown={e => handleNodePointerDown(e, node.id)}
+                  onContextMenu={e => onNodeContextMenu(e, node.id)}
                   onPointerEnter={e => { if (e.pointerType === "mouse" && !inTraceMode && !nodeDragRef.current) setHovered(node.id); }}
                   onPointerLeave={e => { if (e.pointerType === "mouse" && !inTraceMode && !nodeDragRef.current) setHovered(null); }}>
                   {/* Invisible hit target. The painted shape is 16-22 world units, i.e. only
@@ -1558,6 +1753,59 @@ export default function SpinozaEthics() {
           </g>
         </g>
       </svg>
+
+      {/* Causal-view banner: what is shown, and the way back. */}
+      {causal && nodeMap[causal.root] && (
+        <div style={{ position:"absolute", zIndex:21, left:"50%", transform:"translateX(-50%)",
+          top: isMobile ? chrome.top : 142, maxWidth:"calc(100% - 32px)",
+          display:"flex", alignItems:"center", gap:10, padding: isMobile ? "4px 4px 4px 12px" : "5px 6px 5px 14px",
+          background:t.panel, border:`1px solid ${pc(nodeMap[causal.root].part)}66`, borderRadius:4,
+          backdropFilter:"blur(12px)", whiteSpace:"nowrap" }}>
+          <span style={{ color:t.t3, fontSize:9, letterSpacing:2.5, textTransform:"uppercase" }}>{L.causal}</span>
+          <span style={{ color:pc(nodeMap[causal.root].part), fontSize:13, fontStyle:"italic", fontWeight:600 }}>
+            {nodeMap[causal.root].label}
+          </span>
+          {!isMobile && (
+            <span style={{ color:t.t5, fontSize:10 }}>{L.causal_meta(causal.size, causal.layers)}</span>
+          )}
+          <button onClick={closeCausalView}
+            style={{ padding: isMobile ? "8px 10px" : "4px 10px", fontFamily:"inherit", fontSize: isMobile ? 11 : 10,
+              letterSpacing:1, cursor:"pointer", background:"transparent", color:t.accent,
+              border:`1px solid ${t.border}`, borderRadius:3 }}>{L.causal_back}</button>
+        </div>
+      )}
+
+      {/* Right-click menu. A transparent backdrop catches the dismissing click/scroll so it
+          never falls through to the graph as a tap (which would clear the trace). */}
+      {menu && (
+        <>
+          <div onPointerDown={dismissMenu}
+            onWheel={() => setCtxMenu(null)}
+            onContextMenu={e => { e.preventDefault(); setCtxMenu(null); }}
+            style={{ position:"absolute", inset:0, zIndex:49 }}/>
+          <div role="menu" onContextMenu={e => e.preventDefault()}
+            style={{ position:"absolute", left:menu.left, top:menu.top, width:MENU_W, zIndex:50, padding:"4px 0",
+              background:t.panel, border:`1px solid ${pc(menu.node.part)}66`, borderRadius:4,
+              boxShadow:"0 6px 24px rgba(0,0,0,0.25)", backdropFilter:"blur(12px)" }}>
+            <div style={{ color:t.t4, fontSize:9, letterSpacing:2.5, textTransform:"uppercase",
+              padding:"5px 12px 4px" }}>{L.causal}</div>
+            {menu.apexes.map((a, i) => (
+              <div key={a.id} style={i ? { borderTop:`1px solid ${t.divider}`, marginTop:4, paddingTop:4 } : undefined}>
+                <MenuItem t={t} onClick={() => openCausalView(a.id)}
+                  label={L.causal_from(nodeMap[a.id].label)} sub={L.causal_sub(a.size, a.traced)}
+                  color={pc(nodeMap[a.id].part)}/>
+                <MenuItem t={t} onClick={() => openBook(a.id)}
+                  label={L.book_from(nodeMap[a.id].label)} sub={L.book_sub}/>
+              </div>
+            ))}
+            {causal && (
+              <div style={{ borderTop:`1px solid ${t.divider}`, marginTop:4, paddingTop:4 }}>
+                <MenuItem t={t} onClick={closeCausalView} label={L.causal_back} color={t.accent}/>
+              </div>
+            )}
+          </div>
+        </>
+      )}
 
       {/* Info panel. Anchored top-left below the header on a desktop. On a phone it becomes
           a bottom sheet that peeks when something is selected and expands on demand — the
@@ -1603,6 +1851,7 @@ export default function SpinozaEthics() {
               <div style={{ color:t.t2, fontSize:12, lineHeight:1.7 }}>
                 <b style={{ color:t.textGold }}>{ancestry.nodeSet.size - 1}</b> {L.ancestry_line(ancestry.nodeSet.size - 1, L.kind[activeNode.type])}
               </div>
+              {causalBtn(activeNode)}
             </div>
           ) : (
             <div style={{ marginTop:10, color:t.t7, fontSize:10.5, letterSpacing:1 }}>
@@ -1644,6 +1893,7 @@ export default function SpinozaEthics() {
                     <b style={{ color:t.textGold }}>{ancestry.nodeSet.size - 1}</b> {L.ancestry_line(ancestry.nodeSet.size - 1, L.kind[activeNode.type])}<br/>
                     <span style={{ color:t.t5 }}>{L.ancestry_reclick}</span>
                   </div>
+                  {causalBtn(activeNode)}
                 </div>
               ) : (
                 <div style={{ marginTop:10, color:t.t7, fontSize:10, letterSpacing:1 }}>
@@ -1669,6 +1919,7 @@ export default function SpinozaEthics() {
                     {L.nav_hover}<br/>
                     {L.nav_click}<br/>
                     <b style={{ color:t.t4 }}>{L.nav_double_click}</b><br/>
+                    {L.nav_right_click}<br/>
                     {L.nav_scroll}<br/>
                     {L.nav_filter}
                   </>
@@ -1750,7 +2001,7 @@ export default function SpinozaEthics() {
                     </button>
                   )],
                   [L.reset_positions, (
-                    <button onClick={() => setOverrides(prev => ({ ...prev, [layoutMode]: {} }))}
+                    <button onClick={() => setOverrides(prev => ({ ...prev, [viewKey]: {} }))}
                       title={L.reset_positions} style={zoomBtn(15)}>↺</button>
                   )],
                 ].map(([label, control], i) => (
@@ -1831,7 +2082,7 @@ export default function SpinozaEthics() {
           <div style={divider}/>
 
           <button onClick={() => fitView(posMap)} title={L.fit_view} style={zoomBtn(14)}>⤢</button>
-          <button onClick={() => setOverrides(prev => ({ ...prev, [layoutMode]: {} }))}
+          <button onClick={() => setOverrides(prev => ({ ...prev, [viewKey]: {} }))}
             title={L.reset_positions} style={zoomBtn(14)}>↺</button>
         </div>
       )}

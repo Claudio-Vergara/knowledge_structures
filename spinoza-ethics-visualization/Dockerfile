@@ -11,9 +11,10 @@ RUN npm ci
 
 # Everything the build actually reads. ethics.json / ethics_es.json live at the
 # repo root and are imported as "../ethics.json" from src/ — they are bundled
-# into the output JS, so the build fails outright without them.
+# into the output JS, so the build fails outright without them. ethics_corpus.json
+# (the full text, for the book export) becomes its own lazily loaded chunk.
 COPY index.html vite.config.js ./
-COPY ethics.json ethics_es.json ./
+COPY ethics.json ethics_es.json ethics_corpus.json ./
 COPY src ./src
 COPY public ./public
 
