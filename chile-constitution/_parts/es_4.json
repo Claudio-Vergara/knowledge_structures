@@ -1,0 +1,137 @@
+{
+ "IV.D1": {
+  "statement": "Por jurisdicción entiendo la facultad de conocer de las causas civiles y criminales, de resolverlas y de hacer ejecutar lo juzgado.",
+  "proof": null
+ },
+ "IV.D2": {
+  "statement": "Por organismo autónomo entiendo un órgano que la propia Constitución crea fuera de la jerarquía del Gobierno, con personalidad jurídica o patrimonio propios cuando el texto así lo dispone, y cuya organización determina una ley orgánica constitucional.",
+  "proof": null
+ },
+ "IV.D3": {
+  "statement": "Por Ministerio Público entiendo el organismo autónomo y jerarquizado que dirige la investigación de los hechos constitutivos de delito y ejerce la acción penal pública, y que en caso alguno podrá ejercer funciones jurisdiccionales.",
+  "proof": null
+ },
+ "IV.D4": {
+  "statement": "Por inaplicabilidad entiendo la declaración de que un precepto legal no puede aplicarse en una gestión que se siga ante un tribunal ordinario o especial, porque su aplicación en ella resulta contraria a la Constitución.",
+  "proof": null
+ },
+ "IV.D5": {
+  "statement": "Por toma de razón entiendo el control previo que el Contralor General ejerce sobre los decretos y resoluciones que, en conformidad a la ley, deben tramitarse por la Contraloría: o toma razón de ellos, dándoles curso, o representa la ilegalidad de que puedan adolecer.",
+  "proof": null
+ },
+ "IV.D6": {
+  "statement": "Por Banco Central entiendo el organismo autónomo, con patrimonio propio, de carácter técnico, cuya composición, organización, funciones y atribuciones determina una ley orgánica constitucional.",
+  "proof": null
+ },
+ "IV.A1": {
+  "statement": "La facultad de conocer de las causas civiles y criminales, de resolverlas y de hacer ejecutar lo juzgado pertenece exclusivamente a los tribunales establecidos por la ley.",
+  "proof": null
+ },
+ "IV.A2": {
+  "statement": "Los jueces son personalmente responsables por los delitos de cohecho, falta de observancia en materia sustancial de las leyes que reglan el procedimiento, denegación y torcida administración de justicia y, en general, de toda prevaricación en que incurran en el desempeño de sus funciones.",
+  "proof": null
+ },
+ "IV.P1": {
+  "statement": "Ni el Presidente de la República ni el Congreso pueden, en caso alguno, ejercer funciones judiciales, avocarse causas pendientes, revisar los fundamentos o contenidos de las resoluciones judiciales o hacer revivir procesos fenecidos.",
+  "proof": "La jurisdicción (IV.D1) pertenece a los tribunales y a nadie más (IV.A1). El órgano que la asumiera se atribuiría una autoridad que no se le ha conferido expresamente, y su acto sería nulo (I.P7). Luego los poderes políticos no pueden juzgar, ni reabrir lo que los tribunales han juzgado. Los dos poderes políticos, el Presidente de la República (III.D1) y el Congreso (III.D3), quedan así excluidos de juzgar. Q.E.D."
+ },
+ "IV.P2": {
+  "statement": "Reclamada su intervención en forma legal y en negocios de su competencia, los tribunales no podrán excusarse de ejercer su autoridad, ni aun por falta de ley que resuelva la contienda.",
+  "proof": "La facultad de resolver las causas (IV.D1) pertenece solo a los tribunales (IV.A1). Si se excusaran de ejercerla, ningún otro órgano podría asumirla, y la contienda quedaría sin juez. Luego deben fallar, supliendo cualquier vacío de la ley. De otro modo, la igual protección de la ley en el ejercicio de los derechos (II.P4) sería vana. Q.E.D.",
+  "scholium": "Es el principio de inexcusabilidad: a falta de ley, el juez falla conforme a los principios generales del derecho y a la equidad."
+ },
+ "IV.P3": {
+  "statement": "Para hacer ejecutar sus resoluciones, los tribunales podrán impartir órdenes directas a la fuerza pública, y la autoridad requerida deberá cumplir sin más trámite el mandato judicial, sin poder calificar su fundamento u oportunidad, ni la justicia o legalidad de la resolución.",
+  "proof": "La jurisdicción comprende hacer ejecutar lo juzgado (IV.D1). Si la autoridad ejecutiva pudiera calificar el mérito de un mandato judicial antes de cumplirlo, estaría revisando el contenido de una resolución judicial, lo que le está vedado (IV.P1). Q.E.D."
+ },
+ "IV.P4": {
+  "statement": "Los jueces permanecerán en sus cargos durante su buen comportamiento y cesarán al cumplir 75 años de edad; solo pueden ser depuestos por causa legalmente sentenciada o cuando la Corte Suprema, por la mayoría del total de sus componentes, declare que no han tenido buen comportamiento.",
+  "proof": "Un juez que los poderes políticos pudieran remover a voluntad juzgaría bajo su presión, lo que frustraría la prohibición de su intervención (IV.P1). Con todo, los jueces son personalmente responsables por sus faltas (IV.A2). La permanencia durante el buen comportamiento, que solo se pierde por decisión judicial, concilia la independencia con la responsabilidad. Q.E.D."
+ },
+ "IV.P5": {
+  "statement": "La Corte Suprema se compondrá de veintiún ministros, nombrados por el Presidente de la República de una nómina de cinco personas que propondrá la misma Corte, con acuerdo del Senado adoptado por los dos tercios de sus miembros en ejercicio; cinco de ellos deberán ser abogados extraños a la administración de justicia.",
+  "proof": "Los jueces no pueden deber su permanencia a los poderes políticos (IV.P4); con todo, toda autoridad debe derivar de la soberanía que el pueblo ejerce por medio de las autoridades que elige (I.P4). El nombramiento por tres manos, en que la Corte propone, el Presidente elige y el Senado presta su acuerdo por mayoría calificada, da a los jueces un origen democrático sin hacerlos depender de un solo órgano. Q.E.D."
+ },
+ "IV.P6": {
+  "statement": "La Corte Suprema tiene la superintendencia directiva, correccional y económica de todos los tribunales de la nación, exceptuados el Tribunal Constitucional, el Tribunal Calificador de Elecciones y los tribunales electorales regionales; en uso de sus facultades disciplinarias, solo podrá invalidar resoluciones jurisdiccionales en los casos y forma que establezca la ley orgánica constitucional respectiva.",
+  "proof": "La jurisdicción permanece en los tribunales (IV.A1), de modo que la disciplina de los jueces, que responden por sus faltas (IV.A2), no puede entregarse a un poder externo sin quebrantarla. Corresponde, por tanto, al tribunal superior. Q.E.D."
+ },
+ "IV.P7": {
+  "statement": "El Ministerio Público dirige en forma exclusiva la investigación de los hechos constitutivos de delito, los que determinen la participación punible y los que acrediten la inocencia del imputado, y ejerce la acción penal pública; el ofendido por el delito podrá ejercer igualmente la acción penal.",
+  "proof": "Juzgar pertenece solo a los tribunales (IV.A1), de modo que el órgano que investiga y acusa debe ser otro, y uno que nunca pueda juzgar (IV.D3). Su deber de investigar tanto los hechos que exculpan como los que inculpan se sigue de ser un órgano del Estado, no una parte con interés propio. Q.E.D.",
+  "scholium": "El Capítulo VII fue agregado por la Ley 19.519 (1997) y es la base constitucional del procedimiento penal acusatorio, que reemplazó al sistema inquisitivo, en que un mismo juez investigaba, acusaba y sentenciaba. El art. 86 bis (Ley 21.644, 2024; en vigor una vez modificada la ley orgánica) crea una Fiscalía Supraterritorial especializada en crimen organizado."
+ },
+ "IV.P8": {
+  "statement": "El Ministerio Público podrá impartir órdenes directas a las Fuerzas de Orden y Seguridad durante la investigación, pero las actuaciones que priven al imputado o a terceros del ejercicio de los derechos que esta Constitución asegura, o lo restrinjan o perturben, requerirán de aprobación judicial previa.",
+  "proof": "El fiscal dirige la investigación (IV.P7), pero los órganos del Estado deben respetar los derechos esenciales (I.P5). El fiscal es la parte que persigue la causa, de modo que si un derecho puede restringirse en su favor debe decidirlo un juez. La garantía de la libertad personal (II.P8) exige que sea un juez, y no el fiscal, quien autorice toda medida semejante. Q.E.D."
+ },
+ "IV.P9": {
+  "statement": "El Fiscal Nacional será designado por el Presidente de la República, a propuesta en quina de la Corte Suprema y con acuerdo del Senado adoptado por los dos tercios de sus miembros en ejercicio; durará ocho años, no podrá ser designado para el período siguiente y solo podrá ser removido por la Corte Suprema.",
+  "proof": "El Ministerio Público es autónomo (IV.D3), de modo que su jefe no debe depender del Gobierno. La Constitución reitera el nombramiento por tres manos que dio a la Corte Suprema (IV.P5) y añade un período fijo y no renovable, para que el Fiscal no tenga nombramiento alguno que procurar. Q.E.D."
+ },
+ "IV.P10": {
+  "statement": "Habrá un Tribunal Constitucional integrado por diez miembros: tres designados por el Presidente de la República, cuatro elegidos por el Congreso Nacional y tres elegidos por la Corte Suprema. Durarán nueve años, se renovarán por parcialidades cada tres, serán inamovibles y no podrán ser reelegidos.",
+  "proof": "La Constitución prima sobre todo órgano (I.P6), de modo que algún órgano debe poder declarar, con autoridad, cuándo otro la ha quebrantado. Ese órgano no puede pertenecer a uno solo de los poderes que controla, y debe con todo derivar de las autoridades por medio de las cuales se ejerce la soberanía (I.P4). Luego se integra a partir de los tres, con miembros inamovibles y de largo período. Q.E.D.",
+  "scholium": "La composición actual proviene de la Ley 20.050 (2005), que sustituyó el art. 93 y amplió el Tribunal. Su número par de miembros hace posibles los empates."
+ },
+ "IV.P11": {
+  "statement": "Corresponde al Tribunal Constitucional ejercer, antes de su promulgación, el control de constitucionalidad de las leyes que interpreten algún precepto de la Constitución, de las leyes orgánicas constitucionales y de las normas de un tratado que versen sobre materias propias de estas últimas.",
+  "proof": "Las leyes interpretativas y orgánicas completan la Constitución misma, de modo que un vicio en ellas torcería el orden al que todo órgano debe someterse (I.P6). Luego su control por el guardián de la Constitución (IV.P10) es obligatorio y previo, y no queda entregado a una impugnación posterior. Las leyes así controladas son aquellas cuyos quórums especiales (III.P24) las señalan como complemento de la Constitución. Q.E.D."
+ },
+ "IV.P12": {
+  "statement": "El Tribunal Constitucional resuelve, por la mayoría de sus miembros en ejercicio, la inaplicabilidad de un precepto legal en cualquier gestión que se siga ante un tribunal ordinario o especial; la cuestión podrá ser planteada por cualquiera de las partes o por el juez que conoce del asunto.",
+  "proof": "La ley está subordinada a la Constitución (I.P6), de modo que aplicar un precepto legal inconstitucional en un caso concreto haría de un tribunal el instrumento de una infracción. La inaplicabilidad (IV.D4) lo impide caso a caso, y corresponde al guardián de la Constitución (IV.P10). Es el medio concreto por el cual se protege la esencia de las garantías (II.P29) frente al legislador. Q.E.D.",
+  "scholium": "Hasta la Ley 20.050 (2005), la inaplicabilidad correspondía a la Corte Suprema. La reforma la trasladó al Tribunal Constitucional, concentrando en él el control de constitucionalidad, y la convirtió en la puerta de entrada a la inconstitucionalidad abstracta (IV.P13)."
+ },
+ "IV.P13": {
+  "statement": "Un precepto legal declarado inaplicable podrá ser declarado inconstitucional por la mayoría de los cuatro quintos de los integrantes en ejercicio del Tribunal, por acción pública o de oficio.",
+  "proof": "Un precepto contrario a la Constitución en un caso concreto (IV.P12) puede serlo igualmente en todos. El Tribunal puede entonces eliminarlo para todos, pero como ello se impone al legislador, la Constitución exige una declaración previa de inaplicabilidad y una mayoría calificada. Q.E.D."
+ },
+ "IV.P13.C1": {
+  "statement": "De ahí que el precepto declarado inconstitucional se entienda derogado desde la publicación en el Diario Oficial de la sentencia que acoja el reclamo, la que no producirá efecto retroactivo.",
+  "proof": "Se sigue de IV.P13: la sentencia tiene el efecto general de una derogación, no solo el de resolver un caso."
+ },
+ "IV.P14": {
+  "statement": "El Tribunal Constitucional declara la inconstitucionalidad de las organizaciones y de los movimientos o partidos políticos, y la responsabilidad de las personas que hubieran tenido participación en los hechos; si la persona afectada fuera el Presidente de la República o el Presidente electo, se requerirá además el acuerdo del Senado.",
+  "proof": "La soberanía reconoce como limitación el respeto a los derechos esenciales (I.P5), de modo que una organización que atenta contra el orden constitucional no puede ampararse en la libertad política. La sanción es grave y política, por lo que se confía al guardián de la Constitución (IV.P10), y no al Gobierno. Es el órgano que aplica la sanción que la Constitución impone a tales grupos (II.P16). Q.E.D.",
+  "scholium": "Las causales están en el art. 19 N° 15 (Parte II): los partidos cuyos objetivos, actos o conductas no respeten los principios básicos del régimen democrático, o que hagan uso de la violencia o la inciten."
+ },
+ "IV.P15": {
+  "statement": "Contra las resoluciones del Tribunal Constitucional no procederá recurso alguno, y las disposiciones que declare inconstitucionales no podrán convertirse en ley en el proyecto o decreto con fuerza de ley de que se trate.",
+  "proof": "Si otro órgano pudiera revisar al guardián de la Constitución (IV.P10), ese órgano sería el verdadero guardián, y la regresión no tendría fin. La supremacía (I.P6) exige una palabra final, y la Constitución se la da al Tribunal. Q.E.D."
+ },
+ "IV.P16": {
+  "statement": "Un organismo autónomo denominado Servicio Electoral ejerce la administración, supervigilancia y fiscalización de los procesos electorales y plebiscitarios, del gasto electoral y de las normas sobre los partidos políticos. Su dirección corresponde a un Consejo Directivo de cinco consejeros designados por el Presidente de la República con acuerdo de los dos tercios del Senado, por diez años, que solo podrán ser removidos por la Corte Suprema.",
+  "proof": "El sistema electoral debe tratar por igual a todos los contendientes (I.P16). El Gobierno es él mismo un contendiente, de modo que la administración de las elecciones no puede quedar en sus manos. Se confía a un organismo autónomo (IV.D2) cuyo Consejo no controla ningún poder por sí solo. Q.E.D.",
+  "scholium": "Fue incorporado a la Constitución por la Ley 20.860 (2015), que además modificó el epígrafe del Capítulo IX para incluirlo."
+ },
+ "IV.P17": {
+  "statement": "Un tribunal especial, el Tribunal Calificador de Elecciones, conoce del escrutinio general y de la calificación de las elecciones de Presidente de la República, de diputados y senadores, y de los plebiscitos; resuelve las reclamaciones y proclama a los que resulten elegidos, procediendo como jurado en la apreciación de los hechos y sentenciando con arreglo a derecho. Los tribunales electorales regionales, cuyas resoluciones son apelables ante él, hacen lo propio respecto de las demás elecciones.",
+  "proof": "Una elección solo es válida si el sufragio fue personal, igualitario y secreto (I.P13), y si lo fue es una contienda que debe juzgarse (IV.D1). Se entrega a un tribunal especial, integrado por sorteo con ministros de la Corte Suprema y un ex presidente o vicepresidente de una de las Cámaras, para que los elegidos no califiquen su propia elección. Q.E.D."
+ },
+ "IV.P18": {
+  "statement": "Un organismo autónomo, la Contraloría General de la República, ejerce el control de la legalidad de los actos de la Administración, fiscaliza el ingreso y la inversión de los fondos públicos, examina y juzga las cuentas de quienes tienen a su cargo bienes públicos y lleva la contabilidad general de la Nación. El Contralor General es designado por el Presidente de la República con acuerdo de los tres quintos del Senado, por ocho años, y no podrá ser designado para el período siguiente.",
+  "proof": "El acto que excede la competencia que la ley confiere es nulo (I.P7), pero la nulidad debe constatarla alguien, y la Administración no puede fiscalizarse a sí misma. Luego el control de la legalidad se confía a un organismo autónomo (IV.D2). Q.E.D."
+ },
+ "IV.P19": {
+  "statement": "El Contralor toma razón de los decretos sometidos a su control o representa la ilegalidad de que puedan adolecer, pero deberá darles curso cuando el Presidente de la República insista con la firma de todos sus Ministros, caso en el cual enviará copia de ellos a la Cámara de Diputados.",
+  "proof": "El Contralor ejerce el control de legalidad (IV.P18) mediante la toma de razón (IV.D5). Pero es un órgano de control, no de gobierno. En una cuestión de mera legalidad el Presidente puede imponerse, al precio de hacer responder del acto a todo el Gabinete y de someterlo a la Cámara que puede acusarlos. Los decretos controlados son los que los Ministros deben firmar (III.P6), y la Cámara que recibe el decreto de insistencia es la que puede acusarlos (III.P19). Q.E.D."
+ },
+ "IV.P19.C1": {
+  "statement": "De ahí que ningún decreto de insistencia pueda autorizar gastos que excedan el límite señalado en la Constitución: a tales decretos en ningún caso se dará curso, y se remitirá copia íntegra de los antecedentes a la Cámara.",
+  "proof": "Se sigue de IV.P19: la insistencia alcanza solo a cuestiones de legalidad, no al límite constitucional del gasto."
+ },
+ "IV.P20": {
+  "statement": "Si la representación tuviere lugar respecto de un decreto con fuerza de ley, de un decreto promulgatorio que se aparte del texto aprobado o de un decreto contrario a la Constitución, el Presidente de la República no tendrá la facultad de insistir y deberá remitir los antecedentes al Tribunal Constitucional dentro del plazo de diez días.",
+  "proof": "La insistencia del Presidente zanja cuestiones de legalidad (IV.P19). Si un acto quebranta la Constitución no es algo que el Presidente pueda zanjar, pues ello haría del órgano controlado el juez de su propia constitucionalidad. Corresponde al guardián de la Constitución (IV.P10). Los decretos con fuerza de ley (III.P25) son el caso más claro, pues en ellos el Presidente legisla por delegación. Q.E.D."
+ },
+ "IV.P21": {
+  "statement": "El Banco Central solo podrá efectuar operaciones con instituciones financieras, sean públicas o privadas; de manera alguna podrá otorgarles su garantía ni adquirir documentos emitidos por el Estado, sus organismos o empresas, ni establecer normas o requisitos discriminatorios respecto de quienes realicen operaciones de la misma naturaleza.",
+  "proof": "El Banco es un organismo autónomo de carácter técnico (IV.D2, IV.D6). Si pudiera prestar al Estado o garantizar sus documentos, el Gobierno podría financiarse emitiendo dinero, y su autonomía sería nominal. Luego sus operaciones quedan circunscritas al sistema financiero. Q.E.D."
+ },
+ "IV.P21.C1": {
+  "statement": "Por tanto, ningún gasto público o préstamo podrá financiarse con créditos directos o indirectos del Banco Central.",
+  "proof": "Se sigue de IV.P21.",
+  "scholium": "Dos excepciones lo matizan: en caso de guerra exterior o de peligro de ella, que calificará el Consejo de Seguridad Nacional, el Banco puede otorgar o financiar créditos al Estado; y desde la Ley 21.253 (2020) puede, en situaciones excepcionales y transitorias, comprar y vender en el mercado secundario abierto instrumentos de deuda emitidos por el Fisco."
+ }
+}

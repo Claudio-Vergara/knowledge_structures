@@ -1,0 +1,278 @@
+{
+ "IV.P1": {
+  "verdict": "compatible",
+  "note": "Price regulation of supplies served by a distribution monopoly, set by law with its own exceptions, is the 'law that regulates' an activity that Art. 19 No. 21 contemplates.",
+  "note_es": "La regulación de precios de suministros servidos por un monopolio de distribución, fijada por ley con sus propias excepciones, es la 'ley que regula' una actividad que contempla el Art. 19 N° 21.",
+  "against": [
+   "CPR:II.P22"
+  ]
+ },
+ "IV.P1.C1": {
+  "verdict": "compatible",
+  "note": "The delegation runs only downward and only after the Tribunal's report, so it can only widen the freedom of Art. 19 No. 21; the law fixes both the criterion and its direction.",
+  "note_es": "La delegación sólo opera a la baja y previo informe del Tribunal, de modo que sólo puede ampliar la libertad del Art. 19 N° 21; la ley fija el criterio y su dirección.",
+  "against": [
+   "CPR:II.P22"
+  ]
+ },
+ "IV.P2": {
+  "verdict": "compatible",
+  "note": "The law states the criterion and entrusts its application to a court established by law; the price is then set by the statutory method, so nothing rests on bare administrative discretion.",
+  "note_es": "La ley fija el criterio y encarga su aplicación a un tribunal establecido por la ley; el precio se fija luego por el método legal, de modo que nada queda a la sola discreción administrativa.",
+  "against": [
+   "CPR:II.P22",
+   "CPR:IV.A1"
+  ]
+ },
+ "IV.P3": {
+  "verdict": "compatible",
+  "note": "The right to sell at marginal cost is a statutory regulation of wholesale trade that opens, rather than restricts, the activity.",
+  "note_es": "El derecho a vender a costo marginal es una regulación legal del comercio mayorista que abre la actividad en vez de restringirla.",
+  "against": [
+   "CPR:II.P22"
+  ]
+ },
+ "IV.P4": {
+  "verdict": "compatible",
+  "note": "A statutory right that serves the environmental guarantee and keeps its cost on the beneficiary, without shifting it to other customers.",
+  "note_es": "Un derecho legal que sirve a la garantía ambiental y mantiene su costo en el beneficiario, sin traspasarlo a otros clientes.",
+  "against": [
+   "CPR:II.P9",
+   "CPR:II.P3"
+  ]
+ },
+ "IV.P5": {
+  "verdict": "tension",
+  "note": "Read as a statutory lapse of a dormant credit after five years, whose value returns to the same community through tariffs, it regulates the use of the credit, which the law may do. Read as the transfer of an indexed money credit owed to an identified customer to third parties without compensation, it deprives the customer of an incorporeal good outside the expropriation procedure (Art. 19 No. 24). The answer turns on whether the customer could always have taken payment; letters a) to d) deny payment to some customers, and for them the second reading is the stronger.",
+  "note_es": "Leído como una caducidad legal de un crédito inactivo tras cinco años, cuyo valor vuelve a la misma comunidad por la vía tarifaria, regula el uso del crédito, lo que la ley puede hacer. Leído como el traspaso a terceros, sin compensación, de un crédito en dinero reajustable de un cliente identificado, lo priva de un bien incorporal fuera del procedimiento expropiatorio (Art. 19 N° 24). La respuesta depende de si el cliente pudo siempre optar al pago; las letras a) a d) lo niegan a algunos clientes, y para ellos la segunda lectura es más fuerte.",
+  "against": [
+   "CPR:II.P25"
+  ]
+ },
+ "IV.P6": {
+  "verdict": "formal",
+  "note": "A tax exemption is valid only if it originated in a message or indication of the President (Art. 65, exclusive initiative over taxes and exemptions). Law 20.571 (2012) introduced this article; the historia de la ley would have to show that it came by message or presidential indication, and that the clause originated in the Chamber of Deputies, since laws on taxes may originate only there (Art. 65 inc. 1). The line drawn against full-accounting taxpayers is a legal, non-arbitrary ground under Art. 19 No. 20.",
+  "note_es": "Una exención tributaria sólo es válida si se originó en mensaje o indicación del Presidente (Art. 65, iniciativa exclusiva en tributos y exenciones). La introdujo la Ley 20.571 (2012); la historia de la ley tendría que mostrar que vino por mensaje o indicación presidencial, y que la disposición tuvo origen en la Cámara de Diputados, pues las leyes sobre tributos sólo pueden originarse en ella (Art. 65 inc. 1°). La distinción respecto de los contribuyentes con contabilidad completa es un criterio legal y no arbitrario conforme al Art. 19 N° 20.",
+  "against": [
+   "CPR:III.P27",
+   "CPR:II.P21",
+   "CPR:III.P26"
+  ]
+ },
+ "IV.P7": {
+  "verdict": "compatible",
+  "note": "A sector-wide environmental burden imposed by law, uniform across the companies that bear it.",
+  "note_es": "Un gravamen ambiental a todo un sector, impuesto por ley y uniforme entre las empresas que lo soportan.",
+  "against": [
+   "CPR:II.P9",
+   "CPR:II.P22",
+   "CPR:II.P23"
+  ]
+ },
+ "IV.P8": {
+  "verdict": "tension",
+  "note": "Read as a compliance price (a buy-out of the quota at a fixed amount, redistributed among the customers whose suppliers did comply), it is a regulatory charge within the market and not a tribute. Read as a pecuniary sanction, it is imposed automatically by the Coordinator's computation, with no prior procedure or defence (the Panel hears only disputes on the calculation), which strains Art. 19 No. 3; read as a tribute, its allocation to identified private persons breaks the bar on earmarking in Art. 19 No. 20.",
+  "note_es": "Leído como un precio de cumplimiento (rescate de la cuota a un monto fijo, redistribuido entre los clientes cuyos suministradores sí cumplieron), es un cargo regulatorio interno al mercado y no un tributo. Leído como sanción pecuniaria, se impone automáticamente por el cálculo del Coordinador, sin procedimiento ni defensa previos (el Panel sólo conoce de discrepancias de cálculo), lo que tensiona el Art. 19 N° 3; leído como tributo, su destinación a particulares identificados choca con la prohibición de afectación del Art. 19 N° 20.",
+  "against": [
+   "CPR:II.P21",
+   "CPR:II.P4"
+  ]
+ },
+ "IV.P9": {
+  "verdict": "compatible",
+  "note": "The burden on withdrawing companies is fixed by law, capped, and spread pro rata of withdrawals, which is non-arbitrary under Art. 19 No. 22.",
+  "note_es": "El gravamen a las empresas que retiran está fijado por ley, tiene tope y se reparte a prorrata de los retiros, lo que no es arbitrario conforme al Art. 19 N° 22.",
+  "against": [
+   "CPR:II.P23"
+  ]
+ },
+ "IV.P10": {
+  "verdict": "formal",
+  "note": "Art. 19 No. 22 lets 'only the law' grant benefits to a sector. The statute sets the trigger (5% real in six months), the class (low-income residential users up to date with their bills) and the paying organ, but leaves the amount, duration, beneficiaries and procedure to the decree. One reading: the law gives the essential elements and the decree executes them (Art. 32 No. 6). The other: the measure of a subsidy is its substance, so the law delegates what is reserved to it. The spending must also fit the Budget Law (Art. 67), which the text does not address.",
+  "note_es": "El Art. 19 N° 22 permite 'sólo por ley' conceder beneficios a un sector. La ley fija la condición (5% real en seis meses), la clase (usuarios residenciales de escasos recursos al día en sus pagos) y el órgano pagador, pero deja al decreto el monto, la duración, los beneficiarios y el procedimiento. Una lectura: la ley da los elementos esenciales y el decreto los ejecuta (Art. 32 N° 6). La otra: la medida de un subsidio es su sustancia, de modo que la ley delega lo que le está reservado. El gasto además debe caber en la Ley de Presupuestos (Art. 67), punto que el texto no aborda.",
+  "against": [
+   "CPR:II.P23",
+   "CPR:III.P23"
+  ]
+ },
+ "IV.P11": {
+  "verdict": "formal",
+  "note": "Read as execution, the decree applies a method the law fixes down to its coefficients (the 10% rate, the market band, the 6–8% bounds, the return checks), which is within Art. 32 No. 6. Read as regulation, much of the substance is left to the 'reglamento' (the pass-through mechanism of Art. 157, the entry into force of node prices in Art. 171, the subsystem balances of Art. 149), and price-fixing that limits property and enterprise is reserved to law (Arts. 19 Nos. 21 and 24, 63). The sole ministerial signature 'by order of the President' rests on Art. 35 inc. 2 and the law it refers to, which the catalog does not model.",
+  "note_es": "Leído como ejecución, el decreto aplica un método que la ley fija hasta sus coeficientes (la tasa de 10%, la banda de mercado, los límites de 6–8%, los chequeos de rentabilidad), lo que cabe en el Art. 32 N° 6. Leído como regulación, mucho de la sustancia queda al reglamento (el mecanismo de traspaso del Art. 157, la entrada en vigencia de los precios de nudo del Art. 171, los balances por subsistema del Art. 149), y la fijación de precios que limita la propiedad y la empresa está reservada a la ley (Arts. 19 N° 21 y 24, 63). La sola firma ministerial 'por orden del Presidente' descansa en el Art. 35 inc. 2 y en la ley a que remite, que el catálogo no modela.",
+  "against": [
+   "CPR:III.P23",
+   "CPR:III.P4",
+   "CPR:II.P22"
+  ]
+ },
+ "IV.P12": {
+  "verdict": "tension",
+  "note": "One reading: the floor (rate less 5 points, the rate itself bounded at 6–8%) is what keeps tariff regulation from reaching the essential content of property and enterprise, and so makes it compatible. The other: the floor is guaranteed only to the industry as a whole, so a single company may earn below it indefinitely; whether that reaches the essence of its property is a proportionality question the text cannot settle. The Constitution guarantees no return as such; it forbids depriving the owner of the essential attributes of property.",
+  "note_es": "Una lectura: el piso (tasa menos 5 puntos, con la tasa acotada entre 6 y 8%) es lo que impide que la regulación tarifaria alcance el contenido esencial de la propiedad y la empresa, y la hace compatible. La otra: el piso se garantiza sólo a la industria en su conjunto, de modo que una empresa puede rentar por debajo de él indefinidamente; si eso alcanza la esencia de su propiedad es una cuestión de proporcionalidad que el texto no resuelve. La Constitución no garantiza rentabilidad alguna como tal; prohíbe privar al dueño de los atributos esenciales del dominio.",
+  "against": [
+   "CPR:II.P29",
+   "CPR:II.P25"
+  ]
+ },
+ "IV.P13": {
+  "verdict": "compatible",
+  "note": "It applies to tariffs the constitutional rule that whoever is injured by the Administration may claim before the courts.",
+  "note_es": "Aplica a las tarifas la regla constitucional de que quien es lesionado por la Administración puede reclamar ante los tribunales.",
+  "against": [
+   "CPR:III.P9",
+   "CPR:II.P25"
+  ]
+ },
+ "IV.P17": {
+  "verdict": "compatible",
+  "note": "A territorial equalization granted by law, by a uniform rule and spread over all regulated energy of the national system.",
+  "note_es": "Una igualación territorial concedida por ley, con una regla uniforme y repartida sobre toda la energía regulada del sistema nacional.",
+  "against": [
+   "CPR:II.P23",
+   "CPR:I.P11"
+  ]
+ },
+ "IV.P18": {
+  "verdict": "tension",
+  "note": "The law grants the benefit by name and by a measurable criterion, so it meets the form of Art. 19 No. 22. But its cost is borne only by regulated customers of non-intensive communes; free customers in those communes, who draw on the same generation, pay nothing. One reading: the line follows the regulated/free distinction on which the whole Title rests, and is reasonable. The other: compensating communes for hosting plants is a burden of the whole system, and loading it on one class of consumers is an arbitrary difference in public burdens (Art. 19 Nos. 2 and 20).",
+  "note_es": "La ley concede el beneficio nominativamente y con un criterio medible, lo que cumple la forma del Art. 19 N° 22. Pero su costo lo soportan sólo los clientes regulados de comunas no intensivas; los clientes libres de esas mismas comunas, que usan la misma generación, no pagan nada. Una lectura: la línea sigue la distinción entre regulados y libres sobre la que descansa todo el Título, y es razonable. La otra: compensar a las comunas por albergar centrales es una carga de todo el sistema, y cargarla a una sola clase de consumidores es una diferencia arbitraria en las cargas públicas (Art. 19 N° 2 y 20).",
+  "against": [
+   "CPR:II.P23",
+   "CPR:II.P3",
+   "CPR:II.P21"
+  ]
+ },
+ "IV.P19": {
+  "verdict": "tension",
+  "note": "Read as tariff design within a regulated public service, it is a lawful cross-subsidy, with exemptions for small consumers and a cap on what absorbers pay. Read as a public burden, it shifts the cost of some zones onto other private customers, selected by consumption and location (free customers excluded), without passing through the budget, which raises the equal-distribution question of Art. 19 No. 20 and the arbitrary-difference bar of No. 2.",
+  "note_es": "Leído como diseño tarifario dentro de un servicio público regulado, es un subsidio cruzado lícito, con exenciones para pequeños consumidores y un tope a lo que pagan quienes absorben. Leído como carga pública, traslada el costo de algunas zonas a otros clientes privados, escogidos por consumo y ubicación (excluidos los clientes libres), sin pasar por el presupuesto, lo que plantea la igual repartición del Art. 19 N° 20 y la prohibición de diferencias arbitrarias del N° 2.",
+  "against": [
+   "CPR:II.P3",
+   "CPR:II.P23",
+   "CPR:II.P21"
+  ]
+ },
+ "IV.P21.C1": {
+  "verdict": "tension",
+  "note": "One reading: there is no true retroactivity, since the statute in force when the supply was made already said the price was provisional and would be settled from the date of expiry, and the parties knew it beforehand. The other: the decree, issued later, changes the price of consumption already billed and paid, so it alters consummated patrimonial situations, and a credit acquired under the old price is property (Art. 19 No. 24). The Constitution states non-retroactivity only for criminal law (Art. 19 No. 3), so the question turns on property and legal certainty, not on a general bar.",
+  "note_es": "Una lectura: no hay verdadera retroactividad, pues la ley vigente al momento del suministro ya decía que el precio era provisorio y se liquidaría desde el vencimiento, y las partes lo sabían de antemano. La otra: el decreto, dictado después, cambia el precio de consumos ya facturados y pagados, alterando situaciones patrimoniales consumadas, y un crédito adquirido bajo el precio anterior es propiedad (Art. 19 N° 24). La Constitución consagra la irretroactividad sólo en materia penal (Art. 19 N° 3), de modo que la cuestión se juega en la propiedad y la certeza jurídica, no en una prohibición general.",
+  "against": [
+   "CPR:II.P25"
+  ]
+ },
+ "IV.P22": {
+  "verdict": "formal",
+  "note": "Deciding from when a price fixed by authority binds the parties, and so how far back a settlement reaches, bears on their patrimonial rights, a matter reserved to law (Arts. 19 No. 24, 63). For short-term node prices Art. 171 inc. 3 itself fixes that reach ('por todo el período transcurrido entre el día de término del semestre respectivo y la fecha de publicación del nuevo decreto'), as the statute does for distribution and medium-system tariffs. The closing remission of the entry-into-force date to the reglamento must be read within that legal span; a regulation that departed from it would be illegal, not the law unconstitutional. What remains is execution under Art. 32 No. 6.",
+  "note_es": "Decidir desde cuándo obliga un precio fijado por la autoridad, y con ello hasta dónde llega hacia atrás una reliquidación, incide en derechos patrimoniales de las partes, materia reservada a la ley (Arts. 19 N° 24, 63). Para los precios de nudo de corto plazo el propio art. 171 inc. 3° fija ese alcance ('por todo el período transcurrido entre el día de término del semestre respectivo y la fecha de publicación del nuevo decreto'), como la ley lo hace para las tarifas de distribución y de sistemas medianos. La remisión final de la fecha de vigencia al reglamento debe leerse dentro de ese lapso legal; un reglamento que se apartara de él sería ilegal, no la ley inconstitucional. Lo que queda es ejecución conforme al Art. 32 N° 6.",
+  "against": [
+   "CPR:III.P23",
+   "CPR:III.P4",
+   "CPR:II.P25"
+  ]
+ },
+ "IV.P23": {
+  "verdict": "compatible",
+  "note": "The decree adds no powers ('within its powers') and its measures aim at the users' benefit; read so, no right is affected outside the states of exception of Art. 39 (whose own scope is flagged in the base).",
+  "note_es": "El decreto no agrega facultades ('dentro de sus facultades') y sus medidas apuntan al beneficio de los usuarios; leído así, no afecta derechos fuera de los estados de excepción del Art. 39 (cuyo propio alcance está marcado en la base).",
+  "against": [
+   "CPR:I.P1"
+  ]
+ },
+ "IV.P24": {
+  "verdict": "tension",
+  "note": "One reading: the law allocates supply risk to generators, who can price it into their contracts, and a statute may exclude force majeure for a defined risk; payment before judgment is a provisional measure and the courts remain open. The other: liability for drought or foreign gas cuts regardless of fault, payable notwithstanding pending actions (solve et repete), can reach the essence of the generator's property and of its right to a rational and just procedure. Whether it does is a proportionality question.",
+  "note_es": "Una lectura: la ley asigna el riesgo de suministro a los generadores, que pueden incorporarlo en sus precios, y una ley puede excluir la fuerza mayor para un riesgo definido; el pago antes de la sentencia es una medida provisional y los tribunales siguen abiertos. La otra: una responsabilidad por sequía o cortes de gas extranjero sin consideración a la culpa, pagadera pese a las acciones pendientes (solve et repete), puede alcanzar la esencia de la propiedad del generador y de su derecho a un procedimiento racional y justo. Si lo hace es una cuestión de proporcionalidad.",
+  "against": [
+   "CPR:II.P4",
+   "CPR:II.P25",
+   "CPR:II.P29"
+  ]
+ },
+ "IV.P25": {
+  "verdict": "compatible",
+  "note": "Here the law guarantees cost recovery at a statutory rate, which keeps price regulation clear of Art. 19 No. 26.",
+  "note_es": "Aquí la ley garantiza la recuperación de costos a una tasa legal, lo que mantiene la regulación de precios lejos del Art. 19 N° 26.",
+  "against": [
+   "CPR:II.P29"
+  ]
+ },
+ "IV.P26": {
+  "verdict": "formal",
+  "note": "The duty to build is in the law (Art. 179), but what to build, its size, its timing and who builds it are fixed by decree. Read as execution, the decree applies a plan that comes out of a statutory, participatory study. Read strictly, an obligation to invest that the law imposes only in the abstract and the decree individualizes is a limit on Art. 19 No. 21 set by an administrative act.",
+  "note_es": "El deber de construir está en la ley (Art. 179), pero qué construir, su tamaño, sus plazos y quién lo construye los fija el decreto. Leído como ejecución, el decreto aplica un plan que resulta de un estudio legal y participativo. Leído estrictamente, una obligación de invertir que la ley impone sólo en abstracto y el decreto individualiza es un límite al Art. 19 N° 21 fijado por un acto administrativo.",
+  "against": [
+   "CPR:II.P22",
+   "CPR:III.P23"
+  ]
+ },
+ "IV.P27": {
+  "verdict": "formal",
+  "note": "Art. 19 No. 24 reserves to the law the limitations deriving from the social function. The statute imposes open access in one sentence and leaves 'limits, pricing and other technical and economic aspects' to the regulation, so the measure of the limitation, and whether the owner is paid for the use of its network, is set by decree, with none of the owner protections Art. 80 gives dedicated systems. (The statute's text reads 'deberáI', a typo.) If the regulation sets no adequate pricing, open access could also reach the essence of the owner's property (Art. 19 No. 26), which would be a tension of substance.",
+  "note_es": "El Art. 19 N° 24 reserva a la ley las limitaciones que derivan de la función social. La ley impone el acceso abierto en una frase y deja al reglamento 'los detalles sobre límites, tarificación u otros aspectos técnicos y económicos', de modo que la medida de la limitación, y si el dueño es remunerado por el uso de su red, la fija un decreto, sin ninguna de las protecciones al dueño que el Art. 80 da a los sistemas dedicados. (El texto de la ley dice 'deberáI', una errata.) Si el reglamento no fija una tarificación adecuada, el acceso abierto podría además alcanzar la esencia de la propiedad del dueño (Art. 19 N° 26), lo que sería una tensión de fondo.",
+  "against": [
+   "CPR:II.P25",
+   "CPR:III.P23",
+   "CPR:II.P29"
+  ]
+ },
+ "IV.P29": {
+  "verdict": "formal",
+  "note": "The secrecy is set by law and is temporary, and protecting the integrity of a tender fits the grounds of Art. 8 (the due fulfilment of the organ's functions). But Art. 8 requires a qualified-quorum law; the historia de la ley of Law 21.804 (2026) would have to show that Art. 180-10 was approved by an absolute majority of the members in office (Art. 66).",
+  "note_es": "El secreto lo establece la ley y es temporal, y proteger la integridad de una licitación cabe en las causales del Art. 8 (el debido cumplimiento de las funciones del órgano). Pero el Art. 8 exige ley de quórum calificado; la historia de la Ley 21.804 (2026) tendría que mostrar que el Art. 180-10 se aprobó por la mayoría absoluta de los miembros en ejercicio (Art. 66).",
+  "against": [
+   "CPR:I.P8"
+  ]
+ },
+ "IV.P30": {
+  "verdict": "compatible",
+  "note": "It carries the publicity of Art. 8 to the grounds of tariff decrees.",
+  "note_es": "Lleva la publicidad del Art. 8 a los fundamentos de los decretos tarifarios.",
+  "against": [
+   "CPR:I.P8"
+  ]
+ },
+ "IV.P35": {
+  "verdict": "tension",
+  "note": "One reading: fixing the VNR is a technical administrative determination for tariff purposes only (it has no tax effect, Art. 196), and the Panel is a step of the administrative procedure whose decision can be reviewed by protección; nothing is 'judged'. The other: a binding decision on a contested patrimonial value between a company and the State, by a body outside the judiciary and without appeal, is the exercise of the jurisdiction that Art. 76 reserves to the courts. The nature of the Panel itself belongs to Part V.",
+  "note_es": "Una lectura: fijar el VNR es una determinación administrativa técnica sólo para fines tarifarios (no tiene efecto tributario, Art. 196), y el Panel es una etapa del procedimiento administrativo cuya decisión puede revisarse por protección; nada se 'juzga'. La otra: una decisión vinculante sobre un valor patrimonial disputado entre una empresa y el Estado, por un órgano ajeno al Poder Judicial y sin recurso, es el ejercicio de la jurisdicción que el Art. 76 reserva a los tribunales. La naturaleza del Panel mismo corresponde a la Parte V.",
+  "against": [
+   "CPR:IV.A1",
+   "CPR:II.P4"
+  ]
+ },
+ "IV.P36": {
+  "verdict": "compatible",
+  "note": "Involving the municipality in fixing local supply terms fits its constitutional end; the decree still fixes the price.",
+  "note_es": "Hacer partícipe a la municipalidad en las condiciones del suministro local calza con su finalidad constitucional; el decreto sigue fijando el precio.",
+  "against": [
+   "CPR:V.D6"
+  ]
+ },
+ "IV.P37": {
+  "verdict": "compatible",
+  "note": "A permissive power of regional governments, exercised through the budget laws.",
+  "note_es": "Una facultad de los gobiernos regionales, ejercida a través de las leyes de presupuestos.",
+  "against": [
+   "CPR:V.D4",
+   "CPR:III.P28"
+  ]
+ },
+ "IV.P38": {
+  "verdict": "tension",
+  "note": "One reading: a distribution concession is a public service whose social function justifies duties toward vulnerable users, and the backup costs are passed into operating costs. The other: the free energy of Art. 207-5 is a social benefit financed by the company, with no tariff recognition stated in the text (unlike the backup), which places a public burden on particular firms instead of spreading it under Art. 19 No. 20 and, if large, takes revenue without compensation.",
+  "note_es": "Una lectura: la concesión de distribución es un servicio público cuya función social justifica deberes hacia usuarios vulnerables, y los costos del respaldo se reconocen en los costos de explotación. La otra: la energía gratuita del Art. 207-5 es una prestación social financiada por la empresa, sin reconocimiento tarifario previsto en el texto (a diferencia del respaldo), lo que impone una carga pública a empresas determinadas en vez de repartirla conforme al Art. 19 N° 20 y, si es grande, priva de ingresos sin compensación.",
+  "against": [
+   "CPR:II.P25",
+   "CPR:II.P21",
+   "CPR:II.P29"
+  ]
+ },
+ "IV.P39": {
+  "verdict": "compatible",
+  "note": "The register is limited to its purpose and its data are protected as sensitive, as Art. 19 No. 4 requires.",
+  "note_es": "El registro se limita a su finalidad y sus datos se protegen como sensibles, como exige el Art. 19 N° 4.",
+  "against": [
+   "CPR:II.P6"
+  ]
+ }
+}

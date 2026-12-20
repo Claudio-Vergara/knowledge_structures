@@ -1,0 +1,632 @@
+[
+ {
+  "id": "V.D1",
+  "part": "V",
+  "kind": "definition",
+  "number": 1,
+  "ref": "Art. 101",
+  "statement": "By the Armed Forces, I mean the Army, the Navy and the Air Force, and only these, under the Ministry of National Defence.",
+  "proof": null,
+  "parent": null,
+  "source": "constituidas única y exclusivamente por el Ejército, la Armada y la Fuerza Aérea",
+  "narrative": []
+ },
+ {
+  "id": "V.D2",
+  "part": "V",
+  "kind": "definition",
+  "number": 2,
+  "ref": "Art. 101",
+  "statement": "By the Forces of Order and Public Security, I mean Carabineros and the Investigations Police (PDI), and only these, under the Ministry of Public Security.",
+  "proof": null,
+  "parent": null,
+  "source": "Las Fuerzas de Orden y Seguridad Pública están integradas sólo por Carabineros e Investigaciones.",
+  "narrative": []
+ },
+ {
+  "id": "V.D3",
+  "part": "V",
+  "kind": "definition",
+  "number": 3,
+  "ref": "Art. 106",
+  "statement": "By the National Security Council (COSENA), I mean the body, chaired by the President and composed of the presidents of the Senate, the Chamber and the Supreme Court, the commanders-in-chief, the General Director of Carabineros and the Comptroller General, that advises the President on national security.",
+  "proof": null,
+  "parent": null,
+  "source": "Habrá un Consejo de Seguridad Nacional encargado de asesorar al Presidente de la República en las materias vinculadas a la seguridad nacional",
+  "narrative": []
+ },
+ {
+  "id": "V.D4",
+  "part": "V",
+  "kind": "definition",
+  "number": 4,
+  "ref": "Art. 111",
+  "statement": "By the regional government, I mean the body, made up of a regional governor and a regional council, with legal personality and its own patrimony, in which the higher administration of each region resides, for the region's social, cultural and economic development.",
+  "proof": null,
+  "parent": null,
+  "source": "La administración superior de cada región reside en un gobierno regional, que tendrá por objeto el desarrollo social, cultural y económico de la región.",
+  "narrative": []
+ },
+ {
+  "id": "V.D5",
+  "part": "V",
+  "kind": "definition",
+  "number": 5,
+  "ref": "Art. 115 bis",
+  "statement": "By the presidential regional delegate, I mean the natural and immediate representative of the President of the Republic in a region, freely appointed and removed by the President.",
+  "proof": null,
+  "parent": null,
+  "source": "será el representante natural e inmediato, en el territorio de su jurisdicción, del Presidente de la República",
+  "narrative": []
+ },
+ {
+  "id": "V.D6",
+  "part": "V",
+  "kind": "definition",
+  "number": 6,
+  "ref": "Art. 118",
+  "statement": "By a municipality, I mean an autonomous public-law corporation, with legal personality and its own patrimony, whose end is to meet the needs of the local community and secure its participation in the commune's progress.",
+  "proof": null,
+  "parent": null,
+  "source": "Las municipalidades son corporaciones autónomas de derecho público, con personalidad jurídica y patrimonio propio, cuya finalidad es satisfacer las necesidades de la comunidad local",
+  "narrative": []
+ },
+ {
+  "id": "V.D7",
+  "part": "V",
+  "kind": "definition",
+  "number": 7,
+  "ref": "Art. 126 bis",
+  "statement": "The special territories are Easter Island (Rapa Nui) and the Juan Fernández Archipelago.",
+  "proof": null,
+  "parent": null,
+  "source": "Son territorios especiales los correspondientes a Isla de Pascua y al Archipiélago Juan Fernández.",
+  "narrative": []
+ },
+ {
+  "id": "V.D8",
+  "part": "V",
+  "kind": "definition",
+  "number": 8,
+  "ref": "Arts. 131, 141",
+  "statement": "By the Constitutional Convention, I mean the body of 155 citizens elected solely to draft a proposal for a new Constitution.",
+  "proof": null,
+  "parent": null,
+  "source": "La Convención Constitucional estará integrada por 155 ciudadanos electos especialmente para estos efectos.",
+  "narrative": []
+ },
+ {
+  "id": "V.D9",
+  "part": "V",
+  "kind": "definition",
+  "number": 9,
+  "ref": "Art. 144",
+  "statement": "By the Constitutional Council, I mean the popularly elected body, of equal numbers of men and women, whose only purpose is to debate and approve a proposal for a new Constitution.",
+  "proof": null,
+  "parent": null,
+  "source": "El Consejo Constitucional es un órgano que tiene por único objeto discutir y aprobar una propuesta de texto de nueva Constitución",
+  "narrative": []
+ },
+ {
+  "id": "V.A1",
+  "part": "V",
+  "kind": "axiom",
+  "number": 1,
+  "ref": "Art. 101",
+  "statement": "The Armed Forces and Carabineros, as armed bodies, are essentially obedient and non-deliberative; the forces under the ministries of Defence and Public Security are, moreover, professional, hierarchical and disciplined.",
+  "proof": null,
+  "parent": null,
+  "source": "Las Fuerzas Armadas y Carabineros, como cuerpos armados, son esencialmente obedientes y no deliberantes.",
+  "narrative": []
+ },
+ {
+  "id": "V.A2",
+  "part": "V",
+  "kind": "axiom",
+  "number": 2,
+  "ref": "Art. 115",
+  "statement": "The basic principle of the internal government and administration of the State is the pursuit of harmonious and equitable territorial development.",
+  "proof": null,
+  "parent": null,
+  "source": "se observará como principio básico la búsqueda de un desarrollo territorial armónico y equitativo",
+  "narrative": []
+ },
+ {
+  "id": "V.P1",
+  "part": "V",
+  "kind": "proposition",
+  "number": 1,
+  "ref": "Art. 101",
+  "statement": "The Armed Forces exist for the defence of the homeland and are essential to national security.",
+  "proof": "It is the State's duty to safeguard national security (I.P3). The Armed Forces are the State's military arm (V.D1). Hence their reason for being is that duty, turned outward: defence of the homeland. Q.E.D.",
+  "parent": [
+   "V.D1",
+   "I.P3"
+  ],
+  "source": "Existen para la defensa de la patria y son esenciales para la seguridad nacional.",
+  "narrative": []
+ },
+ {
+  "id": "V.P2",
+  "part": "V",
+  "kind": "proposition",
+  "number": 2,
+  "ref": "Art. 101",
+  "statement": "Carabineros and the PDI constitute the public force; they exist to give effect to the law and to guarantee public order and internal public security.",
+  "proof": "The State must protect the population (I.P3), and the institutional order must be guaranteed (I.P6). Norms do not enforce themselves; the police forces (V.D2) are the means by which the law becomes effective inside the country. Q.E.D.",
+  "parent": [
+   "V.D2",
+   "I.P3",
+   "I.P6"
+  ],
+  "source": "Constituyen la fuerza pública y existen para dar eficacia al derecho",
+  "narrative": [],
+  "scholium": "The text places Carabineros and the PDI under the 'Ministerio encargado de la Seguridad Pública', a wording introduced by the 2005 reform (Law 20.050) and not under the Ministry of the Interior."
+ },
+ {
+  "id": "V.P3",
+  "part": "V",
+  "kind": "proposition",
+  "number": 3,
+  "ref": "Arts. 104–105",
+  "statement": "The armed bodies are subordinate to the civil power: the President appoints the commanders-in-chief and the General Director of Carabineros from among the five most senior generals, for four non-renewable years, and may retire them before term by reasoned decree after informing both chambers.",
+  "proof": "The Armed Forces (V.D1) and Carabineros (V.D2) are obedient and non-deliberative (V.A1); they must therefore obey someone. Sovereignty is exercised through the authorities the Constitution establishes (I.P4), not by those who bear arms. Hence their heads are named, and can be removed, by the elected President. Q.E.D.",
+  "parent": [
+   "V.A1",
+   "V.D1",
+   "V.D2",
+   "I.P4"
+  ],
+  "source": "serán designados por el Presidente de la República de entre los cinco oficiales generales de mayor antigüedad",
+  "narrative": [],
+  "scholium": "Until the 2005 reform (Law 20.050) the commanders-in-chief were irremovable for their four years; the power to call them to retirement by reasoned decree is what makes the subordination effective."
+ },
+ {
+  "id": "V.P4",
+  "part": "V",
+  "kind": "proposition",
+  "number": 4,
+  "ref": "Art. 103",
+  "statement": "No person, group or organization may possess arms or similar elements named by a qualified-quorum law without authorization granted under it.",
+  "proof": "The public force is constituted by the police forces alone (V.P2), and the Constitution binds every person and group (I.P6.C1). An armed private group would be a second public force. Hence the State keeps the monopoly of arms. Q.E.D.",
+  "parent": [
+   "V.P2",
+   "I.P6.C1"
+  ],
+  "source": "Ninguna persona, grupo u organización podrá poseer o tener armas",
+  "narrative": []
+ },
+ {
+  "id": "V.P5",
+  "part": "V",
+  "kind": "proposition",
+  "number": 5,
+  "ref": "Arts. 106–107",
+  "statement": "The National Security Council is advisory only: it adopts no agreements except to issue its own regulations, its members may only express opinions on matters touching the bases of the institutional order or national security, and its minutes are public unless a majority decides otherwise.",
+  "proof": "The Council includes the heads of the armed bodies (V.D3), who must not deliberate (V.A1); a council that took binding decisions would make them deliberate. Its function is therefore only to advise. And as an organ of the State its acts are public by default (I.P8). Q.E.D.",
+  "parent": [
+   "V.D3",
+   "V.A1",
+   "I.P8"
+  ],
+  "source": "El Consejo no adoptará acuerdos sino para dictar el reglamento",
+  "narrative": [],
+  "scholium": "The 2005 reform (Law 20.050) reduced the Council to this advisory role. Before it, the commanders-in-chief held half its seats, it could be convened by any two members, and it could 'represent' its views to any authority."
+ },
+ {
+  "id": "V.P6",
+  "part": "V",
+  "kind": "proposition",
+  "number": 6,
+  "ref": "Art. 110",
+  "statement": "For government and internal administration, the territory is divided into regions, the regions into provinces, and, for local administration, the provinces into communes.",
+  "proof": "The State is unitary (I.A5) but its administration is territorially decentralized (I.P11). A decentralized administration needs territorial units to which functions can be assigned; the Constitution names three levels. Q.E.D.",
+  "parent": [
+   "I.A5",
+   "I.P11"
+  ],
+  "source": "el territorio de la República se divide en regiones y éstas en provincias",
+  "narrative": []
+ },
+ {
+  "id": "V.P7",
+  "part": "V",
+  "kind": "proposition",
+  "number": 7,
+  "ref": "Art. 111",
+  "statement": "The regional governor, executive organ of the regional government and chair of its council, is elected by universal suffrage in a direct vote, with a run-off if no candidate reaches forty percent of valid votes, for a four-year term, renewable once.",
+  "proof": "Each region has a regional government (V.D4) over a territorial unit of the State (V.P6). Sovereignty is exercised through periodic elections (I.P4), so the authority that heads the region's self-administration draws its title from the region's voters. Q.E.D.",
+  "parent": [
+   "V.D4",
+   "V.P6",
+   "I.P4"
+  ],
+  "source": "El gobernador regional será elegido por sufragio universal en votación directa.",
+  "narrative": [],
+  "scholium": "The elected governor replaced the presidentially appointed intendente through Law 20.990 (2017); the first governors were elected in 2021."
+ },
+ {
+  "id": "V.P8",
+  "part": "V",
+  "kind": "proposition",
+  "number": 8,
+  "ref": "Art. 113",
+  "statement": "The regional council, elected by direct universal suffrage with equitable representation of the region's population and territory, is the normative, resolutive and oversight body of the regional government; it approves the regional budget and channels citizen participation.",
+  "proof": "An elected executive (V.P7) needs an elected counterweight that can oversee it and approve its budget. Because suffrage is equal (I.P13), the council's seats must represent the region's population and territory equitably. Q.E.D.",
+  "parent": [
+   "V.P7",
+   "I.P13"
+  ],
+  "source": "encargado de hacer efectiva la participación de la ciudadanía regional",
+  "narrative": []
+ },
+ {
+  "id": "V.P9",
+  "part": "V",
+  "kind": "proposition",
+  "number": 9,
+  "ref": "Arts. 115 bis–117",
+  "statement": "Beside the elected regional government, the President is present in each region through a presidential regional delegate, and in each province through a provincial delegate, who coordinate and supervise the national public services operating there.",
+  "proof": "The State is unitary (I.A5), so the national government's services must answer to the President everywhere. The elected governor (V.P7) answers to the region, not to the President. Hence the President needs a representative of their own in the region (V.D5). Q.E.D.",
+  "parent": [
+   "V.D5",
+   "V.P7",
+   "I.A5"
+  ],
+  "source": "En cada región existirá una delegación presidencial regional",
+  "narrative": [],
+  "scholium": "This dual structure, elected governor and appointed delegate, is the 2017 compromise between decentralization and the unitary State; it is a frequent source of friction over who coordinates what."
+ },
+ {
+  "id": "V.P10",
+  "part": "V",
+  "kind": "proposition",
+  "number": 10,
+  "ref": "Art. 114",
+  "statement": "The President transfers to regional governments, temporarily or definitively, competences of ministries and public services in territorial planning, productive development and social and cultural development, as a constitutional organic law determines.",
+  "proof": "The organs of the State must strengthen regionalization (I.P11). An elected regional government (V.P7) without competences would be decentralization in name only. Hence competences flow from the centre to the regions. Q.E.D.",
+  "parent": [
+   "V.P7",
+   "I.P11"
+  ],
+  "source": "transferirá a uno o más gobiernos regionales, en carácter temporal o definitivo, una o más competencias de los ministerios y servicios",
+  "narrative": []
+ },
+ {
+  "id": "V.P11",
+  "part": "V",
+  "kind": "proposition",
+  "number": 11,
+  "ref": "Art. 115",
+  "statement": "Laws on internal government must apply criteria of solidarity among and within regions in distributing public resources; the Budget Law reserves a share of public investment as the National Fund for Regional Development.",
+  "proof": "Territorial development must be harmonious and equitable (V.A2), and the State must promote the harmonious integration of all sectors of the Nation (I.P3). Regions are unequal in resources; equity requires redistribution through a common fund. Q.E.D.",
+  "parent": [
+   "V.A2",
+   "I.P3"
+  ],
+  "source": "fondo nacional de desarrollo regional",
+  "narrative": []
+ },
+ {
+  "id": "V.P12",
+  "part": "V",
+  "kind": "proposition",
+  "number": 12,
+  "ref": "Art. 118",
+  "statement": "The local administration of each commune resides in a municipality formed by the mayor, its highest authority, and the council; mayors and councillors are elected by universal suffrage for four years and may be re-elected for up to two further terms.",
+  "proof": "Communes are the units of local administration (V.P6) and the municipality is the corporation that serves them (V.D6). Its authorities, like the others who exercise sovereignty (I.P4), are chosen in periodic elections. Q.E.D.",
+  "parent": [
+   "V.D6",
+   "V.P6",
+   "I.P4"
+  ],
+  "source": "Los alcaldes serán elegidos por sufragio universal",
+  "narrative": [],
+  "scholium": "The limit of two re-elections for mayors, councillors and regional councillors was introduced by Law 21.238 (2020)."
+ },
+ {
+  "id": "V.P12.C1",
+  "part": "V",
+  "kind": "corollary",
+  "number": 1,
+  "ref": "Art. 118",
+  "statement": "Hence the mayor may submit matters of municipal competence to a non-binding consultation or a plebiscite, in the cases the constitutional organic law provides.",
+  "proof": "Follows from V.P12, since the municipality must secure the local community's participation; and because a popular vote may be called only where the Constitution expressly provides one (I.P15), the Constitution names this one.",
+  "parent": [
+   "V.P12",
+   "I.P15"
+  ],
+  "source": "someterá a consulta no vinculante o a plebiscito",
+  "narrative": []
+ },
+ {
+  "id": "V.P13",
+  "part": "V",
+  "kind": "proposition",
+  "number": 13,
+  "ref": "Art. 122",
+  "statement": "Municipalities are autonomous in administering their finances, and a common municipal fund redistributes part of their own revenues among the municipalities of the country.",
+  "proof": "A municipality is an autonomous corporation with its own patrimony (V.D6), so it administers its own finances. The principle of territorial solidarity (V.P11) applies within the municipal level too, hence the common fund. Q.E.D.",
+  "parent": [
+   "V.D6",
+   "V.P11"
+  ],
+  "source": "Las municipalidades gozarán de autonomía para la administración de sus finanzas.",
+  "narrative": []
+ },
+ {
+  "id": "V.P14",
+  "part": "V",
+  "kind": "proposition",
+  "number": 14,
+  "ref": "Arts. 124–125",
+  "statement": "To be elected regional governor, regional councillor, mayor or councillor, or appointed presidential delegate, one must be a citizen with the right to vote and have resided in the region for at least the two preceding years; these offices are mutually incompatible.",
+  "proof": "Eligibility to elected office is a right of citizenship (I.P12). The regional (V.P7) and communal (V.P12) authorities govern a particular territory, so they must belong to it. Q.E.D.",
+  "parent": [
+   "I.P12",
+   "V.P7",
+   "V.P12"
+  ],
+  "source": "residir en la región a lo menos en los últimos dos años anteriores a su designación o elección",
+  "narrative": [],
+  "scholium": "Art. 125 adds that these authorities lose office for grave breaches of the rules on electoral spending, declared by the Electoral Qualifying Court at the request of the Electoral Service."
+ },
+ {
+  "id": "V.P15",
+  "part": "V",
+  "kind": "proposition",
+  "number": 15,
+  "ref": "Art. 126 bis",
+  "statement": "The government and administration of the special territories are governed by special statutes set by constitutional organic laws, and the rights to reside in, stay in and move to and from them are exercised as qualified-quorum laws determine.",
+  "proof": "The ordinary territorial division (V.P6) presumes continental conditions. The special territories (V.D7) are remote islands with fragile ecosystems and, in Rapa Nui, an indigenous people; the general regime does not fit them, so the Constitution allows a special one. Q.E.D.",
+  "parent": [
+   "V.D7",
+   "V.P6"
+  ],
+  "source": "El Gobierno y Administración de estos territorios se regirá por los estatutos especiales que establezcan las leyes orgánicas constitucionales respectivas.",
+  "narrative": [],
+  "scholium": "Introduced by Law 20.193 (2007); Law 20.573 (2012) added the power to restrict residence and movement, used by Law 21.070 (2018) to limit stays on Rapa Nui."
+ },
+ {
+  "id": "V.P16",
+  "part": "V",
+  "kind": "proposition",
+  "number": 16,
+  "ref": "Art. 127",
+  "statement": "Bills to reform the Constitution may be initiated by message of the President of the Republic or by motion of any member of Congress.",
+  "proof": "The Constitution is supreme over every organ (I.P6), so none may change it on its own authority. Its change must therefore be an act of the authorities through which sovereignty is exercised (I.P4), the colegislators, following a procedure it itself sets. Q.E.D.",
+  "parent": [
+   "I.P4",
+   "I.P6"
+  ],
+  "source": "Los proyectos de reforma de la Constitución podrán ser iniciados por mensaje del Presidente de la República o por moción de cualquiera de los miembros del Congreso Nacional",
+  "narrative": []
+ },
+ {
+  "id": "V.P17",
+  "part": "V",
+  "kind": "proposition",
+  "number": 17,
+  "ref": "Art. 127",
+  "statement": "A constitutional reform bill must be approved in each chamber by four-sevenths of the deputies and senators in office; otherwise the rules for forming a law apply.",
+  "proof": "A reform is initiated in Congress (V.P16). If it passed by the simple majority that suffices for a law, the Constitution would be no more stable than a law and could not bind the legislator. Hence a reinforced majority. Q.E.D.",
+  "parent": [
+   "V.P16"
+  ],
+  "source": "el voto conforme de las cuatro séptimas partes de los diputados y senadores en ejercicio",
+  "narrative": [],
+  "scholium": "Law 21.481 (2022) set the single four-sevenths quorum. Before it, chapters I, III, VIII, XI, XII and XV required two-thirds and the rest three-fifths."
+ },
+ {
+  "id": "V.P18",
+  "part": "V",
+  "kind": "proposition",
+  "number": 18,
+  "ref": "Arts. 128–129",
+  "statement": "If the President rejects a reform in full and both chambers insist by two-thirds, the President must promulgate it unless they call a plebiscite. If the President makes partial observations and the chambers insist by two-thirds, the points in disagreement go to promulgation or to a plebiscite in which each is voted separately.",
+  "proof": "A reform approved by the reinforced quorum (V.P17) may still meet the President's veto. When the two branches of sovereignty deadlock, the people decide. The Constitution must name this plebiscite expressly, since no popular vote may be called otherwise (I.P15). Q.E.D.",
+  "parent": [
+   "V.P17",
+   "I.P15"
+  ],
+  "source": "el Presidente deberá promulgar dicho proyecto, a menos que consulte a la ciudadanía mediante plebiscito",
+  "narrative": []
+ },
+ {
+  "id": "V.P19",
+  "part": "V",
+  "kind": "proposition",
+  "number": 19,
+  "ref": "Art. 129",
+  "statement": "Once promulgated and in force, the provisions of a reform form part of the Constitution and are held to be incorporated into it.",
+  "proof": "A reform is produced by the qualified procedure (V.P17), and any conflict is closed by insistence or plebiscite (V.P18). What comes out of that procedure has the same rank as the Constitution itself, since it was made by the power the Constitution recognizes for its own change. Q.E.D.",
+  "parent": [
+   "V.P17",
+   "V.P18"
+  ],
+  "source": "sus disposiciones formarán parte de la Constitución y se tendrán por incorporadas a ésta",
+  "narrative": []
+ },
+ {
+  "id": "V.P20",
+  "part": "V",
+  "kind": "proposition",
+  "number": 20,
+  "ref": "Art. 130",
+  "statement": "By reform, the Constitution opened a procedure to draft a new one. Its first step was a national plebiscite on 25 October 2020 asking whether the people wanted a new Constitution and which body should draft it: a Mixed Convention, half parliamentarians, or a Convention wholly elected for the purpose.",
+  "proof": "A procedure for replacing the Constitution, adopted by reform, becomes part of the Constitution (V.P19). The decision to replace the whole belongs to the people, who exercise sovereignty through the plebiscite (I.P4), and the plebiscite had to be expressly provided for (I.P15). Q.E.D.",
+  "parent": [
+   "V.P19",
+   "I.P4",
+   "I.P15"
+  ],
+  "source": "a un plebiscito nacional para el día 25 de octubre de 2020",
+  "narrative": [],
+  "scholium": "Arts. 130–143 were added by Law 21.200 (24 Dec 2019), after the October 2019 social unrest and the cross-party agreement of 15 November 2019. 'Apruebo' won with 78%, and the voters chose the Constitutional Convention."
+ },
+ {
+  "id": "V.P21",
+  "part": "V",
+  "kind": "proposition",
+  "number": 21,
+  "ref": "Art. 133",
+  "statement": "The Convention had to approve the norms of the new text, and its voting rules, by two-thirds of its members in office, and could not alter the quorums or procedures for its own functioning.",
+  "proof": "The Convention (V.D8) exists only by the procedure the people approved (V.P20). That procedure set its rules; if it could rewrite them it would be acting on a power no one gave it. The two-thirds rule makes the new text a broad agreement, not one majority's text. Q.E.D.",
+  "parent": [
+   "V.D8",
+   "V.P20"
+  ],
+  "source": "La Convención deberá aprobar las normas y el reglamento de votación de las mismas por un quórum de dos tercios de sus miembros en ejercicio.",
+  "narrative": []
+ },
+ {
+  "id": "V.P22",
+  "part": "V",
+  "kind": "proposition",
+  "number": 22,
+  "ref": "Art. 135",
+  "statement": "Until the new Constitution enters into force, the present one remains fully in force, and the Convention may neither deny its authority nor modify it. Nor may the Convention exercise the functions of other organs or assume the exercise of sovereignty.",
+  "proof": "The Convention (V.D8) is a body with a single, conferred task. No body may arrogate the exercise of sovereignty (I.P4.C1) or assume powers not expressly conferred, on pain of nullity (I.P7). Hence it is not a sovereign constituent assembly, and the order it is to replace stays in force while it works. Q.E.D.",
+  "parent": [
+   "V.D8",
+   "I.P4.C1",
+   "I.P7"
+  ],
+  "source": "esta Constitución seguirá plenamente vigente, sin que pueda la Convención negarle autoridad o modificarla",
+  "narrative": [],
+  "scholium": "This is the clause that separates the Chilean process from the 'original constituent power' doctrine: the old Constitution regulates its own replacement and is not suspended by it."
+ },
+ {
+  "id": "V.P22.C1",
+  "part": "V",
+  "kind": "corollary",
+  "number": 1,
+  "ref": "Art. 157",
+  "statement": "Hence the same guard was repeated for the Constitutional Council, the Expert Commission and the Technical Admissibility Committee of the second process.",
+  "proof": "Follows from V.P22, applied to the Constitutional Council (V.D9) and its companion organs.",
+  "parent": [
+   "V.P22",
+   "V.D9"
+  ],
+  "source": "sin que puedan los órganos antes señalados negarle autoridad o modificarla",
+  "narrative": []
+ },
+ {
+  "id": "V.P23",
+  "part": "V",
+  "kind": "proposition",
+  "number": 23,
+  "ref": "Art. 135",
+  "statement": "The text of a new Constitution submitted to plebiscite must respect the republican character of the State, its democratic regime, final judicial rulings, and international treaties ratified by Chile and in force.",
+  "proof": "The replacement takes place inside the present order (V.P22). Chile is a democratic republic (I.A4), and sovereignty is limited by the essential rights, including those of ratified treaties (I.P5). Hence even the power to replace the Constitution is bounded by these. Q.E.D.",
+  "parent": [
+   "V.P22",
+   "I.A4",
+   "I.P5"
+  ],
+  "source": "deberá respetar el carácter de República del Estado de Chile, su régimen democrático",
+  "narrative": []
+ },
+ {
+  "id": "V.P24",
+  "part": "V",
+  "kind": "proposition",
+  "number": 24,
+  "ref": "Art. 142",
+  "statement": "The Convention's proposal had to be submitted to a national plebiscite with compulsory voting. If approved, the new Constitution would be promulgated and the present one repealed. If rejected, the present Constitution continues in force.",
+  "proof": "A proposal approved by two-thirds (V.P21) and within the limits of V.P23 is still only a proposal; it becomes a Constitution only through the people. Voting is compulsory (I.P13.C1), so the decision is that of the whole electorate. If the people say no, nothing has replaced the present order, so it continues. Q.E.D.",
+  "parent": [
+   "V.P21",
+   "V.P23",
+   "I.P13.C1"
+  ],
+  "source": "continuará vigente la presente Constitución.",
+  "narrative": [],
+  "scholium": "The exit plebiscite of 4 September 2022 rejected the Convention's proposal, by about 62% to 38%."
+ },
+ {
+  "id": "V.P25",
+  "part": "V",
+  "kind": "proposition",
+  "number": 25,
+  "ref": "Arts. 144–146",
+  "statement": "After the rejection, a second reform opened a new procedure. An Expert Commission of 24, elected by the two chambers by four-sevenths, drafted a preliminary text. An elected Constitutional Council of 50, with equal numbers of men and women, debated and approved the proposal. A Technical Admissibility Committee of 14 jurists policed its limits.",
+  "proof": "The rejection left the present Constitution in force (V.P24), and with it the power to reform it (V.P19). The constituted powers used that power to set a new procedure, giving the elected Council (V.D9) a draft from experts chosen by Congress. Q.E.D.",
+  "parent": [
+   "V.D9",
+   "V.P19",
+   "V.P24"
+  ],
+  "source": "Esta Comisión deberá proponer al Consejo Constitucional un anteproyecto de propuesta de nueva Constitución",
+  "narrative": [],
+  "scholium": "Arts. 144–161 were added by Law 21.533 (17 Jan 2023). The Council was elected on 7 May 2023."
+ },
+ {
+  "id": "V.P26",
+  "part": "V",
+  "kind": "proposition",
+  "number": 26,
+  "ref": "Art. 154",
+  "statement": "The second proposal had to contain at least twelve institutional bases, among them: a democratic republic whose sovereignty resides in the people; a unitary and decentralized State; sovereignty limited by human dignity and human rights; a social and democratic State under the rule of law that promotes the common good; three separate powers; autonomous organs; Armed Forces subordinate to the civil power; and care for nature.",
+  "proof": "The limits that bound the first process (V.P23) were made explicit and enlarged for the second (V.P25). Most of the bases restate the present Bases of the Institutional Order: the common good as the State's end (I.P1) and sovereignty limited by rights (I.P5). Q.E.D.",
+  "parent": [
+   "V.P23",
+   "V.P25",
+   "I.P1",
+   "I.P5"
+  ],
+  "source": "Chile es un Estado social y democrático de derecho, cuya finalidad es promover el bien común",
+  "narrative": [],
+  "scholium": "The bases repeat Chapter I almost point by point and add what the 1980 text lacked: the 'Estado social', recognition of indigenous peoples, and environmental protection."
+ },
+ {
+  "id": "V.P26.C1",
+  "part": "V",
+  "kind": "corollary",
+  "number": 1,
+  "ref": "Art. 155",
+  "statement": "Hence a norm that contravened the bases could be challenged before the Technical Admissibility Committee, and if found contrary was deemed not presented.",
+  "proof": "Follows from V.P26: a limit with no one to enforce it would not be a limit.",
+  "parent": [
+   "V.P26"
+  ],
+  "source": "se entenderá como no presentada la norma objetada",
+  "narrative": []
+ },
+ {
+  "id": "V.P27",
+  "part": "V",
+  "kind": "proposition",
+  "number": 27,
+  "ref": "Art. 159",
+  "statement": "The Council's proposal was put to a national plebiscite, with compulsory voting, on 17 December 2023, asking whether the elector was 'for' or 'against' the text. Ratification would have repealed the present Constitution.",
+  "proof": "As in the first process, the proposal of the constituent organs (V.P25), drafted within the bases (V.P26), could become the Constitution only by the vote of the whole electorate (I.P13.C1). Q.E.D.",
+  "parent": [
+   "V.P25",
+   "V.P26",
+   "I.P13.C1"
+  ],
+  "source": "Este plebiscito se celebrará el 17 de diciembre de 2023.",
+  "narrative": [],
+  "scholium": "The proposal was rejected, by about 56% to 44%. Unlike Art. 142, Art. 159 does not say expressly that the present Constitution continues if the proposal is rejected. It continues anyway, because only ratification would have repealed it. Arts. 130–161 remain in the text as spent provisions."
+ },
+ {
+  "id": "V.P28",
+  "part": "V",
+  "kind": "proposition",
+  "number": 28,
+  "ref": "Chapter XV",
+  "statement": "The Constitution governs its own change: it can be amended, or even replaced, only through procedures it itself establishes, and it remains in force until a text produced in that way has been ratified by the people.",
+  "proof": "The Constitution is supreme over every organ (I.P6). Its amendments become part of it only through its own procedure (V.P19). The bodies charged with replacing it could neither suspend nor modify it (V.P22). Its repeal was tied to a ratifying plebiscite, and on rejection it continued in force (V.P24, V.P27). Hence twice in four years the people refused a replacement, and twice the order that provided for its own replacement survived. Q.E.D.",
+  "parent": [
+   "I.P6",
+   "V.P19",
+   "V.P22",
+   "V.P24",
+   "V.P27"
+  ],
+  "source": "A partir de esta fecha, quedará derogada la presente Constitución Política",
+  "narrative": [],
+  "scholium": "The quotation is the repeal clause the Constitution wrote for itself in Arts. 142 and 159, and twice it did not take effect."
+ }
+]

@@ -1,0 +1,191 @@
+{
+ "V.D1": {
+  "statement": "Por Fuerzas Armadas entiendo las dependientes del Ministerio encargado de la Defensa Nacional, constituidas única y exclusivamente por el Ejército, la Armada y la Fuerza Aérea.",
+  "proof": null
+ },
+ "V.D2": {
+  "statement": "Por Fuerzas de Orden y Seguridad Pública entiendo las integradas sólo por Carabineros e Investigaciones, dependientes del Ministerio encargado de la Seguridad Pública.",
+  "proof": null
+ },
+ "V.D3": {
+  "statement": "Por Consejo de Seguridad Nacional (COSENA) entiendo el órgano encargado de asesorar al Presidente de la República en las materias vinculadas a la seguridad nacional, presidido por el Jefe del Estado e integrado por los Presidentes del Senado, de la Cámara de Diputados y de la Corte Suprema, por los Comandantes en Jefe de las Fuerzas Armadas, por el General Director de Carabineros y por el Contralor General de la República.",
+  "proof": null
+ },
+ "V.D4": {
+  "statement": "Por gobierno regional entiendo el órgano, constituido por un gobernador regional y el consejo regional, con personalidad jurídica de derecho público y patrimonio propio, en que reside la administración superior de cada región y que tiene por objeto el desarrollo social, cultural y económico de la región.",
+  "proof": null
+ },
+ "V.D5": {
+  "statement": "Por delegado presidencial regional entiendo el representante natural e inmediato, en el territorio de su jurisdicción, del Presidente de la República, nombrado y removido libremente por él.",
+  "proof": null
+ },
+ "V.D6": {
+  "statement": "Por municipalidad entiendo una corporación autónoma de derecho público, con personalidad jurídica y patrimonio propio, cuya finalidad es satisfacer las necesidades de la comunidad local y asegurar su participación en el progreso económico, social y cultural de la comuna.",
+  "proof": null
+ },
+ "V.D7": {
+  "statement": "Por territorios especiales entiendo los correspondientes a Isla de Pascua (Rapa Nui) y al Archipiélago Juan Fernández.",
+  "proof": null
+ },
+ "V.D8": {
+  "statement": "Por Convención Constitucional entiendo el órgano integrado por 155 ciudadanos electos especialmente para el único efecto de redactar una propuesta de nueva Constitución.",
+  "proof": null
+ },
+ "V.D9": {
+  "statement": "Por Consejo Constitucional entiendo el órgano de elección popular, de integración paritaria, que tiene por único objeto discutir y aprobar una propuesta de texto de nueva Constitución.",
+  "proof": null
+ },
+ "V.A1": {
+  "statement": "Las Fuerzas Armadas y Carabineros, como cuerpos armados, son esencialmente obedientes y no deliberantes; las fuerzas dependientes de los Ministerios encargados de la Defensa Nacional y de la Seguridad Pública son, además, profesionales, jerarquizadas y disciplinadas.",
+  "proof": null
+ },
+ "V.A2": {
+  "statement": "Para el gobierno y administración interior del Estado se observa como principio básico la búsqueda de un desarrollo territorial armónico y equitativo.",
+  "proof": null
+ },
+ "V.P1": {
+  "statement": "Las Fuerzas Armadas existen para la defensa de la patria y son esenciales para la seguridad nacional.",
+  "proof": "Es deber del Estado resguardar la seguridad nacional (I.P3). Las Fuerzas Armadas son el brazo militar del Estado (V.D1). Luego su razón de ser es ese deber, vuelto hacia el exterior: la defensa de la patria. Son la forma institucional del deber que tiene todo chileno de defender la patria (II.P32). Q.E.D."
+ },
+ "V.P2": {
+  "statement": "Carabineros e Investigaciones constituyen la fuerza pública y existen para dar eficacia al derecho, garantizar el orden público y la seguridad pública interior.",
+  "proof": "El Estado debe dar protección a la población (I.P3), y el orden institucional debe ser garantizado (I.P6). Las normas no se hacen cumplir por sí mismas; las Fuerzas de Orden y Seguridad Pública (V.D2) son el medio por el cual el derecho se hace eficaz dentro del país. Son el instrumento de la autoridad del Presidente en la conservación del orden público en el interior (III.P3). Q.E.D.",
+  "scholium": "El texto hace depender a Carabineros e Investigaciones del «Ministerio encargado de la Seguridad Pública», fórmula introducida por la reforma de 2005 (ley N° 20.050), y no del Ministerio del Interior."
+ },
+ "V.P3": {
+  "statement": "Los cuerpos armados están subordinados al poder civil: el Presidente de la República designa a los Comandantes en Jefe y al General Director de Carabineros de entre los cinco oficiales generales de mayor antigüedad, por cuatro años sin que puedan ser nombrados para un nuevo período, y puede llamarlos a retiro antes de completar su período mediante decreto fundado e informando previamente a la Cámara de Diputados y al Senado.",
+  "proof": "Las Fuerzas Armadas (V.D1) y Carabineros (V.D2) son obedientes y no deliberantes (V.A1); deben, pues, obedecer a alguien. La soberanía se ejerce por las autoridades que la Constitución establece (I.P4), no por quienes portan las armas. Luego sus jefes son designados, y pueden ser removidos, por el Presidente elegido. Sus comandantes son nombrados y removidos por el Presidente, como lo son los Ministros de Estado (III.P5). Q.E.D.",
+  "scholium": "Hasta la reforma de 2005 (ley N° 20.050) los Comandantes en Jefe eran inamovibles durante sus cuatro años; la facultad de llamarlos a retiro mediante decreto fundado es lo que hace efectiva la subordinación."
+ },
+ "V.P4": {
+  "statement": "Ninguna persona, grupo u organización puede poseer o tener armas u otros elementos similares que señale una ley aprobada con quórum calificado, sin autorización otorgada en conformidad a ésta.",
+  "proof": "La fuerza pública está constituida sólo por las Fuerzas de Orden y Seguridad Pública (V.P2), y la Constitución obliga a toda persona, institución o grupo (I.P6.C1). Un grupo privado armado sería una segunda fuerza pública. Luego el Estado conserva el monopolio de las armas. Q.E.D."
+ },
+ "V.P5": {
+  "statement": "El Consejo de Seguridad Nacional es sólo asesor: no adopta acuerdos sino para dictar su reglamento, sus integrantes sólo pueden expresar su opinión frente a algún hecho, acto o materia que diga relación con las bases de la institucionalidad o la seguridad nacional, y sus actas son públicas, a menos que la mayoría de sus miembros determine lo contrario.",
+  "proof": "El Consejo incluye a los jefes de los cuerpos armados (V.D3), que no pueden deliberar (V.A1); un consejo que adoptara decisiones vinculantes los haría deliberar. Su función es, por tanto, sólo asesorar. Y, como órgano del Estado, sus actos son públicos por regla general (I.P8). Q.E.D.",
+  "scholium": "La reforma de 2005 (ley N° 20.050) redujo el Consejo a este papel asesor. Antes de ella, los Comandantes en Jefe ocupaban la mitad de sus asientos, podía ser convocado por dos cualesquiera de sus miembros y podía «representar» su opinión a cualquier autoridad."
+ },
+ "V.P6": {
+  "statement": "Para el gobierno y administración interior del Estado, el territorio de la República se divide en regiones y éstas en provincias; para los efectos de la administración local, las provincias se dividen en comunas.",
+  "proof": "El Estado es unitario (I.A5), pero su administración es territorialmente descentralizada (I.P11). Una administración descentralizada requiere unidades territoriales a las que asignar funciones; la Constitución establece tres niveles. Q.E.D."
+ },
+ "V.P7": {
+  "statement": "El gobernador regional, órgano ejecutivo del gobierno regional y presidente del consejo, es elegido por sufragio universal en votación directa, con segunda votación si ningún candidato obtiene al menos el cuarenta por ciento de los sufragios válidamente emitidos, y dura cuatro años, pudiendo ser reelegido consecutivamente sólo para el período siguiente.",
+  "proof": "Cada región tiene un gobierno regional (V.D4) sobre una unidad territorial del Estado (V.P6). La soberanía se ejerce mediante elecciones periódicas (I.P4); luego la autoridad que encabeza la administración propia de la región obtiene su título de los electores de la región. Q.E.D.",
+  "scholium": "El gobernador regional electo reemplazó al intendente designado por el Presidente mediante la ley N° 20.990 (2017); los primeros gobernadores regionales fueron elegidos en 2021."
+ },
+ "V.P8": {
+  "statement": "El consejo regional, integrado por consejeros elegidos por sufragio universal en votación directa, cuidando que tanto la población como el territorio de la región estén equitativamente representados, es el órgano de carácter normativo, resolutivo y fiscalizador del gobierno regional; aprueba el proyecto de presupuesto de la región y está encargado de hacer efectiva la participación de la ciudadanía regional.",
+  "proof": "Un ejecutivo elegido (V.P7) requiere un contrapeso elegido que pueda fiscalizarlo y aprobar su presupuesto. Como el sufragio es igualitario (I.P13), los asientos del consejo deben representar equitativamente la población y el territorio de la región. Q.E.D."
+ },
+ "V.P9": {
+  "statement": "Junto al gobierno regional electo, el Presidente de la República está presente en cada región por medio de un delegado presidencial regional, y en cada provincia por medio de un delegado presidencial provincial, a quienes corresponde la coordinación y supervigilancia de los servicios públicos nacionales que operan en ella.",
+  "proof": "El Estado es unitario (I.A5), de modo que los servicios del gobierno nacional deben responder ante el Presidente en todo el territorio. El gobernador regional electo (V.P7) responde ante la región, no ante el Presidente. Luego el Presidente necesita en la región un representante propio (V.D5). Q.E.D.",
+  "scholium": "Esta estructura dual, gobernador electo y delegado designado, es la transacción de 2017 entre descentralización y Estado unitario; es fuente frecuente de roces sobre quién coordina qué."
+ },
+ "V.P10": {
+  "statement": "El Presidente de la República transfiere a uno o más gobiernos regionales, en carácter temporal o definitivo, una o más competencias de los ministerios y servicios públicos en materias de ordenamiento territorial, fomento de las actividades productivas y desarrollo social y cultural, en la forma que determine la ley orgánica constitucional respectiva.",
+  "proof": "Los órganos del Estado deben promover el fortalecimiento de la regionalización (I.P11). Un gobierno regional electo (V.P7) sin competencias sería descentralización sólo de nombre. Luego las competencias pasan del centro a las regiones. Q.E.D."
+ },
+ "V.P11": {
+  "statement": "Las leyes sobre gobierno y administración interior deben incorporar criterios de solidaridad entre las regiones, como al interior de ellas, en lo referente a la distribución de los recursos públicos; la Ley de Presupuestos contempla una proporción de los gastos de inversión pública con la denominación de fondo nacional de desarrollo regional.",
+  "proof": "El desarrollo territorial debe ser armónico y equitativo (V.A2), y el Estado debe promover la integración armónica de todos los sectores de la Nación (I.P3). Las regiones son desiguales en recursos; la equidad exige redistribuir mediante un fondo común. Q.E.D."
+ },
+ "V.P12": {
+  "statement": "La administración local de cada comuna reside en una municipalidad, constituida por el alcalde, que es su máxima autoridad, y por el concejo; alcaldes y concejales son elegidos por sufragio universal, duran cuatro años en sus cargos y pueden ser reelegidos sucesivamente hasta por dos períodos.",
+  "proof": "Las comunas son las unidades de la administración local (V.P6), y la municipalidad es la corporación que las sirve (V.D6). Sus autoridades, como las demás que ejercen la soberanía (I.P4), se eligen en elecciones periódicas. Q.E.D.",
+  "scholium": "El límite de dos reelecciones para alcaldes, concejales y consejeros regionales fue introducido por la ley N° 21.238 (2020)."
+ },
+ "V.P12.C1": {
+  "statement": "De ahí que el alcalde pueda someter a consulta no vinculante o a plebiscito materias de competencia municipal, en los casos que señale la ley orgánica constitucional respectiva.",
+  "proof": "Se sigue de V.P12, pues la municipalidad debe asegurar la participación de la comunidad local; y como sólo puede convocarse a votación popular en los casos expresamente previstos en la Constitución (I.P15), ésta prevé este caso."
+ },
+ "V.P13": {
+  "statement": "Las municipalidades gozan de autonomía para la administración de sus finanzas, y un fondo común municipal redistribuye solidariamente parte de los ingresos propios entre las municipalidades del país.",
+  "proof": "La municipalidad es una corporación autónoma con patrimonio propio (V.D6); luego administra sus propias finanzas. El principio de solidaridad territorial (V.P11) rige también en el nivel municipal; de ahí el fondo común. Q.E.D."
+ },
+ "V.P14": {
+  "statement": "Para ser elegido gobernador regional, consejero regional, alcalde o concejal, o designado delegado presidencial regional o provincial, se requiere ser ciudadano con derecho a sufragio y residir en la región a lo menos en los últimos dos años anteriores a la designación o elección; estos cargos son incompatibles entre sí.",
+  "proof": "La elegibilidad para cargos de elección popular es un derecho de ciudadanía (I.P12). Las autoridades regionales (V.P7) y comunales (V.P12) gobiernan un territorio determinado; por eso deben pertenecer a él. Sus elecciones son calificadas por la justicia electoral (IV.P17). Q.E.D.",
+  "scholium": "El art. 125 agrega que estas autoridades cesan en sus cargos por infracción grave a las normas sobre gasto electoral, declarada por el Tribunal Calificador de Elecciones a requerimiento del Servicio Electoral."
+ },
+ "V.P15": {
+  "statement": "El Gobierno y Administración de los territorios especiales se rige por los estatutos especiales que establezcan las leyes orgánicas constitucionales respectivas, y los derechos a residir, permanecer y trasladarse hacia y desde ellos se ejercen en la forma que determinen leyes de quórum calificado.",
+  "proof": "La división territorial ordinaria (V.P6) supone condiciones continentales. Los territorios especiales (V.D7) son islas remotas, de ecosistemas frágiles y, en Rapa Nui, con un pueblo indígena; el régimen general no les conviene, por lo que la Constitución permite uno especial. Q.E.D.",
+  "scholium": "Introducido por la ley N° 20.193 (2007); la ley N° 20.573 (2012) agregó la facultad de limitar la residencia y el traslado, que la ley N° 21.070 (2018) usó para restringir la permanencia en Rapa Nui."
+ },
+ "V.P16": {
+  "statement": "Los proyectos de reforma de la Constitución pueden ser iniciados por mensaje del Presidente de la República o por moción de cualquiera de los miembros del Congreso Nacional.",
+  "proof": "La Constitución es suprema respecto de todo órgano (I.P6); ninguno puede, pues, cambiarla por autoridad propia. Su cambio debe ser, por tanto, un acto de las autoridades por las que se ejerce la soberanía (I.P4), los colegisladores, conforme al procedimiento que ella misma fija. La reforma se inicia como se inicia la ley (III.P26). Q.E.D."
+ },
+ "V.P17": {
+  "statement": "El proyecto de reforma necesita para ser aprobado en cada Cámara el voto conforme de las cuatro séptimas partes de los diputados y senadores en ejercicio; en lo no previsto, se aplican las normas sobre formación de la ley.",
+  "proof": "La reforma se inicia en el Congreso (V.P16). Si se aprobara por la simple mayoría que basta para una ley, la Constitución no sería más estable que una ley y no podría obligar al legislador. De ahí un quórum reforzado. Este quórum se sitúa en lo alto de la escala de quórums de las leyes (III.D5). Q.E.D.",
+  "scholium": "La ley N° 21.481 (2022) fijó el quórum único de cuatro séptimos. Antes, los capítulos I, III, VIII, XI, XII y XV exigían dos tercios y los demás tres quintos."
+ },
+ "V.P18": {
+  "statement": "Si el Presidente de la República rechaza totalmente un proyecto de reforma y ambas Cámaras insisten por los dos tercios de sus miembros en ejercicio, el Presidente debe promulgarlo, a menos que consulte a la ciudadanía mediante plebiscito. Si lo observa parcialmente y las Cámaras insisten por los dos tercios, la parte objeto de insistencia se devuelve para su promulgación o se somete a plebiscito, en el que cada una de las cuestiones en desacuerdo se vota separadamente.",
+  "proof": "Una reforma aprobada por el quórum reforzado (V.P17) puede aún encontrar el veto del Presidente. Cuando las dos ramas de la soberanía se traban, decide el pueblo. La Constitución debe prever expresamente este plebiscito, pues de otro modo no puede convocarse a votación popular (I.P15). Es el veto presidencial (III.P31), adaptado a la reforma constitucional. Q.E.D."
+ },
+ "V.P19": {
+  "statement": "Una vez promulgado el proyecto de reforma y desde la fecha de su vigencia, sus disposiciones forman parte de la Constitución y se tienen por incorporadas a ésta.",
+  "proof": "La reforma se produce por el procedimiento calificado (V.P17), y todo conflicto se cierra por insistencia o plebiscito (V.P18). Lo que resulta de ese procedimiento tiene el mismo rango que la Constitución misma, pues fue hecho por el poder que la Constitución reconoce para su propio cambio. Q.E.D."
+ },
+ "V.P20": {
+  "statement": "Por vía de reforma, la Constitución abrió un procedimiento para elaborar una Nueva Constitución. Su primer paso fue un plebiscito nacional el 25 de octubre de 2020, que preguntó si se quería una Nueva Constitución y qué tipo de órgano debía redactarla: una Convención Mixta Constitucional, integrada en partes iguales por miembros elegidos popularmente y parlamentarios en ejercicio, o una Convención Constitucional, integrada exclusivamente por miembros elegidos popularmente.",
+  "proof": "Un procedimiento para reemplazar la Constitución, adoptado por reforma, pasa a formar parte de la Constitución (V.P19). La decisión de reemplazar el todo corresponde al pueblo, que ejerce la soberanía mediante el plebiscito (I.P4), y el plebiscito debía estar expresamente previsto (I.P15). Q.E.D.",
+  "scholium": "Los arts. 130 a 143 fueron agregados por la ley N° 21.200 (24 de diciembre de 2019), tras el estallido social de octubre de 2019 y el acuerdo transversal del 15 de noviembre de 2019. Ganó el «Apruebo» con un 78%, y los electores escogieron la Convención Constitucional."
+ },
+ "V.P21": {
+  "statement": "La Convención debía aprobar las normas y el reglamento de votación de las mismas por un quórum de dos tercios de sus miembros en ejercicio, y no podía alterar los quórum ni procedimientos para su funcionamiento y para la adopción de acuerdos.",
+  "proof": "La Convención (V.D8) existe sólo por el procedimiento que el pueblo aprobó (V.P20). Ese procedimiento fijó sus reglas; si pudiera reescribirlas, actuaría con un poder que nadie le confirió. La regla de los dos tercios hace del nuevo texto un acuerdo amplio y no el texto de una sola mayoría. Q.E.D."
+ },
+ "V.P22": {
+  "statement": "Mientras no entre en vigencia la Nueva Constitución, esta Constitución sigue plenamente vigente, sin que pueda la Convención negarle autoridad o modificarla. Tampoco puede la Convención ejercer funciones o atribuciones de otros órganos ni atribuirse el ejercicio de la soberanía.",
+  "proof": "La Convención (V.D8) es un órgano con una sola tarea conferida. Ningún órgano puede atribuirse el ejercicio de la soberanía (I.P4.C1) ni otras atribuciones que las que expresamente se le hayan conferido, so pena de nulidad (I.P7). Luego no es una asamblea constituyente soberana, y el orden que ha de reemplazar sigue vigente mientras ella funciona. Q.E.D.",
+  "scholium": "Es la cláusula que separa el proceso chileno de la doctrina del «poder constituyente originario»: la Constitución vigente regula su propio reemplazo y no queda suspendida por él."
+ },
+ "V.P22.C1": {
+  "statement": "Por tanto, la misma salvaguarda se repitió para el Consejo Constitucional, la Comisión Experta y el Comité Técnico de Admisibilidad del segundo proceso.",
+  "proof": "Se sigue de V.P22, aplicada al Consejo Constitucional (V.D9) y a los órganos que lo acompañan."
+ },
+ "V.P23": {
+  "statement": "El texto de Nueva Constitución que se someta a plebiscito debe respetar el carácter de República del Estado de Chile, su régimen democrático, las sentencias judiciales firmes y ejecutoriadas y los tratados internacionales ratificados por Chile y que se encuentren vigentes.",
+  "proof": "El reemplazo ocurre dentro del orden vigente (V.P22). Chile es una república democrática (I.A4), y la soberanía reconoce como limitación el respeto a los derechos esenciales, incluidos los garantizados por los tratados ratificados (I.P5). Luego aun el poder de reemplazar la Constitución está limitado por ellos. Q.E.D."
+ },
+ "V.P24": {
+  "statement": "La propuesta de la Convención debía someterse a un plebiscito nacional constitucional con sufragio obligatorio. Si era aprobada, se promulgaría la Nueva Constitución y quedaría derogada la presente; si era rechazada, continuaría vigente la presente Constitución.",
+  "proof": "Una propuesta aprobada por dos tercios (V.P21) y dentro de los límites de V.P23 es todavía sólo una propuesta; llega a ser Constitución únicamente por el pueblo. El sufragio es obligatorio (I.P13.C1), de modo que la decisión es la de todo el electorado. Si el pueblo dice que no, nada ha reemplazado al orden vigente, que por eso continúa. Q.E.D.",
+  "scholium": "El plebiscito de salida del 4 de septiembre de 2022 rechazó la propuesta de la Convención, por cerca de 62% contra 38%."
+ },
+ "V.P25": {
+  "statement": "Tras el rechazo, una segunda reforma abrió un nuevo procedimiento. Una Comisión Experta de 24 personas, elegida por ambas Cámaras por los cuatro séptimos de sus miembros en ejercicio, redactó un anteproyecto; un Consejo Constitucional de 50 miembros, elegido y de integración paritaria, discutió y aprobó la propuesta; y un Comité Técnico de Admisibilidad de 14 juristas resguardó sus límites.",
+  "proof": "El rechazo dejó vigente la presente Constitución (V.P24), y con ella el poder de reformarla (V.P19). Los poderes constituidos usaron ese poder para fijar un nuevo procedimiento, que entregó al Consejo electo (V.D9) un anteproyecto de expertos elegidos por el Congreso. Q.E.D.",
+  "scholium": "Los arts. 144 a 161 fueron agregados por la ley N° 21.533 (17 de enero de 2023). El Consejo fue elegido el 7 de mayo de 2023."
+ },
+ "V.P26": {
+  "statement": "La segunda propuesta debía contener, al menos, doce bases institucionales y fundamentales, entre ellas: Chile es una República democrática, cuya soberanía reside en el pueblo; el Estado es unitario y descentralizado; la soberanía tiene como límite la dignidad de la persona humana y los derechos humanos; Chile es un Estado social y democrático de derecho, cuya finalidad es promover el bien común; tres poderes separados e independientes entre sí; órganos autónomos; Fuerzas Armadas con subordinación al poder civil; y el cuidado y la conservación de la naturaleza.",
+  "proof": "Los límites que acotaron el primer proceso (V.P23) se hicieron explícitos y se ampliaron para el segundo (V.P25). La mayoría de las bases reiteran las actuales Bases de la Institucionalidad: el bien común como fin del Estado (I.P1) y la soberanía limitada por los derechos (I.P5). Entre ellas figuraban los órganos autónomos (IV.D2) que el texto vigente ya crea. Q.E.D.",
+  "scholium": "Las bases repiten el Capítulo I casi punto por punto y añaden lo que faltaba al texto de 1980: el «Estado social», el reconocimiento de los pueblos indígenas y la protección de la naturaleza."
+ },
+ "V.P26.C1": {
+  "statement": "De ahí que contra una norma que contraviniera las bases pudiera interponerse requerimiento ante el Comité Técnico de Admisibilidad, y que, acogido éste, la norma objetada se entendiera como no presentada.",
+  "proof": "Se sigue de V.P26: un límite que nadie hiciera cumplir no sería un límite."
+ },
+ "V.P27": {
+  "statement": "La propuesta del Consejo se sometió a un plebiscito nacional constitucional, con sufragio obligatorio, el 17 de diciembre de 2023, que preguntó al elector si estaba «a favor» o «en contra» del texto de Nueva Constitución. Su ratificación habría derogado la presente Constitución.",
+  "proof": "Como en el primer proceso, la propuesta de los órganos constituyentes (V.P25), redactada dentro de las bases (V.P26), sólo podía llegar a ser Constitución por el voto de todo el electorado (I.P13.C1). Q.E.D.",
+  "scholium": "La propuesta fue rechazada, por cerca de 56% contra 44%. A diferencia del art. 142, el art. 159 no dice expresamente que la presente Constitución continúa vigente si la propuesta es rechazada. Continúa de todos modos, porque sólo la ratificación la habría derogado. Los arts. 130 a 161 permanecen en el texto como disposiciones agotadas."
+ },
+ "V.P28": {
+  "statement": "La Constitución rige su propio cambio: sólo puede ser reformada, o aun reemplazada, por los procedimientos que ella misma establece, y sigue vigente mientras un texto así elaborado no haya sido ratificado por el pueblo.",
+  "proof": "La Constitución es suprema respecto de todo órgano (I.P6). Sus reformas se incorporan a ella sólo por su propio procedimiento (V.P19). Los órganos encargados de reemplazarla no podían negarle autoridad ni modificarla (V.P22). Su derogación quedó sujeta a un plebiscito ratificatorio, y ante el rechazo continuó vigente (V.P24, V.P27). Luego dos veces en cuatro años el pueblo rechazó un reemplazo, y dos veces el orden que previó su propio reemplazo sobrevivió. Q.E.D.",
+  "scholium": "La cita es la cláusula derogatoria que la Constitución escribió para sí misma en los arts. 142 y 159, y que dos veces no llegó a surtir efecto."
+ },
+ "V.P29": {
+  "statement": "El orden institucional de la República se garantiza a sí mismo: los derechos están protegidos en su esencia, el Gobierno responde ante el Congreso, las contiendas constitucionales terminan en un Tribunal contra cuyas resoluciones no procede recurso alguno, los cuerpos armados obedecen al poder civil, y la Constitución sólo puede cambiarse por sus propios procedimientos.",
+  "proof": "Todo órgano del Estado debe garantizar el orden institucional de la República (I.P6). Las garantías no pueden ser afectadas en su esencia por la ley (II.P29). El Gobierno responde ante el Congreso por la fiscalización y la acusación constitucional (III.P33). Las resoluciones del Tribunal Constitucional no admiten recurso alguno (IV.P15). Los cuerpos armados están subordinados al poder civil (V.P3). Y la Constitución rige su propio cambio (V.P28). Cada poder es controlado por otro, y el último control es la Constitución misma. Q.E.D.",
+  "scholium": "Es el punto final del sistema, una reconstrucción como las proposiciones culminantes de los demás sistemas de este repositorio. Haga doble clic sobre ella en el visor para ver cuánto de la Constitución yace en su ascendencia."
+ }
+}

@@ -1,0 +1,220 @@
+{
+ "IV.D1": {
+  "statement": "Por probidad entiendo el principio que consiste en observar una conducta funcionaria responsable e intachable, desempeñando la función o el cargo en forma leal, honesta, objetiva e imparcial, sin incurrir en discriminaciones de ningún tipo, con preeminencia del interés general por sobre el particular.",
+  "proof": null,
+  "scholium": "La Constitución vigente (art. 8) impone la probidad a todo titular de una función pública, pero no define el principio. La propuesta le da contenido, y ese contenido incluye la no discriminación y la preeminencia del interés general."
+ },
+ "IV.D2": {
+  "statement": "Por información pública entiendo la información elaborada con presupuesto público y toda otra información que obre en poder o custodia del Estado, cualquiera sea su formato, soporte, fecha de creación, origen, clasificación o procesamiento.",
+  "proof": null
+ },
+ "IV.D3": {
+  "statement": "Por jurisdicción entiendo la función pública, ejercida en nombre de los pueblos, que consiste en conocer y juzgar, por medio de un debido proceso, los conflictos de relevancia jurídica y hacer ejecutar lo resuelto, conforme a la Constitución, las leyes y los tratados internacionales sobre derechos humanos de los que Chile es parte.",
+  "proof": null,
+  "scholium": "La Constitución vigente (art. 76) habla de la facultad de conocer de las \"causas civiles y criminales\" y la radica en los tribunales. Aquí la jurisdicción se ejerce \"en nombre de los pueblos\", en plural, y la expresión \"Poder Judicial\" cede ante \"Sistemas de justicia\"."
+ },
+ "IV.D4": {
+  "statement": "Por Sistema Nacional de Justicia entiendo el conjunto integrado por la justicia vecinal, los tribunales de instancia, las cortes de apelaciones y la Corte Suprema.",
+  "proof": null
+ },
+ "IV.D5": {
+  "statement": "Por Consejo de la Justicia entiendo el órgano autónomo, técnico, paritario y plurinacional, con personalidad jurídica y patrimonio propio, cuya finalidad es fortalecer la independencia judicial y que está encargado de los nombramientos, gobierno, gestión, formación y disciplina en el Sistema Nacional de Justicia.",
+  "proof": null
+ },
+ "IV.D6": {
+  "statement": "Por Corte Constitucional entiendo el órgano autónomo, técnico y profesional, encargado de ejercer la justicia constitucional para garantizar la supremacía de la Constitución, cuyas resoluciones se fundan únicamente en razones de derecho.",
+  "proof": null
+ },
+ "IV.D7": {
+  "statement": "Por Banco Central entiendo el órgano autónomo con personalidad jurídica y patrimonio propio, de carácter técnico, encargado de formular y conducir la política monetaria.",
+  "proof": null
+ },
+ "IV.A1": {
+  "statement": "La corrupción es contraria al bien común y atenta contra el sistema democrático.",
+  "proof": null
+ },
+ "IV.A2": {
+  "statement": "La Administración pública tiene por objeto satisfacer necesidades de las personas y las comunidades.",
+  "proof": null
+ },
+ "IV.P1": {
+  "statement": "El ejercicio de las funciones públicas obliga a sus titulares a dar cumplimiento a los principios de probidad, transparencia y rendición de cuentas en todas sus actuaciones, y se rige además por los de eficiencia, eficacia, responsabilidad, publicidad, buena fe, interculturalidad, enfoque de género, inclusión, no discriminación y sustentabilidad; la función pública se debe brindar con pertinencia territorial, cultural y lingüística.",
+  "proof": "Todo órgano y sus titulares actúan solo dentro de la Constitución y sus normas (I.P22), y la primera norma del cargo es la probidad (IV.D1). El ejercicio de las funciones públicas debe además reconocer la diversidad étnica y cultural (I.P14); de ahí que la interculturalidad y la pertinencia cultural y lingüística se sumen a la lista. Q.E.D.",
+  "scholium": "El art. 166 N° 2 añade el instrumento: las autoridades electas y demás que determine la ley declaran públicamente sus intereses y patrimonio, y la ley regula los casos en que deben delegar a terceros la administración de los bienes que supongan un conflicto de interés."
+ },
+ "IV.P2": {
+  "statement": "La Constitución asegura a todas las personas el acceso a la información pública, de manera comprensible, oportuna, proactiva y en formatos abiertos; solo la ley puede establecer su reserva o secreto, y solo por razones de seguridad del Estado o interés nacional, protección de los derechos de las personas o de datos personales, o cuando su publicidad afecte el debido cumplimiento de las funciones de la institución.",
+  "proof": "La transparencia es uno de los principios que obligan a toda función pública (IV.P1), y lo que ella abre es la totalidad de la información en poder del Estado (IV.D2). En un Estado democrático cuyo poder reside en el pueblo (I.D1), lo que el Estado guarda lo guarda para el pueblo, y solo la ley del pueblo puede sustraerlo. Q.E.D.",
+  "scholium": "El art. 8 vigente también reserva el secreto a la ley, pero a una ley de quorum calificado. El art. 167 N° 4 dice solo \"la ley\", y hace de la transparencia un derecho asegurado a todas las personas, no solo una regla de conducta de los órganos."
+ },
+ "IV.P3": {
+  "statement": "Los órganos del Estado y quienes ejercen una función pública deben rendir cuenta y asumir la responsabilidad en el ejercicio de su cargo, en la forma y las condiciones que establezca la ley.",
+  "proof": "La rendición de cuentas está entre los principios que obligan a toda función pública (IV.P1). Como la soberanía la ejerce el pueblo, en parte a través de quienes reciben de él el poder (I.P3), quien ejerce ese poder responde de él ante el pueblo. Q.E.D."
+ },
+ "IV.P4": {
+  "statement": "Es deber del Estado promover la integridad de la función pública y erradicar la corrupción en todas sus formas, tanto en el sector público como en el privado, mediante medidas eficaces para su estudio, prevención, investigación, persecución y sanción.",
+  "proof": "La corrupción es contraria al bien común y atenta contra la democracia (IV.A1); es la negación misma de la probidad, que antepone el interés general al particular (IV.D1). El Estado no puede serle indiferente dondequiera que surja. Q.E.D.",
+  "scholium": "El deber alcanza al sector privado. La propuesta le da instrumentos en otros lugares de los capítulos V y X: protección de quienes denuncian (art. 171); inhabilidad para cargos públicos de los condenados por crímenes de lesa humanidad, delitos sexuales y de violencia intrafamiliar, y delitos de corrupción como fraude al fisco, lavado de activos o cohecho (art. 172); mayores exigencias para las altas autoridades (art. 173); y la facultad del Ministerio Público de perseguir los delitos contra la probidad aunque un órgano de la administración tenga la facultad exclusiva de denunciar (art. 365 N° 3)."
+ },
+ "IV.P5": {
+  "statement": "La ley puede conferir a los órganos de la Administración potestades normativas, fiscalizadoras, instructoras, interpretativas y sancionatorias, pero en ningún caso estas potestades implican ejercicio de jurisdicción.",
+  "proof": "La Administración existe para satisfacer necesidades mediante servicios públicos (IV.A2) y actúa solo dentro de las competencias que se le confieren (I.P22). Juzgar conflictos por medio de un debido proceso es jurisdicción (IV.D3), una función de otra especie. Por tanto, las potestades administrativas, por amplias que sean, nunca la alcanzan. Q.E.D."
+ },
+ "IV.P6": {
+  "statement": "El ingreso al Servicio Civil se realiza mediante un sistema abierto, transparente, imparcial, ágil y que privilegie el mérito, la especialidad e idoneidad para el cargo; una Dirección del Servicio Civil autónoma conduce los procesos de selección, incluidos los del Sistema de Alta Dirección Pública.",
+  "proof": "La Administración sirve a las personas y comunidades (IV.A2); sus cargos deben ir, pues, a quienes mejor pueden servir, no a los favorecidos. La transparencia, la objetividad y la no discriminación obligan a toda función pública (IV.P1), incluido el acto de proveerla. Q.E.D.",
+  "scholium": "El art. 177 N° 3 añade una prohibición de nepotismo: no pueden ser nombrados en un organismo el cónyuge, el conviviente civil ni los parientes hasta el cuarto grado de consanguinidad y segundo de afinidad de sus autoridades y directivos, salvo por las normas de ingreso o ascenso por mérito en cargos de carrera."
+ },
+ "IV.P7": {
+  "statement": "La jurisdicción se ejerce exclusivamente por los tribunales de justicia y las autoridades de los pueblos y naciones indígenas reconocidos por la Constitución o las leyes dictadas conforme a ella.",
+  "proof": "La jurisdicción se ejerce en nombre de los pueblos (IV.D3), y el Estado debe garantizar la libre determinación de los pueblos y naciones indígenas (I.P5), de la que forma parte juzgar sus propios conflictos. Por tanto, sus autoridades participan de la jurisdicción junto a los tribunales. Q.E.D.",
+  "scholium": "Inconsistencia: el art. 310 N° 2 dice que la función jurisdiccional la ejercen \"exclusivamente\" los tribunales establecidos por ley y que ninguna otra persona o grupo puede ejercerla. Leído a la letra, excluye a las autoridades indígenas que el art. 307 N° 2 incluye. Solo se concilian leyendo el art. 310 como referido únicamente al Sistema Nacional de Justicia."
+ },
+ "IV.P8": {
+  "statement": "El ejercicio de la jurisdicción debe velar por la tutela y promoción de los derechos humanos y de la naturaleza, del sistema democrático y el principio de juridicidad.",
+  "proof": "La jurisdicción aplica la Constitución y los tratados de derechos humanos (IV.D3). El fundamento del Estado es la garantía de los derechos humanos (I.P1), y su acción debe guardar el equilibrio con la naturaleza (I.P11). El juez, como órgano de ese Estado, queda obligado a ambos. Q.E.D."
+ },
+ "IV.P9": {
+  "statement": "El Estado reconoce los sistemas jurídicos de los pueblos y naciones indígenas, que en virtud de su derecho a la libre determinación coexisten coordinados en un plano de igualdad con el Sistema Nacional de Justicia; deben respetar los derechos fundamentales de la Constitución y de los tratados de derechos humanos, y la ley determina los mecanismos de coordinación, cooperación y resolución de conflictos de competencia entre ellos.",
+  "proof": "Las autoridades indígenas participan de la jurisdicción (IV.P7); sus sistemas están, pues, junto al Sistema Nacional de Justicia (IV.D4), no bajo él. Pero todo ejercicio del poder, aun el del soberano, está limitado por los derechos humanos (I.P4); de ahí que también estos sistemas deban respetar los derechos fundamentales, y que su encuentro con el sistema nacional deba coordinarlo la ley. Q.E.D.",
+  "scholium": "El plano de igualdad está matizado por el art. 329: las impugnaciones contra las decisiones de la jurisdicción indígena las conoce la Corte Suprema, en sala especializada asistida por expertos en la cultura y el derecho propio del pueblo respectivo (véase IV.P16)."
+ },
+ "IV.P10": {
+  "statement": "Las juezas y jueces que ejercen jurisdicción son independientes entre sí y de todo otro poder o autoridad, y deben actuar y resolver de forma imparcial; en sus providencias solo están sometidos al imperio de la ley.",
+  "proof": "La jurisdicción juzga los conflictos conforme a la Constitución y las leyes (IV.D3). En un Estado de derecho (I.D1), es la ley la que debe decidir el caso, no la voluntad de quien detenta el poder; el juez debe ser, por tanto, independiente de todo poder, incluidos los demás jueces. Q.E.D.",
+  "scholium": "\"Independientes entre sí\" es nuevo: funda la supresión de la jerarquía entre jueces (IV.P15) y el traspaso de su gobierno desde la Corte Suprema al Consejo de la Justicia (IV.P17.C1)."
+ },
+ "IV.P10.C1": {
+  "statement": "De ahí que ningún otro órgano del Estado, persona o grupo de personas pueda ejercer la función jurisdiccional, conocer causas pendientes, modificar los fundamentos o el contenido de las resoluciones judiciales o reabrir procesos concluidos.",
+  "proof": "Se sigue de IV.P10: un juez cuya causa otro poder pudiera avocarse, o cuya sentencia pudiera reescribir, no sería independiente. Q.E.D."
+ },
+ "IV.P11": {
+  "statement": "Las juezas y jueces solo ejercen la función jurisdiccional, sin otra función o empleo salvo actividades académicas, sin función administrativa ni legislativa alguna y sin militar en partidos políticos; son inamovibles, y no pueden ser suspendidos, trasladados o removidos sino conforme a las causales y procedimientos que establezcan la Constitución y las leyes; cesan al cumplir setenta años.",
+  "proof": "La independencia (IV.P10) se protege por dos lados. Jueces con otros cargos o lealtades partidarias tendrían otros señores además de la ley; jueces que pudieran ser movidos a voluntad fallarían con temor. De ahí la exclusividad y la inamovilidad. Q.E.D.",
+  "scholium": "La Constitución vigente (art. 80) fija el límite de edad en setenta y cinco años; la propuesta lo baja a setenta. Los jueces siguen siendo personalmente responsables por cohecho, prevaricación y denegación o torcida administración de justicia (art. 315), como en el art. 79 vigente."
+ },
+ "IV.P12": {
+  "statement": "Las sentencias dictadas contra el Estado de Chile por tribunales internacionales de derechos humanos cuya jurisdicción ha sido reconocida por este serán cumplidas por los tribunales de justicia conforme al procedimiento que establezca la ley, aun si aquellas contravienen una sentencia firme pronunciada por estos.",
+  "proof": "Los tratados de derechos humanos tienen rango constitucional (I.P19), y el Estado debe reparar íntegramente las violaciones que comete (I.P20). Cuando un tribunal internacional así lo declara, la reparación puede exigir deshacer lo que un tribunal chileno resolvió. Q.E.D.",
+  "scholium": "Tensión con IV.P10.C1, que prohíbe a \"ningún otro órgano\" reabrir procesos concluidos. El texto la resuelve haciendo que sean los propios tribunales nacionales quienes cumplan la sentencia internacional, de modo que la reapertura es formalmente judicial."
+ },
+ "IV.P13": {
+  "statement": "La función jurisdiccional se rige por los principios de paridad y perspectiva de género: los nombramientos en el Sistema Nacional de Justicia deben respetar la paridad en todos los órganos de la jurisdicción, incluidas las presidencias; los tribunales deben resolver con enfoque de género; y los sistemas de justicia deben prevenir, sancionar y erradicar la violencia contra mujeres, diversidades y disidencias sexuales y de género.",
+  "proof": "Los órganos del Estado deben tener una composición paritaria (I.P7), y el Estado debe promover la paridad y la igualdad sustantiva en todas sus instituciones (I.P8). Los tribunales son órganos del Estado y sus sentencias son actos suyos. De ahí la paridad en su integración y el enfoque de género en sus decisiones. Q.E.D.",
+  "scholium": "El art. 311 añade un enfoque interseccional, y el art. 322 exige a los tribunales una perspectiva intercultural cuando se trate de personas indígenas."
+ },
+ "IV.P14": {
+  "statement": "Las sentencias deben ser siempre fundadas y redactadas en un lenguaje claro e inclusivo; todas las etapas de los procedimientos y las resoluciones judiciales son públicas, salvo reserva o secreto que establezca la ley en casos calificados; el acceso a la función jurisdiccional es gratuito; la justicia arbitral es siempre voluntaria; y la función jurisdiccional se basa en los principios de la justicia abierta: transparencia, participación y colaboración.",
+  "proof": "Las resoluciones judiciales son información pública como cualquier otra que obre en poder del Estado, y solo la ley puede mantenerlas en secreto (IV.P2). Y el Estado debe asegurar el goce igualitario de los derechos (I.P2), lo que no ocurre si el acceso a la justicia depende de los medios o de un arbitraje impuesto por ley. Q.E.D."
+ },
+ "IV.P15": {
+  "statement": "Los tribunales se estructuran conforme al principio de unidad jurisdiccional, sujetos al mismo estatuto; no existe jerarquía entre quienes ejercen jurisdicción, que solo se diferencian por la función que desempeñan y no reciben tratamiento honorífico alguno; y el Sistema Nacional de Justicia goza de autonomía financiera.",
+  "proof": "Los jueces son independientes entre sí (IV.P10). Si unos jueces mandaran sobre otros, el inferior fallaría mirando al superior; el rango debe, pues, ceder ante la función. Los tribunales forman un solo sistema (IV.D4), y su independencia exige fondos propios. Q.E.D.",
+  "scholium": "Inconsistencia de énfasis: las cortes de apelaciones y la Corte Suprema siguen resolviendo las impugnaciones contra las decisiones inferiores (arts. 328 y 330), de modo que subsiste una jerarquía de revisión; lo que desaparece es la jerarquía de personas y de gobierno."
+ },
+ "IV.P16": {
+  "statement": "La Corte Suprema es un órgano colegiado con jurisdicción en todo el país, que tiene como función velar por la correcta aplicación del derecho y uniformar su interpretación; se compone de veintiún juezas y jueces, que duran un máximo de catorce años sin reelección y eligen entre sí una presidencia por dos años; conoce además, en sala especializada asistida por una consejería técnica, de las impugnaciones contra las decisiones de la jurisdicción indígena.",
+  "proof": "La Corte Suprema encabeza el Sistema Nacional de Justicia (IV.D4) solo por su función, no por su rango (IV.P15): su función es uniformar el derecho que aplican los tribunales. Donde los sistemas indígenas se encuentran con el nacional (IV.P9), ella es el punto en que sus decisiones pueden impugnarse, con la pericia cultural que ese encuentro exige. Q.E.D.",
+  "scholium": "Bajo la Constitución vigente (art. 78), los ministros de la Corte Suprema son nombrados de por vida (hasta los setenta y cinco años) por el Presidente, de una quina propuesta por la propia Corte, con acuerdo de dos tercios del Senado. En la propuesta los nombra, como a todo juez, el Consejo de la Justicia por concurso público (IV.P17), con veinte años de ejercicio profesional (art. 348), y por períodos fijos."
+ },
+ "IV.P17": {
+  "statement": "Corresponde al Consejo de la Justicia nombrar, previo concurso público y por resolución motivada, a todas las juezas, los jueces, las funcionarias y los funcionarios del Sistema Nacional de Justicia; adoptar las medidas disciplinarias, incluida la remoción; evaluar y calificar su desempeño; decidir promociones y traslados; gestionar los recursos del sistema; dirigir la Academia Judicial y la habilitación exigida para el nombramiento; y revisar integralmente la gestión de todos los tribunales al menos cada cinco años.",
+  "proof": "Los jueces deben ser independientes de todo poder y entre sí (IV.P10); pero alguien debe nombrarlos, disciplinarlos y financiarlos. El Consejo de la Justicia se crea con ese fin, para fortalecer la independencia judicial (IV.D5); por tanto, todo acto de gobierno sobre los jueces le corresponde. Q.E.D.",
+  "scholium": "El art. 348 exige concursos públicos con audiencias públicas, el curso de habilitación de la Academia Judicial, y tres, cinco o veinte años de ejercicio profesional para los tribunales de instancia, las cortes de apelaciones y la Corte Suprema, respectivamente."
+ },
+ "IV.P17.C1": {
+  "statement": "De ahí que el gobierno de los tribunales quede separado de la jurisdicción: la Corte Suprema ya no gobierna a los demás tribunales, y la revisión que el Consejo hace de los tribunales en ningún caso incluye las resoluciones judiciales.",
+  "proof": "Se sigue de IV.P17: si todo acto de gobierno sobre los jueces corresponde al Consejo, ninguno queda en la Corte Suprema; y como el Consejo existe para proteger la independencia, su gobierno no puede alcanzar el contenido de lo que los jueces resuelven. Q.E.D.",
+  "scholium": "Es el mayor cambio de la propuesta en la judicatura. Según el art. 82 vigente, la Corte Suprema tiene \"la superintendencia directiva, correccional y económica\" sobre casi todos los tribunales de la nación, e interviene en el nombramiento de los jueces mediante sus ternas y quinas. La propuesta traspasa nombramiento, disciplina, evaluación y presupuesto a un órgano externo en el que los jueces son solo ocho de diecisiete integrantes (IV.P18)."
+ },
+ "IV.P18": {
+  "statement": "El Consejo de la Justicia se compone de diecisiete integrantes: ocho juezas o jueces titulares elegidos por sus pares; dos funcionarias, funcionarios o profesionales del Sistema Nacional de Justicia elegidos por sus pares; dos integrantes elegidos por los pueblos y naciones indígenas; y cinco personas elegidas por el Congreso de Diputadas y Diputados y la Cámara de las Regiones en sesión conjunta, a partir de ternas determinadas por concurso público. Duran seis años sin reelección, se renuevan por parcialidades cada tres años y son elegidos con criterios de paridad de género, plurinacionalidad y equidad territorial.",
+  "proof": "El Consejo es por definición paritario y plurinacional (IV.D5). Los pueblos indígenas deben participar en la estructura del Estado (I.P6); de ahí sus dos cupos. Los órganos colegiados deben tener composición paritaria (I.P7); de ahí el criterio de paridad. Los jueces son minoría, para que el gobierno de la judicatura no sea la judicatura gobernándose a sí misma. Q.E.D."
+ },
+ "IV.P19": {
+  "statement": "El Tribunal Calificador de Elecciones conoce del escrutinio general y de la calificación de las elecciones nacionales y de los plebiscitos nacionales, y proclama a quienes resulten electos; los tribunales electorales regionales hacen lo propio a nivel regional y comunal, con apelación ante aquel. Sus juezas y jueces son designados por el Consejo de la Justicia, previa postulación, por seis años, y al Consejo corresponden su gestión administrativa y su superintendencia directiva y correccional.",
+  "proof": "La soberanía la ejerce el pueblo mediante elecciones y plebiscitos (I.P3); alguien independiente debe, pues, juzgar si se realizaron debidamente. El Consejo de la Justicia ya nombra y gobierna a los jueces del Sistema Nacional de Justicia (IV.P17); los jueces electorales quedan bajo el mismo régimen. Q.E.D.",
+  "scholium": "Según el art. 95 vigente, cuatro de los cinco miembros del Tribunal Calificador de Elecciones son ministros de la Corte Suprema elegidos por sorteo. La propuesta saca por completo a la Corte Suprema de los tribunales electorales. El Servicio Electoral, que administra las elecciones, está regulado en el capítulo IV, fuera de esta Parte."
+ },
+ "IV.P20": {
+  "statement": "La Contraloría General de la República es un órgano técnico y autónomo, encargado de velar por el cumplimiento del principio de probidad en la función pública, ejercer el control de constitucionalidad y legalidad de los actos de la Administración del Estado, incluidos los gobiernos regionales y comunales, y fiscalizar y auditar el ingreso, la inversión y el gasto de fondos públicos; no puede evaluar el mérito o conveniencia de las decisiones políticas o administrativas.",
+  "proof": "Todo órgano debe actuar dentro de la Constitución y la ley (I.P22) y con probidad (IV.D1), y debe rendir cuenta (IV.P3). Alguien fuera de la Administración debe verificarlo, o la Administración se juzgaría a sí misma. Pero el control versa sobre la legalidad, no sobre el mérito, porque el mérito corresponde a quienes responden políticamente. Q.E.D.",
+  "scholium": "El art. 350 somete a todos los órganos autónomos de este capítulo a la paridad, con al menos un cincuenta por ciento de mujeres. La contralora o el contralor general es designado por la Presidenta o el Presidente con acuerdo de ambas cámaras en sesión conjunta, por ocho años (art. 353), y un Consejo de la Contraloría aprueba el programa anual de fiscalización."
+ },
+ "IV.P21": {
+  "statement": "La Contraloría toma razón de los decretos y resoluciones o representa su ilegalidad, pero debe darles curso si la Presidenta o el Presidente insiste con la firma de todas sus ministras y ministros; nunca da curso a los decretos de gastos que excedan el límite señalado en la Constitución o la ley; y tratándose de la representación por inconstitucionalidad no procede la insistencia, y su pronunciamiento es reclamable ante la Corte Constitucional.",
+  "proof": "La Contraloría controla la legalidad y la constitucionalidad (IV.P20). La responsabilidad política puede sobreponerse a un reparo de mera ilegalidad, pues entonces responde todo el gabinete; no puede sobreponerse a la Constitución, cuya guardiana es la Corte Constitucional (IV.D6). Por eso la controversia va a ella y no a la insistencia. Q.E.D.",
+  "scholium": "Se conserva la estructura del art. 99 vigente, donde los decretos inconstitucionales también van al Tribunal Constitucional. El cambio de la propuesta es que las copias de los decretos de insistencia van al Congreso de Diputadas y Diputados y, para las entidades territoriales, a la asamblea regional."
+ },
+ "IV.P22": {
+  "statement": "Le corresponde en especial al Banco Central, para contribuir al bienestar de la población, velar por la estabilidad de los precios y el normal funcionamiento de los pagos internos y externos; para ello debe considerar la estabilidad financiera, la volatilidad cambiaria, la protección del empleo, el cuidado del medioambiente y del patrimonio natural, y tener presente la orientación general de la política económica del Gobierno.",
+  "proof": "El Banco Central conduce la política monetaria (IV.D7), cuyo objeto propio es el valor del dinero y de los pagos. Pero todo órgano del Estado debe guardar el equilibrio con la naturaleza (I.P11) y servir a las condiciones de una vida digna (I.P2); de ahí que el empleo y el medioambiente figuren entre los factores que debe ponderar. Q.E.D.",
+  "scholium": "La Constitución vigente (art. 108) entrega las funciones del Banco a una ley orgánica constitucional. La propuesta eleva su mandato a la Constitución y amplía los factores que debe considerar. El deber de \"tener presente\" la política del Gobierno es una consideración, no una subordinación: el art. 357 mantiene la autonomía del Banco."
+ },
+ "IV.P23": {
+  "statement": "El Banco Central solo puede efectuar operaciones con instituciones financieras, públicas o privadas; de ninguna manera puede otorgarles su garantía ni adquirir documentos emitidos por el Estado, sus órganos o empresas.",
+  "proof": "Un Banco que prestara al Estado emitiría dinero para pagar su gasto, y la estabilidad de los precios (IV.P22) cedería ante el presupuesto. Su autonomía (IV.D7) solo es real si su balance está cerrado al Fisco. Q.E.D.",
+  "scholium": "El art. 360 N° 3 mantiene una excepción: en situaciones excepcionales y transitorias, para preservar el normal funcionamiento de los pagos, el Banco puede comprar y vender en el mercado secundario abierto instrumentos de deuda emitidos por el fisco, conforme a la ley. El art. 109 vigente contiene la misma regla y la misma excepción."
+ },
+ "IV.P23.C1": {
+  "statement": "De ahí que ningún gasto público o préstamo pueda financiarse con créditos directos e indirectos del Banco Central.",
+  "proof": "Se sigue de IV.P23: si el Banco no puede garantizar ni adquirir documentos del Estado, ningún gasto público puede financiarse con su crédito. Q.E.D.",
+  "scholium": "El consejo del Banco tiene siete integrantes designados por la Presidenta o el Presidente con acuerdo de ambas cámaras, por diez años (art. 362). Pueden ser destituidos por el pleno de la Corte Suprema, entre otras causales, por concurrir con su voto a decisiones que afecten gravemente la consecución del objeto del Banco (art. 363)."
+ },
+ "IV.P24": {
+  "statement": "El Ministerio Público es un organismo autónomo y jerarquizado que dirige en forma exclusiva la investigación de los hechos que pudiesen ser constitutivos de delito y ejerce la acción penal pública en representación de la sociedad, protegiendo a víctimas y testigos; en caso alguno puede ejercer funciones jurisdiccionales; y las actuaciones que amenacen, priven o perturben al imputado o a terceros del ejercicio de los derechos que la Constitución asegura requieren siempre autorización judicial previa y motivada.",
+  "proof": "Ningún órgano distinto de los tribunales puede ejercer la jurisdicción (IV.P10.C1); el órgano que investiga y acusa no puede, pues, también juzgar. Como el Estado se funda en la garantía de los derechos (I.P1), toda diligencia de investigación que los afecte debe pasar antes por un juez. Q.E.D."
+ },
+ "IV.P25": {
+  "statement": "La o el fiscal nacional dirige el Ministerio Público por seis años sin reelección; es nombrado en sesión conjunta del Congreso de Diputadas y Diputados y de la Cámara de las Regiones a partir de una terna propuesta por la Presidenta o el Presidente; rinde anualmente cuenta pública ante ambas cámaras, como los fiscales regionales ante su asamblea regional; y tanto él como los fiscales regionales pueden ser removidos por la Corte Suprema, en pleno especialmente convocado, por incapacidad, falta grave a la probidad o negligencia manifiesta.",
+  "proof": "El Ministerio Público ejerce la acción penal pública en representación de la sociedad (IV.P24); su cabeza debe, pues, deber el cargo a los representantes de la sociedad y responder ante ellos (IV.P3). Su remoción, en cambio, debe corresponder a un órgano judicial, para que el desacuerdo político con sus persecuciones no pueda destituirlo. Q.E.D.",
+  "scholium": "Según el art. 85 vigente, el Fiscal Nacional es designado por el Presidente de una quina elaborada por la Corte Suprema, con acuerdo de dos tercios del Senado, por ocho años. La propuesta saca a la Corte Suprema del nombramiento, pero la mantiene como órgano de remoción. Un Comité de fiscales regionales fija ahora la política de persecución penal (art. 369)."
+ },
+ "IV.P26": {
+  "statement": "La Defensoría Penal Pública es un organismo autónomo que proporciona defensa penal a los imputados que carezcan de defensa letrada, desde la primera actuación de la investigación hasta la completa ejecución de la pena; puede concurrir ante los organismos internacionales de derechos humanos, y sus servicios no pueden ser licitados o delegados en abogados particulares, salvo la contratación excepcional que establezca la ley.",
+  "proof": "El Ministerio Público acusa con el poder del Estado (IV.P24). Los imputados conservan los derechos que derivan de su dignidad (I.D7), y un juicio entre un fiscal público y una persona sin defensa no sería un debido proceso. De ahí una defensa pública, autónoma del fiscal y del Gobierno. Q.E.D.",
+  "scholium": "La Constitución vigente no establece la Defensoría Penal Pública como órgano constitucional. La propuesta sí lo hace, y prohíbe el modelo de licitación."
+ },
+ "IV.P27": {
+  "statement": "La Corte Constitucional garantiza la supremacía de la Constitución de acuerdo con los principios de deferencia al órgano legislativo, presunción de constitucionalidad de la ley y búsqueda de una interpretación conforme con la Constitución.",
+  "proof": "El Estado se funda en la supremacía constitucional (I.P21), y la Corte Constitucional es el órgano que la garantiza (IV.D6). Pero la ley es acto de los representantes del pueblo; la Corte debe, pues, presumirla válida y anularla solo cuando no pueda leerse conforme a la Constitución. Q.E.D.",
+  "scholium": "La propuesta no da a la Corte control preventivo de los proyectos. El art. 93 N° 1 vigente obliga al Tribunal Constitucional a revisar las leyes interpretativas y orgánicas antes de su promulgación; el art. 381 no tiene equivalente, y todo control de las leyes es posterior a su dictación."
+ },
+ "IV.P28": {
+  "statement": "La Corte Constitucional se compone de once integrantes, designados con criterios técnicos y de mérito profesional: cuatro por ambas cámaras en sesión conjunta, tres por la Presidenta o el Presidente de la República y cuatro por el Consejo de la Justicia mediante concursos públicos. Duran nueve años sin reelección, se renuevan por parcialidades cada tres años, son independientes de todo otro poder y gozan de inamovilidad.",
+  "proof": "La Corte es técnica y autónoma (IV.D6). Sus integrantes provienen de los órganos políticos y del Consejo de la Justicia, que selecciona por mérito (IV.D5), para que ningún poder nombre por sí solo a la Corte que juzgará sus actos. La Corte juzga; sus integrantes comparten, pues, la independencia y la inamovilidad de los jueces (IV.P10). Q.E.D.",
+  "scholium": "El Tribunal Constitucional vigente (art. 92) tiene diez miembros, tres de ellos elegidos por la Corte Suprema. La propuesta tiene once, lo que evita empates, y sustituye la cuota de la Corte Suprema por la del Consejo de la Justicia."
+ },
+ "IV.P29": {
+  "statement": "La Corte Constitucional resuelve, por mayoría de sus integrantes, la inaplicabilidad de un precepto legal cuyos efectos sean contrarios a la Constitución; la cuestión la plantea el tribunal que conoce de una gestión pendiente, de oficio o a petición de parte, respecto de un precepto decisorio para ese asunto; no procede si el asunto está sometido al conocimiento de la Corte Suprema.",
+  "proof": "La supremacía que la Corte garantiza (IV.P27) debe alcanzar al caso concreto, donde una ley válida en general puede producir efectos inconstitucionales. Como la Corte presume la validez de la ley, la cuestión surge solo por medio del juez del caso y sobre un precepto que lo decide. Q.E.D.",
+  "scholium": "Según el art. 93 N° 6 vigente, cualquiera de las partes puede llevar la cuestión directamente al Tribunal Constitucional, en cualquier estado de la gestión. La propuesta la canaliza por el juez de la causa y la cierra por completo cuando el asunto está ante la Corte Suprema, que pasa a ser el único tribunal cuya aplicación de la ley no puede someterse a inaplicabilidad."
+ },
+ "IV.P30": {
+  "statement": "La Corte Constitucional resuelve sobre la inconstitucionalidad de un precepto legal: existiendo dos o más declaraciones de inaplicabilidad, hay acción pública para requerirla, y la Corte puede también declararla de oficio, con tres quintos de sus integrantes en ejercicio; tras una sola declaración, puede declararla a petición de la Presidenta o el Presidente, de un tercio de cualquiera de las cámaras, de una gobernadora o gobernador regional o de la mitad de una asamblea regional, con cuatro quintos.",
+  "proof": "Un precepto declarado inaplicable más de una vez (IV.P29) muestra que sus efectos inconstitucionales no son accidentales a un caso, sino propios del precepto. Llegado ese punto, cualquiera puede pedir su expulsión, y el quorum baja de cuatro quintos a tres quintos. Q.E.D.",
+  "scholium": "El art. 93 N° 7 vigente exige siempre cuatro quintos. La propuesta baja el quorum a tres quintos tras una segunda inaplicabilidad."
+ },
+ "IV.P31": {
+  "statement": "La Corte Constitucional solo puede acoger la inconstitucionalidad o la inaplicabilidad de un precepto cuando no sea posible interpretarlo de modo de evitar efectos inconstitucionales.",
+  "proof": "Se sigue de los principios de presunción de constitucionalidad y de interpretación conforme (IV.P27): la anulación es el último recurso, disponible solo cuando ninguna lectura salva la ley. Q.E.D."
+ },
+ "IV.P32": {
+  "statement": "Declarada la inaplicabilidad de un precepto legal, este no puede aplicarse en la gestión en que se originó la cuestión; declarada su inconstitucionalidad, queda invalidado y excluido del ordenamiento jurídico a partir del día siguiente de la publicación de la sentencia en el Diario Oficial; la sentencia es vinculante para toda institución, persona o grupo, y contra ella no cabe recurso alguno.",
+  "proof": "La inaplicabilidad concierne a un caso (IV.P29), y su efecto se queda en él; la inconstitucionalidad concierne al precepto mismo (IV.P30), y su efecto es general. Como la Constitución obliga a toda persona y autoridad (I.P21.C1), también obliga la sentencia que la aplica, y no hay nada por encima de ella ante lo cual recurrir. Q.E.D."
+ },
+ "IV.P33": {
+  "statement": "La Corte Constitucional resuelve los conflictos de competencia o de atribuciones entre órganos del Estado, entre entidades territoriales, o entre estas y cualquier otro órgano; entre las autoridades políticas o administrativas y los tribunales de justicia; y entre el Congreso de Diputadas y Diputados y la Cámara de las Regiones, o entre estas y la Presidenta o el Presidente de la República.",
+  "proof": "Cada órgano actúa solo dentro de su competencia, y los límites los fija la Constitución, cuya guardiana es la Corte (IV.P27). Las entidades territoriales son autónomas, pero dentro de un solo Estado (I.P9), de modo que sus controversias necesitan un árbitro común. Y como ningún órgano político puede inmiscuirse en la jurisdicción (IV.P10.C1), el conflicto entre aquellos y los tribunales no puede zanjarlo ninguna de las partes. Q.E.D.",
+  "scholium": "Según el art. 53 N° 3 vigente, el Senado conoce de las contiendas de competencia entre las autoridades políticas o administrativas y los tribunales superiores de justicia. La propuesta las traslada a la Corte Constitucional, quitando una función judicial a una cámara que, por lo demás, la propuesta suprime."
+ },
+ "IV.P34": {
+  "statement": "Los procedimientos disciplinarios contra jueces los resuelve una comisión de cinco integrantes del Consejo elegidos por sorteo, revisable por el pleno; la resolución del Consejo que pone término al procedimiento solo es impugnable ante la Corte Constitucional, y no ante otros órganos del Sistema Nacional de Justicia.",
+  "proof": "La disciplina corresponde al Consejo (IV.P17); si la Corte Suprema pudiera revisarla, el gobierno de los tribunales volvería a ella por la puerta trasera. Pero el juez sancionado debe tener recurso, y la revisión va al órgano que guarda la Constitución (IV.P27), fuera del Sistema Nacional de Justicia. Q.E.D.",
+  "scholium": "El art. 381 no la enumera entre las atribuciones de la Corte Constitucional; entra solo por la letra j) (\"las demás previstas en esta Constitución\")."
+ },
+ "IV.P35": {
+  "statement": "Ningún poder público es juez de su propia legalidad: a la Administración la controla la Contraloría, a los tribunales los gobierna un Consejo de la Justicia que no puede tocar sus resoluciones, a la ley la revisa una Corte Constitucional que le es deferente, y todo titular de un cargo público responde ante el pueblo, al que se llama a participar en la fiscalización.",
+  "proof": "Todo titular de un cargo público debe rendir cuenta (IV.P3), y el Estado debe erradicar la corrupción dondequiera que surja (IV.P4). Rendir cuenta exige un controlador distinto del controlado. Los actos de la Administración los verifica la Contraloría (IV.P20); a los tribunales los gobierna un Consejo separado de la jurisdicción (IV.P17.C1); la ley cede ante la sentencia de la Corte Constitucional, que obliga a todos (IV.P32); y todo acto fuera de competencia es nulo (I.P24). El pueblo, en cuyo nombre se ejercen todos estos poderes, es llamado a la fiscalización. Q.E.D."
+ }
+}

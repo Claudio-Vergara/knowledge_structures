@@ -1,0 +1,222 @@
+{
+ "II.D1": {
+  "statement": "Por derechos y libertades fundamentales entiendo aquellos que la Constitución asegura a todas las personas en los treinta y siete numerales del artículo 16.",
+  "proof": null
+ },
+ "II.D2": {
+  "statement": "Por debido proceso entiendo el derecho a ser oído y juzgado por un tribunal competente, independiente, imparcial, predeterminado por ley y establecido con anterioridad a la ocurrencia de los hechos, en un proceso dotado de garantías que posibiliten actuaciones, procedimientos y decisiones racionales y justas, y que concluya en una sentencia motivada.",
+  "proof": null
+ },
+ "II.D3": {
+  "statement": "Por función social de la propiedad entiendo cuanto exijan los intereses generales y la seguridad de la Nación, la utilidad y la salubridad pública, y la conservación del patrimonio ambiental.",
+  "proof": null
+ },
+ "II.D4": {
+  "statement": "Por derechos sociales entiendo los derechos a la salud, a la vivienda, al agua y al saneamiento, a la seguridad social y a la educación, para cuya realización el Estado deberá adoptar medidas adecuadas.",
+  "proof": null
+ },
+ "II.A1": {
+  "statement": "El Estado tiene el dominio absoluto, exclusivo, inalienable e imprescriptible de todas las minas, no obstante la propiedad de las personas sobre los terrenos en cuyas entrañas estuvieren situadas.",
+  "proof": null
+ },
+ "II.A2": {
+  "statement": "Las aguas, en cualquiera de sus estados y en fuentes naturales u obras estatales de desarrollo del recurso, son bienes nacionales de uso público, cuyo dominio y uso pertenecen a la Nación toda.",
+  "proof": null
+ },
+ "II.P1": {
+  "statement": "La Constitución asegura a todas las personas el derecho a la vida, y la ley protege la vida de quien está por nacer.",
+  "proof": "La dignidad es inviolable (I.D1), y su respeto y garantía es el primer deber de la comunidad política (I.P1). La vida es el soporte de todos los derechos esenciales que emanan de la naturaleza humana (I.A7); por eso es el primero de los derechos asegurados. Q.E.D.",
+  "scholium": "El texto vigente dice «del que está por nacer»; la propuesta dice «de quien está por nacer». El relativo «quien» se usa para personas, lo que invita a leer al que está por nacer como un «alguien» y no solo como un interés protegido. El texto no zanja la cuestión: la protección sigue confiada a la ley («La ley protege»)."
+ },
+ "II.P1.C1": {
+  "statement": "De ahí que se prohíbe la pena de muerte.",
+  "proof": "Se sigue del derecho a la vida (II.P1): una pena que consiste en quitar la vida no puede coexistir con un derecho a ella que el Estado debe garantizar. Q.E.D.",
+  "scholium": "Cambio. La Constitución vigente permite la pena de muerte por delito contemplado en ley de quorum calificado; la propuesta la prohíbe sin excepción."
+ },
+ "II.P2": {
+  "statement": "Toda persona tiene derecho a la integridad física y psíquica; nadie será sometido a tortura ni a tratos o penas crueles, inhumanos o degradantes, y el desarrollo científico y tecnológico estará al servicio de los seres humanos con respeto a la dignidad humana.",
+  "proof": "El derecho a la vida (II.P1) protege la existencia de la persona; la dignidad (I.D1) protege su inviolabilidad, que la tortura y el trato degradante niegan aun cuando la vida se conserve. Q.E.D."
+ },
+ "II.P3": {
+  "statement": "Toda persona tiene derecho a la igualdad ante la ley y a la no discriminación: ni la ley ni la autoridad podrán establecer diferencias arbitrarias, hombres y mujeres son iguales ante la ley, en Chile no hay persona ni grupo privilegiado, y el Estado deberá adoptar las medidas apropiadas y los ajustes razonables que este derecho requiera.",
+  "proof": "Las personas nacen iguales en dignidad y derechos (I.A1); por tanto, toda diferencia que la ley establezca debe tener razón. El Estado debe remover los obstáculos que impiden que la igualdad sea real (I.P3), y para las personas con discapacidad ello toma la forma de ajustes razonables (I.P25). Q.E.D."
+ },
+ "II.P4": {
+  "statement": "Nadie puede ser privado de su libertad personal ni esta puede ser restringida sino solo en los casos y en la forma determinados por la Constitución y las leyes; el arresto requiere orden de funcionario público expresamente facultado por la ley, salvo flagrancia, y el detenido debe ser informado de sus derechos y puesto a disposición del juez dentro de cuarenta y ocho horas (ampliables a cinco días, o a diez tratándose de conductas terroristas).",
+  "proof": "Las personas nacen libres (I.A1). Ninguna autoridad tiene otras atribuciones que las que expresamente le confieren la Constitución o las leyes (I.P13); luego, la facultad de detener solo existe en los casos y formas que ellas fijan. Q.E.D."
+ },
+ "II.P5": {
+  "statement": "La ley regula el ingreso, estadía, residencia y egreso de extranjeros con pleno respeto de la dignidad y de los derechos fundamentales, y establecerá el egreso o expulsión, en el menor tiempo posible, de quienes hayan ingresado de forma clandestina o por pasos no habilitados o hayan cumplido en Chile una pena de presidio efectivo, salvo los casos de refugio, asilo o protección.",
+  "proof": "La libertad de circulación rige a condición de que se guarden las normas establecidas en la ley (II.P4). El Estado debe resguardar la seguridad de la población (I.P19), lo que funda la cláusula de expulsión; pero toda medida queda sujeta a la dignidad (I.D1), lo que funda la excepción de refugio y asilo. Q.E.D.",
+  "scholium": "Nuevo. La Constitución vigente no contiene una regla constitucional sobre expulsión de extranjeros. El texto tira en dos direcciones: de un lado, la expulsión «en el menor tiempo posible»; del otro, el pleno respeto de la dignidad y de las obligaciones internacionales, con la excepción de refugio y asilo."
+ },
+ "II.P6": {
+  "statement": "Toda persona tiene derecho al acceso a la justicia y a un debido proceso: nadie podrá ser juzgado por comisiones especiales, toda sentencia deberá ser motivada y dictada en un plazo razonable, y el Estado deberá brindar asistencia letrada y gratuita a quien no pueda obtenerla, por medio de una Defensoría Penal Pública para los imputados y una Defensoría de las Víctimas para las víctimas.",
+  "proof": "El debido proceso (II.D2) exige un tribunal predeterminado e imparcial, y una comisión especial no lo es. La igual protección de la ley (II.P3) sería vana si solo quien puede pagar tuviera abogado; por eso el Estado debe proveerlo. Q.E.D.",
+  "scholium": "La Defensoría de las Víctimas es nueva como órgano constitucional, como lo son la exigencia expresa de sentencia motivada «en un plazo razonable» y el respeto a la cosa juzgada."
+ },
+ "II.P7": {
+  "statement": "La ley penal está sujeta a garantías mínimas: las penas exigen una descripción precisa y expresa de la conducta, no pueden ser desproporcionadas ni retroactivas salvo en favor del afectado, se presume la inocencia mientras no exista sentencia condenatoria firme, nadie puede ser juzgado dos veces por el mismo hecho ni obligado a declarar contra sí mismo, y no podrán imponerse como pena la confiscación de bienes ni la pérdida de los derechos previsionales.",
+  "proof": "El debido proceso (II.P6) es el marco; las garantías penales son su forma más estricta, porque la pena es el acto más grave del Estado contra una persona. Ninguna autoridad puede castigar más allá de lo que una ley previa le confiere expresamente (I.P13). Q.E.D.",
+  "scholium": "La presunción de inocencia expresa y la prohibición de penas desproporcionadas son nuevas; el texto vigente solo prohíbe presumir de derecho la responsabilidad penal. Hay tensión con el artículo 16 N° 4 g): tratándose de delitos terroristas, la resolución que otorga la libertad del imputado requiere unanimidad de un tribunal integrado solo por miembros titulares, mientras que la que la niega no."
+ },
+ "II.P8": {
+  "statement": "Toda persona tiene derecho al respeto y protección de su honra y de su vida privada y la de su familia: el hogar y las comunicaciones y documentos privados son inviolables, salvo orden judicial previa en los casos que determine la ley, y el tratamiento de datos personales solo podrá realizarse en los casos y bajo las condiciones establecidas en la ley.",
+  "proof": "La dignidad (I.D1) comprende una esfera que pertenece solo a la persona, y la familia, núcleo fundamental de la sociedad (I.A2), comparte esa esfera. El Estado solo puede entrar en ella por la puerta más resguardada: la orden judicial previa. Q.E.D.",
+  "scholium": "El derecho a la protección de los datos personales y a la «seguridad informática y digital» es nuevo en el texto de las garantías."
+ },
+ "II.P9": {
+  "statement": "Toda persona tiene libertad de pensamiento, de conciencia y de religión, que incluye adoptar la religión o creencias de su elección, vivir conforme a ellas y transmitirlas, y comprende la objeción de conciencia, que se ejercerá de conformidad a la ley; las iglesias y confesiones gozan de adecuada autonomía, y los templos destinados exclusivamente al culto están exentos de contribuciones.",
+  "proof": "La conciencia es el más íntimo de los derechos esenciales anteriores al Estado (I.A7); un deber impuesto contra ella haría del Estado el dueño de las creencias. Las confesiones religiosas son grupos intermedios cuya autonomía el Estado respeta (I.P5). Q.E.D.",
+  "scholium": "La objeción de conciencia se eleva a rango constitucional. El texto deja a la ley si puede invocarla solo la persona natural o también las instituciones."
+ },
+ "II.P10": {
+  "statement": "Toda persona tiene libertad de expresión, información y opinión, sin censura previa, sin perjuicio de las responsabilidades ulteriores conforme a una ley de quorum calificado; el Estado en caso alguno podrá establecer ideas u opiniones como únicas u oficiales, la ley en ningún caso podrá establecer el monopolio estatal sobre los medios, y toda persona puede acceder a la información pública sin otra limitación que las causales de secreto o reserva que establece la Constitución.",
+  "proof": "Una república democrática (I.A5) se gobierna por la opinión, que por eso debe circular libremente; y las personas nacen libres (I.A1), de modo que el Estado no puede erigirse en juez de lo que pueden pensar. Q.E.D."
+ },
+ "II.P11": {
+  "statement": "Toda persona tiene derecho a reunirse pacíficamente sin permiso previo y sin armas; las reuniones en lugares de uso público se rigen por la Constitución y la ley, y quienes participen en ellas deben respetar los derechos de quienes no sean parte de la reunión y la propiedad pública y privada.",
+  "proof": "La deliberación pública es propia de una república democrática (I.A5); por eso la reunión no requiere permiso. El orden supone métodos pacíficos (I.A10); por eso la reunión solo está protegida mientras sea pacífica y sin armas. Q.E.D.",
+  "scholium": "El texto vigente remite las reuniones en lugares de uso público a «las disposiciones generales de policía»; la propuesta las remite a la Constitución y la ley, y añade el deber de los participantes de respetar los derechos ajenos y la propiedad."
+ },
+ "II.P12": {
+  "statement": "Toda persona tiene derecho a asociarse sin permiso previo, lo que incluye determinar la identidad, el objeto, el ideario y los estatutos de la asociación; la afiliación es siempre voluntaria, se prohíben las asociaciones contrarias al orden público y a la seguridad del Estado, y nadie puede ser obligado a pertenecer a colegios profesionales.",
+  "proof": "Los grupos intermedios surgen libremente entre las personas (I.D3), y su autonomía alcanza solo a fines no contrarios a la Constitución (I.P5). La libertad de entrar implica la de no entrar, y la autonomía implica la facultad de definir la propia identidad. Q.E.D."
+ },
+ "II.P13": {
+  "statement": "Toda persona tiene derecho a vivir en un entorno seguro, y es deber del Estado garantizar una protección efectiva de las personas contra la delincuencia, especialmente contra el terrorismo y la violencia criminal organizada.",
+  "proof": "El deber del Estado de resguardar la seguridad de la población (I.P19) se convierte aquí en un derecho de cada persona, con el terrorismo, contrario a los derechos humanos (I.A11), nombrado en primer lugar. Q.E.D.",
+  "scholium": "Nuevo. La Constitución vigente no incluye un derecho a la seguridad entre sus garantías."
+ },
+ "II.P14": {
+  "statement": "Toda persona tiene derecho a vivir en un medio ambiente sano y libre de contaminación, que permita la sustentabilidad y el desarrollo; es deber del Estado velar por que este derecho no sea afectado y tutelar la preservación de la naturaleza y su biodiversidad, y la ley podrá establecer restricciones específicas al ejercicio de determinados derechos para proteger el medio ambiente.",
+  "proof": "Es deber del Estado proteger el medio ambiente y promover la sustentabilidad y el desarrollo (I.P21). Un deber que se debe a todos se convierte, del lado de cada persona, en un derecho al medio que protege. Q.E.D.",
+  "scholium": "El texto vigente dice solo «libre de contaminación». La propuesta añade «sano» y la cláusula «que permita la sustentabilidad y el desarrollo», con lo que inscribe en el propio derecho el equilibrio con el desarrollo."
+ },
+ "II.P15": {
+  "statement": "Toda persona tiene derecho a la protección de la salud integral: el Estado protege el libre, universal, igualitario y oportuno acceso a las acciones de salud y tiene el deber preferente de garantizar su ejecución a través de instituciones estatales y privadas; la ley podrá establecer cotizaciones obligatorias y un plan de salud universal sin discriminación por edad, sexo o preexistencia médica, y cada persona podrá elegir el sistema de salud, estatal o privado.",
+  "proof": "La salud es un derecho social (II.D4), cuyo acceso debe hacerse real e igual (I.P3). Los derechos sociales se proveen a través de instituciones estatales y privadas (I.P7); por eso la persona puede elegir entre ellas. Q.E.D.",
+  "scholium": "El plan de salud universal sin discriminación por edad, sexo o preexistencia es nuevo; el derecho a elegir el sistema continúa el actual artículo 19 N° 9."
+ },
+ "II.P16": {
+  "statement": "Toda persona tiene derecho a la educación, que tiene por objeto el pleno desarrollo de la persona en el contexto de una sociedad libre y democrática; la educación básica y la media son obligatorias, y el Estado debe financiar un sistema gratuito desde el nivel sala cuna menor, garantizando el financiamiento por estudiante en establecimientos estatales y privados y asignando recursos públicos a unos y otros según criterios de razonabilidad y calidad.",
+  "proof": "La educación es un derecho social (II.D4) y la primera condición de la realización de cada persona, que es el bien común (I.D2). Como los derechos sociales se proveen a través de instituciones estatales y privadas (I.P7), el financiamiento sigue al estudiante en unas y otras. Q.E.D."
+ },
+ "II.P17": {
+  "statement": "Las familias, a través de los padres o tutores, tienen el derecho preferente y el deber de educar a sus hijos o pupilos, de elegir el tipo de educación y su establecimiento de enseñanza, de elegir su educación religiosa, espiritual y moral de acuerdo con sus propias convicciones, y de determinar preferentemente su interés superior; corresponderá al Estado otorgar especial protección al ejercicio de este derecho.",
+  "proof": "La familia es el núcleo fundamental de la sociedad (I.A2), y la preferencia de los padres para determinar el interés superior del niño ya está reconocida (I.P23). La libertad de conciencia (II.P9) incluye transmitir las propias creencias, y el primer lugar de esa transmisión es la educación de los hijos. Q.E.D."
+ },
+ "II.P18": {
+  "statement": "La libertad de enseñanza comprende el derecho de abrir, organizar y mantener establecimientos educacionales y de crear proyectos e idearios educativos, sin otras limitaciones que las impuestas por la moral, el orden público y la seguridad del país; existe para garantizar el derecho preferente de las familias, los establecimientos determinan sus contenidos curriculares, y los contenidos mínimos que fije el Estado no podrán ocupar más de la mitad de las horas lectivas.",
+  "proof": "La libertad de enseñanza existe para el derecho preferente de las familias (II.P17): los padres no pueden elegir entre proyectos que nadie es libre de crear. Las comunidades educativas son grupos intermedios cuya autonomía el Estado respeta (I.P5); por eso su currículo es mayormente propio. Q.E.D.",
+  "scholium": "El tope de los contenidos mínimos del Estado en la mitad de las horas lectivas es nuevo, e inusualmente específico para un texto constitucional."
+ },
+ "II.P18.C1": {
+  "statement": "De ahí que la asignación de recursos públicos a las instituciones educacionales en ningún caso podrá condicionar la libertad de enseñanza.",
+  "proof": "Se sigue de II.P18 y II.P16: si el financiamiento que el Estado debe (II.P16) pudiera condicionarse a renunciar a un proyecto, la libertad (II.P18) se recompraría con dinero público. Q.E.D."
+ },
+ "II.P19": {
+  "statement": "Toda persona tiene derecho al trabajo decente, a su libre elección y libre contratación, lo que comprende condiciones laborales equitativas, seguridad y salud en el trabajo, remuneración justa, descanso y desconexión digital; se prohíbe la discriminación arbitraria que no se base en la capacidad o idoneidad personal, también en la retribución por trabajo de igual valor, ninguna clase de trabajo está prohibida salvo el trabajo infantil y los que una ley declare opuestos a la moral, la seguridad, la salubridad o el interés nacional, y ninguna ley podrá exigir afiliación alguna para trabajar.",
+  "proof": "El trabajo es el modo ordinario en que las personas proveen a su realización; por eso sus condiciones deben respetar su dignidad (I.D1). La igualdad (II.P3) prohíbe las diferencias que no se basen en la capacidad, y la libre elección prohíbe condicionar el trabajo a una afiliación. Q.E.D."
+ },
+ "II.P20": {
+  "statement": "La libertad sindical comprende el derecho a la sindicalización y a la huelga ejercida dentro del marco de la negociación colectiva; la afiliación es voluntaria, la negociación colectiva con la empresa es un derecho de los trabajadores salvo donde la ley no lo permita, y no podrán declararse en huelga los funcionarios del Estado y de las municipalidades ni quienes trabajen en servicios de utilidad pública.",
+  "proof": "Un sindicato es una asociación (II.P12) de trabajadores (II.P19); por eso es libre de constituirse y voluntario de integrar. La huelga es la forma colectiva de la libertad de no trabajar en condiciones que se rechazan, y el texto la mantiene ligada a la negociación. Q.E.D.",
+  "scholium": "La Constitución vigente menciona la huelga solo para prohibirla a los funcionarios públicos y en servicios esenciales. La propuesta la reconoce como derecho, pero la circunscribe a la negociación colectiva, y conserva las mismas prohibiciones."
+ },
+ "II.P21": {
+  "statement": "Toda persona tiene derecho a la seguridad social: el Estado garantiza el acceso a prestaciones básicas y uniformes, establecidas por la ley, sea que se otorguen a través de instituciones públicas o privadas, frente a la vejez, discapacidad, muerte, enfermedad, maternidad, paternidad, cesantía y accidentes laborales; la ley podrá establecer cotizaciones obligatorias, y las leyes sobre este derecho serán de quorum calificado.",
+  "proof": "La seguridad social es un derecho social (II.D4), que se provee a través de instituciones estatales y privadas (I.P7); lo que el Estado garantiza es el acceso a las prestaciones que la ley establece. Q.E.D."
+ },
+ "II.P22": {
+  "statement": "Toda persona tiene derecho a la vivienda adecuada; el Estado promoverá, a través de instituciones estatales y privadas, su satisfacción progresiva, con preferencia de acceso a la vivienda propia, y un acceso equitativo a servicios básicos, espacios públicos y movilidad segura.",
+  "proof": "La vivienda es un derecho social (II.D4), que se satisface a través de instituciones estatales y privadas (I.P7). La familia es el núcleo fundamental de la sociedad (I.A2), y su vivienda es el lugar donde ese núcleo habita; de ahí la preferencia por la vivienda propia. Q.E.D."
+ },
+ "II.P22.C1": {
+  "statement": "De ahí que el inmueble destinado a la vivienda principal del propietario está exento de toda contribución e impuesto territorial, y las excepciones legales solo pueden fundarse, en forma conjunta, en su alto avalúo fiscal y en los ingresos del contribuyente y su familia.",
+  "proof": "Se sigue de II.P22: un impuesto que pudiera forzar la venta de la vivienda familiar obraría contra la preferencia por la vivienda propia. Q.E.D.",
+  "scholium": "Nuevo. Es una exención tributaria escrita en la Constitución, que el legislador no puede suprimir sino bajo la condición conjunta. Reduce la base de ingresos que el principio de responsabilidad fiscal del artículo 1 debía resguardar."
+ },
+ "II.P23": {
+  "statement": "Toda persona tiene derecho al acceso al agua y al saneamiento, de conformidad con la ley; es deber del Estado garantizarlo a las generaciones actuales y futuras y promover la seguridad hídrica, y la legislación, regulación y gestión deben priorizar el consumo humano y su uso doméstico de subsistencia.",
+  "proof": "El agua es un derecho social (II.D4) y un bien nacional de uso público (II.A2). El deber de proteger el medio ambiente y la sustentabilidad (I.P21) extiende la garantía a las generaciones futuras, y entre los usos de un bien común la vida va primero. Q.E.D.",
+  "scholium": "Nuevo. La Constitución vigente no contiene un derecho al agua."
+ },
+ "II.P24": {
+  "statement": "Toda persona tiene derecho a desarrollar cualquiera actividad económica que no sea contraria a la salud pública, al orden público o a la seguridad de la Nación, respetando las normas legales que la regulen; es deber del Estado promover y defender la libre competencia y promover el emprendimiento y la innovación.",
+  "proof": "Las personas nacen libres (I.A1), y los grupos que libremente forman persiguen sus fines con autonomía (I.P5). Una empresa es uno de esos grupos con un fin económico; por eso no necesita otro permiso que el respeto de la salud, el orden y la seguridad. Q.E.D."
+ },
+ "II.P25": {
+  "statement": "Solo una ley de quorum calificado puede autorizar al Estado y sus organismos para desarrollar actividades empresariales o participar en ellas; tales actividades quedan sometidas a la legislación común aplicable a los particulares, y en ningún caso las empresas estatales podrán regular, fiscalizar o supervigilar las actividades comprendidas en su giro.",
+  "proof": "La actividad económica corresponde primero a las personas (II.P24). El Estado no tiene otra autoridad que la que expresamente se le confiere (I.P13); por eso su ingreso a la actividad empresarial exige una ley específica, y debe hacerlo en igualdad de condiciones con los particulares. Q.E.D.",
+  "scholium": "Continúa el actual artículo 19 N° 21. Es nueva la prohibición de que las empresas estatales regulen su propio sector."
+ },
+ "II.P26": {
+  "statement": "Toda persona tiene la libertad para adquirir el dominio de toda clase de bienes, excepto los que la naturaleza ha hecho comunes o que deban pertenecer a la Nación toda y la ley lo declare así, y el derecho de propiedad en sus diversas especies sobre toda clase de bienes corporales o incorporales; solo la ley puede establecer el modo de adquirir la propiedad, de usar, gozar y disponer de ella y las limitaciones y obligaciones que deriven de su función social.",
+  "proof": "La actividad económica (II.P24) necesita los bienes con que trabaja; de ahí la libertad de adquirirlos. La propiedad está acotada por su función social (II.D3), y solo la ley puede fijar ese límite. Q.E.D."
+ },
+ "II.P27": {
+  "statement": "Nadie puede ser privado de su propiedad ni de alguno de los atributos o facultades esenciales del dominio sino en virtud de ley que autorice la expropiación por causa de utilidad pública o de interés nacional; el expropiado puede reclamar ante los tribunales ordinarios, tiene siempre derecho a indemnización por el daño patrimonial efectivamente causado, pagada en dinero efectivo al contado a falta de acuerdo, y la toma de posesión material tiene lugar previo pago del total.",
+  "proof": "La propiedad la configura la ley (II.P26); por eso solo una ley puede quitarla, y ninguna autoridad puede hacerlo por sí misma (I.P13). El dueño que pierde un bien en beneficio común no debe soportar solo el costo de ese beneficio; por eso la pérdida se indemniza. Q.E.D."
+ },
+ "II.P28": {
+  "statement": "Cada persona tiene propiedad sobre sus cotizaciones previsionales para la vejez y los ahorros generados por estas, y el derecho a elegir libremente la institución, estatal o privada, que los administre e invierta; en ningún caso podrán ser expropiados o apropiados por el Estado a través de mecanismo alguno.",
+  "proof": "Las cotizaciones son el medio de la prestación de seguridad social (II.P21). Declaradas propiedad, quedan bajo la protección contra la privación (II.P27), y el texto va más lejos: excluye incluso la expropiación con indemnización. Q.E.D.",
+  "scholium": "Nuevo. La propiedad común puede expropiarse con indemnización (artículo 16 N° 35 b)); los ahorros previsionales no pueden ser expropiados ni apropiados «a través de mecanismo alguno». Quedan más protegidos que la propiedad misma."
+ },
+ "II.P29": {
+  "statement": "La ley, que será de quorum calificado, determina qué sustancias minerales, exceptuados los hidrocarburos líquidos o gaseosos, pueden ser objeto de concesiones; estas se constituyen por resolución judicial, obligan al titular a desarrollar la actividad necesaria, y el dominio del titular sobre su concesión minera está protegido por la garantía constitucional de la propiedad. Los demás yacimientos se explotan por el Estado, sus empresas, o mediante concesiones administrativas o contratos especiales de operación.",
+  "proof": "Las minas pertenecen al Estado (II.A1); por eso los particulares solo pueden explotarlas en virtud de un título que el Estado otorga. Otorgado, ese título es un bien (II.P27) y queda protegido como cualquier otro. Q.E.D.",
+  "scholium": "El texto reproduce casi literalmente el actual artículo 19 N° 24 sobre minas."
+ },
+ "II.P30": {
+  "statement": "Podrán constituirse o reconocerse derechos de aprovechamiento de aguas, que confieren a su titular el uso y goce de estas y le permiten disponer, transmitir y transferir tales derechos, en conformidad con la ley.",
+  "proof": "Las aguas pertenecen a la Nación (II.A2) y su uso debe servir primero al consumo humano (II.P23); por eso el particular no es dueño del agua sino titular de un derecho de uso. Ese derecho es un bien incorporal (II.P26) y, por tanto, transferible. Q.E.D.",
+  "scholium": "La Constitución vigente dice que los derechos de los particulares sobre las aguas «otorgarán a sus titulares la propiedad sobre ellos». La propuesta suprime esa frase, pero conserva las facultades de disponer, transmitir y transferir, y sitúa la cláusula dentro del N° 35, la garantía de propiedad. Si esos derechos quedan protegidos como propiedad queda entregado a la interpretación."
+ },
+ "II.P31": {
+  "statement": "Solo la ley podrá limitar o restringir el ejercicio de los derechos fundamentales, y los derechos consagrados en la Constitución solo estarán sujetos a aquellos límites que sean razonables y puedan ser justificados en una sociedad democrática.",
+  "proof": "Los derechos (II.D1) los asegura la Constitución, y ninguna autoridad tiene una atribución que no se le haya conferido (I.P13); luego, solo la ley puede restringirlos. En un Estado social y democrático de derecho (I.A4), incluso la ley debe dar razones que una sociedad democrática pueda aceptar. Q.E.D.",
+  "scholium": "Nuevo. La Constitución vigente contiene la garantía del contenido esencial, pero no un examen general de razonabilidad y justificación."
+ },
+ "II.P32": {
+  "statement": "En ningún caso un derecho fundamental podrá ser afectado en su esencia, ni se le podrá imponer condiciones, tributos o requisitos que impidan su libre ejercicio.",
+  "proof": "Los derechos solo pueden limitarse por ley y con razón (II.P31). Pero la soberanía misma está limitada por los derechos esenciales (I.P10), y el legislador ejerce soberanía; un límite que vaciara un derecho destruiría aquello que obliga al legislador. Q.E.D.",
+  "scholium": "Continúa el actual artículo 19 N° 26, que aquí pasa a ser una cláusula general en un artículo propio."
+ },
+ "II.P33": {
+  "statement": "El Estado deberá adoptar medidas adecuadas para realizar los derechos sociales, atendiendo al desarrollo progresivo, a un nivel adecuado de protección de cada derecho, a la no discriminación, a la remoción de obstáculos, al empleo del máximo de recursos disponibles con responsabilidad fiscal, y a su satisfacción a través de instituciones estatales y privadas.",
+  "proof": "Los derechos sociales (II.D4) deben hacerse reales removiendo obstáculos (I.P3). Su desarrollo es progresivo y sujeto a responsabilidad fiscal (I.P6), y se realiza a través de instituciones estatales y privadas (I.P7). Q.E.D.",
+  "scholium": "La cláusula encierra una tensión en una sola línea: «el máximo de recursos disponibles» apunta a la expansión, y «con responsabilidad fiscal» a la contención. El texto no dice cuál prevalece cuando divergen, y el artículo 25 excluye a los tribunales como árbitros."
+ },
+ "II.P34": {
+  "statement": "Las medidas adecuadas para la realización de los derechos sociales serán determinadas por la ley y las normas fundadas en ella, y los tribunales no podrán definir o diseñar las políticas públicas que realizan esos derechos.",
+  "proof": "Las medidas (II.P33) son decisiones sobre recursos escasos que, en una república con separación de poderes (I.A5), corresponden al legislador y a la administración, no al juez. Q.E.D.",
+  "scholium": "Nuevo. Una rareza de redacción: el artículo prohíbe a los tribunales diseñar políticas «en la aplicación e interpretación de las disposiciones de este artículo», aunque las medidas están enumeradas en el artículo anterior."
+ },
+ "II.P35": {
+  "statement": "El que por causa de actos u omisiones ilegales o arbitrarias sufra privación, perturbación o amenaza en el legítimo ejercicio de los derechos del artículo 16, con exclusión de los enunciados en el inciso siguiente, podrá ocurrir a la Corte de Apelaciones respectiva, la que adoptará de inmediato las providencias necesarias para restablecer el imperio del derecho; en el caso del medio ambiente, solo ante un acto u omisión ilegal imputable a una autoridad o persona determinada. La decisión es apelable ante la Corte Suprema.",
+  "proof": "Un derecho que no puede hacerse valer queda afectado en su esencia (II.P32); por eso los derechos del artículo 16 (II.D1) necesitan un remedio rápido. Los actos que exceden la atribución legal son nulos (I.P13.C1), y la Corte restablece el orden que rompieron. El derecho al medio ambiente (II.P14) queda incluido, pero solo frente a actos ilegales. Q.E.D.",
+  "scholium": "El actual artículo 20 enumera uno a uno los numerales protegidos. La propuesta cubre todo el artículo 16 salvo los derechos sociales, lo que amplía la acción para los demás derechos."
+ },
+ "II.P36": {
+  "statement": "Tratándose de las prestaciones sociales vinculadas a los derechos a la salud, a la vivienda, al agua y al saneamiento, a la seguridad social y a la educación, el que por actos u omisiones ilegales sufra privación, perturbación o amenaza en el legítimo ejercicio de prestaciones regladas expresamente en la ley podrá ocurrir a la Corte de Apelaciones, la que ordenará el cumplimiento de la prestación.",
+  "proof": "Los derechos sociales (II.D4) quedan excluidos de la acción general (II.P35), y los tribunales no pueden diseñar sus políticas (II.P34). Lo que resta al juez es hacer cumplir lo que el legislador ya decidió, esto es, prestaciones regladas expresamente en la ley, y solo frente a actos ilegales. Q.E.D.",
+  "scholium": "Nuevo; el actual artículo 20 no da acción para estos derechos, salvo la libre elección del sistema de salud. Hay, sin embargo, una ambigüedad. El artículo 26 N° 1 excluye «los derechos enunciados en el inciso siguiente», es decir, los cinco derechos sociales en su conjunto. Leído literalmente, deja sin la acción ordinaria la propiedad sobre los ahorros previsionales (N° 28 b)) y la elección del sistema de salud (N° 22 b)), porque están dentro de los numerales excluidos. (La elección de establecimiento por los padres queda además garantizada por la libertad de enseñanza, N° 24 b), que no está excluida.) Y tampoco son «prestaciones» que cubra la acción especial."
+ },
+ "II.P36.C1": {
+  "statement": "De ahí que los derechos sociales son exigibles judicialmente solo en la medida en que el legislador haya reglado expresamente una prestación; más allá de ello, su realización progresiva con responsabilidad fiscal queda entregada a la ley y a la política.",
+  "proof": "Se sigue de II.P36 y II.P33: el Estado debe avanzar progresivamente en los derechos sociales y dentro de la responsabilidad fiscal (II.P33), pero el juez solo puede ordenar lo que una ley ya concede (II.P36). Q.E.D.",
+  "scholium": "Aquí la propuesta resuelve la tensión entre derechos sociales progresivos y exigibilidad en favor del legislador. El Estado social del artículo 1 es real en la medida en que las leyes lo hagan real."
+ },
+ "II.P37": {
+  "statement": "Toda persona que se hallare arrestada, presa o detenida con infracción de la Constitución o de las leyes podrá reclamar, por sí o por cualquiera a su nombre, ante la Corte de Apelaciones, que podrá ordenar que sea traída a su presencia y disponer su libertad; la acción procede también cuando en la ejecución de una medida cautelar o pena privativa de libertad se vulneren sus derechos, y ante cualquier privación, perturbación o amenaza ilegal a la libertad personal por parte de una autoridad o de un particular.",
+  "proof": "La libertad solo puede restringirse en los casos y formas que la ley fija (II.P4). Una detención fuera de ellos es nula (I.P13.C1), y traer a la persona a presencia del tribunal es el modo de declarar y deshacer esa nulidad. Q.E.D.",
+  "scholium": "Es nueva la extensión a las condiciones de ejecución de una pena impuesta judicialmente, como lo es la facultad del tribunal de constituirse en el lugar de la detención."
+ },
+ "II.P38": {
+  "statement": "Todas las personas deben respetarse y comportarse fraternal y solidariamente, honrar la tradición republicana, defender la democracia y observar la Constitución y la ley; deben proteger el medio ambiente y reparar el daño que causen, cumplir las cargas públicas, pagar tributos según su capacidad económica, votar, usar métodos pacíficos de acción política, y asistir a sus hijos y, recíprocamente, a sus padres.",
+  "proof": "La Constitución obliga a toda persona, no solo a los órganos del Estado (I.P12.C1). Su orden supone métodos pacíficos (I.A10), la protección del medio ambiente (I.P21) y la protección de las familias (I.P4). Cada una de estas cosas, vista del lado de la persona, es un deber. Q.E.D.",
+  "scholium": "El catálogo de deberes es mucho más extenso que el del actual artículo 22. El deber de votar recae sobre «los habitantes de la República», pero solo «de conformidad con la Constitución y la ley», lo que lo limita a quienes pueden votar: los ciudadanos y los extranjeros con residencia definitiva de más de cinco años (artículos 19 y 21)."
+ }
+}

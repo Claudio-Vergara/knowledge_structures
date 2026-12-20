@@ -1,0 +1,343 @@
+{
+ "I.D1": {
+  "statement": "Por bien común entiendo las condiciones sociales que permitan a todos y a cada uno de los integrantes de la comunidad nacional su mayor realización espiritual y material posible.",
+  "proof": null
+ },
+ "I.D2": {
+  "statement": "Por grupos intermedios entiendo los cuerpos, situados entre la persona y el Estado, a través de los cuales se organiza y estructura la sociedad.",
+  "proof": null
+ },
+ "I.D3": {
+  "statement": "Por soberanía entiendo el poder supremo de la comunidad política, que reside esencialmente en la Nación.",
+  "proof": null
+ },
+ "I.D4": {
+  "statement": "Los órganos del Estado actúan válidamente previa investidura regular de sus integrantes, dentro de su competencia y en la forma que prescriba la ley.",
+  "proof": null
+ },
+ "I.D5": {
+  "statement": "Por probidad entiendo el principio al que el ejercicio de las funciones públicas obliga a sus titulares a dar estricto cumplimiento en todas sus actuaciones.",
+  "proof": null
+ },
+ "I.D6": {
+  "statement": "Son chilenos los nacidos en el territorio de Chile (con excepción de los hijos de extranjeros que se encuentren en Chile en servicio de su Gobierno y de los hijos de extranjeros transeúntes), los hijos de padre o madre chilenos nacidos en territorio extranjero, y los que obtuvieren carta de nacionalización o especial gracia de nacionalización por ley.",
+  "proof": null
+ },
+ "I.D7": {
+  "statement": "Son ciudadanos los chilenos que hayan cumplido dieciocho años de edad y que no hayan sido condenados a pena aflictiva.",
+  "proof": null
+ },
+ "I.A1": {
+  "statement": "Las personas nacen libres e iguales en dignidad y derechos.",
+  "proof": null
+ },
+ "I.A2": {
+  "statement": "La familia es el núcleo fundamental de la sociedad.",
+  "proof": null
+ },
+ "I.A3": {
+  "statement": "El Estado está al servicio de la persona humana.",
+  "proof": null
+ },
+ "I.A4": {
+  "statement": "Chile es una república democrática.",
+  "proof": null
+ },
+ "I.A5": {
+  "statement": "El Estado de Chile es unitario.",
+  "proof": null
+ },
+ "I.A6": {
+  "statement": "Hay derechos esenciales que emanan de la naturaleza humana, anteriores a toda concesión del Estado.",
+  "proof": null
+ },
+ "I.A7": {
+  "statement": "El terrorismo, en cualquiera de sus formas, es por esencia contrario a los derechos humanos.",
+  "proof": null
+ },
+ "I.P1": {
+  "statement": "La finalidad del Estado es promover el bien común, con pleno respeto a los derechos y garantías que la Constitución establece.",
+  "proof": "El Estado está al servicio de la persona humana (I.A3), y las personas nacen libres e iguales en dignidad (I.A1). Lo que sirve por igual a todas las personas es el conjunto de condiciones para la realización de cada una, esto es, el bien común (I.D1). Por tanto, la finalidad del Estado es promoverlo. Q.E.D."
+ },
+ "I.P2": {
+  "statement": "El Estado reconoce y ampara a los grupos intermedios y les garantiza la adecuada autonomía para cumplir sus propios fines específicos.",
+  "proof": "La sociedad se organiza y estructura a través de los grupos intermedios (I.D2), el primero de los cuales es la familia (I.A2). Si el Estado los absorbiera, sustituiría, en vez de servir, las condiciones de realización que debe promover (I.P1). Por tanto, debe ampararlos y dejarles la adecuada autonomía. Q.E.D.",
+  "scholium": "Es la sede textual del principio de subsidiariedad, que la Constitución nunca nombra, pero que la doctrina lee aquí y en las cláusulas del orden público económico del art. 19 N° 21 a 24."
+ },
+ "I.P3": {
+  "statement": "Es deber del Estado resguardar la seguridad nacional, dar protección a la población y a la familia, promover la integración armónica de todos los sectores de la Nación y asegurar el derecho de las personas a participar con igualdad de oportunidades en la vida nacional.",
+  "proof": "El bien común se debe a todos y a cada uno de los integrantes de la comunidad (I.P1). Las personas son iguales en dignidad (I.A1), de modo que su participación ha de ser en igualdad de condiciones. La familia es el núcleo fundamental de la sociedad (I.A2), de modo que debe ser protegida y fortalecida. Q.E.D."
+ },
+ "I.P4": {
+  "statement": "El ejercicio de la soberanía se realiza por el pueblo a través del plebiscito y de elecciones periódicas y, también, por las autoridades que la Constitución establece.",
+  "proof": "La soberanía reside en la Nación (I.D3). En una república democrática (I.A4) la Nación actúa por el voto del pueblo y por las autoridades que ella ha instituido. Q.E.D."
+ },
+ "I.P4.C1": {
+  "statement": "De ahí que ningún sector del pueblo ni individuo alguno pueda atribuirse el ejercicio de la soberanía.",
+  "proof": "Se sigue de I.P4: su ejercicio no tiene otros cauces que los allí señalados."
+ },
+ "I.P5": {
+  "statement": "El ejercicio de la soberanía reconoce como limitación el respeto a los derechos esenciales que emanan de la naturaleza humana. Es deber de los órganos del Estado respetar y promover tales derechos, garantizados por la Constitución o por los tratados internacionales ratificados por Chile y que se encuentren vigentes.",
+  "proof": "Los derechos esenciales emanan de la naturaleza humana, no del Estado (I.A6). El Estado está al servicio de la persona humana (I.A3). Así, ni siquiera el poder supremo (I.D3) puede disponer de ellos: queda limitado por ellos. Q.E.D.",
+  "scholium": "La referencia a los 'tratados internacionales ratificados por Chile y que se encuentren vigentes' (agregada por la reforma de 1989) es el puente por el cual el derecho internacional de los derechos humanos ingresa al orden constitucional."
+ },
+ "I.P6": {
+  "statement": "Los órganos del Estado deben someter su acción a la Constitución y a las normas dictadas conforme a ella, y garantizar el orden institucional de la República.",
+  "proof": "Las autoridades ejercen la soberanía sólo en cuanto la Constitución las establece (I.P4), y ese ejercicio está limitado (I.P5). Un órgano que actuara fuera de la Constitución ejercería un poder que nadie le confirió. Por tanto, la Constitución es suprema sobre todo órgano. Q.E.D."
+ },
+ "I.P6.C1": {
+  "statement": "Por tanto, los preceptos de la Constitución obligan tanto a los titulares o integrantes de los órganos del Estado como a toda persona, institución o grupo.",
+  "proof": "Se sigue de I.P6, pues el orden institucional que este garantiza es común a todos."
+ },
+ "I.P7": {
+  "statement": "Ninguna magistratura, ninguna persona ni grupo de personas pueden atribuirse, ni aun a pretexto de circunstancias extraordinarias, otra autoridad o derechos que los que expresamente se les hayan conferido en virtud de la Constitución o las leyes; todo acto en contravención es nulo.",
+  "proof": "Un órgano actúa válidamente sólo dentro de su competencia (I.D4), y su competencia proviene de la Constitución y de las leyes dictadas conforme a ella (I.P6). Un acto fuera de ella no es acto del Estado, y por eso es nulo. Q.E.D."
+ },
+ "I.P8": {
+  "statement": "Son públicos los actos y resoluciones de los órganos del Estado, así como sus fundamentos y los procedimientos que utilicen. Sólo una ley de quórum calificado podrá establecer su reserva o secreto, y sólo por las causales que la Constitución señala.",
+  "proof": "Las autoridades ejercen la soberanía del pueblo (I.P4), de modo que el pueblo ha de poder ver cómo la ejercen. La probidad (I.D5) no puede verificarse a oscuras. Por tanto, la publicidad es la regla y el secreto la excepción fundada. Q.E.D."
+ },
+ "I.P9": {
+  "statement": "El Presidente de la República, los Ministros de Estado, los diputados y senadores, y las demás autoridades y funcionarios que una ley orgánica constitucional señale, deberán declarar sus intereses y patrimonio en forma pública.",
+  "proof": "La probidad (I.D5) exige que los intereses privados no tuerzan la función pública; la publicidad (I.P8) exige que ello pueda comprobarse. Q.E.D."
+ },
+ "I.P10": {
+  "statement": "Los responsables de delitos terroristas quedarán inhabilitados por el plazo de quince años para ejercer funciones o cargos públicos, funciones de enseñanza, la dirección de medios de comunicación social y cargos dirigentes de organizaciones políticas, profesionales o sindicales; tales delitos serán considerados siempre comunes y no políticos.",
+  "proof": "El terrorismo es por esencia contrario a los derechos humanos (I.A7), y los órganos del Estado deben resguardar esos derechos (I.P5). Por tanto, quienes los atacan quedan excluidos de los cargos a través de los cuales se forma la esfera pública. Q.E.D."
+ },
+ "I.P11": {
+  "statement": "La administración del Estado será funcional y territorialmente descentralizada, o desconcentrada en su caso, de conformidad a la ley, y los órganos del Estado promoverán el fortalecimiento de la regionalización del país y el desarrollo equitativo y solidario entre las regiones, provincias y comunas.",
+  "proof": "El Estado es unitario (I.A5), de modo que el territorio no puede dividirse en partes soberanas; con todo, el Estado debe promover la integración armónica de todos los sectores de la Nación (I.P3). La administración descentralizada dentro de un solo Estado concilia ambas exigencias. Q.E.D."
+ },
+ "I.P12": {
+  "statement": "La calidad de ciudadano otorga los derechos de sufragio, de optar a cargos de elección popular y los demás que la Constitución o la ley confieran.",
+  "proof": "La soberanía se ejerce por el pueblo a través de elecciones y plebiscitos (I.P4). Los ciudadanos son los miembros del pueblo que reúnen tal calidad (I.D7). Por tanto, la ciudadanía lleva consigo el sufragio y la elegibilidad. Q.E.D."
+ },
+ "I.P13": {
+  "statement": "En las votaciones populares, el sufragio será personal, igualitario y secreto.",
+  "proof": "El sufragio pertenece al ciudadano (I.P12), y los ciudadanos son iguales en dignidad y derechos (I.A1). Por tanto, cada voto vale lo mismo y es emitido por la persona sola, libre de presiones. Q.E.D."
+ },
+ "I.P13.C1": {
+  "statement": "De ahí que el sufragio sea obligatorio en todas las elecciones y plebiscitos, salvo en las elecciones primarias.",
+  "proof": "Se sigue de I.P13: siendo el voto la parte del ciudadano en el ejercicio de la soberanía, la Constitución hace de su ejercicio un deber.",
+  "scholium": "El voto obligatorio fue suprimido en 2012 (voto voluntario con inscripción automática) y restablecido por la ley N° 21.524 (2023)."
+ },
+ "I.P14": {
+  "statement": "Los extranjeros avecindados en Chile por el tiempo que la Constitución exige, que cumplan con los requisitos de edad y de no haber sido condenados a pena aflictiva, podrán ejercer el derecho de sufragio en los casos y formas que determine la ley.",
+  "proof": "El pueblo que ejerce la soberanía (I.P4) no se agota en los ciudadanos (I.D7); la Constitución extiende el sufragio a los residentes avecindados que cumplen las demás condiciones del ciudadano. Q.E.D.",
+  "scholium": "Inconsistencia en la fuente: el inciso primero del art. 14, modificado por la ley N° 21.773 (7 de octubre de 2025), exige diez años de avecindamiento ininterrumpido, pero el inciso siguiente aún dice 'por más de cinco años'. El PDF reproduce ambos."
+ },
+ "I.P15": {
+  "statement": "Sólo podrá convocarse a votación popular para las elecciones y plebiscitos expresamente previstos en la Constitución.",
+  "proof": "El pueblo ejerce la soberanía por los cauces que la Constitución señala (I.P4), y ninguna autoridad puede atribuirse facultades que no le hayan sido expresamente conferidas (I.P7), incluida la de convocar al pueblo. Q.E.D."
+ },
+ "I.P16": {
+  "statement": "Habrá un sistema electoral público, con un registro electoral bajo la dirección del Servicio Electoral, que garantizará siempre la plena igualdad entre los independientes y los miembros de partidos políticos, y que establecerá el control del gasto electoral.",
+  "proof": "El sufragio es igualitario (I.P13), y ningún sector, tampoco un partido, puede atribuirse el ejercicio de la soberanía (I.P4.C1). Por tanto, el sistema que organiza las elecciones debe tratar por igual a independientes y militantes. Q.E.D."
+ },
+ "I.P17": {
+  "statement": "La nacionalidad chilena sólo se pierde por las causales que la Constitución señala, y la persona afectada por acto o resolución de autoridad administrativa que la prive de su nacionalidad chilena podrá recurrir, dentro del plazo de treinta días, ante la Corte Suprema, cuya interposición suspenderá los efectos del acto.",
+  "proof": "La nacionalidad está definida por la Constitución (I.D6), de modo que un órgano administrativo que la privara por otras causales excedería su competencia (I.P7). El recurso ante el más alto tribunal es el remedio que hace efectiva esa nulidad. Q.E.D."
+ },
+ "I.P18": {
+  "statement": "El derecho de sufragio se suspende por interdicción en caso de demencia o por hallarse la persona acusada por delito que merezca pena aflictiva o por conducta terrorista, y la calidad de ciudadano se pierde por condena a pena aflictiva o por delitos terroristas o de tráfico de estupefacientes.",
+  "proof": "La ciudadanía supone no haber sido condenado a pena aflictiva (I.D7). Quienes atentan contra los derechos humanos mediante el terrorismo quedan excluidos de la vida pública (I.P10). Por tanto, la condena priva de la calidad de ciudadano. Q.E.D."
+ },
+ "II.D1": {
+  "statement": "Por garantías constitucionales entiendo los derechos que la Constitución asegura a todas las personas, enumerados en los veintiséis números del art. 19.",
+  "proof": null
+ },
+ "II.D2": {
+  "statement": "Por función social de la propiedad entiendo cuanto exijan los intereses generales de la Nación, la seguridad nacional, la utilidad y la salubridad públicas y la conservación del patrimonio ambiental.",
+  "proof": null
+ },
+ "II.D3": {
+  "statement": "Por debido proceso entiendo que toda sentencia se funde en un proceso previo legalmente tramitado, correspondiendo al legislador establecer siempre las garantías de un procedimiento y una investigación racionales y justos.",
+  "proof": null
+ },
+ "II.D4": {
+  "statement": "Por propiedad entiendo el derecho de propiedad en sus diversas especies sobre toda clase de bienes corporales o incorporales.",
+  "proof": null
+ },
+ "II.A1": {
+  "statement": "En Chile no hay persona ni grupos privilegiados; en Chile no hay esclavos y el que pise su territorio queda libre.",
+  "proof": null
+ },
+ "II.A2": {
+  "statement": "El desarrollo científico y tecnológico estará al servicio de las personas.",
+  "proof": null
+ },
+ "II.A3": {
+  "statement": "La educación tiene por objeto el pleno desarrollo de la persona en las distintas etapas de su vida.",
+  "proof": null
+ },
+ "II.A4": {
+  "statement": "Los padres tienen el derecho preferente y el deber de educar a sus hijos.",
+  "proof": null
+ },
+ "II.A5": {
+  "statement": "Hay bienes que la naturaleza ha hecho comunes a todos los hombres, y otros que deben pertenecer a la Nación toda.",
+  "proof": null
+ },
+ "II.A6": {
+  "statement": "La Constitución Política garantiza el pluralismo político.",
+  "proof": null
+ },
+ "II.P1": {
+  "statement": "Toda persona tiene derecho a la vida y a la integridad física y psíquica; la ley protege la vida del que está por nacer, y se prohíbe la aplicación de todo apremio ilegítimo.",
+  "proof": "La vida es el primero de los derechos esenciales que emanan de la naturaleza humana (I.A6), y por ello la primera de las garantías aseguradas a todas las personas (II.D1). Q.E.D.",
+  "scholium": "La pena de muerte subsiste sólo para delitos contemplados en ley aprobada con quórum calificado; la legislación común la reemplazó por el presidio perpetuo calificado (nota al pie, ley N° 19.734)."
+ },
+ "II.P2": {
+  "statement": "El desarrollo científico y tecnológico debe respetar la vida y la integridad física y psíquica, y la ley debe resguardar especialmente la actividad cerebral, así como la información proveniente de ella.",
+  "proof": "El desarrollo tecnológico está al servicio de las personas (II.A2), y las personas tienen derecho a la integridad psíquica (II.P1). La actividad cerebral es el lugar donde la tecnología puede hoy alcanzar la integridad psíquica, de modo que debe resguardarse especialmente. Q.E.D.",
+  "scholium": "Agregado por la ley N° 21.383 (2021): Chile fue el primer país en consagrar los 'neuroderechos' en su constitución."
+ },
+ "II.P3": {
+  "statement": "Todas las personas son iguales ante la ley; hombres y mujeres son iguales ante la ley; ni la ley ni autoridad alguna podrán establecer diferencias arbitrarias.",
+  "proof": "Las personas nacen iguales en dignidad y derechos (I.A1), y en Chile no hay persona ni grupos privilegiados (II.A1). Una diferencia sin razón crearía un privilegio, de modo que la ley sólo puede distinguir por motivos razonables. Q.E.D."
+ },
+ "II.P4": {
+  "statement": "Toda persona goza de igual protección de la ley en el ejercicio de sus derechos: derecho a defensa jurídica (con defensa penal pública para el imputado), a ser juzgada por el tribunal que señalare la ley y establecido con anterioridad, nunca por comisiones especiales, y a una sentencia fundada en un proceso previo legalmente tramitado.",
+  "proof": "La igualdad (II.P3) sería vacía si faltara allí donde los derechos se disputan, de modo que se extiende a su protección. Ninguna autoridad puede atribuirse facultades no conferidas (I.P7), de modo que se excluye un tribunal creado después del hecho para un solo caso. Lo que resta es el debido proceso (II.D3). Q.E.D."
+ },
+ "II.P5": {
+  "statement": "Ningún delito se castigará con otra pena que la que señale una ley promulgada con anterioridad a su perpetración, a menos que una nueva ley favorezca al afectado; ninguna ley podrá establecer penas sin que la conducta que se sanciona esté expresamente descrita en ella, ni presumir de derecho la responsabilidad penal.",
+  "proof": "El debido proceso (II.P4) exige que el imputado conozca la norma por la cual se le juzga; la legalidad (I.P7) exige que la potestad de castigar provenga expresamente de la ley. Juntas dan el nullum crimen, nulla poena sine lege. Q.E.D."
+ },
+ "II.P6": {
+  "statement": "La Constitución asegura el respeto y protección a la vida privada y a la honra de la persona y su familia, la protección de sus datos personales, y la inviolabilidad del hogar y de toda forma de comunicación privada.",
+  "proof": "La familia es el núcleo fundamental de la sociedad (I.A2), y su esfera privada se cuenta entre las garantías aseguradas a todos (II.D1). Q.E.D.",
+  "scholium": "La protección de los datos personales fue agregada por la ley N° 21.096 (2018)."
+ },
+ "II.P7": {
+  "statement": "La Constitución asegura la libertad de conciencia, la manifestación de todas las creencias y el ejercicio libre de todos los cultos que no se opongan a la moral, a las buenas costumbres o al orden público; los templos destinados exclusivamente al servicio de un culto están exentos de toda clase de contribuciones.",
+  "proof": "La conciencia pertenece a la naturaleza humana, anterior al Estado (I.A6); por eso se cuenta entre las garantías (II.D1), limitada sólo por las condiciones de la vida en común. Q.E.D."
+ },
+ "II.P8": {
+  "statement": "Toda persona tiene derecho a la libertad personal y a la seguridad individual: nadie puede ser privado de su libertad personal sino en los casos y en la forma determinados por la Constitución y las leyes, ni arrestado o detenido sino por orden de funcionario público expresamente facultado por la ley, y debe ser puesto a disposición del juez dentro del plazo prescrito.",
+  "proof": "La libertad es una de las garantías (II.D1). Ninguna autoridad puede actuar más allá de las facultades que expresamente se le hayan conferido (I.P7), y ello incluye la facultad de detener. Q.E.D.",
+  "scholium": "El art. 19 N° 7 consagra además el derecho a ser indemnizado por el Estado de quien haya sido sometido a proceso o condenado en virtud de resolución que la Corte Suprema declare injustificadamente errónea o arbitraria."
+ },
+ "II.P9": {
+  "statement": "Toda persona tiene derecho a vivir en un medio ambiente libre de contaminación; es deber del Estado velar para que este derecho no sea afectado y tutelar la preservación de la naturaleza, y la ley podrá establecer restricciones específicas al ejercicio de otros derechos para proteger el medio ambiente.",
+  "proof": "El bien común comprende las condiciones materiales de la realización de cada persona (I.P1), y un medio ambiente contaminado las destruye; por eso un medio ambiente libre de contaminación se cuenta entre las garantías (II.D1). Q.E.D."
+ },
+ "II.P10": {
+  "statement": "Toda persona tiene derecho a la protección de la salud. El Estado protege el libre e igualitario acceso a las acciones de salud, le corresponde su coordinación y control, y garantiza su ejecución a través de instituciones públicas o privadas; cada persona tiene derecho a elegir el sistema de salud, sea estatal o privado.",
+  "proof": "El derecho a la integridad física y psíquica (II.P1) requiere acciones de salud para ser efectivo, y el Estado debe crear las condiciones para la realización de todos (I.P1). Q.E.D.",
+  "scholium": "Sólo la libertad de elegir el sistema de salud está amparada por el recurso de protección (art. 20, 'número 9.º inciso final'), no el acceso a la salud en sí."
+ },
+ "II.P11": {
+  "statement": "Toda persona tiene derecho a la educación. La educación básica y la educación media son obligatorias, debiendo el Estado financiar un sistema gratuito con tal objeto; corresponde además al Estado promover la educación parvularia y fomentar el desarrollo de la educación, la investigación y la cultura en todos sus niveles.",
+  "proof": "La educación tiene por objeto el pleno desarrollo de la persona (II.A3). Los padres tienen el derecho preferente y el deber (II.A4), pero el Estado debe asegurar la igualdad de oportunidades para participar en la vida nacional (I.P3), que una escolaridad desigual negaría. Por tanto, enseñanza obligatoria y gratuita. Q.E.D."
+ },
+ "II.P12": {
+  "statement": "La libertad de enseñanza incluye el derecho de abrir, organizar y mantener establecimientos educacionales; los padres tienen el derecho de escoger el establecimiento de enseñanza para sus hijos; la enseñanza reconocida oficialmente no podrá orientarse a propagar tendencia político partidista alguna.",
+  "proof": "Los padres tienen el derecho preferente de educar (II.A4), y el Estado debe amparar la autonomía de los grupos intermedios (I.P2), entre ellos los establecimientos de enseñanza. Por tanto, pluralidad de establecimientos y elección de los padres. Q.E.D."
+ },
+ "II.P13": {
+  "statement": "Toda persona tiene la libertad de emitir opinión y la de informar, sin censura previa, en cualquier forma y por cualquier medio, sin perjuicio de responder de los delitos y abusos que se cometan, en conformidad a una ley de quórum calificado.",
+  "proof": "Una república democrática (I.A4) necesita ciudadanos que puedan expresarse y estar informados; por eso la libertad de expresión se cuenta entre las garantías (II.D1), y la responsabilidad puede seguir a la palabra, pero nunca precederla. Q.E.D."
+ },
+ "II.P13.C1": {
+  "statement": "De ahí que la ley en ningún caso pueda establecer monopolio estatal sobre los medios de comunicación social.",
+  "proof": "Se sigue de II.P13: un monopolio sería censura por vía de la propiedad."
+ },
+ "II.P14": {
+  "statement": "Toda persona tiene el derecho a reunirse pacíficamente sin permiso previo y sin armas, el de presentar peticiones a la autoridad y el de asociarse sin permiso previo; nadie puede ser obligado a pertenecer a una asociación.",
+  "proof": "La sociedad se estructura a través de grupos intermedios cuya autonomía el Estado ampara (I.P2); éstos sólo pueden formarse si las personas pueden asociarse libremente. Por tanto, la asociación es una garantía (II.D1), y también lo es su faz negativa, pues un grupo al que se es forzado a pertenecer no es asociación libre. Q.E.D."
+ },
+ "II.P15": {
+  "statement": "Los partidos políticos no podrán intervenir en actividades ajenas a las que les son propias ni tener privilegio alguno o monopolio de la participación ciudadana. Su contabilidad es pública, no pueden financiarse con aportes del extranjero, deben contemplar una efectiva democracia interna y pueden participar en elecciones primarias vinculantes.",
+  "proof": "Los partidos son asociaciones (II.P14). Ningún sector puede atribuirse el ejercicio de la soberanía (I.P4.C1), y el sistema electoral trata por igual a independientes y militantes (I.P16). Por tanto, los partidos no pueden tener monopolio alguno, y sus finanzas y su vida interna deben ser abiertas. Q.E.D."
+ },
+ "II.P16": {
+  "statement": "Son inconstitucionales los partidos, movimientos u otras formas de organización cuyos objetivos, actos o conductas no respeten los principios básicos del régimen democrático y constitucional, procuren el establecimiento de un sistema totalitario, o hagan uso de la violencia, la propugnen o inciten a ella; los responsables quedan inhabilitados por cinco años para cargos políticos.",
+  "proof": "El pluralismo está garantizado (II.A6), pero un partido que quisiera abolirlo, o pasar por encima de los derechos esenciales que limitan la soberanía (I.P5), usa la libertad para acabar con la libertad. Como los partidos no tienen privilegio alguno (II.P15), también ellos pueden ser excluidos. Q.E.D.",
+  "scholium": "La declaración corresponde al Tribunal Constitucional (art. 93). Esta cláusula reemplazó al art. 8° original de 1980, que proscribía las doctrinas 'fundadas en la lucha de clases'; la reforma de 1989 lo derogó y trasladó aquí una regla más acotada."
+ },
+ "II.P17": {
+  "statement": "Toda persona tiene la libertad de trabajo: libre contratación y libre elección del trabajo con una justa retribución; se prohíbe cualquiera discriminación que no se base en la capacidad o idoneidad personal, y ninguna ley podrá exigir la afiliación a organización alguna como requisito para trabajar.",
+  "proof": "El trabajo se cuenta entre las garantías (II.D1). La igualdad prohíbe las diferencias arbitrarias (II.P3), y en el trabajo el único fundamento no arbitrario es la capacidad. Q.E.D."
+ },
+ "II.P18": {
+  "statement": "La negociación colectiva con la empresa en que laboren es un derecho de los trabajadores, salvo los casos en que la ley expresamente no permita negociar; pero no podrán declararse en huelga los funcionarios del Estado ni de las municipalidades, ni quienes trabajen en servicios de utilidad pública.",
+  "proof": "La libertad de trabajo (II.P17) comprende negociar sus condiciones; pero el bien común (I.P1) pone el límite allí donde la paralización causaría grave daño a la salud, a la economía, al abastecimiento o a la seguridad nacional. Q.E.D."
+ },
+ "II.P19": {
+  "statement": "Toda persona tiene el derecho de sindicarse en los casos y forma que señale la ley; la afiliación sindical será siempre voluntaria, los sindicatos gozan de personalidad jurídica por el solo hecho de registrar sus estatutos, la ley asegura su autonomía, y no podrán intervenir en actividades político partidistas.",
+  "proof": "El sindicato es una asociación (II.P14), de modo que nadie puede ser obligado a afiliarse; es un grupo intermedio cuya autonomía se ampara para sus propios fines específicos (I.P2), que no son los de los partidos. Q.E.D."
+ },
+ "II.P20": {
+  "statement": "Toda persona tiene derecho a la seguridad social. La acción del Estado estará dirigida a garantizar el acceso de todos los habitantes al goce de prestaciones básicas uniformes, sea que se otorguen a través de instituciones públicas o privadas, y el Estado supervigilará el adecuado ejercicio de este derecho.",
+  "proof": "El bien común (I.P1) exige que nadie carezca de lo básico en la vejez, la enfermedad o la invalidez. La autonomía de los grupos intermedios (I.P2) permite que instituciones privadas otorguen esas prestaciones bajo la supervigilancia del Estado. Q.E.D.",
+  "scholium": "El texto permite que las prestaciones se otorguen por instituciones públicas o privadas; el derecho a la seguridad social no está amparado por el recurso de protección."
+ },
+ "II.P21": {
+  "statement": "Los tributos y demás cargas públicas se reparten con igualdad, en proporción a las rentas o en la progresión o forma que fije la ley; en ningún caso la ley podrá establecer tributos manifiestamente desproporcionados o injustos; y los tributos que se recauden ingresarán al patrimonio de la Nación y no podrán estar afectos a un destino determinado, salvo las excepciones que la Constitución admite.",
+  "proof": "La igualdad ante la ley (II.P3) rige para las cargas tanto como para los beneficios. Lo recaudado sirve al bien común (I.P1) en su conjunto, de modo que pertenece a la Nación y no a un fin determinado. Q.E.D."
+ },
+ "II.P22": {
+  "statement": "Toda persona tiene el derecho a desarrollar cualquiera actividad económica que no sea contraria a la moral, al orden público o a la seguridad nacional, respetando las normas legales que la regulen.",
+  "proof": "Las empresas son grupos intermedios que persiguen sus propios fines, cuya autonomía el Estado garantiza (I.P2); por eso la iniciativa económica se cuenta entre las garantías (II.D1). Q.E.D."
+ },
+ "II.P22.C1": {
+  "statement": "Por tanto, el Estado y sus organismos podrán desarrollar actividades empresariales o participar en ellas sólo si una ley de quórum calificado los autoriza, y en tal caso esas actividades estarán sometidas a la legislación común aplicable a los particulares.",
+  "proof": "Se sigue de II.P22: si la iniciativa económica es derecho de la persona, el Estado sólo entra en ella por excepción y en igualdad de condiciones.",
+  "scholium": "Junto con I.P2, es la cláusula del 'Estado subsidiario', núcleo de la constitución económica y el más disputado en los debates constitucionales de 2019 a 2023."
+ },
+ "II.P23": {
+  "statement": "El Estado y sus organismos no pueden discriminar arbitrariamente en materia económica; sólo en virtud de una ley, y siempre que no signifique tal discriminación, se podrán autorizar beneficios directos o indirectos en favor de algún sector, actividad o zona geográfica, o establecer gravámenes especiales que afecten a uno u otras.",
+  "proof": "La igualdad prohíbe las diferencias arbitrarias (II.P3); aplicada a la actividad económica que es derecho de todos (II.P22), prohíbe al Estado favorecer o gravar a un competidor sin ley y sin razón. Q.E.D."
+ },
+ "II.P24": {
+  "statement": "Toda persona tiene la libertad para adquirir el dominio de toda clase de bienes, excepto aquellos que la naturaleza ha hecho comunes a todos los hombres o que deban pertenecer a la Nación toda y la ley lo declare así.",
+  "proof": "La actividad económica (II.P22) supone la facultad de adquirir aquello con que se trabaja; los únicos bienes exceptuados son los que por naturaleza o por destino nacional no pueden apropiarse (II.A5). Q.E.D."
+ },
+ "II.P25": {
+  "statement": "Sólo la ley puede establecer el modo de adquirir la propiedad, de usar, gozar y disponer de ella y las limitaciones y obligaciones que deriven de su función social. Nadie puede ser privado de su propiedad, ni de alguno de sus atributos o facultades esenciales, sino en virtud de ley que autorice la expropiación por causa de utilidad pública o de interés nacional, con derecho a indemnización por el daño patrimonial efectivamente causado, pagada en dinero efectivo al contado antes de la toma de posesión.",
+  "proof": "La propiedad (II.D4) es fruto de la libertad para adquirir (II.P24). Sólo la limita su función social (II.D2), que únicamente la ley puede definir, pues ninguna autoridad puede actuar más allá de sus facultades (I.P7). Cuando el interés común exige la cosa misma, se indemniza al dueño. Q.E.D."
+ },
+ "II.P26": {
+  "statement": "El Estado tiene el dominio absoluto, exclusivo, inalienable e imprescriptible de todas las minas, no obstante la propiedad de las personas sobre los terrenos superficiales; las concesiones de exploración o explotación se constituyen por resolución judicial, conforme a una ley orgánica constitucional, e imponen al concesionario la obligación de desarrollar la actividad necesaria para satisfacer el interés público que justifica su otorgamiento.",
+  "proof": "Las minas se cuentan entre los bienes que deben pertenecer a la Nación toda (II.P24). Con todo, quienes invierten en ellas necesitan seguridad, de modo que la concesión se configura a semejanza de la propiedad (II.P25), con causales de caducidad fijadas de antemano. Q.E.D.",
+  "scholium": "Los hidrocarburos líquidos o gaseosos están excluidos de las concesiones mineras; su exploración o explotación sólo puede hacerse directamente por el Estado o sus empresas, o por medio de concesiones administrativas o contratos especiales de operación."
+ },
+ "II.P26.C1": {
+  "statement": "De ahí que el dominio del titular sobre su concesión minera esté protegido por la garantía constitucional de la propiedad.",
+  "proof": "Se sigue de II.P26."
+ },
+ "II.P27": {
+  "statement": "Los derechos de los particulares sobre las aguas, reconocidos o constituidos en conformidad a la ley, otorgarán a sus titulares la propiedad sobre ellos.",
+  "proof": "Un derecho de aprovechamiento de aguas es un bien incorporal, y por ello queda comprendido en la garantía de la propiedad (II.P25). Q.E.D.",
+  "scholium": "Las aguas mismas son bienes nacionales de uso público (Código de Aguas); la garantía constitucional recae sobre el derecho de aprovechamiento. La reforma del Código de Aguas de 2022 (ley N° 21.435) hizo temporales los nuevos derechos sin tocar esta cláusula."
+ },
+ "II.P28": {
+  "statement": "La Constitución asegura la libertad de crear y difundir las artes, el derecho del autor sobre sus creaciones intelectuales y artísticas por el tiempo que señale la ley, que no será inferior al de la vida del titular, y la propiedad industrial sobre las patentes de invención, marcas comerciales y otras creaciones análogas, protegidos como la propiedad frente a la expropiación.",
+  "proof": "Las creaciones son bienes incorporales (II.D4), de modo que las reglas que protegen la propiedad frente a la privación sin ley ni indemnización (II.P25) se extienden a ellas. Q.E.D."
+ },
+ "II.P29": {
+  "statement": "Los preceptos legales que regulen o complementen las garantías constitucionales o que las limiten en los casos en que la Constitución lo autoriza no podrán afectar los derechos en su esencia, ni imponer condiciones, tributos o requisitos que impidan su libre ejercicio.",
+  "proof": "Las garantías (II.D1) limitan la soberanía misma (I.P5), y el legislador es un órgano sometido a la Constitución (I.P6). Una ley que vaciara un derecho so pretexto de regularlo haría por vía indirecta lo que no puede hacer directamente. Q.E.D.",
+  "scholium": "Es la cláusula que aplica el Tribunal Constitucional cuando revisa si una ley ha pasado de regular un derecho a suprimirlo."
+ },
+ "II.P30": {
+  "statement": "El que por causa de actos u omisiones arbitrarios o ilegales sufra privación, perturbación o amenaza en el legítimo ejercicio de la mayor parte de las garantías del art. 19 (y del derecho a vivir en un medio ambiente libre de contaminación, frente a actos u omisiones ilegales) podrá ocurrir a la Corte de Apelaciones respectiva, la que adoptará de inmediato las providencias que juzgue necesarias para restablecer el imperio del derecho y asegurar la debida protección del afectado.",
+  "proof": "Un derecho que no puede hacerse valer no está asegurado en su esencia (II.P29). Los actos arbitrarios o ilegales son nulos (I.P7), y un remedio rápido hace efectiva esa nulidad. El derecho al medio ambiente (II.P9) queda comprendido, pero sólo frente a actos ilegales. Q.E.D.",
+  "scholium": "El recurso de protección ampara el art. 19 N° 1, 2, 3 (sólo su inciso quinto), 4, 5, 6, 11 a 13, 15, parte del 16, 19, 21 a 25 y la libre elección del sistema de salud. Deja fuera el acceso a la salud, la educación (N° 10), la seguridad social (N° 18) y las cargas públicas: los derechos sociales están declarados, pero no amparados por esta acción, aunque quedan abiertas otras acciones judiciales (art. 20: «sin perjuicio de los demás derechos que pueda hacer valer ante la autoridad o los tribunales»)."
+ },
+ "II.P31": {
+  "statement": "Todo individuo que se hallare arrestado, detenido o preso con infracción de lo dispuesto en la Constitución o en las leyes, o que ilegalmente sufra cualquiera otra privación, perturbación o amenaza en su derecho a la libertad personal y seguridad individual, podrá ocurrir a la magistratura que señale la ley, la que podrá ordenar que sea traído a su presencia y decretar su libertad inmediata (amparo, habeas corpus).",
+  "proof": "La libertad sólo puede restringirse en los casos y en la forma que la ley determina (II.P8); una detención fuera de ellos es nula (I.P7), y el detenido debe ser traído ante el tribunal para que la nulidad pueda declararse y deshacerse. Q.E.D."
+ },
+ "II.P32": {
+  "statement": "Todo habitante de la República debe respeto a Chile y a sus emblemas nacionales; los chilenos tienen el deber fundamental de honrar a la patria, de defender su soberanía y de contribuir a preservar la seguridad nacional y los valores esenciales de la tradición chilena; el servicio militar y demás cargas personales que imponga la ley son obligatorios.",
+  "proof": "El Estado debe resguardar la seguridad nacional (I.P3), lo que no puede hacer sin sus miembros; y el vínculo de la nacionalidad (I.D6) es el fundamento por el cual ese deber recae sobre los chilenos. Q.E.D."
+ },
+ "II.P33": {
+  "statement": "Los grupos intermedios de la comunidad y sus dirigentes que hagan mal uso de la autonomía que la Constitución les reconoce, interviniendo indebidamente en actividades ajenas a sus fines específicos, serán sancionados en conformidad a la ley, y son incompatibles los cargos directivos superiores de las organizaciones gremiales con los cargos directivos superiores, nacionales y regionales, de los partidos políticos.",
+  "proof": "La autonomía de los grupos intermedios se concede para sus propios fines específicos (I.P2); los partidos no pueden actuar fuera de los suyos (II.P15), ni los sindicatos en la política partidista (II.P19). La barrera opera en ambos sentidos, de modo que la dirección gremial y la partidista no pueden recaer en la misma persona. Q.E.D.",
+  "scholium": "Esta barrera refleja la reacción de los redactores de 1980 frente a la politización de sindicatos y gremios anterior a 1973."
+ }
+}

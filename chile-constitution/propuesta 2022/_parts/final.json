@@ -1,0 +1,22 @@
+[
+ {
+  "id": "V.P35",
+  "part": "V",
+  "kind": "proposition",
+  "number": 35,
+  "ref": "Art. 16 N° 1",
+  "statement": "The institutional order of the proposal guarantees itself: rights bind the legislator and can be enforced in court, the Government answers to the Congress of Deputies, constitutional disputes end in a Court whose rulings admit no appeal, force obeys the civil power, and the Constitution can be changed only by its own procedures.",
+  "proof": "The State is founded on constitutional supremacy (I.P21). Every right is a limit, a duty and a claim (II.P38). Sovereignty flows through channels that check one another, the Government among them overseen by the Congress (III.P39). The Constitutional Court's rulings expel provisions and admit no appeal (IV.P32). Force remains a civil instrument (V.P27). And the proposal governs its own change (V.P34). Each power is checked by another, and the last check is the Constitution itself. Q.E.D.",
+  "parent": [
+   "I.P21",
+   "II.P38",
+   "III.P39",
+   "IV.P32",
+   "V.P27",
+   "V.P34"
+  ],
+  "source": "El Estado se funda en el principio de supremacía constitucional",
+  "narrative": [],
+  "scholium": "The counterpart of V.P29 in the current Constitution's system and of V.P31 in the 2023 proposal's, built from the same six kinds of premise so that the three systems can be compared. The 2022 text has no clause on guaranteeing 'el orden institucional'; its supremacy clause (Art. 16) plays that role."
+ }
+]

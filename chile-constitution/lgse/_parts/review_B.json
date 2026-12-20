@@ -1,0 +1,1200 @@
+{
+ "verdicts": {
+  "III.A4": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P23",
+    "CPR:I.P8"
+   ],
+   "reason": "Confirmed against Art. 95: non-arbitrary discrimination, transparency and electronic publication of results apply Art. 19 No. 22 and Art. 8. That the Coordinador (not a State organ) runs the tenders does not weaken it: a law may extend publicity beyond State organs.",
+   "reason_es": "Confirmado con el art. 95: no discriminación arbitraria, transparencia y publicación electrónica aplican el art. 19 N° 22 y el art. 8. Que licite el Coordinador (no un órgano del Estado) no lo debilita: la ley puede extender la publicidad más allá de los órganos del Estado."
+  },
+  "III.P2": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P25",
+    "CPR:II.P22",
+    "CPR:II.P29"
+   ],
+   "reason": "Tension confirmed (essential content of property and enterprise is undecidable from the text). The note overstates one point: the cost is not wholly unallocated, since Art. 79 inc. 4 has the Coordinador set connection payments ('costos de conexión') from tariffs the Ministry fixes; what the law leaves open is whether those payments must cover the owner's extensions and reinforcements.",
+   "reason_es": "Tensión confirmada (el contenido esencial de la propiedad y de la libre empresa no se decide desde el texto). La nota exagera un punto: el costo no queda del todo sin asignar, pues el art. 79 inc. 4 encarga al Coordinador fijar los pagos por 'costos de conexión' según tarifas del Ministerio; lo que la ley deja abierto es si esos pagos deben cubrir las ampliaciones y refuerzos del propietario."
+  },
+  "III.P3": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P4"
+   ],
+   "reason": "Hearing of owner and applicant, reasoned acceptance or rejection of observations and Panel review (Art. 79 inc. 5) satisfy Art. 19 No. 3; the Coordinador acts under an express legal conferral (Art. 7).",
+   "reason_es": "La audiencia del propietario y del solicitante, la respuesta fundada a sus observaciones y la revisión del Panel (art. 79 inc. 5) cumplen el art. 19 N° 3; el Coordinador actúa por atribución legal expresa (art. 7)."
+  },
+  "III.P4": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.D2",
+    "CPR:II.P25"
+   ],
+   "reason": "Confirmed: Art. 80 opens only spare capacity, preserves contracted capacity and the owner's documented projects, and requires a guarantee or payment to the owner; a social-function limitation set by law.",
+   "reason_es": "Confirmado: el art. 80 abre sólo la capacidad disponible, resguarda la capacidad contratada y los proyectos propios acreditados, y exige garantía o pago a favor del propietario; es una limitación por función social fijada por ley."
+  },
+  "III.P5": {
+   "action": "keep",
+   "from": "formal",
+   "to": "formal",
+   "against": [
+    "CPR:II.P22",
+    "CPR:III.P23",
+    "CPR:III.P4"
+   ],
+   "reason": "Formal is the right label, but the note overstates: Art. 82 itself frames the suspension ground (threat to systemic security) and the caducity grounds (breach of the authorization's conditions or a relevant change of circumstances). The reserva-legal question lies in letting each supreme decree 'definir los aspectos regulatorios aplicables a la energía destinada al intercambio', and in the open-ended 'cambio relevante en las circunstancias'.",
+   "reason_es": "Formal es la etiqueta correcta, pero la nota exagera: el propio art. 82 enmarca la causal de suspensión (amenaza a la seguridad sistémica) y las de caducidad (incumplimiento de las condiciones o cambio relevante de circunstancias). La cuestión de reserva legal está en que cada decreto supremo pueda 'definir los aspectos regulatorios aplicables a la energía destinada al intercambio' y en lo abierto del 'cambio relevante en las circunstancias'."
+  },
+  "III.P6": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:I.P11",
+    "CPR:I.P1"
+   ],
+   "reason": "Regional plans and citizen participation in energy planning apply Arts. 1 and 3; nothing cuts against it.",
+   "reason_es": "Los planes regionales y la participación ciudadana en la planificación aplican los arts. 1 y 3; nada lo contradice."
+  },
+  "III.P7": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P22",
+    "CPR:II.P9"
+   ],
+   "reason": "Confirmed: pole identification obliges no generator; the strategic environmental assessment serves Art. 19 No. 8. The constitutional cost of poles (consumers paying idle capacity) is judged at III.P29.",
+   "reason_es": "Confirmado: identificar polos no obliga a ningún generador; la evaluación ambiental estratégica sirve al art. 19 N° 8. El costo constitucional de los polos (consumidores que pagan capacidad ociosa) se juzga en III.P29."
+  },
+  "III.P8": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:I.P1",
+    "CPR:II.P22",
+    "CPR:II.P22.C1"
+   ],
+   "reason": "Compatible: planning and tendering create no State business activity. The weak flag on the subsidiarity reading should stay.",
+   "reason_es": "Compatible: planificar y licitar no crea actividad empresarial del Estado. La marca de débil sobre la lectura de subsidiariedad debe mantenerse."
+  },
+  "III.P9": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P25",
+    "CPR:II.P29"
+   ],
+   "reason": "Tension confirmed: reclassification by decree of a dedicated (contractual) asset into a regulated segment is a property/essential-content question with two reasonable readings.",
+   "reason_es": "Tensión confirmada: la recalificación por decreto de un activo dedicado (contractual) a un segmento regulado es una cuestión de propiedad y contenido esencial con dos lecturas razonables."
+  },
+  "III.P11": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:I.P8",
+    "CPR:II.P4",
+    "CPR:II.P3"
+   ],
+   "reason": "Publication, a non-discriminatory register and reasoned answers apply Art. 8 and Art. 19 Nos. 2-3.",
+   "reason_es": "Publicación, registro no discriminatorio y respuestas fundadas aplican el art. 8 y el art. 19 N° 2 y 3."
+  },
+  "III.P12": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:IV.A1",
+    "CPR:III.P9",
+    "CPR:II.P30"
+   ],
+   "reason": "Tension kept, consistent with the review's single position on the Expert Panel (see cross_cutting.panel): neither compatible nor conflict.",
+   "reason_es": "Se mantiene la tensión, coherente con la posición única de la revisión sobre el Panel de Expertos (ver cross_cutting.panel): ni compatible ni conflicto."
+  },
+  "III.P13": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:III.P4",
+    "CPR:I.P7"
+   ],
+   "reason": "Confirmed: Art. 91 bis fixes ground (necessity and urgency), procedure, Panel review and a 10%/5% cap; the exempt decree executes the law. Its shorter terms (20 days, exempt decree) depart from Art. 96 by law, so they raise no constitutional issue.",
+   "reason_es": "Confirmado: el art. 91 bis fija causal (necesidad y urgencia), procedimiento, revisión del Panel y un tope de 10%/5%; el decreto exento ejecuta la ley. Sus plazos más cortos (20 días, decreto exento) se apartan del art. 96 por ley, sin problema constitucional."
+  },
+  "III.P14": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:III.P6",
+    "CPR:IV.D5"
+   ],
+   "reason": "Ministerial signature 'por orden del Presidente' and exemption from toma de razón by law are within Arts. 35 and 99 (the 'por orden' formula, Art. 35 inc. 2, is a base gap).",
+   "reason_es": "La firma ministerial 'por orden del Presidente' y la exención legal de toma de razón caben en los arts. 35 y 99 (la fórmula 'por orden', art. 35 inc. 2, es un vacío de la base)."
+  },
+  "III.P15": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:I.P5",
+    "CPR:II.P9"
+   ],
+   "reason": "Indigenous consultation (ILO 169) and strategic environmental assessment apply Art. 5 inc. 2 and Art. 19 No. 8.",
+   "reason_es": "La consulta indígena (Convenio 169) y la evaluación ambiental estratégica aplican el art. 5 inc. 2 y el art. 19 N° 8."
+  },
+  "III.P16": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P25",
+    "CPR:II.D2",
+    "CPR:II.P4"
+   ],
+   "reason": "Confirmed against Art. 93: entry needs prior notice and the owner's authorization; on opposition or unoccupied land, force is obtained only through the judicial procedure of Art. 67 inc. 2. A temporary limitation, not a deprivation. The absence of a compensation rule is covered by the general liability of the Administration (Art. 38 inc. 2).",
+   "reason_es": "Confirmado con el art. 93: el ingreso exige aviso previo y autorización del dueño; ante oposición o predio sin moradores, la fuerza se obtiene sólo por el procedimiento judicial del art. 67 inc. 2. Es limitación temporal, no privación. La falta de regla de indemnización queda cubierta por la responsabilidad general de la Administración (art. 38 inc. 2)."
+  },
+  "III.P17": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P25",
+    "CPR:II.P4",
+    "CPR:II.P29"
+   ],
+   "reason": "Tension confirmed. It is strengthened by the text: Art. 94 inc. 2 speaks of 'el gravamen establecido a través del decreto exento', i.e. a burden on land set by an act exempt from toma de razón and notified by publication.",
+   "reason_es": "Tensión confirmada, y el texto la refuerza: el art. 94 inc. 2 habla de 'el gravamen establecido a través del decreto exento', es decir, un gravamen sobre el predio fijado por un acto exento de toma de razón y notificado por publicación."
+  },
+  "III.P19": {
+   "action": "keep",
+   "from": "formal",
+   "to": "formal",
+   "against": [
+    "CPR:I.P8",
+    "CPR:III.P24"
+   ],
+   "reason": "Formal kept, consistent with II.P11, II.P27 and IV.P29 (see cross_cutting.reserved_acts): an Art. 8 ground is present (tender integrity, temporary), but the clause dates from Law 21.721 (2024), so qualified-quorum approval must be shown in the historia de la ley.",
+   "reason_es": "Se mantiene formal, coherente con II.P11, II.P27 e IV.P29 (ver cross_cutting.reserved_acts): hay causal del art. 8 (integridad de la licitación, temporal), pero la cláusula es de la Ley 21.721 (2024), de modo que la historia de la ley debe mostrar el quórum calificado."
+  },
+  "III.P20": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P22",
+    "CPR:II.P25"
+   ],
+   "reason": "Tension kept: unlike IV.P26 (remuneration guaranteed at long-run cost), the owner here also answers for the contractor's execution if the contract ends early, a burden whose proportionality the text does not settle.",
+   "reason_es": "Se mantiene la tensión: a diferencia de IV.P26 (remuneración garantizada a costo de largo plazo), aquí el propietario además responde por la ejecución si el contrato termina anticipadamente, carga cuya proporcionalidad el texto no resuelve."
+  },
+  "III.P21": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P23",
+    "CPR:II.D4"
+   ],
+   "reason": "Award on the single objective variable of the V.A.T.T. offered excludes arbitrary discrimination; the rights fixed by decree are incorporeal property.",
+   "reason_es": "La adjudicación por la sola variable objetiva del V.A.T.T. ofertado excluye la discriminación arbitraria; los derechos fijados por decreto son propiedad incorporal."
+  },
+  "III.P21.C1": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P24"
+   ],
+   "reason": "Pledge and transfer with the acquirer meeting the awardee's requirements applies Art. 19 No. 23; requirements set by law for acquiring a public-service right are not a deprivation.",
+   "reason_es": "La prenda y transferencia, con un adquirente que cumpla los requisitos del adjudicatario, aplican el art. 19 N° 23; requisitos legales para adquirir un derecho de servicio público no son privación."
+  },
+  "III.P22": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P25",
+    "CPR:II.D2",
+    "CPR:II.P29"
+   ],
+   "reason": "Tension kept, consistent with I.A4 (servitude as limitation vs partial expropriation).",
+   "reason_es": "Se mantiene la tensión, coherente con I.A4 (servidumbre como limitación o como expropiación parcial)."
+  },
+  "III.P23": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:III.P7",
+    "CPR:II.P23"
+   ],
+   "reason": "Compatible confirmed. The cross-reference to 'inciso tercero del artículo 115°' is probably displaced by Law 21.721 (see facts), but that is a drafting defect, not a constitutional one.",
+   "reason_es": "Compatible confirmado. La remisión al 'inciso tercero del artículo 115°' probablemente quedó desplazada por la Ley 21.721 (ver facts), pero es un defecto de redacción, no constitucional."
+  },
+  "III.P24": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P25",
+    "CPR:III.P23"
+   ],
+   "reason": "Tension confirmed: the classification by exempt resolution decides the asset's legal regime and may order its disconnection.",
+   "reason_es": "Tensión confirmada: la calificación por resolución exenta decide el régimen jurídico del activo y puede ordenar su desconexión."
+  },
+  "III.P25": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P25",
+    "CPR:II.P29",
+    "CPR:II.P22"
+   ],
+   "reason": "Tension kept (proportionality, undecidable from the text). For consistency the same question about distribution's model company now gets the same answer at IV.P31 (added), while the floors (III.P31, IV.P12) are compatible.",
+   "reason_es": "Se mantiene la tensión (proporcionalidad, indecidible desde el texto). Por coherencia, la misma pregunta sobre la empresa modelo de distribución recibe igual respuesta en IV.P31 (agregado), mientras los pisos (III.P31, IV.P12) son compatibles."
+  },
+  "III.P26": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:I.P8",
+    "CPR:II.P4"
+   ],
+   "reason": "Public hearing, publication, reasoned answers and Panel review satisfy Arts. 8 and 19 No. 3.",
+   "reason_es": "Audiencia pública, publicación, respuestas fundadas y revisión del Panel cumplen los arts. 8 y 19 N° 3."
+  },
+  "III.P27": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P25"
+   ],
+   "reason": "Compatible kept, and made the common answer on retroactive tariff reliquidation (see IV.P21.C1): the law in force when the service was billed already declared the old values provisional and subject to reliquidation from the end of the period, so no right to them was acquired; constitutional non-retroactivity is only penal.",
+   "reason_es": "Se mantiene compatible, y es la respuesta común sobre la reliquidación tarifaria retroactiva (ver IV.P21.C1): la ley vigente al facturarse ya declaraba provisionales los valores antiguos y sujetos a reliquidación desde el fin del período, de modo que no se adquirió derecho a ellos; la irretroactividad constitucional es sólo penal."
+  },
+  "III.P28": {
+   "action": "keep",
+   "from": "formal",
+   "to": "formal",
+   "against": [
+    "CPR:II.P23",
+    "CPR:III.P23",
+    "CPR:III.P4"
+   ],
+   "reason": "Formal kept: Art. 115 inc. 2 names the payers and the criteria (use, requirements, installed capacity) and protects other customers, but leaves the proportion of a special burden on a sector to the reglamento, which Art. 19 No. 22 reserves to law.",
+   "reason_es": "Se mantiene formal: el art. 115 inc. 2 nombra a los obligados y los criterios (uso, requerimientos, capacidad instalada) y protege a los demás clientes, pero deja al reglamento la proporción de una carga especial sobre un sector, que el art. 19 N° 22 reserva a la ley."
+  },
+  "III.P29": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P23",
+    "CPR:II.P3"
+   ],
+   "reason": "Tension confirmed: consumers pay idle pole capacity for up to seven tariff periods, in zones fixed by exempt decree.",
+   "reason_es": "Tensión confirmada: los consumidores pagan capacidad ociosa de polos hasta por siete períodos tarifarios, en zonas fijadas por decreto exento."
+  },
+  "III.P31": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P29"
+   ],
+   "reason": "A statutory 7-10% band on the regulated return protects the economic content of the owner's right; compatible.",
+   "reason_es": "Una banda legal de 7-10% para la rentabilidad regulada protege el contenido económico del derecho; compatible."
+  },
+  "III.P32": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.D2",
+    "CPR:II.P25"
+   ],
+   "reason": "Access to distribution networks against a toll fixed by law (the VAD in force) is a social-function obligation set by law; contrast IV.P27, where pricing is left to regulation.",
+   "reason_es": "El acceso a redes de distribución contra un peaje fijado por ley (el VAD vigente) es una obligación de función social impuesta por ley; contrasta con IV.P27, donde la tarificación queda al reglamento."
+  },
+  "III.P33": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P4"
+   ],
+   "reason": "Executive force of invoices keeps judicial process and the debtor's defences; compatible with Art. 19 No. 3.",
+   "reason_es": "El mérito ejecutivo de las facturas mantiene el proceso judicial y las excepciones del deudor; compatible con el art. 19 N° 3."
+  },
+  "III.P10": {
+   "action": "add",
+   "to": "tension",
+   "against": [
+    "CPR:II.P25",
+    "CPR:II.P29"
+   ],
+   "reason": "Unjudged but at stake: Art. 88 lets the Comisión incorporate existing dedicated lines and substations into a development-pole system and alter their route, voltage or capacity 'en magnitudes mayores a las previstas originalmente'. Reading 1: a legal limitation of private transmission property for an efficiently shared network, the asset then being remunerated by V.A.T.T. Reading 2: the planner takes a private, contract-governed asset into a regulated open-access segment and changes its physical characteristics without the owner's consent or any express compensation, which may reach an essential attribute of ownership. Same question as III.P9.",
+   "reason_es": "Sin verdicto pero en juego: el art. 88 permite a la Comisión incorporar líneas y subestaciones dedicadas existentes a un sistema para polos de desarrollo y modificar su trazado, tensión o capacidad 'en magnitudes mayores a las previstas originalmente'. Lectura 1: limitación legal de la propiedad de transmisión privada para una red compartida eficiente, remunerada luego por V.A.T.T. Lectura 2: el planificador lleva un activo privado, regido por contratos, a un segmento regulado de acceso abierto y cambia sus características físicas sin consentimiento del dueño ni indemnización expresa, lo que puede alcanzar un atributo esencial del dominio. Es la misma pregunta de III.P9."
+  },
+  "IV.P1": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P22"
+   ],
+   "reason": "Price regulation limited to the supplies listed, with statutory exits to free prices, is the 'law that regulates' of Art. 19 No. 21.",
+   "reason_es": "La regulación de precios limitada a los suministros listados, con salidas legales a precio libre, es la 'ley que regula' del art. 19 N° 21."
+  },
+  "IV.P1.C1": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P22"
+   ],
+   "reason": "Compatible: the delegation runs only downward, after the TDLC's report, and only widens the users' option (it imposes free prices on no one). Fact confirmed: the 300 kW figure is in the BCN NOTA (Res. Ex. 58, Energía, 09.12.2024), not in the statute.",
+   "reason_es": "Compatible: la delegación sólo rebaja el límite, previo informe del TDLC, y sólo amplía la opción del usuario (a nadie impone precio libre). Hecho confirmado: la cifra de 300 kW está en la NOTA de la BCN (Res. Ex. 58, Energía, 09.12.2024), no en la ley."
+  },
+  "IV.P2": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P22",
+    "CPR:IV.A1"
+   ],
+   "reason": "The law states the criterion (insufficient competition) and entrusts it to a court established by law (TDLC); compatible.",
+   "reason_es": "La ley fija el criterio (competencia insuficiente) y lo entrega a un tribunal establecido por ley (TDLC); compatible."
+  },
+  "IV.P3": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P22"
+   ],
+   "reason": "The right to sell at marginal cost opens the wholesale market; compatible.",
+   "reason_es": "El derecho a vender a costo marginal abre el mercado mayorista; compatible."
+  },
+  "IV.P4": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P9",
+    "CPR:II.P3"
+   ],
+   "reason": "Net billing as a statutory right, with costs on the beneficiary and none on other customers; compatible.",
+   "reason_es": "La facturación neta como derecho legal, con costos de cargo del beneficiario y ninguno para los demás clientes; compatible."
+  },
+  "IV.P5": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P25"
+   ],
+   "reason": "Tension confirmed and well argued: the five-year redirection of an indexed money credit owed to an identified customer is a property question, strongest for customers to whom letters a)-d) deny payment.",
+   "reason_es": "Tensión confirmada y bien fundada: la reasignación a los cinco años de un crédito en dinero reajustable de un cliente identificado es una cuestión de propiedad, más fuerte para los clientes a quienes las letras a)-d) niegan el pago."
+  },
+  "IV.P6": {
+   "action": "keep",
+   "from": "formal",
+   "to": "formal",
+   "against": [
+    "CPR:III.P27",
+    "CPR:II.P21"
+   ],
+   "reason": "Formal confirmed: an income-tax and VAT exemption (Law 20.571, D.O. 22.03.2012, per the margin note) needed the President's exclusive initiative (Art. 65 inc. 4 No. 1). The against set should also include CPR:III.P26, since tax bills may originate only in the Chamber of Deputies; the historia de la ley must show both.",
+   "reason_es": "Formal confirmado: una exención de renta e IVA (Ley 20.571, D.O. 22.03.2012, según la nota al margen) requería iniciativa exclusiva del Presidente (art. 65 inc. 4 N° 1). El conjunto 'against' debería incluir también CPR:III.P26, pues los proyectos tributarios sólo pueden nacer en la Cámara; la historia de la ley debe mostrar ambas cosas."
+  },
+  "IV.P7": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P9",
+    "CPR:II.P22",
+    "CPR:II.P23"
+   ],
+   "reason": "A uniform, sector-wide environmental quota imposed by law; compatible with Art. 19 Nos. 8, 21 and 22.",
+   "reason_es": "Una cuota ambiental uniforme para todo el sector, impuesta por ley; compatible con el art. 19 N° 8, 21 y 22."
+  },
+  "IV.P8": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P21",
+    "CPR:II.P4"
+   ],
+   "reason": "Tension confirmed: compliance price, sanction or tribute are all reasonable readings of the 0.4/0.6 UTM charge; consistent with the review's position on charges.",
+   "reason_es": "Tensión confirmada: precio de cumplimiento, sanción o tributo son lecturas razonables del cargo de 0,4/0,6 UTM; coherente con la posición de la revisión sobre cargos."
+  },
+  "IV.P9": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P23"
+   ],
+   "reason": "Burden on withdrawing companies fixed by law, capped and spread pro rata; compatible.",
+   "reason_es": "Carga sobre las empresas que retiran fijada por ley, con tope y a prorrata; compatible."
+  },
+  "IV.P10": {
+   "action": "keep",
+   "from": "formal",
+   "to": "formal",
+   "against": [
+    "CPR:II.P23",
+    "CPR:III.P23"
+   ],
+   "reason": "Formal confirmed: the law fixes trigger, class and payer but leaves amount, duration, beneficiaries and procedure of a sector benefit to the decree (Art. 19 No. 22, 'sólo en virtud de una ley').",
+   "reason_es": "Formal confirmado: la ley fija el gatillo, la clase y el pagador, pero deja al decreto el monto, la duración, los beneficiarios y el procedimiento de un beneficio sectorial (art. 19 N° 22, 'sólo en virtud de una ley')."
+  },
+  "IV.P11": {
+   "action": "relabel",
+   "from": "formal",
+   "to": "compatible",
+   "against": [
+    "CPR:III.P4",
+    "CPR:III.P6",
+    "CPR:II.P22"
+   ],
+   "reason": "Relabelled from formal. A tariff decree that applies a method the law fixes down to its coefficients (rates, bands, return checks) is execution under Art. 32 No. 6, signed by the Minister (Art. 35). The specific remissions to the reglamento are judged where they occur and do not make every tariff fixing a reserva-legal question; the one the draft relied on (Art. 171, entry into force of node prices) is in fact bounded by Art. 171 inc. 3 (see IV.P22). The 'por orden del Presidente' formula rests on Art. 35 inc. 2, a base gap.",
+   "reason_es": "Se reetiqueta desde formal. Un decreto tarifario que aplica un método que la ley fija hasta sus coeficientes (tasas, bandas, chequeos de rentabilidad) es ejecución conforme al art. 32 N° 6, firmada por el Ministro (art. 35). Las remisiones puntuales al reglamento se juzgan donde ocurren y no hacen de toda fijación tarifaria una cuestión de reserva legal; la que invocaba el borrador (art. 171, vigencia de los precios de nudo) está acotada por el propio art. 171 inc. 3 (ver IV.P22). La fórmula 'por orden del Presidente' descansa en el art. 35 inc. 2, vacío de la base."
+  },
+  "IV.P12": {
+   "action": "relabel",
+   "from": "tension",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P25",
+    "CPR:II.P29"
+   ],
+   "reason": "Relabelled from tension. Art. 152 grants concessionaires a minimum return; a provision that adds protection to property cannot itself affect it in its essence. The draft's worry (a single company may earn below the industry-wide floor) belongs to the model-company VAD that produces that result, now judged at IV.P31, mirroring transmission (III.P25 tension, III.P31 floor compatible).",
+   "reason_es": "Se reetiqueta desde tensión. El art. 152 otorga a las concesionarias una rentabilidad mínima; una norma que agrega protección a la propiedad no puede por sí misma afectarla en su esencia. La inquietud del borrador (una empresa puede quedar bajo el piso fijado para la industria) pertenece al VAD de empresa modelo que produce ese resultado, ahora juzgado en IV.P31, en paralelo con la transmisión (III.P25 tensión, piso III.P31 compatible)."
+  },
+  "IV.P13": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:III.P9",
+    "CPR:II.P25"
+   ],
+   "reason": "Damages before the ordinary courts apply Art. 38 inc. 2; protección remains. Compatible.",
+   "reason_es": "La indemnización ante la justicia ordinaria aplica el art. 38 inc. 2; la protección subsiste. Compatible."
+  },
+  "IV.P17": {
+   "action": "relabel",
+   "from": "compatible",
+   "to": "tension",
+   "against": [
+    "CPR:II.P23",
+    "CPR:II.P3",
+    "CPR:II.P21"
+   ],
+   "reason": "Relabelled from compatible, for consistency with IV.P18 and IV.P19, which raise the same question. Art. 157 inc. 2 shifts a zone's excess energy price onto the regulated customers of other concessionaires, compares against the national and medium systems but makes only national-system concessionaires absorb, and spares free customers. Reading 1: a territorial equalization by law and by a uniform rule (Arts. 3 and 19 No. 22). Reading 2: a patrimonial public burden placed on one class of private consumers, chosen by regime and system, which raises the equal-distribution rule of Art. 19 No. 20 and the arbitrary-difference bar of No. 2.",
+   "reason_es": "Se reetiqueta desde compatible, por coherencia con IV.P18 e IV.P19, que plantean la misma pregunta. El art. 157 inc. 2 traslada el exceso de precio de una zona a los clientes regulados de otras concesionarias, compara con el sistema nacional y los medianos pero sólo hace absorber a las del sistema nacional, y exime a los clientes libres. Lectura 1: igualación territorial por ley y con regla uniforme (arts. 3 y 19 N° 22). Lectura 2: una carga pública patrimonial impuesta a una clase de consumidores privados, elegida por régimen y sistema, lo que plantea la igual repartición del art. 19 N° 20 y la prohibición de diferencias arbitrarias del N° 2."
+  },
+  "IV.P18": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P23",
+    "CPR:II.P3",
+    "CPR:II.P21"
+   ],
+   "reason": "Tension confirmed (the free-customer exclusion is the concrete point). Note that II.P21 is in 'against' but is neither a parent nor cited in the demonstration.",
+   "reason_es": "Tensión confirmada (la exclusión de los clientes libres es el punto concreto). Nótese que II.P21 está en 'against' pero no es padre ni se cita en la demostración."
+  },
+  "IV.P19": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P3",
+    "CPR:II.P23",
+    "CPR:II.P21"
+   ],
+   "reason": "Tension confirmed, same structure as IV.P17 and IV.P18 (cross-subsidy by law, free customers excluded). Same remark on II.P21 not being a parent.",
+   "reason_es": "Tensión confirmada, misma estructura que IV.P17 e IV.P18 (subsidio cruzado por ley, clientes libres excluidos). Misma observación sobre II.P21, que no es padre."
+  },
+  "IV.P21.C1": {
+   "action": "relabel",
+   "from": "tension",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P25",
+    "CPR:II.D4"
+   ],
+   "reason": "Relabelled from tension, to give retroactive reliquidation one answer across Parts (as III.P27). The rule that expired tariffs continue provisionally and that the new ones apply from the end of the previous period stood in the law before the supply was made and billed (Arts. 171, 178, 192), so neither party acquired a right to the old price for the interval: the situation was conditional, not consummated. Non-retroactivity is guaranteed only in penal matters (Art. 19 No. 3), and there is no acquired right to the maintenance of a legal regime (general knowledge, unverified). Long delays in issuing decrees are an administrative failing, answerable under Art. 38 inc. 2 and Art. 153, not a defect of the rule.",
+   "reason_es": "Se reetiqueta desde tensión, para dar una sola respuesta a la reliquidación retroactiva en todas las Partes (como III.P27). La regla de que las tarifas vencidas siguen provisionalmente y las nuevas rigen desde el vencimiento del período anterior estaba en la ley antes del suministro y su facturación (arts. 171, 178, 192), de modo que ninguna parte adquirió derecho al precio antiguo por el intervalo: la situación era condicional, no consumada. La irretroactividad se garantiza sólo en materia penal (art. 19 N° 3), y no hay derecho adquirido a la mantención de un régimen legal (conocimiento general, no verificado). Las demoras en dictar los decretos son una falla administrativa, reclamable por el art. 38 inc. 2 y el art. 153, no un defecto de la regla."
+  },
+  "IV.P22": {
+   "action": "relabel",
+   "from": "formal",
+   "to": "compatible",
+   "against": [
+    "CPR:III.P4"
+   ],
+   "reason": "Relabelled from formal; the statement misdescribes Art. 171. Its inc. 3 fixes by law how far back the settlement reaches: 'por todo el período transcurrido entre el día de término del semestre respectivo y la fecha de publicación del nuevo decreto'. The closing remission of the entry-into-force date to the reglamento must be read within that legal span; a regulation that departed from it would be illegal, not the law unconstitutional. What remains is execution under Art. 32 No. 6.",
+   "reason_es": "Se reetiqueta desde formal; el enunciado describe mal el art. 171. Su inc. 3 fija por ley el alcance hacia atrás de la reliquidación: 'por todo el período transcurrido entre el día de término del semestre respectivo y la fecha de publicación del nuevo decreto'. La remisión final de la fecha de vigencia al reglamento debe leerse dentro de ese lapso legal; un reglamento que se apartara de él sería ilegal, no la ley inconstitucional. Lo que queda es ejecución conforme al art. 32 N° 6."
+  },
+  "IV.P23": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:I.P1"
+   ],
+   "reason": "Compatible as read ('dentro de sus atribuciones' adds no power); the weak flag on the demonstration stays.",
+   "reason_es": "Compatible en esa lectura ('dentro de sus atribuciones' no agrega potestades); se mantiene la marca de débil sobre la demostración."
+  },
+  "IV.P24": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P4",
+    "CPR:II.P25",
+    "CPR:II.P29"
+   ],
+   "reason": "Tension confirmed: statutory exclusion of force majeure plus payment notwithstanding pending actions is a proportionality and due-process question.",
+   "reason_es": "Tensión confirmada: la exclusión legal de la fuerza mayor y el pago pese a acciones pendientes es una cuestión de proporcionalidad y debido proceso."
+  },
+  "IV.P25": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P29"
+   ],
+   "reason": "Guaranteed long-run cost recovery at a statutory 10% keeps price regulation clear of Art. 19 No. 26; compatible.",
+   "reason_es": "La recuperación garantizada del costo de largo plazo al 10% legal mantiene la regulación de precios lejos del art. 19 N° 26; compatible."
+  },
+  "IV.P26": {
+   "action": "relabel",
+   "from": "formal",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P22",
+    "CPR:III.P4"
+   ],
+   "reason": "Relabelled from formal. Art. 179 itself imposes the duty to build the decree's plans, and the plan comes out of a statutory, participatory study with Panel review (Arts. 174-178); individualizing a legal duty by an administrative act is execution (Art. 32 No. 6), not regulation of a reserved matter. The substance is also covered: the works are remunerated in the long-run cost at the statutory rate. Contrast V.P30, where the definitive value was fixed afterwards by the Minister (tension kept).",
+   "reason_es": "Se reetiqueta desde formal. El propio art. 179 impone el deber de ejecutar los planes del decreto, y el plan nace de un estudio legal y participativo con revisión del Panel (arts. 174-178); individualizar un deber legal por acto administrativo es ejecución (art. 32 N° 6), no regulación de una materia reservada. También la sustancia está cubierta: las obras se remuneran en el costo de largo plazo a la tasa legal. Contrasta con V.P30, donde el valor definitivo lo fijaba después el Ministro (se mantiene la tensión)."
+  },
+  "IV.P27": {
+   "action": "keep",
+   "from": "formal",
+   "to": "formal",
+   "against": [
+    "CPR:II.P25",
+    "CPR:III.P23",
+    "CPR:II.P29"
+   ],
+   "reason": "Formal confirmed, the clearest reserva-legal case in Part IV: Art. 180-2 opens private industrial networks in one sentence and leaves 'límites, tarificación u otros aspectos técnicos y económicos' to the reglamento, with none of the owner protections Art. 80 gives dedicated systems. (The statute's text reads 'deberáI', a typo.)",
+   "reason_es": "Formal confirmado, el caso más claro de reserva legal en la Parte IV: el art. 180-2 abre las redes industriales privadas en una frase y deja 'límites, tarificación u otros aspectos técnicos y económicos' al reglamento, sin ninguna de las protecciones que el art. 80 da a los sistemas dedicados. (El texto de la ley dice 'deberáI', una errata.)"
+  },
+  "IV.P29": {
+   "action": "keep",
+   "from": "formal",
+   "to": "formal",
+   "against": [
+    "CPR:I.P8"
+   ],
+   "reason": "Formal kept, consistent with II.P11, II.P27 and III.P19. Margin note confirmed: Art. 180-10 is from Law 21.804 (D.O. 13.02.2026).",
+   "reason_es": "Se mantiene formal, coherente con II.P11, II.P27 y III.P19. Nota al margen confirmada: el art. 180-10 es de la Ley 21.804 (D.O. 13.02.2026)."
+  },
+  "IV.P30": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:I.P8"
+   ],
+   "reason": "Publication of the cost studies behind tariff decrees carries Art. 8 to their grounds; compatible.",
+   "reason_es": "La publicación de los estudios de costos que fundan los decretos tarifarios lleva el art. 8 a sus fundamentos; compatible."
+  },
+  "IV.P35": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:IV.A1",
+    "CPR:II.P4"
+   ],
+   "reason": "Tension kept, consistent with the review's position on the Panel; the dispute here is between a company and a State organ (the Superintendency) over a patrimonial value, which makes reading 2 stronger than in disputes between companies.",
+   "reason_es": "Se mantiene la tensión, coherente con la posición de la revisión sobre el Panel; aquí la controversia es entre una empresa y un órgano del Estado (la Superintendencia) sobre un valor patrimonial, lo que fortalece la lectura 2 respecto de las controversias entre empresas."
+  },
+  "IV.P36": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:V.D6"
+   ],
+   "reason": "Municipal participation in fixing isolated-system terms, with the price still fixed by the Ministry; compatible.",
+   "reason_es": "Participación municipal en las condiciones de los sistemas aislados, con el precio fijado igualmente por el Ministerio; compatible."
+  },
+  "IV.P37": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:V.D4",
+    "CPR:III.P28"
+   ],
+   "reason": "A permissive spending power of regional governments, exercised through the budget laws; compatible.",
+   "reason_es": "Facultad de gasto de los gobiernos regionales, ejercida por las leyes de presupuestos; compatible."
+  },
+  "IV.P38": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P25",
+    "CPR:II.P21",
+    "CPR:II.P29"
+   ],
+   "reason": "Tension confirmed against Arts. 207-3 and 207-5: tariff recognition is provided for the backup system but not for the discounted energy.",
+   "reason_es": "Tensión confirmada con los arts. 207-3 y 207-5: se prevé reconocimiento tarifario para el respaldo, no para la energía descontada."
+  },
+  "IV.P39": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P6"
+   ],
+   "reason": "Sensitive-data treatment and access limited to the Ministry of Health and the Superintendency satisfy Art. 19 No. 4.",
+   "reason_es": "El tratamiento como datos sensibles y el acceso limitado al Ministerio de Salud y a la Superintendencia cumplen el art. 19 N° 4."
+  },
+  "IV.P31": {
+   "action": "add",
+   "to": "tension",
+   "against": [
+    "CPR:II.P25",
+    "CPR:II.P29",
+    "CPR:II.P22"
+   ],
+   "reason": "Added for consistency with III.P25. The VAD is computed on a model company and the capital cost on the VNR of facilities adapted to demand, not on the concessionaire's actual investment. Reading 1: pricing a natural monopoly at efficient cost is legitimate regulation of economic activity, bounded by the 6-8% rate (Art. 182 bis), the +2/-3 band (Art. 185) and the minimum return (Art. 152). Reading 2: because those checks apply to the industry as a whole, a single concessionaire whose real network costs exceed the model may be held below any return for a whole period, which may reach the essential content of its property (Art. 19 No. 26). Proportionality; undecidable from the text.",
+   "reason_es": "Agregado por coherencia con III.P25. El VAD se calcula sobre una empresa modelo y el costo de capital sobre el VNR de instalaciones adaptadas a la demanda, no sobre la inversión efectiva de la concesionaria. Lectura 1: tarificar un monopolio natural a costo eficiente es regulación legítima de la actividad económica, acotada por la tasa de 6-8% (art. 182 bis), la banda +2/-3 (art. 185) y la rentabilidad mínima (art. 152). Lectura 2: como esos chequeos se aplican a la industria en conjunto, una concesionaria cuyos costos reales superen el modelo puede quedar sin rentabilidad durante todo un período, lo que puede alcanzar el contenido esencial de su propiedad (art. 19 N° 26). Es proporcionalidad; indecidible desde el texto."
+  },
+  "V.P1": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P4"
+   ],
+   "reason": "Compatible: a permanent body fixed by law, with members chosen by public contest before any dispute, is not a 'comisión especial' (Art. 19 No. 3). This settles only the special-commission ban, not whether the Panel exercises jurisdiction.",
+   "reason_es": "Compatible: un órgano permanente fijado por ley, con integrantes elegidos por concurso antes de toda controversia, no es una 'comisión especial' (art. 19 N° 3). Esto resuelve sólo esa prohibición, no si el Panel ejerce jurisdicción."
+  },
+  "V.P2": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.D3",
+    "CPR:I.P8"
+   ],
+   "reason": "Notice, publication on the website, a public hearing no sooner than ten days after notice and a reasoned dictamen with a public record (Art. 211) meet Arts. 8 and 19 No. 3. The closed record limits, but does not deny, the defence.",
+   "reason_es": "Notificación, publicación en el sitio web, audiencia pública no antes de diez días y dictamen fundado con antecedentes públicos (art. 211) cumplen los arts. 8 y 19 N° 3. El expediente cerrado limita, pero no niega, la defensa."
+  },
+  "V.P4": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:IV.A1",
+    "CPR:IV.D1"
+   ],
+   "reason": "Tension kept; it is the right label (see cross_cutting.panel). Art. 76 speaks of 'causas civiles y criminales' while Art. 19 No. 3 speaks of any 'órgano que ejerza jurisdicción'; neither reading is unreasonable, and the text alone cannot choose. A further consequence if the Panel is a court: Art. 77 would require its attributions to be set by constitutional organic law, with the Supreme Court heard (Art. 77 is a base gap).",
+   "reason_es": "Se mantiene la tensión; es la etiqueta correcta (ver cross_cutting.panel). El art. 76 habla de 'causas civiles y criminales' y el art. 19 N° 3 de cualquier 'órgano que ejerza jurisdicción'; ninguna lectura es irrazonable y el texto solo no permite elegir. Otra consecuencia si el Panel es tribunal: el art. 77 exigiría ley orgánica constitucional para sus atribuciones, oída la Corte Suprema (el art. 77 es un vacío de la base)."
+  },
+  "V.P4.C1": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P30"
+   ],
+   "reason": "Tension kept rather than conflict: Art. 211's 'ninguna clase de recursos ... extraordinaria' can be read in conformity with the Constitution as reaching statutory recursos only, leaving the Art. 20 action (and an Art. 38 inc. 2 claim against the act that incorporates the dictamen) standing. Read literally it would be a conflict, which is why the reading matters.",
+   "reason_es": "Se mantiene tensión y no conflicto: el 'ninguna clase de recursos ... extraordinaria' del art. 211 admite una lectura conforme que lo limita a los recursos legales, dejando en pie la acción del art. 20 (y el reclamo del art. 38 inc. 2 contra el acto que incorpora el dictamen). Leído literalmente sería conflicto; por eso importa la lectura."
+  },
+  "V.P5": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:I.D5"
+   ],
+   "reason": "Extending probity and public-employee offences to non-Administration holders of a public function applies Art. 8; compatible.",
+   "reason_es": "Extender la probidad y los delitos funcionarios a quienes ejercen una función pública fuera de la Administración aplica el art. 8; compatible."
+  },
+  "V.P6": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:IV.P6",
+    "CPR:IV.A1"
+   ],
+   "reason": "Tension kept. Art. 211 does not exclude Supreme Court superintendence in terms; it simply provides no channel. If the Panel is a court, Art. 82's closed list of exceptions brings it under superintendence by force of the Constitution; if it is not, it is an administrative body outside the Administration, and the strain moves to Art. 76.",
+   "reason_es": "Se mantiene la tensión. El art. 211 no excluye en sus términos la superintendencia de la Corte Suprema; sólo no prevé cauce. Si el Panel es tribunal, la lista cerrada de excepciones del art. 82 lo somete a ella por fuerza de la Constitución; si no lo es, es un órgano administrativo fuera de la Administración, y la tensión se traslada al art. 76."
+  },
+  "V.P7": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:IV.P1",
+    "CPR:IV.A1"
+   ],
+   "reason": "Tension kept: the Minister's declaration is limited to competence ('materias ajenas a las señaladas en el artículo 208°') and subject to toma de razón, which is a valid control on the administrative reading and an executive review of a judicial decision on the jurisdictional one.",
+   "reason_es": "Se mantiene la tensión: la declaración ministerial se limita a la competencia ('materias ajenas a las señaladas en el artículo 208°') y va a toma de razón, lo que es control válido en la lectura administrativa y revisión ejecutiva de una decisión judicial en la jurisdiccional."
+  },
+  "V.P8": {
+   "action": "keep",
+   "from": "formal",
+   "to": "formal",
+   "against": [
+    "CPR:II.D3",
+    "CPR:III.D4"
+   ],
+   "reason": "Formal kept, but weakly: the 30-day term for the dictamen is a deadline for the organ rather than a guarantee of the parties, and the secretary's admissibility review is already confined by law ('exclusivamente') to time limits and matters. The demonstration overstates when it says a regulation that shortens the time to decide 'touches' the guarantees; the formal point holds only on the jurisdictional reading of the Panel.",
+   "reason_es": "Se mantiene formal, pero débil: el plazo de 30 días para el dictamen es un plazo del órgano más que una garantía de las partes, y el examen de admisibilidad del secretario ya está limitado por ley ('exclusivamente') a plazos y materias. La demostración exagera al decir que un reglamento que acorte el plazo 'toca' las garantías; el punto formal sólo se sostiene en la lectura jurisdiccional del Panel."
+  },
+  "V.P9": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P21"
+   ],
+   "reason": "Tension kept, consistent with II.P43 (see cross_cutting.charges). The scholium's point about budget approval by the Subsecretaría is a real channel of dependence and strengthens the case that the Panel is not independent of a party whose acts it reviews.",
+   "reason_es": "Se mantiene la tensión, coherente con II.P43 (ver cross_cutting.charges). La observación del escolio sobre la aprobación del presupuesto por la Subsecretaría es un cauce real de dependencia y refuerza que el Panel no es independiente de una parte cuyos actos revisa."
+  },
+  "V.A5": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P5"
+   ],
+   "reason": "The malicious interruption and its penalty are described in a prior law; compatible with Art. 19 No. 3.",
+   "reason_es": "La interrupción maliciosa y su pena están descritas en una ley previa; compatible con el art. 19 N° 3."
+  },
+  "V.P11": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P5"
+   ],
+   "reason": "Tension confirmed: result-qualified offences are compatible only if the result requires at least negligence; proportionality of the jump to reclusión mayor is open.",
+   "reason_es": "Tensión confirmada: los delitos calificados por el resultado son compatibles sólo si el resultado exige al menos culpa; la proporcionalidad del salto a reclusión mayor queda abierta."
+  },
+  "V.P12": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P3"
+   ],
+   "reason": "Tension kept. The exclusion covers 'suspensiones de suministro' by distributor agents exceeding the legal maximum, a lawful-type act exceeded, which supports the reasonable-ground reading; the last sentence (another offence with a higher penalty) also keeps graver conduct punishable. The arbitrary-difference reading remains open for malicious excess.",
+   "reason_es": "Se mantiene la tensión. La exclusión cubre 'suspensiones de suministro' de agentes de distribuidoras que excedan el máximo legal, un acto de tipo lícito excedido, lo que apoya la lectura de fundamento razonable; la frase final (otro delito con pena mayor) mantiene punible la conducta más grave. La lectura de diferencia arbitraria sigue abierta para el exceso malicioso."
+  },
+  "V.P13": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P25",
+    "CPR:II.D2"
+   ],
+   "reason": "A burden on the public-service concessionaire with recourse against the author is a social-function limitation; compatible.",
+   "reason_es": "Una carga sobre la concesionaria de servicio público con repetición contra el autor es una limitación por función social; compatible."
+  },
+  "V.P14": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P5",
+    "CPR:II.D4"
+   ],
+   "reason": "The conduct is described and the penalty set by reference to the Penal Code; compatible with Art. 19 No. 3.",
+   "reason_es": "La conducta está descrita y la pena fijada por remisión al Código Penal; compatible con el art. 19 N° 3."
+  },
+  "V.P15": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P5",
+    "CPR:IV.A1"
+   ],
+   "reason": "Tension kept on typicity (Art. 19 No. 3), consistent with II.P15. CPR:IV.A1 in 'against' is superfluous: an administrative fine subject to judicial review is not an exercise of jurisdiction, as the demonstration itself concludes.",
+   "reason_es": "Se mantiene la tensión sobre tipicidad (art. 19 N° 3), coherente con II.P15. CPR:IV.A1 sobra en 'against': una multa administrativa sujeta a revisión judicial no es ejercicio de jurisdicción, como concluye la propia demostración."
+  },
+  "V.P16": {
+   "action": "keep",
+   "from": "formal",
+   "to": "formal",
+   "against": [
+    "CPR:II.P5",
+    "CPR:III.D4"
+   ],
+   "reason": "Formal kept: conduct defined by regulations and technical norms, and disconnection applied 'as the regulations establish', is a reserva-legal question; it differs from V.P15, where the defect is lack of specificity in a law.",
+   "reason_es": "Se mantiene formal: la conducta definida por reglamentos y normas técnicas, y la desconexión aplicada 'según establezcan los reglamentos', es cuestión de reserva legal; difiere de V.P15, donde el defecto es falta de precisión de una ley."
+  },
+  "V.P17": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P22.C1",
+    "CPR:II.P23"
+   ],
+   "reason": "Removing a privilege of State-majority companies; compatible (with the noted weak flag on II.P22.C1).",
+   "reason_es": "Supresión de un privilegio de las empresas de mayoría estatal; compatible (con la marca de débil ya notada en II.P22.C1)."
+  },
+  "V.P18": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:III.P10",
+    "CPR:II.P25",
+    "CPR:III.P14"
+   ],
+   "reason": "Tension confirmed: Art. 218 is triggered by the facts (war, calamity), not by a declared state of exception; the Art. 45 reading saves it.",
+   "reason_es": "Tensión confirmada: el art. 218 se activa por los hechos (guerra, calamidad), no por un estado de excepción declarado; la lectura del art. 45 lo salva."
+  },
+  "V.P19": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P9",
+    "CPR:II.P25"
+   ],
+   "reason": "Route preference sparing trees, with notice and indemnity where cutting is unavoidable; compatible.",
+   "reason_es": "Preferencia de trazado que evita cortar árboles, con aviso e indemnización cuando es inevitable; compatible."
+  },
+  "V.P20": {
+   "action": "relabel",
+   "from": "formal",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P17"
+   ],
+   "reason": "Relabelled from formal. Art. 223 sets by law the restriction on work (only licensed installers may build installations and sign plans), on a ground of public safety and suitability (Art. 19 No. 16). What it leaves to regulation is which degrees serve as an alternative to the licence, a remission that widens access rather than restricting it. Art. 19 No. 16 para. 4 (the law determines the professions requiring a university degree) is not engaged: the statute makes no profession require a degree. That paragraph is nonetheless a real base gap.",
+   "reason_es": "Se reetiqueta desde formal. El art. 223 fija por ley la restricción al trabajo (sólo instaladores con licencia pueden ejecutar instalaciones y firmar planos), por seguridad e idoneidad (art. 19 N° 16). Lo que deja al reglamento es qué títulos sirven como alternativa a la licencia, una remisión que amplía el acceso en vez de restringirlo. El art. 19 N° 16 inc. 4 (la ley determina las profesiones que requieren título universitario) no está en juego: la ley no hace que ninguna profesión requiera título. Ese inciso es, con todo, un vacío real de la base."
+  },
+  "V.P21": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P25",
+    "CPR:II.D4"
+   ],
+   "reason": "A pending application is not an acquired right; compatible.",
+   "reason_es": "Una solicitud pendiente no es un derecho adquirido; compatible."
+  },
+  "V.P22": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P25",
+    "CPR:II.D4"
+   ],
+   "reason": "Preserving prices agreed in existing contracts respects incorporeal property; compatible.",
+   "reason_es": "Respetar los precios pactados en contratos vigentes resguarda la propiedad incorporal; compatible."
+  },
+  "V.P23": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P25"
+   ],
+   "reason": "Turning existing installations into concession rights takes nothing; compatible.",
+   "reason_es": "Convertir instalaciones existentes en derechos de concesión no quita nada; compatible."
+  },
+  "V.P24": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:III.P4"
+   ],
+   "reason": "Interim tariffs pending the statutory procedure execute the law; compatible.",
+   "reason_es": "Tarifas provisionales mientras opera el procedimiento legal ejecutan la ley; compatible."
+  },
+  "V.P25": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:I.P6",
+    "CPR:III.P4"
+   ],
+   "reason": "Regulations survive only where consistent with the new law; compatible.",
+   "reason_es": "Los reglamentos subsisten sólo en lo compatible con la nueva ley; compatible."
+  },
+  "V.P26": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P22"
+   ],
+   "reason": "Temporary, statutory price cap during the opening of a market; compatible.",
+   "reason_es": "Tope de precio legal y temporal durante la apertura de un mercado; compatible."
+  },
+  "V.P27": {
+   "action": "keep",
+   "from": "formal",
+   "to": "formal",
+   "against": [
+    "CPR:III.D4",
+    "CPR:III.P4"
+   ],
+   "reason": "Formal confirmed: a Superintendency norm may displace a statutory threshold (Art. 13° transitorio), a deslegalization in favour of an organ that does not even hold the regulatory power.",
+   "reason_es": "Formal confirmado: una norma de la Superintendencia puede desplazar un umbral legal (art. 13° transitorio), una deslegalización a favor de un órgano que ni siquiera tiene la potestad reglamentaria."
+  },
+  "V.P28": {
+   "action": "keep",
+   "from": "formal",
+   "to": "formal",
+   "against": [
+    "CPR:III.P4"
+   ],
+   "reason": "Formal kept (exempt resolution of the Commission standing in for a missing regulation), though the provision is spent.",
+   "reason_es": "Se mantiene formal (resolución exenta de la Comisión en lugar del reglamento faltante), aunque la norma está agotada."
+  },
+  "V.P29": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P25",
+    "CPR:II.P29"
+   ],
+   "reason": "Tension kept but narrowed. The retroactivity reading is weak: Law 19.940 applied the new regime from its own publication (13.03.2004) and declared the interim payments provisional from the start, the same ex-ante reliquidation the review treats as compatible at III.P27 and IV.P21.C1. What remains is the freezing of servitude values at the figure in the CDEC reports of 6 May 2002, a valuation rule whose effect on the owners' remuneration is a proportionality question (Art. 19 Nos. 24 and 26).",
+   "reason_es": "Se mantiene la tensión, pero acotada. La lectura de retroactividad es débil: la Ley 19.940 aplicó el nuevo régimen desde su propia publicación (13.03.2004) y declaró provisionales los pagos intermedios desde el inicio, la misma reliquidación prevista de antemano que la revisión trata como compatible en III.P27 e IV.P21.C1. Lo que queda es el congelamiento del valor de las servidumbres en la cifra de los informes del CDEC al 6 de mayo de 2002, regla de valorización cuyo efecto en la remuneración es cuestión de proporcionalidad (art. 19 N° 24 y 26)."
+  },
+  "V.P30": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P22",
+    "CPR:II.P25"
+   ],
+   "reason": "Tension confirmed: a compelled expansion of one's own installations with the definitive value fixed afterwards by the Minister.",
+   "reason_es": "Tensión confirmada: ampliación obligatoria de instalaciones propias con el valor definitivo fijado después por el Ministro."
+  },
+  "V.P31": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P23",
+    "CPR:II.P21"
+   ],
+   "reason": "Tension confirmed: grandfathered tolls financed by generators who were not parties to the contracts.",
+   "reason_es": "Tensión confirmada: peajes congelados financiados por generadores que no fueron parte de los contratos."
+  },
+  "V.P32": {
+   "action": "keep",
+   "from": "formal",
+   "to": "formal",
+   "against": [
+    "CPR:III.D4",
+    "CPR:III.P4",
+    "CPR:II.P21"
+   ],
+   "reason": "Formal confirmed: a ministerial power to extend a statutory period, and charges on regulated consumers whose procedure an exempt resolution sets.",
+   "reason_es": "Formal confirmado: potestad ministerial de prorrogar un plazo legal, y cargos a consumidores regulados cuyo procedimiento fija una resolución exenta."
+  },
+  "V.P33": {
+   "action": "relabel",
+   "from": "tension",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P25"
+   ],
+   "reason": "Relabelled from tension. Law 21.647 (Art. 88, D.O. 23.12.2023, per the margin notes) added to Art. 193 inc. 5 the sentence that the 'derechos que haya concedido el Estado a título gratuito', excluded from the VNR, do not include rural electrification installations built by distributors and financed by the FNDR. On its face that widens, rather than narrows, the concessionaire's remunerable base, so applying it to the pending 2024-2028 process cannot deprive the concessionaire of anything; users have no property in a tariff level. On the review's common position, applying a new rule to a tariff process whose decree has not issued is retrospective, not retroactive, and constitutional non-retroactivity is only penal. Note: Part IV's IV.D4 omits this sentence.",
+   "reason_es": "Se reetiqueta desde tensión. La Ley 21.647 (art. 88, D.O. 23.12.2023, según las notas al margen) agregó al art. 193 inc. 5 la frase según la cual los 'derechos que haya concedido el Estado a título gratuito', excluidos del VNR, no consideran las instalaciones de electrificación rural construidas por las distribuidoras y financiadas por el FNDR. A primera vista eso amplía, y no reduce, la base remunerable de la concesionaria, de modo que aplicarla al proceso 2024-2028 en curso no puede privarla de nada; los usuarios no tienen propiedad sobre un nivel tarifario. Según la posición común de la revisión, aplicar una regla nueva a un proceso tarifario cuyo decreto no se ha dictado es retrospectivo, no retroactivo, y la irretroactividad constitucional es sólo penal. Nota: IV.D4 de la Parte IV omite esta frase."
+  }
+ },
+ "cross_cutting": {
+  "coordinador": "An autonomous public-law corporation created by law outside the Administration (Art. 212-1). The Constitution does not forbid a law from creating such a body and conferring powers on it expressly (Art. 7), so its existence is compatible. The strain is accountability, not legality: where it issues acts that bind third parties' property or activity (instructions, connection approvals, capacity determinations), the controls that Arts. 38 inc. 2, 98-99 and 8 attach to public power are displaced. Position: tension wherever a provision gives it binding power over third parties without a matching control; compatible where it only executes a rule the law fixes (computing and distributing charges, III.P30, IV.P8's calculation) or runs a tender bound by statutory principles (III.A4, III.P18). Moves no verdict in Parts III-V; supports Part II's tension at II.A2, II.P5, II.P7 and II.P41.",
+  "panel": "The dictamen binds the parties and admits no statutory recourse, but it is issued inside an administrative procedure and is incorporated into an administrative act (decree or resolution) that is what finally applies. Art. 76 speaks of 'causas civiles y criminales'; Art. 19 No. 3 speaks of any 'órgano que ejerza jurisdicción'. Neither reading is unreasonable and the text cannot choose, so the answer is tension everywhere the Panel decides (II.P10, III.P12, IV.P35, V.P4, V.P4.C1, V.P6, V.P7), never compatible and never conflict. The compatible reading holds only if (a) the Art. 20 action and Art. 38 inc. 2 claims against the incorporating act stay open, and (b) if the Panel is a court, Supreme Court superintendence (Art. 82) and the organic-law requirement of Art. 77 apply by force of the Constitution. V.P1 (not a special commission) stays compatible because it answers a different question. Moves no verdict.",
+  "charges": "Public-service charge (Art. 212-13): compulsory on all final users, fixed by formula in law, computed by exempt resolution, paid to the Coordinador (not the Treasury) and earmarked to the Coordinador, the Panel and the corridor study. Read as a tariff component for services inherent to supply, it is not a tribute; read as a compulsory levy for public functions, it is an earmarked tax (Art. 19 No. 20) whose amount is set below law (Art. 63). Tension. The FET additional payment is the stronger tributary case: progressive by consumption tranche, administered by the Treasury, financing subsidies and debts unrelated to the payer's service; still tension on substance, plus a formal question (President's exclusive initiative and Chamber origin, Art. 65) for the historia de la ley. Moves no verdict in Parts III-V (V.P9 kept; consistent with II.P43, II.P44). The same reasoning covers the renewables-deficit charge (IV.P8) and cross-subsidies among regulated customers, which moves IV.P17 to tension alongside IV.P18 and IV.P19.",
+  "reserved_acts": "A value may be kept in a separate reserved act when (1) the law itself, not the organ, declares the reserve; (2) the ground is one of Art. 8's (here the due fulfilment of the organ's functions: a known ceiling would become the bids' floor); (3) the secrecy is temporary and ends when offers are opened; and (4) the clause was passed by qualified quorum (Art. 66). (1)-(3) are met in every instance (II.P11, II.P27, III.P19, IV.P29). (4) cannot be checked from the text, and the transitional saving of earlier secrecy rules (Law 20.285, general knowledge, unverified) cannot reach clauses enacted in 2015-2026 (Laws 20.805, 20.936, 21.721, 21.804). So all four are formal, as drafted. Moves no verdict.",
+  "delegation": "A regulation or exempt resolution may fill in a matter reserved to law when the law fixes the essential elements (who is bound, the duty or burden, the criterion, the method or its limits) and the infralegal act applies, computes or individualizes them. It may not when it decides the substance: the size of a burden or benefit, who bears it, the grounds for depriving or limiting a right, or a threshold that displaces a statutory rule. On that test four verdicts move to compatible: IV.P11 (tariff decrees applying a detailed method), IV.P22 (entry date bounded by Art. 171 inc. 3), IV.P26 (decree individualizing a statutory duty to invest, with statutory remuneration) and V.P20 (the regulation only widens access to a licensed trade). Formal stays for III.P5, III.P28, IV.P10, IV.P27, V.P16, V.P27, V.P28 and V.P32."
+ },
+ "facts": [
+  {
+   "claim": "Art. 99 bis refers to 'inciso tercero del artículo 115°', which since Law 21.721 deals with zonal expansions, so the reference is stale.",
+   "where": "Art. 99° bis; Art. 115°",
+   "status": "unclear",
+   "evidence": "Art. 99 bis: 'deberá ser incluido en el cargo a que hace referencia el inciso tercero del artículo 115°'. Counting the opening paragraph with letters a)-c) as inc. 1, Art. 115 now has inc. 2 'El costo de las expansiones de la transmisión zonal...' (margin 'Ley 21721 Art. único N° 10) b)'), inc. 3 'Los cargos únicos ... serán calculados semestralmente', inc. 4 'Las boletas o facturas ... en un cargo único'. So inc. 3 is not the zonal-expansion paragraph on the usual count. If that paragraph was inserted by Law 21.721, the reference (probably meant for the billing 'cargo único' paragraph) has shifted by one; whether it was inserted or replaced an earlier one needs the text before 27.12.2024."
+  },
+  {
+   "claim": "Art. 91 bis duplicates Art. 96 with 20 days instead of 60 and an exempt decree instead of a supreme one.",
+   "where": "Arts. 91° bis and 96°",
+   "status": "confirmed",
+   "evidence": "Art. 91 bis: 'en un plazo no superior a veinte días de recibidas las propuestas' ... 'el Ministerio dictará un decreto exento'; Art. 96: 'en un plazo no superior a sesenta días' ... 'el Ministerio dictará un decreto supremo'. Also five days instead of ten for the Comisión's report. It is a deliberate simplified procedure for urgent works, not an inconsistency."
+  },
+  {
+   "claim": "Arts. 152 and 185 still say the discount rate is in Art. 182, though it moved to Art. 182 bis.",
+   "where": "Arts. 152°, 185°",
+   "status": "confirmed",
+   "evidence": "Art. 152: 'igual a la tasa de actualización a que se refiere el artículo 182° menos cinco puntos'; Art. 185: 'de la tasa de actualización definida en el artículo 182°'. Harmless in effect, since Art. 182 No. 3 itself points to 'lo establecido en el artículo 182 bis'."
+  },
+  {
+   "claim": "Art. 186 cites itself.",
+   "where": "Art. 186°",
+   "status": "confirmed",
+   "evidence": "'procedimiento descrito en los artículos 182°, 183° y 186°'; Art. 185 is evidently meant."
+  },
+  {
+   "claim": "Art. 181 has a stray quote mark.",
+   "where": "Art. 181°",
+   "status": "confirmed",
+   "evidence": "'los cargos señalados en los artículos 115°, 116° y 212°-13\". y el valor agregado'"
+  },
+  {
+   "claim": "The Título VII heading is annotated to Law 21.833, while Art. 213's text is annotated to Law 20.273 (2008).",
+   "where": "Título VII; Art. 213°",
+   "status": "refuted",
+   "evidence": "Art. 213 is annotated 'LEY 20273 Art. 2º a) D.O. 28.06.2008' (true). But the note beside the heading reads 'Ley 21833 Art. 1 N° 8 c), i y ii', and N° 8 a) and b) both amend Art. 212-14 (FET) just above it; N° 8 c) is almost certainly the third amendment to Art. 212-14, placed beside the heading by the PDF layout, not an amendment of the heading."
+  },
+  {
+   "claim": "Art. 29° transitorio refers to an outdated Art. 225 b).",
+   "where": "Art. 29° transitorio",
+   "status": "confirmed",
+   "evidence": "'del inciso segundo de la letra b) del artículo 225° del decreto con fuerza de ley N° 1, de 1982, del Ministerio de Minería'. Nuance: it cites DFL 1/1982's own numbering expressly (from Law 20.018 Art. 6º transitorio), not the refundido's, where Art. 225 b) defines 'Autoproductor'; the provision (election of CDEC directors) is spent."
+  },
+  {
+   "claim": "The 300 kW threshold comes from a BCN note, not from the statute.",
+   "where": "Art. 147° d)",
+   "status": "confirmed",
+   "evidence": "Statute: 'superior a 500 kilowatts' and 'podrá rebajar el límite de 500 kilowatts'; NOTA: 'El numeral 1 de la Resolución 58 Exenta, Energía, publicada el 09.12.2024, rebaja el límite ... de 500 kilowatts a 300 kilowatts'. The separate 300 kW cap in Art. 149 bis (net billing) is statutory (Law 21.118)."
+  },
+  {
+   "claim": "Art. 180-10 (reserved ceiling in medium-system tenders) comes from Law 21.804 (2026).",
+   "where": "Art. 180-10",
+   "status": "confirmed",
+   "evidence": "margin: 'Ley 21804 Art. único N° 32 D.O. 13.02.2026'"
+  },
+  {
+   "claim": "Art. 149 quinquies (tax exemption for net billing) comes from Law 20.571 (2012).",
+   "where": "Art. 149 quinquies",
+   "status": "confirmed",
+   "evidence": "margin: 'Ley 20571 Art. ÚNICO Nº 2 D.O. 22.03.2012'"
+  },
+  {
+   "claim": "Art. 157 compares against the national and medium systems but only national-system concessionaires absorb the excess.",
+   "where": "Art. 157 inc. 2",
+   "status": "confirmed",
+   "evidence": "'promedio ponderado del precio de energía para todas las concesionarias del sistema eléctrico nacional y de los sistemas medianos ... absorbido en los precios promedio de los demás concesionarios que operan en el sistema eléctrico nacional'"
+  },
+  {
+   "claim": "For short-term node prices the statute leaves to the regulation how far back the settlement of differences reaches (IV.P22).",
+   "where": "Art. 171°",
+   "status": "refuted",
+   "evidence": "Art. 171 inc. 3: differences are settled 'por todo el período transcurrido entre el día de término del semestre respectivo y la fecha de publicación del nuevo decreto de precio de nudo de corto plazo'; only the entry-into-force date is remitted to the reglamento."
+  },
+  {
+   "claim": "Art. 30° transitorio was added by Law 21.647 (2023) and applies Art. 193 inc. 5 to the 2024-2028 process.",
+   "where": "Art. 30° transitorio; Art. 193°",
+   "status": "confirmed",
+   "evidence": "'Lo dispuesto en el inciso quinto del artículo 193 se aplicará al proceso ... cuadrienio noviembre 2024 - noviembre 2028', margin 'Ley 21647 Art. 88 N° 2 D.O. 23.12.2023'; the FNDR sentence closing Art. 193 inc. 5 carries 'Ley 21647 Art. 88 N° 1'. The article is headed 'Artículo trigésimo', unlike the numbered transitory articles before it."
+  }
+ ],
+ "base_gaps": [
+  {
+   "article": "Art. 35 inc. 2",
+   "status": "real",
+   "statement": "Decrees and instructions may be issued with the sole signature of the respective Minister 'por orden del Presidente de la República', under the rules a law sets. (CPR:III.P6 covers only the requirement of the Minister's signature.)"
+  },
+  {
+   "article": "Art. 19 No. 16 inc. 4",
+   "status": "real",
+   "statement": "The law determines the professions that require a university degree or title and the conditions for exercising them."
+  },
+  {
+   "article": "Art. 77",
+   "status": "real",
+   "statement": "A constitutional organic law determines the organization and attributions of the courts, and the Supreme Court must be heard on bills that modify it. Needed to state what follows if the Expert Panel is a court."
+  },
+  {
+   "article": "Art. 19 No. 3 ('órgano que ejerza jurisdicción')",
+   "status": "covered_by CPR:II.D3",
+   "statement": "Every judgment of an organ that exercises jurisdiction must rest on a prior, lawfully conducted proceeding. II.D3 renders it as 'every judgment', which loses the 'any organ' scope that matters for the Panel; a refinement, not a missing rule."
+  },
+  {
+   "article": "Art. 1 / Art. 19 No. 21 inc. 2 (subsidiarity)",
+   "status": "covered_by CPR:II.P22.C1",
+   "statement": "The Constitution has no express subsidiarity clause; its textual hook for the State's economic role is Art. 19 No. 21 inc. 2, already in II.P22.C1 (flagged weak). Nothing more can be added without going beyond the text."
+  },
+  {
+   "article": "Art. 45 (requisitions)",
+   "status": "covered_by CPR:III.P14",
+   "statement": "Requisitions under a state of exception give a right to compensation, with recourse to the courts."
+  },
+  {
+   "article": "Art. 65 inc. 2 and inc. 4 No. 1 (tax initiative and origin)",
+   "status": "covered_by CPR:III.P27 and CPR:III.P26",
+   "statement": "Tax exemptions are of the President's exclusive initiative, and tax bills may originate only in the Chamber of Deputies."
+  }
+ ],
+ "other": [
+  "IV.P22: the statement says the regulation sets how far back the settlement reaches; Art. 171 inc. 3 fixes that span by law (end of the semester to publication of the new decree). Rewrite the statement and its Spanish entry.",
+  "V.A5 scholium: the Law 21.833 note beside the Título VII heading belongs to Art. 212-14 (Ley 21833 Art. 1 N° 8 a), b), c)), not to the heading. Correct or drop the scholium.",
+  "IV.D4 (Art. 193, VNR) omits the sentence added by Law 21.647 on FNDR-financed rural electrification; V.P33 depends on it and its scholium says only that the content 'is in Part IV'. Add the sentence to IV.D4 or to V.P33.",
+  "V.A7 scholium on Art. 29° transitorio: say that it cites DFL 1/1982's own numbering expressly and is spent (CDECs replaced by the Coordinador), rather than that it 'no longer matches the refundido'.",
+  "III.P2 verdict note, reading 2: 'at a cost the law does not allocate' is too strong; Art. 79 inc. 4 has the Coordinador set connection payments from ministerial tariffs.",
+  "III.P5 verdict note: Art. 82 frames the suspension and caducity grounds itself; the reserva-legal point is 'definir los aspectos regulatorios aplicables', left to each decree.",
+  "V.P15: drop CPR:IV.A1 from 'against' (the demonstration itself concludes the SEC fine is not jurisdiction).",
+  "IV.P6: add CPR:III.P26 (tax bills originate only in the Chamber) to 'against' and to the note.",
+  "IV.P11, IV.P18, IV.P19, IV.P22, IV.P24, IV.P26, IV.P27 and IV.P38 list in 'against' CPR ids that are neither parents nor cited in the demonstration (II.P21, III.P23, II.P29). The builder allows it, but each demonstration should at least name the clause it is measured against.",
+  "V.P8 demonstration overstates: the 30-day term is a deadline for the organ, not a guarantee of the parties; the formal point holds only if the Panel is jurisdictional.",
+  "IV.P27: the statute's own text reads 'deberáI otorgar permiso de conexión' (Art. 180-2), a typo worth recording in the scholium alongside the other textual defects.",
+  "V.P29 note: drop the retroactivity limb (Law 19.940 applied from its own publication, with payments provisional from the start); keep only the 2002 servitude-value freeze. The review keeps the label but the drafter's note still states the old reasoning.",
+  "III.P27's weak flag can be resolved by the review's common position on reliquidation (the law in force before the supply declares the price provisional), or kept as a pointer to IV.P21.C1.",
+  "Labels changed by 'keep' entries are unchanged, but several keep reasons (III.P2, III.P5, V.P15, V.P29) correct the drafter's note; assemble.py only replaces notes on relabel/add, so the drafters should carry these corrections into verdicts_N.json."
+ ]
+}

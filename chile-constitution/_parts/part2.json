@@ -1,0 +1,680 @@
+[
+ {
+  "id": "II.D1",
+  "part": "II",
+  "kind": "definition",
+  "number": 1,
+  "ref": "Art. 19",
+  "statement": "By the constitutional guarantees, I mean the rights that the Constitution assures to all persons, listed in the twenty-six numbers of Art. 19.",
+  "proof": null,
+  "parent": null,
+  "source": "La Constitución asegura a todas las personas:",
+  "narrative": []
+ },
+ {
+  "id": "II.D2",
+  "part": "II",
+  "kind": "definition",
+  "number": 2,
+  "ref": "Art. 19 No. 24",
+  "statement": "By the social function of property, I mean whatever the general interests of the Nation, national security, public utility and health, and the conservation of the environmental heritage require of it.",
+  "proof": null,
+  "parent": null,
+  "source": "Esta comprende cuanto exijan los intereses generales de la Nación, la seguridad nacional, la utilidad y la salubridad públicas y la conservación del patrimonio ambiental.",
+  "narrative": []
+ },
+ {
+  "id": "II.D3",
+  "part": "II",
+  "kind": "definition",
+  "number": 3,
+  "ref": "Art. 19 No. 3",
+  "statement": "By due process, I mean that every judgment rests on a prior, lawfully conducted proceeding, for which the legislator must always establish the guarantees of a rational and just procedure and investigation.",
+  "proof": null,
+  "parent": null,
+  "source": "las garantías de un procedimiento y una investigación racionales y justos",
+  "narrative": []
+ },
+ {
+  "id": "II.D4",
+  "part": "II",
+  "kind": "definition",
+  "number": 4,
+  "ref": "Art. 19 No. 24",
+  "statement": "By property, I mean the right of ownership in its various species over every kind of good, corporeal or incorporeal.",
+  "proof": null,
+  "parent": null,
+  "source": "El derecho de propiedad en sus diversas especies sobre toda clase de bienes corporales o incorporales.",
+  "narrative": []
+ },
+ {
+  "id": "II.A1",
+  "part": "II",
+  "kind": "axiom",
+  "number": 1,
+  "ref": "Art. 19 No. 2",
+  "statement": "In Chile there are no privileged persons or groups; there are no slaves, and whoever sets foot on its territory is free.",
+  "proof": null,
+  "parent": null,
+  "source": "En Chile no hay persona ni grupos privilegiados.",
+  "narrative": []
+ },
+ {
+  "id": "II.A2",
+  "part": "II",
+  "kind": "axiom",
+  "number": 2,
+  "ref": "Art. 19 No. 1",
+  "statement": "Scientific and technological development shall be at the service of persons.",
+  "proof": null,
+  "parent": null,
+  "source": "El desarrollo científico y tecnológico estará al servicio de las personas",
+  "narrative": []
+ },
+ {
+  "id": "II.A3",
+  "part": "II",
+  "kind": "axiom",
+  "number": 3,
+  "ref": "Art. 19 No. 10",
+  "statement": "Education has as its object the full development of the person in the different stages of life.",
+  "proof": null,
+  "parent": null,
+  "source": "La educación tiene por objeto el pleno desarrollo de la persona en las distintas etapas de su vida.",
+  "narrative": []
+ },
+ {
+  "id": "II.A4",
+  "part": "II",
+  "kind": "axiom",
+  "number": 4,
+  "ref": "Art. 19 No. 10",
+  "statement": "Parents have the preferential right and the duty to educate their children.",
+  "proof": null,
+  "parent": null,
+  "source": "Los padres tienen el derecho preferente y el deber de educar a sus hijos.",
+  "narrative": []
+ },
+ {
+  "id": "II.A5",
+  "part": "II",
+  "kind": "axiom",
+  "number": 5,
+  "ref": "Art. 19 No. 23",
+  "statement": "Some goods nature has made common to all men, and some must belong to the whole Nation.",
+  "proof": null,
+  "parent": null,
+  "source": "que la naturaleza ha hecho comunes a todos los hombres",
+  "narrative": []
+ },
+ {
+  "id": "II.A6",
+  "part": "II",
+  "kind": "axiom",
+  "number": 6,
+  "ref": "Art. 19 No. 15",
+  "statement": "The Constitution guarantees political pluralism.",
+  "proof": null,
+  "parent": null,
+  "source": "La Constitución Política garantiza el pluralismo político.",
+  "narrative": []
+ },
+ {
+  "id": "II.P1",
+  "part": "II",
+  "kind": "proposition",
+  "number": 1,
+  "ref": "Art. 19 No. 1",
+  "statement": "Every person has the right to life and to physical and psychic integrity; the law protects the life of the unborn, and every illegitimate coercion is prohibited.",
+  "proof": "Life is the first of the essential rights that emanate from human nature (I.A6), and so the first of the guarantees assured to all persons (II.D1). Q.E.D.",
+  "parent": [
+   "I.A6",
+   "II.D1"
+  ],
+  "source": "El derecho a la vida y a la integridad física y psíquica de la persona.",
+  "narrative": [],
+  "scholium": "The death penalty survives only for offences in a qualified-quorum law; ordinary law replaced it with qualified life imprisonment (footnote, Law 19.734)."
+ },
+ {
+  "id": "II.P2",
+  "part": "II",
+  "kind": "proposition",
+  "number": 2,
+  "ref": "Art. 19 No. 1",
+  "statement": "Scientific and technological development must respect life and physical and psychic integrity, and the law must especially safeguard brain activity and the information derived from it.",
+  "proof": "Technology is at the service of persons (II.A2), and persons have a right to psychic integrity (II.P1). Brain activity is where psychic integrity can now be reached by technology, so it must be specially guarded. Q.E.D.",
+  "parent": [
+   "II.P1",
+   "II.A2"
+  ],
+  "source": "debiendo resguardar especialmente la actividad cerebral, así como la información proveniente de ella",
+  "narrative": [],
+  "scholium": "Added by Law 21.383 (2021): Chile was the first country to write 'neurorights' into its constitution."
+ },
+ {
+  "id": "II.P3",
+  "part": "II",
+  "kind": "proposition",
+  "number": 3,
+  "ref": "Art. 19 No. 2",
+  "statement": "All persons are equal before the law; men and women are equal before the law; neither the law nor any authority may establish arbitrary differences.",
+  "proof": "Persons are born equal in dignity and rights (I.A1), and there are no privileged persons or groups (II.A1). A difference without reason would create a privilege, so the law may distinguish only on reasonable grounds. Q.E.D.",
+  "parent": [
+   "I.A1",
+   "II.A1"
+  ],
+  "source": "Ni la ley ni autoridad alguna podrán establecer diferencias arbitrarias",
+  "narrative": []
+ },
+ {
+  "id": "II.P4",
+  "part": "II",
+  "kind": "proposition",
+  "number": 4,
+  "ref": "Art. 19 No. 3",
+  "statement": "Everyone has equal protection of the law in the exercise of their rights: a right to legal defence (with a State defender for the accused), a pre-established tribunal and never a special commission, and a judgment founded on prior lawful process.",
+  "proof": "Equality (II.P3) would be empty if it failed where rights are disputed, so it extends to their protection. No authority may assume powers not conferred (I.P7), so a tribunal created after the fact for one case is excluded. What remains is due process (II.D3). Q.E.D.",
+  "parent": [
+   "II.D3",
+   "II.P3",
+   "I.P7"
+  ],
+  "source": "Nadie podrá ser juzgado por comisiones especiales, sino por el tribunal que señalare la ley",
+  "narrative": []
+ },
+ {
+  "id": "II.P5",
+  "part": "II",
+  "kind": "proposition",
+  "number": 5,
+  "ref": "Art. 19 No. 3",
+  "statement": "No crime is punished except by a penalty fixed in a law promulgated before it was committed (unless a later law favours the accused); no law may punish conduct it does not expressly describe, nor presume criminal liability as a matter of law.",
+  "proof": "Due process (II.P4) demands that the accused know the rule they are judged by; legality (I.P7) demands that the power to punish come expressly from law. Together they give nullum crimen, nulla poena sine lege. Q.E.D.",
+  "parent": [
+   "II.P4",
+   "I.P7"
+  ],
+  "source": "Ninguna ley podrá establecer penas sin que la conducta que se sanciona esté expresamente descrita en ella",
+  "narrative": []
+ },
+ {
+  "id": "II.P6",
+  "part": "II",
+  "kind": "proposition",
+  "number": 6,
+  "ref": "Art. 19 Nos. 4–5",
+  "statement": "The Constitution assures respect for and protection of private life and the honour of the person and their family, the protection of personal data, and the inviolability of the home and of every private communication.",
+  "proof": "The family is the nucleus of society (I.A2), and its private sphere is among the guarantees assured to all (II.D1). Q.E.D.",
+  "parent": [
+   "I.A2",
+   "II.D1"
+  ],
+  "source": "El respeto y protección a la vida privada y a la honra de la persona y su familia",
+  "narrative": [],
+  "scholium": "Protection of personal data was added by Law 21.096 (2018)."
+ },
+ {
+  "id": "II.P7",
+  "part": "II",
+  "kind": "proposition",
+  "number": 7,
+  "ref": "Art. 19 No. 6",
+  "statement": "The Constitution assures freedom of conscience, the manifestation of all beliefs and the free exercise of every worship not contrary to morals, good customs or public order; temples used exclusively for worship are exempt from taxes.",
+  "proof": "Conscience belongs to human nature, prior to the State (I.A6); hence it is among the guarantees (II.D1), limited only by the conditions of common life. Q.E.D.",
+  "parent": [
+   "I.A6",
+   "II.D1"
+  ],
+  "source": "La libertad de conciencia, la manifestación de todas las creencias y el ejercicio libre de todos los cultos",
+  "narrative": []
+ },
+ {
+  "id": "II.P8",
+  "part": "II",
+  "kind": "proposition",
+  "number": 8,
+  "ref": "Art. 19 No. 7",
+  "statement": "Everyone has the right to personal liberty and individual security: no one may be deprived of liberty except in the cases and forms the Constitution and laws determine, arrested only on a legal order, and brought before a judge within the prescribed time.",
+  "proof": "Liberty is one of the guarantees (II.D1). No authority may act beyond the powers expressly conferred on it (I.P7), and that includes the power to detain. Q.E.D.",
+  "parent": [
+   "II.D1",
+   "I.P7"
+  ],
+  "source": "Nadie puede ser privado de su libertad personal ni ésta restringida sino en los casos y en la forma determinados por la Constitución y las leyes",
+  "narrative": [],
+  "scholium": "Art. 19 No. 7 also gives the State's duty to indemnify anyone prosecuted or convicted by a resolution the Supreme Court declares unjustifiably erroneous or arbitrary."
+ },
+ {
+  "id": "II.P9",
+  "part": "II",
+  "kind": "proposition",
+  "number": 9,
+  "ref": "Art. 19 No. 8",
+  "statement": "Everyone has the right to live in an environment free of contamination; the State must see that this right is not affected and protect the preservation of nature, and the law may restrict other rights to protect the environment.",
+  "proof": "The common good includes the material conditions of each person's fulfilment (I.P1), and a contaminated environment destroys them; hence a clean environment is among the guarantees (II.D1). Q.E.D.",
+  "parent": [
+   "I.P1",
+   "II.D1"
+  ],
+  "source": "El derecho a vivir en un medio ambiente libre de contaminación.",
+  "narrative": []
+ },
+ {
+  "id": "II.P10",
+  "part": "II",
+  "kind": "proposition",
+  "number": 10,
+  "ref": "Art. 19 No. 9",
+  "statement": "Everyone has the right to the protection of health. The State protects free and equal access to health actions, coordinates and controls them, and guarantees their execution through public or private institutions, and each person may choose the State or private system.",
+  "proof": "The right to physical and psychic integrity (II.P1) needs health actions to be real, and the State must create the conditions for everyone's fulfilment (I.P1). Q.E.D.",
+  "parent": [
+   "I.P1",
+   "II.P1"
+  ],
+  "source": "El Estado protege el libre e igualitario acceso a las acciones de promoción, protección y recuperación de la salud y de rehabilitación del individuo.",
+  "narrative": [],
+  "scholium": "Only the freedom to choose a health system is protected by the recurso de protección (Art. 20, 'número 9.º inciso final'), not access to health itself."
+ },
+ {
+  "id": "II.P11",
+  "part": "II",
+  "kind": "proposition",
+  "number": 11,
+  "ref": "Art. 19 No. 10",
+  "statement": "Everyone has the right to education. Basic and secondary education are compulsory and the State must finance a free system to ensure access; it must also promote early-childhood education and foster education, research and culture at every level.",
+  "proof": "Education serves the full development of the person (II.A3). Parents have the first right and duty (II.A4), but the State must secure equal opportunity to take part in national life (I.P3), which unequal schooling would deny. Hence free compulsory schooling. Q.E.D.",
+  "parent": [
+   "II.A3",
+   "II.A4",
+   "I.P3"
+  ],
+  "source": "La educación básica y la educación media son obligatorias, debiendo el Estado financiar un sistema gratuito con tal objeto",
+  "narrative": []
+ },
+ {
+  "id": "II.P12",
+  "part": "II",
+  "kind": "proposition",
+  "number": 12,
+  "ref": "Art. 19 No. 11",
+  "statement": "Freedom of teaching includes the right to open, organize and maintain schools; parents may choose their children's school; officially recognized teaching may not propagate any party-political tendency.",
+  "proof": "Parents have the preferential right to educate (II.A4), and the State must protect the autonomy of intermediate groups (I.P2), schools among them. Hence a plurality of schools and the parents' choice. Q.E.D.",
+  "parent": [
+   "II.A4",
+   "I.P2"
+  ],
+  "source": "La libertad de enseñanza incluye el derecho de abrir, organizar y mantener establecimientos educacionales.",
+  "narrative": []
+ },
+ {
+  "id": "II.P13",
+  "part": "II",
+  "kind": "proposition",
+  "number": 13,
+  "ref": "Art. 19 No. 12",
+  "statement": "Everyone has the freedom to express opinions and to inform, without prior censorship, in any form and by any medium, answering afterwards for crimes and abuses under a qualified-quorum law.",
+  "proof": "A democratic republic (I.A4) needs citizens who can speak and be informed; hence free expression is among the guarantees (II.D1), and liability may follow speech but never precede it. Q.E.D.",
+  "parent": [
+   "II.D1",
+   "I.A4"
+  ],
+  "source": "La libertad de emitir opinión y la de informar, sin censura previa, en cualquier forma y por cualquier medio",
+  "narrative": []
+ },
+ {
+  "id": "II.P13.C1",
+  "part": "II",
+  "kind": "corollary",
+  "number": 1,
+  "ref": "Art. 19 No. 12",
+  "statement": "Hence the law may in no case establish a State monopoly over the media.",
+  "proof": "Follows from II.P13: a monopoly would be censorship by ownership.",
+  "parent": [
+   "II.P13"
+  ],
+  "source": "La ley en ningún caso podrá establecer monopolio estatal sobre los medios de comunicación social.",
+  "narrative": []
+ },
+ {
+  "id": "II.P14",
+  "part": "II",
+  "kind": "proposition",
+  "number": 14,
+  "ref": "Art. 19 Nos. 13–15",
+  "statement": "Everyone has the right to assemble peacefully, to petition the authorities, and to associate without prior permission; no one may be compelled to belong to an association.",
+  "proof": "Society structures itself through intermediate groups whose autonomy the State protects (I.P2); they can form only if persons may associate freely. Hence association is a guarantee (II.D1), and so is its negative side, since a group one is forced into is no free association. Q.E.D.",
+  "parent": [
+   "I.P2",
+   "II.D1"
+  ],
+  "source": "El derecho de asociarse sin permiso previo.",
+  "narrative": []
+ },
+ {
+  "id": "II.P15",
+  "part": "II",
+  "kind": "proposition",
+  "number": 15,
+  "ref": "Art. 19 No. 15",
+  "statement": "Political parties may not engage in activities foreign to their own, nor hold any privilege or monopoly over citizen participation. Their accounts are public, they may not be financed from abroad, they must have internal democracy, and binding primaries are available to them.",
+  "proof": "Parties are associations (II.P14). No sector may appropriate the exercise of sovereignty (I.P4.C1), and the electoral system treats independents and party members equally (I.P16). Hence parties may have no monopoly, and their finances and internal life must be open. Q.E.D.",
+  "parent": [
+   "II.P14",
+   "I.P4.C1",
+   "I.P16"
+  ],
+  "source": "ni tener privilegio alguno o monopolio de la participación ciudadana",
+  "narrative": []
+ },
+ {
+  "id": "II.P16",
+  "part": "II",
+  "kind": "proposition",
+  "number": 16,
+  "ref": "Art. 19 No. 15",
+  "statement": "Parties, movements and organizations whose aims, acts or conduct disrespect the basic principles of the democratic and constitutional regime, seek a totalitarian system, or use or incite violence are unconstitutional; those responsible are barred from political office for five years.",
+  "proof": "Pluralism is guaranteed (II.A6), but a party that would abolish it, or bypass the essential rights that bound sovereignty (I.P5), uses freedom to end freedom. Since parties hold no privilege (II.P15), they too can be excluded. Q.E.D.",
+  "parent": [
+   "II.A6",
+   "II.P15",
+   "I.P5"
+  ],
+  "source": "Son inconstitucionales los partidos, movimientos u otras formas de organización cuyos objetivos, actos o conductas no respeten los principios básicos del régimen democrático y constitucional",
+  "narrative": [],
+  "scholium": "The declaration belongs to the Constitutional Court (Art. 93). This clause replaced the original Art. 8 of 1980, which banned doctrines 'of class struggle'; the 1989 reform repealed that and moved a narrower rule here."
+ },
+ {
+  "id": "II.P17",
+  "part": "II",
+  "kind": "proposition",
+  "number": 17,
+  "ref": "Art. 19 No. 16",
+  "statement": "Everyone has freedom of work: free contracting and free choice of work with fair pay; any discrimination not based on personal capacity or suitability is prohibited, and no law may require membership of any organization to work.",
+  "proof": "Work is among the guarantees (II.D1). Equality forbids arbitrary differences (II.P3), and in work the only non-arbitrary ground is capacity. Q.E.D.",
+  "parent": [
+   "II.P3",
+   "II.D1"
+  ],
+  "source": "Se prohíbe cualquiera discriminación que no se base en la capacidad o idoneidad personal",
+  "narrative": []
+ },
+ {
+  "id": "II.P18",
+  "part": "II",
+  "kind": "proposition",
+  "number": 18,
+  "ref": "Art. 19 No. 16",
+  "statement": "Collective bargaining with the employer is a right of workers, save where the law expressly forbids it; but State and municipal officials, and workers in essential public services, may not strike.",
+  "proof": "Freedom of work (II.P17) includes bargaining over its terms; but the common good (I.P1) sets the limit where a stoppage would gravely harm health, the economy, supply or national security. Q.E.D.",
+  "parent": [
+   "II.P17",
+   "I.P1"
+  ],
+  "source": "La negociación colectiva con la empresa en que laboren es un derecho de los trabajadores",
+  "narrative": []
+ },
+ {
+  "id": "II.P19",
+  "part": "II",
+  "kind": "proposition",
+  "number": 19,
+  "ref": "Art. 19 No. 19",
+  "statement": "Everyone has the right to unionize as the law provides; union membership is always voluntary, unions acquire legal personality by registering, their autonomy is assured, and they may not engage in party-political activity.",
+  "proof": "A union is an association (II.P14), so no one may be compelled to join; it is an intermediate group whose autonomy is protected for its own specific ends (I.P2), which are not those of parties. Q.E.D.",
+  "parent": [
+   "II.P14",
+   "I.P2"
+  ],
+  "source": "La afiliación sindical será siempre voluntaria.",
+  "narrative": []
+ },
+ {
+  "id": "II.P20",
+  "part": "II",
+  "kind": "proposition",
+  "number": 20,
+  "ref": "Art. 19 No. 18",
+  "statement": "Everyone has the right to social security. The State's action aims to guarantee all inhabitants access to basic uniform benefits, granted through public or private institutions, and the State supervises the right's proper exercise.",
+  "proof": "The common good (I.P1) requires that no one lack the basics in old age, sickness or invalidity. The autonomy of intermediate groups (I.P2) allows private institutions to provide them under State supervision. Q.E.D.",
+  "parent": [
+   "I.P1",
+   "I.P2"
+  ],
+  "source": "garantizar el acceso de todos los habitantes al goce de prestaciones básicas uniformes",
+  "narrative": [],
+  "scholium": "The text lets benefits be granted through public or private institutions; the right to social security is not protected by the recurso de protección."
+ },
+ {
+  "id": "II.P21",
+  "part": "II",
+  "kind": "proposition",
+  "number": 21,
+  "ref": "Art. 19 No. 20",
+  "statement": "Taxes and other public burdens are equally distributed in proportion to income or as the law sets; no tax may be manifestly disproportionate or unjust; and taxes enter the Nation's patrimony and may not be earmarked, save the exceptions the Constitution allows.",
+  "proof": "Equality before the law (II.P3) applies to burdens as to benefits. What is collected serves the common good (I.P1) as a whole, so it belongs to the Nation, not to any one purpose. Q.E.D.",
+  "parent": [
+   "II.P3",
+   "I.P1"
+  ],
+  "source": "Los tributos que se recauden, cualquiera que sea su naturaleza, ingresarán al patrimonio de la Nación y no podrán estar afectos a un destino determinado.",
+  "narrative": []
+ },
+ {
+  "id": "II.P22",
+  "part": "II",
+  "kind": "proposition",
+  "number": 22,
+  "ref": "Art. 19 No. 21",
+  "statement": "Everyone has the right to carry on any economic activity not contrary to morals, public order or national security, respecting the laws that regulate it.",
+  "proof": "Enterprises are intermediate groups pursuing their own ends, whose autonomy the State guarantees (I.P2); hence economic initiative is among the guarantees (II.D1). Q.E.D.",
+  "parent": [
+   "I.P2",
+   "II.D1"
+  ],
+  "source": "El derecho a desarrollar cualquiera actividad económica que no sea contraria a la moral, al orden público o a la seguridad nacional",
+  "narrative": []
+ },
+ {
+  "id": "II.P22.C1",
+  "part": "II",
+  "kind": "corollary",
+  "number": 1,
+  "ref": "Art. 19 No. 21",
+  "statement": "Hence the State and its organs may carry on business activities only if a qualified-quorum law authorizes them, and then under the ordinary law applicable to private parties.",
+  "proof": "Follows from II.P22: if economic initiative is the person's right, the State enters it only by exception and on equal terms.",
+  "parent": [
+   "II.P22"
+  ],
+  "source": "El Estado y sus organismos podrán desarrollar actividades empresariales o participar en ellas sólo si una ley de quórum calificado los autoriza.",
+  "narrative": [],
+  "scholium": "Together with I.P2 this is the 'Estado subsidiario' clause, the economic-constitution core most contested in the 2019–2023 constitutional debates."
+ },
+ {
+  "id": "II.P23",
+  "part": "II",
+  "kind": "proposition",
+  "number": 23,
+  "ref": "Art. 19 No. 22",
+  "statement": "The State and its organs may not discriminate arbitrarily in economic matters; benefits to, or special burdens on, a sector, activity or zone may be set only by law and without such discrimination.",
+  "proof": "Equality forbids arbitrary differences (II.P3); applied to the economic activity that is everyone's right (II.P22), it forbids the State to favour or burden one competitor without law and reason. Q.E.D.",
+  "parent": [
+   "II.P3",
+   "II.P22"
+  ],
+  "source": "La no discriminación arbitraria en el trato que deben dar el Estado y sus organismos en materia económica.",
+  "narrative": []
+ },
+ {
+  "id": "II.P24",
+  "part": "II",
+  "kind": "proposition",
+  "number": 24,
+  "ref": "Art. 19 No. 23",
+  "statement": "Everyone is free to acquire ownership of every kind of good, except those nature has made common to all or that must belong to the whole Nation as the law declares.",
+  "proof": "Economic activity (II.P22) presupposes the power to acquire what it works with; the only goods excepted are those that by nature or national destination cannot be appropriated (II.A5). Q.E.D.",
+  "parent": [
+   "II.A5",
+   "II.P22"
+  ],
+  "source": "La libertad para adquirir el dominio de toda clase de bienes",
+  "narrative": []
+ },
+ {
+  "id": "II.P25",
+  "part": "II",
+  "kind": "proposition",
+  "number": 25,
+  "ref": "Art. 19 No. 24",
+  "statement": "Only the law may regulate how property is acquired, used and disposed of, and the limitations deriving from its social function. No one may be deprived of their property, or of its essential attributes, except by a law authorizing expropriation for public utility or national interest, with indemnity for the actual damage, paid in cash before the taking.",
+  "proof": "Property (II.D4) is the fruit of the freedom to acquire (II.P24). It is bounded only by its social function (II.D2), which only law may define, since no authority may act beyond its powers (I.P7). When the common interest requires the thing itself, the owner is made whole. Q.E.D.",
+  "parent": [
+   "II.D2",
+   "II.D4",
+   "II.P24",
+   "I.P7"
+  ],
+  "source": "tendrá siempre derecho a indemnización por el daño patrimonial efectivamente causado",
+  "narrative": []
+ },
+ {
+  "id": "II.P26",
+  "part": "II",
+  "kind": "proposition",
+  "number": 26,
+  "ref": "Art. 19 No. 24",
+  "statement": "The State has absolute, exclusive, inalienable and imprescriptible dominion over all mines, whoever owns the surface land; concessions to explore or exploit them are granted by judicial resolution, under a constitutional organic law, and oblige the holder to work them.",
+  "proof": "Mines are among the goods that must belong to the whole Nation (II.P24). Yet those who invest in them need security, so the concession is shaped like property (II.P25), with grounds of forfeiture fixed in advance. Q.E.D.",
+  "parent": [
+   "II.P24",
+   "II.P25"
+  ],
+  "source": "El Estado tiene el dominio absoluto, exclusivo, inalienable e imprescriptible de todas las minas",
+  "narrative": [],
+  "scholium": "Liquid and gaseous hydrocarbons are excluded from mining concessions; they may be explored or exploited only directly by the State or its enterprises, or through administrative concessions or special operation contracts."
+ },
+ {
+  "id": "II.P26.C1",
+  "part": "II",
+  "kind": "corollary",
+  "number": 1,
+  "ref": "Art. 19 No. 24",
+  "statement": "Hence the holder's dominion over a mining concession is protected by the constitutional guarantee of property.",
+  "proof": "Follows from II.P26.",
+  "parent": [
+   "II.P26"
+  ],
+  "source": "El dominio del titular sobre su concesión minera está protegido por la garantía constitucional de que trata este número.",
+  "narrative": []
+ },
+ {
+  "id": "II.P27",
+  "part": "II",
+  "kind": "proposition",
+  "number": 27,
+  "ref": "Art. 19 No. 24",
+  "statement": "The rights of private persons over waters, recognized or constituted according to law, give their holders ownership of those rights.",
+  "proof": "A water right is an incorporeal good, and so falls under the guarantee of property (II.P25). Q.E.D.",
+  "parent": [
+   "II.P25"
+  ],
+  "source": "Los derechos de los particulares sobre las aguas, reconocidos o constituidos en conformidad a la ley, otorgarán a sus titulares la propiedad sobre ellos",
+  "narrative": [],
+  "scholium": "Water itself is a national good for public use (Water Code); the constitutional guarantee attaches to the right of use. The 2022 Water Code reform (Law 21.435) made new rights temporary without touching this clause."
+ },
+ {
+  "id": "II.P28",
+  "part": "II",
+  "kind": "proposition",
+  "number": 28,
+  "ref": "Art. 19 No. 25",
+  "statement": "The Constitution assures freedom to create and spread the arts, the author's rights over their works for at least the author's lifetime, and industrial property over patents, trademarks and similar creations, all protected like property against expropriation.",
+  "proof": "Creations are incorporeal goods (II.D4), so the rules that protect property against deprivation without law and indemnity (II.P25) extend to them. Q.E.D.",
+  "parent": [
+   "II.D4",
+   "II.P25"
+  ],
+  "source": "el derecho del autor sobre sus creaciones intelectuales y artísticas de cualquier especie",
+  "narrative": []
+ },
+ {
+  "id": "II.P29",
+  "part": "II",
+  "kind": "proposition",
+  "number": 29,
+  "ref": "Art. 19 No. 26",
+  "statement": "Laws that regulate, complement or, where authorized, limit the constitutional guarantees may not affect rights in their essence, nor impose conditions, taxes or requirements that prevent their free exercise.",
+  "proof": "The guarantees (II.D1) bound sovereignty itself (I.P5), and the legislator is an organ bound by the Constitution (I.P6). A law that emptied a right while purporting to regulate it would do indirectly what it may not do directly. Q.E.D.",
+  "parent": [
+   "II.D1",
+   "I.P5",
+   "I.P6"
+  ],
+  "source": "no podrán afectar los derechos en su esencia, ni imponer condiciones, tributos o requisitos que impidan su libre ejercicio",
+  "narrative": [],
+  "scholium": "This is the clause the Constitutional Court applies when it reviews whether a statute has gone beyond regulating a right into abolishing it."
+ },
+ {
+  "id": "II.P30",
+  "part": "II",
+  "kind": "proposition",
+  "number": 30,
+  "ref": "Art. 20",
+  "statement": "Whoever, through arbitrary or illegal acts or omissions, suffers deprivation, disturbance or threat in the exercise of most Art. 19 guarantees (and of the environmental right, against illegal acts) may go to the Court of Appeals, which must at once take the measures needed to restore the rule of law and protect them.",
+  "proof": "A right that cannot be enforced is not secured in its essence (II.P29). Arbitrary or illegal acts are null (I.P7), and a speedy remedy makes the nullity effective. The environmental right (II.P9) is included, but only against illegal acts. Q.E.D.",
+  "parent": [
+   "II.P29",
+   "II.P9",
+   "I.P7"
+  ],
+  "source": "la que adoptará de inmediato las providencias que juzgue necesarias para restablecer el imperio del derecho",
+  "narrative": [],
+  "scholium": "The recurso de protección covers Art. 19 Nos. 1, 2, 3 (fifth paragraph only), 4, 5, 6, 11–13, 15, parts of 16, 19, 21–25 and the choice of health system. It leaves out access to health, education (No. 10), social security (No. 18) and public burdens: the social rights are declared but not protected by this remedy, though other judicial actions remain open (Art. 20: 'sin perjuicio de los demás derechos que pueda hacer valer ante la autoridad o los tribunales')."
+ },
+ {
+  "id": "II.P31",
+  "part": "II",
+  "kind": "proposition",
+  "number": 31,
+  "ref": "Art. 21",
+  "statement": "Every individual arrested, detained or imprisoned in breach of the Constitution or the laws, or otherwise unlawfully threatened in their personal liberty, may go to the court the law designates, which may have them brought before it and order their immediate release (amparo, habeas corpus).",
+  "proof": "Liberty may be restricted only in the cases and forms the law sets (II.P8); a detention outside them is null (I.P7), and the body of the detained must be produced so that the nullity can be declared and undone. Q.E.D.",
+  "parent": [
+   "II.P8",
+   "I.P7"
+  ],
+  "source": "Todo individuo que se hallare arrestado, detenido o preso con infracción de lo dispuesto en la Constitución o en las leyes",
+  "narrative": []
+ },
+ {
+  "id": "II.P32",
+  "part": "II",
+  "kind": "proposition",
+  "number": 32,
+  "ref": "Art. 22",
+  "statement": "Every inhabitant owes respect to Chile and its national emblems; Chileans have the fundamental duty to honour the homeland, defend its sovereignty and contribute to national security and the essential values of the Chilean tradition; military service and other personal burdens the law imposes are compulsory.",
+  "proof": "The State must safeguard national security (I.P3), which it cannot do without its members; and the bond of nationality (I.D6) is the ground on which that duty falls on Chileans. Q.E.D.",
+  "parent": [
+   "I.D6",
+   "I.P3"
+  ],
+  "source": "Los chilenos tienen el deber fundamental de honrar a la patria, de defender su soberanía",
+  "narrative": []
+ },
+ {
+  "id": "II.P33",
+  "part": "II",
+  "kind": "proposition",
+  "number": 33,
+  "ref": "Art. 23",
+  "statement": "Intermediate groups and their leaders who misuse their autonomy by intervening improperly in activities foreign to their specific ends are sanctioned by law, and top leadership of guild organizations is incompatible with top national or regional leadership of political parties.",
+  "proof": "The autonomy of intermediate groups is granted for their own specific ends (I.P2); parties may not act beyond theirs (II.P15), nor unions in party politics (II.P19). The barrier runs both ways, so guild and party leadership cannot be held by the same person. Q.E.D.",
+  "parent": [
+   "I.P2",
+   "II.P15",
+   "II.P19"
+  ],
+  "source": "Son incompatibles los cargos directivos superiores de las organizaciones gremiales con los cargos directivos superiores, nacionales y regionales, de los partidos políticos",
+  "narrative": [],
+  "scholium": "This barrier reflects the 1980 framers' reaction to the politicization of unions and guilds before 1973."
+ }
+]

@@ -1,0 +1,490 @@
+[
+ {
+  "id": "I.D1",
+  "part": "I",
+  "kind": "definition",
+  "number": 1,
+  "ref": "Art. 1",
+  "statement": "By the common good, I mean the social conditions that allow each and every member of the national community the greatest spiritual and material fulfilment possible.",
+  "proof": null,
+  "parent": null,
+  "source": "crear las condiciones sociales que permitan a todos y a cada uno de los integrantes de la comunidad nacional su mayor realización espiritual y material posible",
+  "narrative": []
+ },
+ {
+  "id": "I.D2",
+  "part": "I",
+  "kind": "definition",
+  "number": 2,
+  "ref": "Art. 1",
+  "statement": "By intermediate groups, I mean the bodies, between the individual and the State, through which society organizes and structures itself.",
+  "proof": null,
+  "parent": null,
+  "source": "grupos intermedios a través de los cuales se organiza y estructura la sociedad",
+  "narrative": []
+ },
+ {
+  "id": "I.D3",
+  "part": "I",
+  "kind": "definition",
+  "number": 3,
+  "ref": "Art. 5",
+  "statement": "By sovereignty, I mean the supreme power of the polity, which resides essentially in the Nation.",
+  "proof": null,
+  "parent": null,
+  "source": "La soberanía reside esencialmente en la Nación.",
+  "narrative": []
+ },
+ {
+  "id": "I.D4",
+  "part": "I",
+  "kind": "definition",
+  "number": 4,
+  "ref": "Art. 7",
+  "statement": "An organ of the State acts validly when its members have been regularly invested, it acts within its competence, and it acts in the form the law prescribes.",
+  "proof": null,
+  "parent": null,
+  "source": "Los órganos del Estado actúan válidamente previa investidura regular de sus integrantes, dentro de su competencia y en la forma que prescriba la ley.",
+  "narrative": []
+ },
+ {
+  "id": "I.D5",
+  "part": "I",
+  "kind": "definition",
+  "number": 5,
+  "ref": "Art. 8",
+  "statement": "By probity, I mean the principle with which every holder of a public function must strictly comply in all their actions.",
+  "proof": null,
+  "parent": null,
+  "source": "El ejercicio de las funciones públicas obliga a sus titulares a dar estricto cumplimiento al principio de probidad en todas sus actuaciones.",
+  "narrative": []
+ },
+ {
+  "id": "I.D6",
+  "part": "I",
+  "kind": "definition",
+  "number": 6,
+  "ref": "Art. 10",
+  "statement": "Chileans are those born in Chilean territory (save children of foreigners in their government's service or in transit), children of a Chilean father or mother born abroad, and those nationalized by letter or by special grace of law.",
+  "proof": null,
+  "parent": null,
+  "source": "Los nacidos en el territorio de Chile, con excepción de los hijos de extranjeros que se encuentren en Chile en servicio de su Gobierno",
+  "narrative": []
+ },
+ {
+  "id": "I.D7",
+  "part": "I",
+  "kind": "definition",
+  "number": 7,
+  "ref": "Art. 13",
+  "statement": "Citizens are Chileans who have turned eighteen and have not been sentenced to an afflictive penalty.",
+  "proof": null,
+  "parent": null,
+  "source": "Son ciudadanos los chilenos que hayan cumplido dieciocho años de edad y que no hayan sido condenados a pena aflictiva.",
+  "narrative": []
+ },
+ {
+  "id": "I.A1",
+  "part": "I",
+  "kind": "axiom",
+  "number": 1,
+  "ref": "Art. 1",
+  "statement": "Persons are born free and equal in dignity and rights.",
+  "proof": null,
+  "parent": null,
+  "source": "Las personas nacen libres e iguales en dignidad y derechos",
+  "narrative": []
+ },
+ {
+  "id": "I.A2",
+  "part": "I",
+  "kind": "axiom",
+  "number": 2,
+  "ref": "Art. 1",
+  "statement": "The family is the fundamental nucleus of society.",
+  "proof": null,
+  "parent": null,
+  "source": "La familia es el núcleo fundamental de la sociedad.",
+  "narrative": []
+ },
+ {
+  "id": "I.A3",
+  "part": "I",
+  "kind": "axiom",
+  "number": 3,
+  "ref": "Art. 1",
+  "statement": "The State is at the service of the human person.",
+  "proof": null,
+  "parent": null,
+  "source": "El Estado está al servicio de la persona humana",
+  "narrative": []
+ },
+ {
+  "id": "I.A4",
+  "part": "I",
+  "kind": "axiom",
+  "number": 4,
+  "ref": "Art. 4",
+  "statement": "Chile is a democratic republic.",
+  "proof": null,
+  "parent": null,
+  "source": "Chile es una república democrática.",
+  "narrative": []
+ },
+ {
+  "id": "I.A5",
+  "part": "I",
+  "kind": "axiom",
+  "number": 5,
+  "ref": "Art. 3",
+  "statement": "The State of Chile is unitary.",
+  "proof": null,
+  "parent": null,
+  "source": "El Estado de Chile es unitario.",
+  "narrative": []
+ },
+ {
+  "id": "I.A6",
+  "part": "I",
+  "kind": "axiom",
+  "number": 6,
+  "ref": "Art. 5",
+  "statement": "There are essential rights that emanate from human nature, prior to any grant by the State.",
+  "proof": null,
+  "parent": null,
+  "source": "derechos esenciales que emanan de la naturaleza humana",
+  "narrative": []
+ },
+ {
+  "id": "I.A7",
+  "part": "I",
+  "kind": "axiom",
+  "number": 7,
+  "ref": "Art. 9",
+  "statement": "Terrorism, in any of its forms, is by its essence contrary to human rights.",
+  "proof": null,
+  "parent": null,
+  "source": "El terrorismo, en cualquiera de sus formas, es por esencia contrario a los derechos humanos.",
+  "narrative": []
+ },
+ {
+  "id": "I.P1",
+  "part": "I",
+  "kind": "proposition",
+  "number": 1,
+  "ref": "Art. 1",
+  "statement": "The end of the State is to promote the common good, with full respect for the rights and guarantees the Constitution establishes.",
+  "proof": "The State exists for the human person (I.A3), and persons are free and equal in dignity (I.A1). What serves all persons equally is the set of conditions for each one's fulfilment, that is, the common good (I.D1). Therefore the State's end is to promote it. Q.E.D.",
+  "parent": [
+   "I.D1",
+   "I.A1",
+   "I.A3"
+  ],
+  "source": "su finalidad es promover el bien común",
+  "narrative": []
+ },
+ {
+  "id": "I.P2",
+  "part": "I",
+  "kind": "proposition",
+  "number": 2,
+  "ref": "Art. 1",
+  "statement": "The State recognizes and protects the intermediate groups and guarantees them the autonomy they need to pursue their own specific ends.",
+  "proof": "Society structures itself through intermediate groups (I.D2), the first of them the family (I.A2). If the State absorbed them it would replace, not serve, the conditions of fulfilment it must promote (I.P1). Hence it must protect them and leave them adequate autonomy. Q.E.D.",
+  "parent": [
+   "I.D2",
+   "I.A2",
+   "I.P1"
+  ],
+  "source": "les garantiza la adecuada autonomía para cumplir sus propios fines específicos",
+  "narrative": [],
+  "scholium": "This is the textual seat of the principle of subsidiarity, which the Constitution never names but which commentators read here and in the economic-order clauses of Art. 19 Nos. 21–24."
+ },
+ {
+  "id": "I.P3",
+  "part": "I",
+  "kind": "proposition",
+  "number": 3,
+  "ref": "Art. 1",
+  "statement": "It is the duty of the State to safeguard national security, protect the population and the family, promote the harmonious integration of all sectors of the Nation, and secure the right of persons to participate with equal opportunity in national life.",
+  "proof": "The common good is owed to each and every member of the community (I.P1). Persons are equal in dignity (I.A1), so their participation must be on equal terms. The family is society's nucleus (I.A2), so it must be protected and strengthened. Q.E.D.",
+  "parent": [
+   "I.A1",
+   "I.A2",
+   "I.P1"
+  ],
+  "source": "asegurar el derecho de las personas a participar con igualdad de oportunidades en la vida nacional",
+  "narrative": []
+ },
+ {
+  "id": "I.P4",
+  "part": "I",
+  "kind": "proposition",
+  "number": 4,
+  "ref": "Art. 5",
+  "statement": "Sovereignty is exercised by the people through plebiscites and periodic elections, and also by the authorities that the Constitution establishes.",
+  "proof": "Sovereignty resides in the Nation (I.D3). In a democratic republic (I.A4) the Nation acts through the people's vote and through authorities it has instituted. Q.E.D.",
+  "parent": [
+   "I.D3",
+   "I.A4"
+  ],
+  "source": "Su ejercicio se realiza por el pueblo a través del plebiscito y de elecciones periódicas",
+  "narrative": []
+ },
+ {
+  "id": "I.P4.C1",
+  "part": "I",
+  "kind": "corollary",
+  "number": 1,
+  "ref": "Art. 5",
+  "statement": "Hence no sector of the people and no individual may arrogate to itself the exercise of sovereignty.",
+  "proof": "Follows from I.P4: its exercise has only the channels named there.",
+  "parent": [
+   "I.P4"
+  ],
+  "source": "Ningún sector del pueblo ni individuo alguno puede atribuirse su ejercicio.",
+  "narrative": []
+ },
+ {
+  "id": "I.P5",
+  "part": "I",
+  "kind": "proposition",
+  "number": 5,
+  "ref": "Art. 5",
+  "statement": "The exercise of sovereignty is limited by respect for essential human rights. The organs of the State must respect and promote those rights, whether guaranteed by the Constitution or by ratified international treaties in force.",
+  "proof": "The essential rights come from human nature, not from the State (I.A6). The State is at the service of the person (I.A3). So even the supreme power (I.D3) cannot dispose of them; it is bounded by them. Q.E.D.",
+  "parent": [
+   "I.D3",
+   "I.A3",
+   "I.A6"
+  ],
+  "source": "El ejercicio de la soberanía reconoce como limitación el respeto a los derechos esenciales que emanan de la naturaleza humana.",
+  "narrative": [],
+  "scholium": "The reference to 'tratados internacionales ratificados por Chile y que se encuentren vigentes' (added by the 1989 reform) is the bridge through which international human-rights law enters the constitutional order."
+ },
+ {
+  "id": "I.P6",
+  "part": "I",
+  "kind": "proposition",
+  "number": 6,
+  "ref": "Art. 6",
+  "statement": "The organs of the State must submit their action to the Constitution and to the norms issued in accordance with it, and guarantee the institutional order of the Republic.",
+  "proof": "The authorities exercise sovereignty only as the Constitution establishes them (I.P4), and that exercise is bounded (I.P5). An organ that acted outside the Constitution would exercise a power nobody gave it. Hence the Constitution is supreme over every organ. Q.E.D.",
+  "parent": [
+   "I.P4",
+   "I.P5"
+  ],
+  "source": "Los órganos del Estado deben someter su acción a la Constitución y a las normas dictadas conforme a ella",
+  "narrative": []
+ },
+ {
+  "id": "I.P6.C1",
+  "part": "I",
+  "kind": "corollary",
+  "number": 1,
+  "ref": "Art. 6",
+  "statement": "Hence the precepts of the Constitution bind not only the holders of State organs but every person, institution or group.",
+  "proof": "Follows from I.P6, since the institutional order it guarantees is common to all.",
+  "parent": [
+   "I.P6"
+  ],
+  "source": "Los preceptos de esta Constitución obligan tanto a los titulares o integrantes de dichos órganos como a toda persona, institución o grupo.",
+  "narrative": []
+ },
+ {
+  "id": "I.P7",
+  "part": "I",
+  "kind": "proposition",
+  "number": 7,
+  "ref": "Art. 7",
+  "statement": "No magistracy, person or group may assume, even on the pretext of extraordinary circumstances, any authority or rights beyond those expressly conferred by the Constitution or the laws; every act in contravention is null.",
+  "proof": "An organ acts validly only within its competence (I.D4), and its competence comes from the Constitution and the laws issued under it (I.P6). An act outside it is no act of the State at all, and so is null. Q.E.D.",
+  "parent": [
+   "I.D4",
+   "I.P6"
+  ],
+  "source": "Todo acto en contravención a este artículo es nulo",
+  "narrative": []
+ },
+ {
+  "id": "I.P8",
+  "part": "I",
+  "kind": "proposition",
+  "number": 8,
+  "ref": "Art. 8",
+  "statement": "The acts and resolutions of State organs, their grounds and procedures, are public. Only a law of qualified quorum may declare them reserved or secret, and only on specified grounds.",
+  "proof": "Authorities exercise the people's sovereignty (I.P4), so the people must be able to see how. Probity (I.D5) cannot be verified in the dark. Hence publicity is the rule and secrecy the reasoned exception. Q.E.D.",
+  "parent": [
+   "I.D5",
+   "I.P4"
+  ],
+  "source": "Son públicos los actos y resoluciones de los órganos del Estado, así como sus fundamentos y los procedimientos que utilicen.",
+  "narrative": []
+ },
+ {
+  "id": "I.P9",
+  "part": "I",
+  "kind": "proposition",
+  "number": 9,
+  "ref": "Art. 8",
+  "statement": "The President, Ministers, deputies, senators and the other authorities a constitutional organic law names must declare their interests and assets publicly.",
+  "proof": "Probity (I.D5) requires that private interests not bend public functions; publicity (I.P8) requires that this be checkable. Q.E.D.",
+  "parent": [
+   "I.D5",
+   "I.P8"
+  ],
+  "source": "deberán declarar sus intereses y patrimonio en forma pública",
+  "narrative": []
+ },
+ {
+  "id": "I.P10",
+  "part": "I",
+  "kind": "proposition",
+  "number": 10,
+  "ref": "Art. 9",
+  "statement": "Those responsible for terrorist offences are barred for fifteen years from public office, teaching, directing the media and leading political, professional or union organizations; such offences are always common, not political.",
+  "proof": "Terrorism is by essence contrary to human rights (I.A7), and the organs of the State must protect those rights (I.P5). Hence those who attack them are excluded from the offices through which the public sphere is formed. Q.E.D.",
+  "parent": [
+   "I.A7",
+   "I.P5"
+  ],
+  "source": "quedarán inhabilitados por el plazo de quince años",
+  "narrative": []
+ },
+ {
+  "id": "I.P11",
+  "part": "I",
+  "kind": "proposition",
+  "number": 11,
+  "ref": "Art. 3",
+  "statement": "The administration of the State is functionally and territorially decentralized, or deconcentrated, according to law, and the organs of the State must promote regionalization and equitable, solidary development among regions, provinces and communes.",
+  "proof": "The State is unitary (I.A5), so territory cannot be divided into sovereign parts; yet the State must integrate all sectors of the Nation harmoniously (I.P3). Decentralized administration within one State reconciles the two. Q.E.D.",
+  "parent": [
+   "I.A5",
+   "I.P3"
+  ],
+  "source": "La administración del Estado será funcional y territorialmente descentralizada",
+  "narrative": []
+ },
+ {
+  "id": "I.P12",
+  "part": "I",
+  "kind": "proposition",
+  "number": 12,
+  "ref": "Art. 13",
+  "statement": "Citizenship confers the right of suffrage, the right to stand for popularly elected office, and the other rights the Constitution or the law confer.",
+  "proof": "Sovereignty is exercised by the people through elections and plebiscites (I.P4). Citizens are the members of the people so qualified (I.D7). Hence citizenship carries the vote and eligibility. Q.E.D.",
+  "parent": [
+   "I.D7",
+   "I.P4"
+  ],
+  "source": "La calidad de ciudadano otorga los derechos de sufragio, de optar a cargos de elección popular",
+  "narrative": []
+ },
+ {
+  "id": "I.P13",
+  "part": "I",
+  "kind": "proposition",
+  "number": 13,
+  "ref": "Art. 15",
+  "statement": "In popular votes, suffrage is personal, equal and secret.",
+  "proof": "Suffrage belongs to the citizen (I.P12), and citizens are equal in dignity and rights (I.A1). Hence each vote counts equally and is cast by the person alone, free of pressure. Q.E.D.",
+  "parent": [
+   "I.A1",
+   "I.P12"
+  ],
+  "source": "En las votaciones populares, el sufragio será personal, igualitario y secreto.",
+  "narrative": []
+ },
+ {
+  "id": "I.P13.C1",
+  "part": "I",
+  "kind": "corollary",
+  "number": 1,
+  "ref": "Art. 15",
+  "statement": "Hence voting is compulsory in all elections and plebiscites, except primaries.",
+  "proof": "Follows from I.P13: since the vote is the citizen's share of sovereignty, the Constitution makes its exercise a duty.",
+  "parent": [
+   "I.P13"
+  ],
+  "source": "El sufragio será obligatorio en todas las elecciones y plebiscitos, salvo en las elecciones primarias.",
+  "narrative": [],
+  "scholium": "Compulsory voting was abolished in 2012 (voluntary voting with automatic registration) and restored by Law 21.524 (2023)."
+ },
+ {
+  "id": "I.P14",
+  "part": "I",
+  "kind": "proposition",
+  "number": 14,
+  "ref": "Art. 14",
+  "statement": "Foreigners who have resided in Chile long enough and meet the age and criminal-record requirements may vote, in the cases and forms the law determines.",
+  "proof": "The people who exercise sovereignty (I.P4) are not exhausted by citizens (I.D7); the Constitution extends the vote to settled residents who meet the citizen's other conditions. Q.E.D.",
+  "parent": [
+   "I.D7",
+   "I.P4"
+  ],
+  "source": "Los extranjeros avecindados en Chile por más de diez años",
+  "narrative": [],
+  "scholium": "Inconsistency in the source: the first paragraph of Art. 14, as amended by Law 21.773 (7 Oct 2025), requires ten uninterrupted years of residence, but the next paragraph still says 'por más de cinco años'. The PDF reproduces both."
+ },
+ {
+  "id": "I.P15",
+  "part": "I",
+  "kind": "proposition",
+  "number": 15,
+  "ref": "Art. 15",
+  "statement": "A popular vote may be called only for the elections and plebiscites expressly provided for in the Constitution.",
+  "proof": "The people exercise sovereignty through the channels the Constitution names (I.P4), and no authority may claim powers not expressly conferred (I.P7), including the power to summon the people. Q.E.D.",
+  "parent": [
+   "I.P4",
+   "I.P7"
+  ],
+  "source": "Sólo podrá convocarse a votación popular para las elecciones y plebiscitos expresamente previstos en esta Constitución.",
+  "narrative": []
+ },
+ {
+  "id": "I.P16",
+  "part": "I",
+  "kind": "proposition",
+  "number": 16,
+  "ref": "Art. 18",
+  "statement": "There is a public electoral system, under the Electoral Service, that always guarantees full equality between independents and members of political parties, and controls electoral spending.",
+  "proof": "Suffrage is equal (I.P13), and no sector, a party included, may appropriate the exercise of sovereignty (I.P4.C1). Hence the system that organizes elections must treat independents and party members alike. Q.E.D.",
+  "parent": [
+   "I.P4.C1",
+   "I.P13"
+  ],
+  "source": "garantizará siempre la plena igualdad entre los independientes y los miembros de partidos políticos",
+  "narrative": []
+ },
+ {
+  "id": "I.P17",
+  "part": "I",
+  "kind": "proposition",
+  "number": 17,
+  "ref": "Arts. 11–12",
+  "statement": "Chilean nationality is lost only on the grounds the Constitution lists, and whoever is deprived of it by administrative act may appeal within thirty days to the Supreme Court, the appeal suspending the act.",
+  "proof": "Nationality is defined by the Constitution (I.D6), so an administrative organ that took it away on other grounds would exceed its competence (I.P7). The appeal to the highest court is the remedy that makes this nullity effective. Q.E.D.",
+  "parent": [
+   "I.D6",
+   "I.P7"
+  ],
+  "source": "La persona afectada por acto o resolución de autoridad administrativa que la prive de su nacionalidad chilena",
+  "narrative": []
+ },
+ {
+  "id": "I.P18",
+  "part": "I",
+  "kind": "proposition",
+  "number": 18,
+  "ref": "Arts. 16–17",
+  "statement": "The right of suffrage is suspended by legal incapacity or by indictment for serious or terrorist crimes, and citizenship is lost by conviction to an afflictive penalty or for terrorism or drug trafficking.",
+  "proof": "Citizenship presupposes not having been sentenced to an afflictive penalty (I.D7). Those who attack human rights through terrorism are excluded from public life (I.P10). Hence conviction removes the citizen's quality. Q.E.D.",
+  "parent": [
+   "I.D7",
+   "I.P10"
+  ],
+  "source": "La calidad de ciudadano se pierde:",
+  "narrative": []
+ }
+]

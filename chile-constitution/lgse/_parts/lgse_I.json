@@ -1,0 +1,1026 @@
+[
+ {
+  "id": "I.D1",
+  "part": "I",
+  "kind": "definition",
+  "number": 1,
+  "ref": "Art. 225° letra a)",
+  "statement": "By an electrical system, I mean the set of generating plants, storage systems, transport lines, substations and distribution networks, interconnected with one another, that allows electric energy to be generated, stored, transported and distributed.",
+  "proof": null,
+  "parent": null,
+  "source": "interconectadas entre sí, que permite generar, almacenar, transportar y distribuir energía eléctrica.",
+  "narrative": []
+ },
+ {
+  "id": "I.D2",
+  "part": "I",
+  "kind": "definition",
+  "number": 2,
+  "ref": "Art. 10-1",
+  "statement": "By the national electrical system, I mean the single interconnected electrical system meant to cover most of the demand of the country's regulated and free customers, which makes a common electricity market possible.",
+  "proof": null,
+  "parent": null,
+  "source": "sistema eléctrico interconectado único, destinado a cubrir la mayor parte de la demanda de clientes regulados y libres del país",
+  "narrative": [],
+  "scholium": "Art. 225 does not define 'cliente regulado' or 'cliente libre'; the statute uses the pair here and takes the line between them from the price-regulation rules (Arts. 147 and 149, cited in Art. 16)."
+ },
+ {
+  "id": "I.D3",
+  "part": "I",
+  "kind": "definition",
+  "number": 3,
+  "ref": "Arts. 10-2 a 10-4",
+  "statement": "Systems not connected to the national system are of three kinds: a medium system (more than 1,500 kW of installed generation), an isolated system for small consumers (1,500 kW or less, mainly household and commercial supply of remote localities), and a system for productive processes (mainly supplying the production of goods).",
+  "proof": null,
+  "parent": null,
+  "source": "sistema eléctrico con capacidad instalada de generación superior a 1500 kilowatts, que se encuentra desconectado del sistema eléctrico nacional",
+  "narrative": []
+ },
+ {
+  "id": "I.D4",
+  "part": "I",
+  "kind": "definition",
+  "number": 4,
+  "ref": "Art. 7°",
+  "statement": "By the electric public service, I mean the supply that a distribution concessionaire gives to final users in its concession zones, or to users outside them who connect to its facilities by their own lines or those of third parties.",
+  "proof": null,
+  "parent": null,
+  "source": "Es servicio público eléctrico, el suministro que efectúe una empresa concesionaria de distribución a usuarios finales ubicados en sus zonas de concesión",
+  "narrative": [],
+  "scholium": "Art. 8 excludes from public service the supply from generating plants, distribution by non-concessionaire cooperatives, and distribution done without a concession. Art. 7 adds transport by the transmission systems (I.P4)."
+ },
+ {
+  "id": "I.D5",
+  "part": "I",
+  "kind": "definition",
+  "number": 5,
+  "ref": "Arts. 2° y 4°",
+  "statement": "By an electric concession, I mean the title, provisional or definitive, to establish hydraulic generating plants, substations or transport lines, or to establish, operate and exploit public distribution facilities. The provisional concession serves only to study the project of the definitive one, and is not a prerequisite for it.",
+  "proof": null,
+  "parent": null,
+  "source": "concesión provisional tiene por objeto permitir el estudio de los proyectos de las obras de aprovechamiento de la concesión definitiva.",
+  "narrative": []
+ },
+ {
+  "id": "I.D6",
+  "part": "I",
+  "kind": "definition",
+  "number": 6,
+  "ref": "Art. 225° letra j)",
+  "statement": "By a public-service distribution line, I mean a distribution line that a distribution company establishes using a public-service concession.",
+  "proof": null,
+  "parent": null,
+  "source": "línea de distribución establecida por una empresa distribuidora haciendo uso de una concesión de servicio público",
+  "narrative": []
+ },
+ {
+  "id": "I.D7",
+  "part": "I",
+  "kind": "definition",
+  "number": 7,
+  "ref": "Art. 225° letra k)",
+  "statement": "By a final user or consumer, I mean a user who takes the supply of electric energy in order to consume it.",
+  "proof": null,
+  "parent": null,
+  "source": "usuario que utiliza el suministro de energía eléctrica para consumirlo",
+  "narrative": []
+ },
+ {
+  "id": "I.D8",
+  "part": "I",
+  "kind": "definition",
+  "number": 8,
+  "ref": "Art. 225° letra q)",
+  "statement": "By a user or customer, I mean the natural or legal person who proves ownership of a property or installation that receives electric service.",
+  "proof": null,
+  "parent": null,
+  "source": "es la persona natural o jurídica que acredite dominio sobre un inmueble o instalaciones que reciben servicio eléctrico",
+  "narrative": [],
+  "scholium": "The customer is defined by ownership of the served property, not by who consumes; the consequence is I.P35."
+ },
+ {
+  "id": "I.D9",
+  "part": "I",
+  "kind": "definition",
+  "number": 9,
+  "ref": "Art. 8° bis",
+  "statement": "By the Coordinator, I mean the Coordinador Independiente del Sistema Eléctrico Nacional, the body to whose coordination the generating plants interconnected to the system are subject.",
+  "proof": null,
+  "parent": null,
+  "source": "Coordinador Independiente del Sistema Eléctrico Nacional, en adelante el Coordinador",
+  "narrative": [],
+  "scholium": "The Coordinator's organization and functions are in Título II bis (another Part); Art. 225 does not define it."
+ },
+ {
+  "id": "I.D10",
+  "part": "I",
+  "kind": "definition",
+  "number": 10,
+  "ref": "Art. 9°",
+  "statement": "By the authorities of the statute, I mean the Superintendencia de Electricidad y Combustibles (the Superintendency), to which the application of the law belongs, together with the powers of the Comisión Nacional de Energía (the Commission), the municipalities and the Ministry of Energy.",
+  "proof": null,
+  "parent": null,
+  "source": "Comisión Nacional de Energía, en adelante la Comisión; a las Municipalidades y al Ministerio de Energía.",
+  "narrative": []
+ },
+ {
+  "id": "I.D11",
+  "part": "I",
+  "kind": "definition",
+  "number": 11,
+  "ref": "Art. 225° letra f)",
+  "statement": "By the marginal cost of supply, I mean the cost incurred to supply one additional unit of product at a given level of production; equivalently, the cost avoided by ceasing to produce the last unit.",
+  "proof": null,
+  "parent": null,
+  "source": "Alternativamente, dado un nivel de producción, es el costo que se evita al dejar de producir la última unidad.",
+  "narrative": []
+ },
+ {
+  "id": "I.D12",
+  "part": "I",
+  "kind": "definition",
+  "number": 12,
+  "ref": "Art. 225° letra i)",
+  "statement": "By an economically adapted installation, I mean the installation that produces a given quantity at the least cost.",
+  "proof": null,
+  "parent": null,
+  "source": "es la instalación que permite producir una cantidad determinada al menor costo",
+  "narrative": [],
+  "scholium": "This is the yardstick of the tariff Parts: regulated prices remunerate the adapted installation, not the one actually built."
+ },
+ {
+  "id": "I.D13",
+  "part": "I",
+  "kind": "definition",
+  "number": 13,
+  "ref": "Art. 225° letras c) y d)",
+  "statement": "By peak power, I mean the maximum power on the annual load curve, the load curve being the graph of the power produced in the system as a function of time.",
+  "proof": null,
+  "parent": null,
+  "source": "Potencia de punta: potencia máxima en la curva de carga anual.",
+  "narrative": []
+ },
+ {
+  "id": "I.D14",
+  "part": "I",
+  "kind": "definition",
+  "number": 14,
+  "ref": "Art. 225° letra y)",
+  "statement": "By firm energy, I mean the expected annual production of electric energy that a generating unit can inject safely into the system, given the certainty of its primary source and its scheduled and forced unavailability; the Commission's technical standard sets its calculation by technology.",
+  "proof": null,
+  "parent": null,
+  "source": "Capacidad de producción anual esperada de energía eléctrica que puede ser inyectada al sistema por una unidad de generación de manera segura",
+  "narrative": [],
+  "scholium": "Art. 225 defines firm energy but not firm power ('potencia de suficiencia'), which the statute regulates elsewhere."
+ },
+ {
+  "id": "I.D15",
+  "part": "I",
+  "kind": "definition",
+  "number": 15,
+  "ref": "Art. 225° letras r), s) y u)",
+  "statement": "By reliability, I mean the quality of an electrical system determined jointly by its sufficiency (its facilities are adequate to supply its demand), its security and its quality of service (quality of product, of supply and of commercial service).",
+  "proof": null,
+  "parent": null,
+  "source": "determinada conjuntamente por la suficiencia, la seguridad y la calidad de servicio",
+  "narrative": []
+ },
+ {
+  "id": "I.D16",
+  "part": "I",
+  "kind": "definition",
+  "number": 16,
+  "ref": "Art. 225° letra t)",
+  "statement": "By security of service, I mean the capacity of an electrical system, or part of it, to withstand contingencies and minimize the loss of load, through back-up and complementary services.",
+  "proof": null,
+  "parent": null,
+  "source": "capacidad de respuesta de un sistema eléctrico, o parte de él, para soportar contingencias y minimizar la pérdida de consumos",
+  "narrative": []
+ },
+ {
+  "id": "I.D17",
+  "part": "I",
+  "kind": "definition",
+  "number": 17,
+  "ref": "Art. 225° letra z)",
+  "statement": "By complementary services, I mean the services that allow the operation of the system to be coordinated, at least frequency control, voltage control and the service-restoration plan, in normal operation and under contingency.",
+  "proof": null,
+  "parent": null,
+  "source": "Son servicios complementarios al menos, el control de frecuencia, el control de tensión y el plan de recuperación de servicio",
+  "narrative": []
+ },
+ {
+  "id": "I.D18",
+  "part": "I",
+  "kind": "definition",
+  "number": 18,
+  "ref": "Art. 225° letras aa) y ab)",
+  "statement": "By non-conventional renewable energy, I mean the electricity generated from biomass, hydro under 20,000 kW, geothermal, solar, wind or marine sources, or other renewable means the Commission determines on grounds.",
+  "proof": null,
+  "parent": null,
+  "source": "aquella energía eléctrica generada por medios de generación renovables no convencionales",
+  "narrative": [],
+  "scholium": "Item 7 of letter aa) lets the Commission add other means 'fundadamente', under a procedure set by regulation: an open category whose limits the law sets (renewable, diversifying, low impact)."
+ },
+ {
+  "id": "I.D19",
+  "part": "I",
+  "kind": "definition",
+  "number": 19,
+  "ref": "Art. 225° letra ae)",
+  "statement": "By an energy storage system, I mean equipment able to withdraw energy from the system, transform it into another form, store it and inject it back, contributing to the system's security, sufficiency or economic efficiency.",
+  "proof": null,
+  "parent": null,
+  "source": "tecnológico capaz de retirar energía desde el sistema eléctrico, transformarla en otro tipo de energía",
+  "narrative": []
+ },
+ {
+  "id": "I.D20",
+  "part": "I",
+  "kind": "definition",
+  "number": 20,
+  "ref": "Art. 225° letra b)",
+  "statement": "By a self-producer, I mean whoever operates generating plants mainly to supply its own or third parties' productive consumption at the same connection point, and may have surplus energy to inject into the system.",
+  "proof": null,
+  "parent": null,
+  "source": "en el mismo punto de conexión a la red, y que puedan tener excedentes de energía para ser inyectados al sistema eléctrico",
+  "narrative": []
+ },
+ {
+  "id": "I.D21",
+  "part": "I",
+  "kind": "definition",
+  "number": 21,
+  "ref": "Art. 225° letra ag)",
+  "statement": "By a generation-consumption system, I mean productive infrastructure (for hydrogen, desalination and the like) with its own renewable generation, connected to the system at a single point, which may withdraw energy through a supplier or inject its surplus.",
+  "proof": null,
+  "parent": null,
+  "source": "con capacidad de generación propia, mediante medios de generación renovables, que se conecta al sistema eléctrico a través de un único punto de conexión",
+  "narrative": []
+ },
+ {
+  "id": "I.D22",
+  "part": "I",
+  "kind": "definition",
+  "number": 22,
+  "ref": "Art. 225° letras m) y n)",
+  "statement": "By typical distribution areas, I mean areas where the cost of providing distribution and the density of customers per kilometre of network are similar; distribution sectors are the territories in which maximum distribution prices to final users are the same.",
+  "proof": null,
+  "parent": null,
+  "source": "áreas en que los costos de prestar el servicio de distribución y la densidad de clientes por kilómetro de red son similares entre sí",
+  "narrative": []
+ },
+ {
+  "id": "I.D23",
+  "part": "I",
+  "kind": "definition",
+  "number": 23,
+  "ref": "Arts. 2° N° 4 y 49° a 51°",
+  "statement": "By an electric servitude, I mean the burden that a definitive concession creates on another's land (the servient estate) in favour of the concessionaire, to occupy, enclose or cross it with the works of the concession: hydro works, aerial or underground lines, and substations.",
+  "proof": null,
+  "parent": null,
+  "source": "Para tender líneas aéreas o subterráneas a través de propiedades ajenas",
+  "narrative": []
+ },
+ {
+  "id": "I.D24",
+  "part": "I",
+  "kind": "definition",
+  "number": 24,
+  "ref": "Art. 2° N° 3",
+  "statement": "By a permit, I mean the authorization for transport and distribution lines not subject to concession to use or cross streets, other electric lines and other national goods of public use.",
+  "proof": null,
+  "parent": null,
+  "source": "puedan usar y/o cruzar calles, otras líneas eléctricas y otros bienes nacionales de uso público",
+  "narrative": []
+ },
+ {
+  "id": "I.A1",
+  "part": "I",
+  "kind": "axiom",
+  "number": 1,
+  "ref": "Vistos; DFL 4/20.018",
+  "statement": "The LGSE is a decree with force of law by which the President fixes the consolidated, coordinated and systematized text of DFL 1 (Minería, 1982) and its later amendments, under Arts. 32 No. 3 and 64 of the Constitution.",
+  "proof": "A DFL is a norm with the rank of law issued by the President under Art. 64 (CPR:III.D7), which besides delegation (CPR:III.P25) lets the President, in its para. 5, fix the consolidated, coordinated and systematized text of the laws, provided their true sense and scope are not altered. The statute's own preamble invokes that authority. Q.E.D.",
+  "parent": [
+   "CPR:III.D7",
+   "CPR:III.P25"
+  ],
+  "source": "Lo dispuesto en los artículos 32º Nº 3 y 64º de la Constitución Política de la República.",
+  "narrative": [],
+  "scholium": "The text is a refundido: its substance comes from DFL 1 of 1982 and the laws listed in the considerandos, and every later change (Laws 20.936, 21.194, 21.804, 21.833 and others) was made by law, which the margin notes record."
+ },
+ {
+  "id": "I.A2",
+  "part": "I",
+  "kind": "axiom",
+  "number": 2,
+  "ref": "Arts. 1° y 2°",
+  "statement": "The production, transport and distribution of electricity, the regime of concessions and tariffs, and the functions of the State in these matters are governed by this law, which covers concessions, permits, servitudes, prices, safety conditions and the relations of electric companies with the State, municipalities and private persons.",
+  "proof": null,
+  "parent": null,
+  "source": "relacionadas con estas materias se regirán por la presente ley.",
+  "narrative": []
+ },
+ {
+  "id": "I.A3",
+  "part": "I",
+  "kind": "axiom",
+  "number": 3,
+  "ref": "Arts. 3° y 4°",
+  "statement": "A concession is optional: generating plants other than hydraulic ones, private distribution lines and street lighting are not subject to it, and even the works that admit a concession may be built without one if the interested party so wishes.",
+  "proof": "Everyone may carry on any lawful economic activity, respecting the laws that regulate it (CPR:II.P22); so the State cannot make building a plant or a line depend on its grant, and the concession becomes a title one may seek for the powers it adds, not a licence to enter the activity. Q.E.D.",
+  "parent": [
+   "CPR:II.P22"
+  ],
+  "source": "instalarse sin solicitar concesión, cuando el interesado así lo desee.",
+  "narrative": [],
+  "scholium": "What a concession adds is the power to impose servitudes (I.A4) and, for distribution, the use of public goods in its zone (I.P1)."
+ },
+ {
+  "id": "I.A4",
+  "part": "I",
+  "kind": "axiom",
+  "number": 4,
+  "ref": "Art. 14°",
+  "statement": "Electric concessions grant the right to impose on third parties' land the servitudes the law lists, whose constitution and exercise are governed by Chapter V of Título II.",
+  "proof": "Only the law may impose on property the limitations and obligations that derive from its social function (CPR:II.P25), and that function includes what public utility requires (CPR:II.D2). Electricity networks must cross land their builders do not own, so the law attaches to the concession a power to burden that land. Q.E.D.",
+  "parent": [
+   "CPR:II.D2",
+   "CPR:II.P25"
+  ],
+  "source": "eléctricas otorgan el derecho a imponer",
+  "narrative": [],
+  "scholium": "Whether a servitude that occupies land permanently with towers and enclosures is a limitation (social function) or a partial deprivation of an essential attribute (expropriation) is the classical question. The statute treats it as a servitude but pays for it on expropriation terms (I.P31–I.P34)."
+ },
+ {
+  "id": "I.A5",
+  "part": "I",
+  "kind": "axiom",
+  "number": 5,
+  "ref": "Art. 15°",
+  "statement": "Concessions are granted without prejudice to the rights of third parties legally established with a permit or concession, and in what they do not provide they are subject to the laws, regulations and ordinances in force or issued in the future.",
+  "proof": "A concession, once granted, is an incorporeal good, and property extends to every kind of incorporeal good (CPR:II.D4); its content may be shaped only by law (CPR:II.P25). The statute therefore declares in advance that what the title leaves open will be filled by the rules in force from time to time. Q.E.D.",
+  "parent": [
+   "CPR:II.D4",
+   "CPR:II.P25"
+  ],
+  "source": "estarán sometidas a las leyes, reglamentos y ordenanzas vigentes o que se dicten en el futuro sobre la materia.",
+  "narrative": []
+ },
+ {
+  "id": "I.A6",
+  "part": "I",
+  "kind": "axiom",
+  "number": 6,
+  "ref": "Art. 11°",
+  "statement": "Definitive concessions are granted by supreme decree of the Ministry of Energy 'by order of the President', and provisional ones by resolution of the Superintendency; the grant does not exempt the concessionaire from any legal or regulatory norm, in particular environmental ones.",
+  "proof": "The President's decrees must be signed by the respective Minister (CPR:III.P6), which the formula 'por orden del Presidente' satisfies. And since the State must protect the right to an environment free of contamination (CPR:II.P9), a grant of the right to build cannot dispense with the environmental rules. Q.E.D.",
+  "parent": [
+   "CPR:III.P6",
+   "CPR:II.P9"
+  ],
+  "source": "El otorgamiento de las concesiones no eximirá al concesionario del cumplimiento",
+  "narrative": []
+ },
+ {
+  "id": "I.A7",
+  "part": "I",
+  "kind": "axiom",
+  "number": 7,
+  "ref": "Arts. 9° y 10°",
+  "statement": "The regulations issued to apply this law indicate the technical standards the Superintendency must issue with the prior approval of the Commission, and these may be revised periodically as the art progresses.",
+  "proof": "The President may issue the regulations needed to execute the laws (CPR:III.P4); technical standards that change with technology are the kind of detail that execution, not legislation, must supply. Q.E.D.",
+  "parent": [
+   "CPR:III.P4"
+  ],
+  "source": "Estos pliegos podrán ser modificados periódicamente en concordancia con los progresos que ocurran en estas materias.",
+  "narrative": []
+ },
+ {
+  "id": "I.P1",
+  "part": "I",
+  "kind": "proposition",
+  "number": 1,
+  "ref": "Art. 16°",
+  "statement": "A public distribution concession grants the right to use national goods of public use for aerial and underground lines in the concession zone; and distribution to users in that zone may be made only under such a concession, except supply to price-unregulated users, supply that uses no public goods, supply under permits granted before the concession, and supply under contracts the parties agree directly.",
+  "proof": "The public service is the concessionaire's supply in its zone (I.D4). Streets and other national goods of public use belong to the whole Nation and are not open to appropriation (CPR:II.P24), so their use for networks can come only from a title the State grants. Economic activity is otherwise free (CPR:II.P22), and the concession only adds powers (I.A3); hence the reservation reaches only the supply that rides on public goods to regulated users, and every other kind of supply stays open. Q.E.D.",
+  "parent": [
+   "I.D4",
+   "I.A3",
+   "CPR:II.P22",
+   "CPR:II.P24"
+  ],
+  "source": "La distribución de electricidad a usuarios ubicados en una zona de concesión sólo podrá ser efectuada mediante concesión de servicio público de distribución",
+  "narrative": []
+ },
+ {
+  "id": "I.P2",
+  "part": "I",
+  "kind": "proposition",
+  "number": 2,
+  "ref": "Art. 17°",
+  "statement": "Other distribution concessions may be requested and granted over part or all of an already-conceded territory, the Minister imposing on the new concessionary the same obligations and rights as on the first in the shared territory.",
+  "proof": "The concession reserves the zone to concession-based supply (I.P1), not to one concessionaire. Since the State may not discriminate arbitrarily in economic matters (CPR:II.P23), a second entrant in the same territory must receive the same rights and bear the same burdens. Q.E.D.",
+  "parent": [
+   "I.P1",
+   "CPR:II.P23"
+  ],
+  "source": "imponiendo al nuevo concesionario las mismas obligaciones y derechos que otorgó al primero en el territorio que será compartido.",
+  "narrative": []
+ },
+ {
+  "id": "I.P3",
+  "part": "I",
+  "kind": "proposition",
+  "number": 3,
+  "ref": "Art. 18°",
+  "statement": "Electricity cooperatives that operate as distribution concessionaires may supply non-members in their zone without volume limits, but in exploiting the concession they enjoy none of the tax or other franchises they hold as cooperatives.",
+  "proof": "A cooperative that serves the public under a concession competes in the same reserved activity as other concessionaires (I.P1). The State may not grant arbitrary benefits to a sector (CPR:II.P23), and public burdens must be equally distributed (CPR:II.P21); so the cooperative's tax privileges cannot follow it into the concession. Q.E.D.",
+  "parent": [
+   "I.P1",
+   "CPR:II.P23",
+   "CPR:II.P21"
+  ],
+  "source": "En la explotación de tales concesiones, las cooperativas de que trata este artículo no gozarán de franquicias tributarias o de otras de cualquier índole",
+  "narrative": []
+ },
+ {
+  "id": "I.P4",
+  "part": "I",
+  "kind": "proposition",
+  "number": 4,
+  "ref": "Art. 7°",
+  "statement": "Transport of electricity over the national, zonal and generation-pole transmission systems is also an electric public service; the companies that own or operate the national system must be corporations subject to public-disclosure duties, and may not engage, directly or through related persons, in generation or distribution.",
+  "proof": "Transmission is the link in the electrical system (I.D1) that every generator and every distributor needs; whoever controls it could favour its own generation or distribution. Economic activity is free only 'respecting the laws that regulate it' (CPR:II.P22), and separating the segments is such a law: it regulates who may combine which activities, without closing any of them. Q.E.D.",
+  "parent": [
+   "I.D1",
+   "CPR:II.P22"
+  ],
+  "source": "Asimismo, es servicio público eléctrico el transporte de electricidad por sistemas de transmisión",
+  "narrative": [],
+  "scholium": "Law 20.936 (2016) wrote the current text. 'Transmission' as such is not defined in Art. 225; it is defined by its systems in Título III (another Part)."
+ },
+ {
+  "id": "I.P5",
+  "part": "I",
+  "kind": "proposition",
+  "number": 5,
+  "ref": "Art. 7°",
+  "statement": "No company operating in another segment of the electrical system, and no price-unregulated user, may hold directly or indirectly more than 8% of the total investment value of the national transmission system; and generators, distributors and unregulated users together may not hold more than 40%. The statute itself calls these 'limitations on property'.",
+  "proof": "The separation of segments (I.P4) would be hollow if a generator could own the transmission company instead of being it. Economic activity is free within the laws that regulate it (CPR:II.P22), and the freedom to acquire every kind of good (CPR:II.P24) is the freedom these caps restrict. Q.E.D.",
+  "parent": [
+   "I.P4",
+   "CPR:II.P22",
+   "CPR:II.P24"
+  ],
+  "source": "La participación individual de empresas que operan en cualquier otro segmento del sistema eléctrico, o de los usuarios no sometidos a fijación de precios",
+  "narrative": [],
+  "scholium": "The text says 'Estas limitaciones a la propiedad': it limits the acquisition of shares, not their use, which is the case Art. 19 No. 23 para. 2 reserves to a qualified-quorum law."
+ },
+ {
+  "id": "I.P6",
+  "part": "I",
+  "kind": "proposition",
+  "number": 6,
+  "ref": "Art. 7°",
+  "statement": "Owners of facilities built before they were declared part of the national system may keep them beyond the caps, though these count toward the 40% limit; but within one year of the declaring decree they must form transmission companies, and they may not share in the ownership of any expansion of that system.",
+  "proof": "The caps (I.P5) would otherwise force the sale of facilities lawfully built; and no one may be deprived of their property except by expropriation (CPR:II.P25). So the law lets existing owners keep what they have, but imposes the separated corporate form on them and shuts them out of the future growth of the system. Q.E.D.",
+  "parent": [
+   "I.P5",
+   "CPR:II.P25"
+  ],
+  "source": "Los propietarios de las instalaciones construidas con anterioridad a que sean definidas como pertenecientes al sistema nacional",
+  "narrative": []
+ },
+ {
+  "id": "I.P7",
+  "part": "I",
+  "kind": "proposition",
+  "number": 7,
+  "ref": "Arts. 8° bis y 8° ter",
+  "statement": "Whoever operates generating plants subject to the Coordinator, or complementary-service or storage facilities connected to the national system, must form a company domiciled in Chile; distribution concessionaires must be corporations subject to disclosure and related-party rules, with distribution as their exclusive line of business, while those of medium and isolated systems and cooperatives keep separate accounts.",
+  "proof": "Plants coordinated by the Coordinator (I.D9) and the public service (I.D4) are activities whose costs and conduct the State must be able to see; the law regulating an economic activity (CPR:II.P22) may therefore prescribe the form of the vehicle that carries it on, provided the requirement does not prevent its free exercise (CPR:II.P29). Q.E.D.",
+  "parent": [
+   "I.D9",
+   "I.D4",
+   "CPR:II.P22",
+   "CPR:II.P29"
+  ],
+  "source": "Asimismo, deberán tener giro exclusivo de distribución de energía eléctrica.",
+  "narrative": []
+ },
+ {
+  "id": "I.P8",
+  "part": "I",
+  "kind": "proposition",
+  "number": 8,
+  "ref": "Arts. 10-5 y 10-6",
+  "statement": "The Commission categorizes the systems not connected to the national system as medium, isolated or productive, every five years and through a transparent, public and participatory process ending in a founded exempt resolution; the procedure and criteria are set by regulation, and a recategorized system meets its new regime progressively under a plan the Commission sets.",
+  "proof": "The categories (I.D3) are defined by the law against the national system (I.D2) with numerical thresholds, so assigning a system to one of them is applying the law, which belongs to the authorities the statute names (I.D10) under the President's power to execute the laws (CPR:III.P4). Q.E.D.",
+  "parent": [
+   "I.D2",
+   "I.D3",
+   "I.D10",
+   "CPR:III.P4"
+  ],
+  "source": "interconectados al sistema eléctrico nacional serán categorizados por la Comisión como sistema mediano, sistema aislado para pequeños consumidores o sistema para procesos productivos",
+  "narrative": [],
+  "scholium": "Added by Law 21.804 (2026)."
+ },
+ {
+  "id": "I.P9",
+  "part": "I",
+  "kind": "proposition",
+  "number": 9,
+  "ref": "Art. 13°",
+  "statement": "Electric concessions may be granted only to Chilean citizens and to companies constituted under the laws of the country, and never to sociedades en comandita por acciones.",
+  "proof": "Since the concession only adds powers to a free activity (I.A3), the law may set who can hold those powers. It chooses citizens, in the constitutional sense (CPR:I.D7), and Chilean companies, while the activity itself remains open to everyone (CPR:II.P22). Q.E.D.",
+  "parent": [
+   "I.A3",
+   "CPR:I.D7",
+   "CPR:II.P22"
+  ],
+  "source": "del país. Sin embargo, no podrán otorgarse concesiones eléctricas a sociedades en comandita por acciones.",
+  "narrative": [],
+  "scholium": "A foreign national can still obtain a concession through a company constituted in Chile, so the rule bites mainly on natural persons who are foreigners or Chileans without citizenship (minors)."
+ },
+ {
+  "id": "I.P10",
+  "part": "I",
+  "kind": "proposition",
+  "number": 10,
+  "ref": "Art. 26°",
+  "statement": "If two or more applicants, whether or not provisional concessionaires, seek a definitive concession in the same area, the Minister of Energy holds a public tender for the concession rights and determines to which of them the concession is granted.",
+  "proof": "A definitive concession (I.D5) is granted by ministerial decree (I.A6). Where applicants compete, the State must choose without arbitrary discrimination (CPR:II.P23), and the Minister may exercise only the power the law expressly confers (CPR:I.P7); the law answers with a public tender, but leaves the choice itself to the Minister. Q.E.D.",
+  "parent": [
+   "I.D5",
+   "I.A6",
+   "CPR:II.P23",
+   "CPR:I.P7"
+  ],
+  "source": "El Ministro de Energía determinará a cuál o cuáles de ellos deberá otorgarse concesión definitiva.",
+  "narrative": []
+ },
+ {
+  "id": "I.P11",
+  "part": "I",
+  "kind": "proposition",
+  "number": 11,
+  "ref": "Arts. 19° a 21° y 24°",
+  "statement": "A provisional concession is requested from the Superintendency, which checks admissibility within fifteen days, publishes the application on its website, in national and regional newspapers, by radio and in the affected municipalities, hears the observations of owners and interested parties, and decides on founded grounds; it lasts at most two years, extendable once by two more, and does not prevent other provisional concessions in the same place.",
+  "proof": "The provisional concession serves only for studies (I.D5) and is granted by the Superintendency (I.D10). The acts of State organs and their grounds are public (CPR:I.P8), so the application is published to everyone it may affect, and the decision is founded. Q.E.D.",
+  "parent": [
+   "I.D5",
+   "I.D10",
+   "CPR:I.P8"
+  ],
+  "source": "La Superintendencia resolverá fundadamente acerca de las solicitudes de concesiones provisionales",
+  "narrative": [],
+  "scholium": "Art. 20 provides that if the Superintendency or the municipalities fail to publish, the procedure is unaffected and only their responsibility is engaged."
+ },
+ {
+  "id": "I.P12",
+  "part": "I",
+  "kind": "proposition",
+  "number": 12,
+  "ref": "Art. 22°",
+  "statement": "A provisional concession entitles its holder to obtain from the local judge a permit to carry out, on fiscal, municipal or private land, the measurements and studies the definitive project needs; the same judge fixes, at the request of owners, the indemnities for the damage caused, and may require cautions to secure them.",
+  "proof": "The provisional concession exists to study the project (I.P11), which requires entering land the applicant does not own. Entry is a burden on property, admissible only by law and with compensation of the damage (CPR:II.P25); and deciding disputes over it belongs to the courts (CPR:IV.A1), so it is the judge, not the Superintendency, who grants the permit and fixes the indemnity. Q.E.D.",
+  "parent": [
+   "I.P11",
+   "CPR:II.P25",
+   "CPR:IV.A1"
+  ],
+  "source": "las mediciones y estudios que sean necesarios para la preparación del proyecto definitivo de las obras",
+  "narrative": []
+ },
+ {
+  "id": "I.P13",
+  "part": "I",
+  "kind": "proposition",
+  "number": 13,
+  "ref": "Arts. 25° a 27° bis",
+  "statement": "A definitive concession is requested from the Superintendency with the plans of the works, the public goods to be used, the properties to be crossed and the special plans of the servitudes; once it is admitted, the applicant must notify those plans to every affected owner, judicially or by notary, and publish an extract in national and regional newspapers and by radio.",
+  "proof": "The definitive concession (I.D5) carries servitudes over identified land (I.D23), so those who will bear them must know of it before the decision. Publicity of State procedures (CPR:I.P8) and the guarantee of a rational and just procedure (CPR:II.D3) require personal notice to each owner, and public notice to everyone else. Q.E.D.",
+  "parent": [
+   "I.D5",
+   "I.D23",
+   "CPR:I.P8",
+   "CPR:II.D3"
+  ],
+  "source": "los planos especiales a que se refiere la letra h) del artículo 25º serán puestos por el solicitante, a su costa, en",
+  "narrative": []
+ },
+ {
+  "id": "I.P14",
+  "part": "I",
+  "kind": "proposition",
+  "number": 14,
+  "ref": "Art. 27° ter",
+  "statement": "Affected owners and interested parties may file observations or oppositions within thirty days; observations may rest only on a wrong identification of the property or its owner, a safety strip reaching undeclared properties, or a missing requirement, and oppositions only on the exemptions of Arts. 53 and 54; anything else is dismissed outright.",
+  "proof": "Notice (I.P13) gives owners the chance to be heard, which due process requires (CPR:II.D3, CPR:II.P4). But the law confines what they may argue to errors of identification and to the legal exemptions, so that the route of the line itself, and the need for the burden, are not open to challenge in the procedure. Q.E.D.",
+  "parent": [
+   "I.P13",
+   "CPR:II.D3",
+   "CPR:II.P4"
+  ],
+  "source": "Las oposiciones deberán fundarse en alguna de las circunstancias establecidas en los artículos 53º y 54º",
+  "narrative": []
+ },
+ {
+  "id": "I.P15",
+  "part": "I",
+  "kind": "proposition",
+  "number": 15,
+  "ref": "Art. 29°",
+  "statement": "The Minister of Energy, on the Superintendency's report and with the authorization of the Border Directorate where required, decides on founded grounds on the definitive concession within fifteen days; the decree of grant approves the servitude plans and is published in the Diario Oficial and on the Ministry's website. Transmission projects may be split into sections.",
+  "proof": "Definitive concessions are granted by supreme decree (I.A6) after the procedure that informs the owners (I.P13). An organ acts validly only within its competence and in the form the law prescribes (CPR:I.D4), so the Minister decides on the report the law requires, with reasons, and within the term. Q.E.D.",
+  "parent": [
+   "I.A6",
+   "I.P13",
+   "CPR:I.D4"
+  ],
+  "source": "resolverá fundadamente acerca de la solicitud de concesión definitiva",
+  "narrative": []
+ },
+ {
+  "id": "I.P16",
+  "part": "I",
+  "kind": "proposition",
+  "number": 16,
+  "ref": "Art. 31° bis",
+  "statement": "Disputes between electric concession holders, or between them and holders of mining, geothermal or water rights and similar titles, arising from their exercise, go to an arbitrator of the kind in Art. 223 of the Código Orgánico de Tribunales; and in any case the existence of third parties' rights, permits or concessions on the land is no obstacle to granting and exercising electric concessions or servitudes.",
+  "proof": "Electric servitudes must be able to cross land already burdened with other titles (I.A4). But a mining concession is protected by the guarantee of property (CPR:II.P26.C1), and so are water rights (CPR:II.P27); the law resolves the conflict by subordinating the other titles to the electric one and sending the dispute to an arbitrator, a tribunal established by law (CPR:IV.A1). Q.E.D.",
+  "parent": [
+   "I.A4",
+   "CPR:II.P26.C1",
+   "CPR:II.P27",
+   "CPR:IV.A1"
+  ],
+  "source": "no constituirá un obstáculo para el otorgamiento y ejercicio de concesiones o servidumbres eléctricas",
+  "narrative": []
+ },
+ {
+  "id": "I.P17",
+  "part": "I",
+  "kind": "proposition",
+  "number": 17,
+  "ref": "Arts. 34° bis y 60°",
+  "statement": "When a judge in a summary possessory action orders works under an electric concession to stop, the order's effects are suspended if the concessionaire deposits a caution, fixed by the judge, to answer for demolition or damages; owners of non-conventional renewable works may do the same against actions based on mining or geothermal concessions, except on indigenous or agricultural-community land without the owners' consent. The servitude rights of Arts. 50 to 52 are exercised in full notwithstanding pending actions.",
+  "proof": "The concession carries the power to build over others' land (I.A4), which a stop-work order could freeze for years. The law does not take the case from the court (CPR:IV.P2), which still fixes the caution and decides; but it gives concessionaires, and not other builders, a way to continue while the case runs, a difference that must have a reasonable ground to avoid being arbitrary (CPR:II.P3). Q.E.D.",
+  "parent": [
+   "I.A4",
+   "CPR:II.P3",
+   "CPR:IV.P2"
+  ],
+  "source": "una concesión eléctrica, se suspenderán los efectos de dicha orden de paralización o suspensión de obras si el concesionario consigna",
+  "narrative": []
+ },
+ {
+  "id": "I.P18",
+  "part": "I",
+  "kind": "proposition",
+  "number": 18,
+  "ref": "Arts. 12° y 35° a 38°",
+  "statement": "Permits for lines not subject to concession to use national goods of public use are granted by the municipality, on a published application and after consulting the Superintendency, by founded decision, for at most thirty years renewable; the municipality may suspend or revoke a permit by founded decree when it finds that the law or its regulations are not being complied with.",
+  "proof": "A permit (I.D24) authorizes a private line to occupy goods that belong to the whole Nation (CPR:II.P24), so it is precarious and temporary, never ownership. Streets are the commune's concern, and the municipality is the organ that meets local needs (CPR:V.D6); its decisions, being acts of a State organ, are founded and public (CPR:I.P8). Q.E.D.",
+  "parent": [
+   "I.D24",
+   "CPR:II.P24",
+   "CPR:V.D6",
+   "CPR:I.P8"
+  ],
+  "source": "La Municipalidad resolverá fundadamente sobre la solicitud presentada",
+  "narrative": []
+ },
+ {
+  "id": "I.P19",
+  "part": "I",
+  "kind": "proposition",
+  "number": 19,
+  "ref": "Arts. 39° y 40°",
+  "statement": "A definitive concession lapses before entering into operation if the works are not begun, or two-thirds of them not executed, within the set terms, absent force majeure or another grave cause the Superintendency finds; the lapse is declared by founded supreme decree, and the former concessionaire may remove its installations within the term the Superintendency fixes.",
+  "proof": "The definitive concession (I.D5) is granted by decree on the strength of a project with deadlines (I.A6); a title that is never used would only block others. The President may take it back only on the grounds the law lists (CPR:I.P7), by a founded decree. Q.E.D.",
+  "parent": [
+   "I.D5",
+   "I.A6",
+   "CPR:I.P7"
+  ],
+  "source": "La caducidad será declarada por el Presidente de la República mediante decreto supremo fundado.",
+  "narrative": []
+ },
+ {
+  "id": "I.P20",
+  "part": "I",
+  "kind": "proposition",
+  "number": 20,
+  "ref": "Arts. 41° a 45°",
+  "statement": "The President may by founded supreme decree declare the lapse of a distribution concession in operation if the quality of service falls short of the legal, regulatory or concession standards and is not remedied when required, or if it was transferred without authorization; the Superintendency then intervenes and a provisional administrator is named, the assets are auctioned within a year, and the balance, after expenses, goes to the former owner, creditors and claimants being unable to oppose the auction.",
+  "proof": "Like the lapse before operation (I.P19), this lapse withdraws a title whose purpose is not being met, here the public service (I.D4), which cannot be interrupted, hence the intervention. But the concessionaire's network is its property, and no one may be deprived of property except by expropriation with prior indemnity (CPR:II.P25); the law answers with a forced sale that returns the net price, decided by decree without a prior hearing being spelled out (CPR:II.D3), leaving the concessionaire the general claim before the courts against the Administration (CPR:III.P9). Q.E.D.",
+  "parent": [
+   "I.P19",
+   "I.D4",
+   "CPR:II.P25",
+   "CPR:II.D3",
+   "CPR:III.P9"
+  ],
+  "source": "Si la calidad del servicio suministrado no corresponde a las exigencias preestablecidas en esta ley o en sus reglamentos",
+  "narrative": []
+ },
+ {
+  "id": "I.P20.C1",
+  "part": "I",
+  "kind": "corollary",
+  "number": 1,
+  "ref": "Art. 46°",
+  "statement": "Hence a concession that lapses for want of completed works may, if the President deems it convenient for the general interest, be sold by public tender under the same rules, the buyer being bound to finish the works.",
+  "proof": "The auction procedure of I.P20 is extended to a concession that lapsed before its works were finished. Q.E.D.",
+  "parent": [
+   "I.P20"
+  ],
+  "source": "podrá disponer que la concesión sea enajenada en licitación pública",
+  "narrative": [],
+  "scholium": "Art. 46 refers to 'the cause of No. 3 of Art. 39', but Art. 39 as amended (margin note D.O. 07.07.2023) has only Nos. 1 and 2. The cross-reference is dangling; the most plausible reading is the lapse for unfinished works, now No. 2."
+ },
+ {
+  "id": "I.P21",
+  "part": "I",
+  "kind": "proposition",
+  "number": 21,
+  "ref": "Art. 47°",
+  "statement": "A distribution concession, or part of it, may not be transferred by any act that transfers its ownership or right of exploitation without the prior authorization of the Ministry of Energy, after hearing the Superintendency and the Commission; the Commission reports whether the transfer causes efficiency losses, which, if authorized anyway, may not be passed on to regulated tariffs; the acquirer must meet every condition to be a concessionaire within six months.",
+  "proof": "The concession carries the public service (I.D4), whose cost regulated customers pay. Only the law may regulate how property is disposed of (CPR:II.P25), and economic activity is free within the laws that regulate it (CPR:II.P22); so the law may make the transfer depend on an authorization and keep its costs off the tariffs, without forbidding it. Q.E.D.",
+  "parent": [
+   "I.D4",
+   "CPR:II.P22",
+   "CPR:II.P25"
+  ],
+  "source": "la pérdida de eficiencia producto de la transferencia no deberá ser reflejada en las tarifas",
+  "narrative": [],
+  "scholium": "The text twice says 'El el Ministerio de Energía', and in its fourth paragraph gives the power to authorize despite efficiency losses to the 'Ministerio de Economía, Fomento y Reconstrucción', though the first paragraph (as amended by Law 20.402) gives the authorization to the Ministry of Energy. An update was missed."
+ },
+ {
+  "id": "I.P22",
+  "part": "I",
+  "kind": "proposition",
+  "number": 22,
+  "ref": "Arts. 48° a 51°",
+  "statement": "The servitudes are established according to the special plans approved in the concession decree: hydro concessions give the right to occupy the land for the works, to occupy and enclose up to half a hectare by the intake, and the land for reservoirs, canals, plants and access; line, substation and distribution concessions give the right to lay aerial or underground lines across others' property and to occupy and enclose the land the transport and the substations need.",
+  "proof": "The concession grants the right to impose servitudes (I.A4), and an electric servitude is the burden of the works on the servient estate (I.D23); its extent is fixed by the plans approved in the decree of grant (I.P15), so the concessionaire may claim no more land than those plans show. Q.E.D.",
+  "parent": [
+   "I.A4",
+   "I.D23",
+   "I.P15"
+  ],
+  "source": "Para ocupar y cerrar los terrenos necesarios para embalses",
+  "narrative": []
+ },
+ {
+  "id": "I.P23",
+  "part": "I",
+  "kind": "proposition",
+  "number": 23,
+  "ref": "Arts. 52° y 53°",
+  "statement": "Owners of electric lines that use servitudes or national goods of public use must allow their poles, towers and other installations to be used to establish other lines; and the owner of land already crossed by lines may demand that a new servitude use the existing ones, the Superintendency deciding, after hearing the parties, whether the new concessionaire must accept.",
+  "proof": "A line that holds a servitude (I.P22) or occupies public goods already enjoys a burden imposed on others for the public utility, which the social function of property comprises (CPR:II.D2); the law extends that function to the line itself, obliging it to share its supports, so that the land is burdened once. But the poles are the line owner's property, whose limitations only the law may set (CPR:II.P25), and Art. 52 itself names no compensation. Q.E.D.",
+  "parent": [
+   "I.P22",
+   "CPR:II.D2",
+   "CPR:II.P25"
+  ],
+  "source": "La Superintendencia, oídos los interesados, resolverá si el nuevo concesionario debe aceptar esta obligación",
+  "narrative": []
+ },
+ {
+  "id": "I.P24",
+  "part": "I",
+  "kind": "proposition",
+  "number": 24,
+  "ref": "Art. 54°",
+  "statement": "Buildings are not subject to the servitudes of hydro works or of transport and distribution lines; yards, orchards, parks, gardens and patios that depend on buildings are subject only to being crossed by low-voltage aerial distribution lines, routed so as not to spoil them; and an owner who wishes to build under a line may require it to be moved, at the owner's own cost.",
+  "proof": "The servitudes (I.P22) burden land, not dwellings: the home is inviolable (CPR:II.P6), and a limitation that took the building itself would reach the essence of ownership (CPR:II.P29). So buildings are exempt, and their surroundings bear only the lightest burden. Q.E.D.",
+  "parent": [
+   "I.P22",
+   "CPR:II.P6",
+   "CPR:II.P29"
+  ],
+  "source": "Los corrales, huertos, parques, jardines o patios que dependan de edificios, quedan sujetos sólo a la servidumbre",
+  "narrative": []
+ },
+ {
+  "id": "I.P25",
+  "part": "I",
+  "kind": "proposition",
+  "number": 25,
+  "ref": "Art. 54°",
+  "statement": "But for hydraulic plants of 25,000 kW or more, buildings and the yards, orchards, parks, gardens or patios that depend on them are subject to the aqueduct and hydro-works servitudes; and land left unusable is added to the servitude.",
+  "proof": "The exemption of buildings (I.P24) yields for large hydro plants, whose reservoirs and canals cannot be re-routed around houses. A servitude over a building occupied by a reservoir is no longer a limitation but takes the whole use of the good, which is a deprivation that only expropriation may produce (CPR:II.P25), and at that point the essence of the right is at stake (CPR:II.P29). The inviolability of the home (Art. 19 No. 5) is a weaker ground: it protects against entry and searches, not against burdens on the use of land. Q.E.D.",
+  "parent": [
+   "I.P24",
+   "CPR:II.P25",
+   "CPR:II.P29"
+  ],
+  "source": "cuando se trate de centrales hidráulicas productoras de energía de 25.000 o más kilowatts de potencia",
+  "narrative": []
+ },
+ {
+  "id": "I.P26",
+  "part": "I",
+  "kind": "proposition",
+  "number": 26,
+  "ref": "Arts. 55° y 56°",
+  "statement": "Lines may cross rivers, canals, railways, bridges, roads and other lines under regulations that ensure the safety of persons and property; and the owner of the servient estate must let identified inspectors, workers and materials enter for repairs, under the concessionaire's responsibility, the judge regulating, at the owner's request, the time and manner of entry, with appeal in both effects.",
+  "proof": "A servitude (I.P22) is useless if the line cannot be repaired, so entry follows from it. Private life and the inviolability of the home are protected (CPR:II.P6), so entry is limited to the land and its terms, if contested, are set by a court, to which jurisdiction belongs (CPR:IV.A1). Q.E.D.",
+  "parent": [
+   "I.P22",
+   "CPR:II.P6",
+   "CPR:IV.A1"
+  ],
+  "source": "El Juez, a solicitud del propietario del suelo, regulará, atendidas las circunstancias, el tiempo y forma en que se ejercitará este derecho.",
+  "narrative": []
+ },
+ {
+  "id": "I.P27",
+  "part": "I",
+  "kind": "proposition",
+  "number": 27,
+  "ref": "Art. 57°",
+  "statement": "The owner of the servient estate may not plant, build or make works that disturb the free exercise of the servitudes; if they do, or their trees grow so as to disturb it, the holder of the servitude may remedy the infringement at the owner's cost.",
+  "proof": "The servitude (I.P22) entails a duty not to obstruct it. But the law lets the holder enforce that duty by itself, cutting or removing at the owner's cost, without a prior judgment, whereas deciding disputes and having the decision executed belongs to the courts (CPR:IV.A1) after a rational and just procedure (CPR:II.D3). Q.E.D.",
+  "parent": [
+   "I.P22",
+   "CPR:IV.A1",
+   "CPR:II.D3"
+  ],
+  "source": "el titular de la servidumbre podrá subsanar la infracción a costa del dueño del suelo",
+  "narrative": []
+ },
+ {
+  "id": "I.P28",
+  "part": "I",
+  "kind": "proposition",
+  "number": 28,
+  "ref": "Arts. 58° y 59°",
+  "statement": "Where no adequate road connects the works with the nearest public road, the concessionaire has a right of way over the land needed for access; and the Minister may impose a servitude of temporary occupation of municipal or private land for provisional roads, workshops and stores, against payment of rent and of every damage caused, both fixed by the judge in summary proceedings if the parties do not agree.",
+  "proof": "Building the works requires reaching them and staging them, which the power to impose servitudes (I.A4) covers. Temporary occupation burdens property and must be compensated for the actual damage (CPR:II.P25); if the amount is disputed, a court fixes it (CPR:IV.A1). Q.E.D.",
+  "parent": [
+   "I.A4",
+   "CPR:II.P25",
+   "CPR:IV.A1"
+  ],
+  "source": "Las servidumbres de ocupación temporal se establecerán mediante el pago de la renta de arrendamiento",
+  "narrative": []
+ },
+ {
+  "id": "I.P29",
+  "part": "I",
+  "kind": "proposition",
+  "number": 29,
+  "ref": "Art. 61°",
+  "statement": "A temporary pole servitude may be authorized in qualified cases by the Superintendency, which also fixes in each case the amount to be paid.",
+  "proof": "Like the sharing of supports (I.P23), this burden falls on another's installations, and it must be compensated (CPR:II.P25). But here the amount is fixed by an administrative authority, not by agreement or a court (CPR:IV.A1); the owner's remedy is the general claim before the courts against the Administration (CPR:III.P9), and Art. 71 sends every later question arising from the servitudes of this Título to the courts in summary proceedings. Q.E.D.",
+  "parent": [
+   "I.P23",
+   "CPR:II.P25",
+   "CPR:IV.A1",
+   "CPR:III.P9"
+  ],
+  "source": "autorizada para fijar en cada caso el monto de pago correspondiente.",
+  "narrative": []
+ },
+ {
+  "id": "I.P30",
+  "part": "I",
+  "kind": "proposition",
+  "number": 30,
+  "ref": "Art. 62°",
+  "statement": "The steps to make the servitudes effective must begin within six months of the publication of the concession decree that approved the plans, on pain of losing the right to impose them; for registration, the decree with advanced electronic signature, or a certified copy, suffices.",
+  "proof": "The right to impose servitudes (I.A4) is fixed by the decree that approves their plans (I.P15); it must be used promptly, or the owners would remain under the threat of a burden indefinitely. Q.E.D.",
+  "parent": [
+   "I.A4",
+   "I.P15"
+  ],
+  "source": "so pena de caducidad del derecho otorgado para imponer la servidumbre.",
+  "narrative": []
+ },
+ {
+  "id": "I.P31",
+  "part": "I",
+  "kind": "proposition",
+  "number": 31,
+  "ref": "Arts. 63° a 65°",
+  "statement": "If the concessionaire and the owner do not agree on the value of the land, the Superintendent appoints valuation commissions of three professionals drawn by public lot from a register, with at most one member from the State administration and none with an interest in the valuation, who hear the parties and value the indemnities; the valuation ignores any increase in value the projected works would bring, and the commissioners' fees are borne by the concessionaire.",
+  "proof": "A servitude imposed under the concession (I.A4) must be compensated for the patrimonial damage actually caused (CPR:II.P25), which is measured by the land as it is, not as the works would make it. The valuers are drawn by lot, independent of the parties, and hear both (CPR:II.D3). Q.E.D.",
+  "parent": [
+   "I.A4",
+   "CPR:II.P25",
+   "CPR:II.D3"
+  ],
+  "source": "En estos avalúos no se tomará en consideración el mayor valor que puedan adquirir los terrenos por las obras proyectadas.",
+  "narrative": [],
+  "scholium": "Art. 64 fines commissioners one UTM for each absence and ten UTM for a late report: an administrative sanction the Superintendency imposes on private professionals."
+ },
+ {
+  "id": "I.P32",
+  "part": "I",
+  "kind": "proposition",
+  "number": 32,
+  "ref": "Arts. 66° y 67°",
+  "statement": "The value fixed by the commission, plus twenty percent, is paid to the owner or deposited with the court; on proof of payment or deposit, and notwithstanding any pending claim, the judge puts the concessionaire in material possession of the land without further formality, and may order the public force, with power to force entry, to enforce the concession decree.",
+  "proof": "Possession follows payment of the amount valued (I.P31), as the Constitution requires the indemnity to be paid before the taking of possession (CPR:II.P25); and the courts may command the public force to carry out what they order (CPR:IV.P3). Q.E.D.",
+  "parent": [
+   "I.P31",
+   "CPR:II.P25",
+   "CPR:IV.P3"
+  ],
+  "source": "la exhibición del comprobante de pago o de la consignación del valor fijado por la comisión tasadora servirá al concesionario",
+  "narrative": [],
+  "scholium": "Notice of the order may be left on the land if no adult is found there on two different days, which makes possession possible against an owner who never learns of it."
+ },
+ {
+  "id": "I.P33",
+  "part": "I",
+  "kind": "proposition",
+  "number": 33,
+  "ref": "Arts. 68°, 71° y 72°",
+  "statement": "The concessionaire or the owners may challenge the valuation before the courts within thirty days of its notice; every later dispute over the servitudes is tried in summary proceedings before the judge of the commune where the servient estate lies, the appeal against the final judgment being granted only with devolutive effect.",
+  "proof": "The commission's valuation (I.P31) is administrative, and whoever is injured by the Administration may claim before the courts (CPR:III.P9), to which jurisdiction belongs (CPR:IV.A1). The claim follows a procedure set by law, summary but with appeal (CPR:II.D3). Q.E.D.",
+  "parent": [
+   "I.P31",
+   "CPR:IV.A1",
+   "CPR:III.P9",
+   "CPR:II.D3"
+  ],
+  "source": "Los concesionarios o los dueños de las propiedades afectadas podrán reclamar del avalúo practicado",
+  "narrative": []
+ },
+ {
+  "id": "I.P34",
+  "part": "I",
+  "kind": "proposition",
+  "number": 34,
+  "ref": "Arts. 69° y 70°",
+  "statement": "The owner of the servient estate is paid the value of all land occupied by the works, towers, trenches, buildings and roads, with a twenty percent surcharge; the damage caused by construction, by the servitudes and by aerial lines; and an indemnity for the concessionaire's transit for custody and repair, which may not exceed the value of a strip two metres wide along the line; land left unusable must be included in the servitude.",
+  "proof": "The valuation (I.P31) applies a measure the law fixes: occupied land, damage and transit. The Constitution guarantees an indemnity for the patrimonial damage actually caused (CPR:II.P25); the twenty percent surcharge exceeds it, but the cap on the transit indemnity may fall short of it. Q.E.D.",
+  "parent": [
+   "I.P31",
+   "CPR:II.P25"
+  ],
+  "source": "Esta indemnización no podrá ser superior al valor de una faja de terreno de dos metros de ancho",
+  "narrative": []
+ },
+ {
+  "id": "I.P35",
+  "part": "I",
+  "kind": "proposition",
+  "number": 35,
+  "ref": "Art. 225° letra q)",
+  "statement": "All obligations arising from the electric service are attached to the served property or installation, whoever consumed; but if the concessionaire fails to suspend service for non-payment, consumption billed from the next bill on no longer attaches to the property without the owner's written consent.",
+  "proof": "The customer is the owner of the served property (I.D8), so the debt follows the property and the owner answers for a tenant's consumption. Only the law may impose obligations on property (CPR:II.P25), and it does; but making a person pay another's debt is a difference of treatment that needs a reasonable ground (CPR:II.P3), which the law finds in the network being tied to the property, and limits by making the concessionaire suspend promptly. Q.E.D.",
+  "parent": [
+   "I.D8",
+   "CPR:II.P25",
+   "CPR:II.P3"
+  ],
+  "source": "En este inmueble o instalación quedarán radicadas todas las obligaciones derivadas del servicio para con la empresa suministradora.",
+  "narrative": [],
+  "scholium": "The exception refers to the suspension cause of Art. 141 (another Part)."
+ },
+ {
+  "id": "I.P36",
+  "part": "I",
+  "kind": "proposition",
+  "number": 36,
+  "ref": "Art. 225° letras ae) y ag)",
+  "statement": "Withdrawals made for storage are not subject to the charges for final customers; and a generation-consumption system pays final-customer charges only on the energy and power it withdraws from the system, never on what it supplies itself, being treated otherwise as a generator and an unregulated customer.",
+  "proof": "A storage system (I.D19) withdraws energy only to return it, and a generation-consumption system (I.D21) withdraws only its deficit; neither consumes from the system what it does not take from it. Charging them as final customers would impose on them a burden without relation to the use they make of the network, which the State may not do arbitrarily (CPR:II.P23). Q.E.D.",
+  "parent": [
+   "I.D19",
+   "I.D21",
+   "CPR:II.P23"
+  ],
+  "source": "A estos sistemas les serán aplicables todas las disposiciones correspondientes a las centrales generadoras y clientes finales no sometidos a regulación de precios",
+  "narrative": []
+ },
+ {
+  "id": "I.P37",
+  "part": "I",
+  "kind": "proposition",
+  "number": 37,
+  "ref": "Título II",
+  "statement": "The electric concession is the statute's instrument for reconciling a free activity with the use of others' land and of public goods: whoever wants the powers to impose servitudes and occupy streets takes a concession, by a public and founded procedure; in exchange, the concessionaire pays for the land on expropriation-like terms under judicial control, serves the public, and loses the title if the service fails.",
+  "proof": "The activity is free and the concession optional (I.A3), but it alone carries the right to burden others' land (I.A4) and to use public goods for distribution (I.P1). It is granted by founded decree after a public procedure (I.P15); possession of the land comes only after payment (I.P32), with recourse to the courts on the amount (I.P33); and the public service it carries is enforced by the lapse of the title (I.P20). Q.E.D.",
+  "parent": [
+   "I.A3",
+   "I.A4",
+   "I.P1",
+   "I.P15",
+   "I.P20",
+   "I.P32",
+   "I.P33"
+  ],
+  "source": "La constitución y ejercicio de las servidumbres, se regirán por las normas contenidas en el Capítulo V",
+  "narrative": []
+ }
+]

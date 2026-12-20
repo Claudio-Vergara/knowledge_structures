@@ -1,0 +1,722 @@
+[
+ {
+  "id": "V.D1",
+  "part": "V",
+  "kind": "definition",
+  "number": 1,
+  "ref": "Art. 134 N° 1",
+  "statement": "By the natural commons, I mean those elements or components of nature over which the State has a special duty of custody, to secure the rights of nature and the interest of present and future generations: the territorial sea and its seabed, beaches, waters, glaciers and wetlands, geothermal fields, air and atmosphere, high mountains, protected areas, native forests, the subsoil, and the others the Constitution and the law declare.",
+  "proof": null,
+  "parent": null,
+  "source": "Los bienes comunes naturales son elementos o componentes de la naturaleza sobre los cuales el Estado tiene un deber especial de custodia",
+  "narrative": []
+ },
+ {
+  "id": "V.D2",
+  "part": "V",
+  "kind": "definition",
+  "number": 2,
+  "ref": "Art. 134 N° 3",
+  "statement": "Among the natural commons, the inappropriable ones are water in all its states, the air, the territorial sea and the beaches, those recognized by international law, and those the Constitution or the laws declare to be so.",
+  "proof": null,
+  "parent": null,
+  "source": "Entre estos bienes son inapropiables el agua en todos sus estados, el aire, el mar territorial y las playas",
+  "narrative": []
+ },
+ {
+  "id": "V.D3",
+  "part": "V",
+  "kind": "definition",
+  "number": 3,
+  "ref": "Art. 187 N° 2",
+  "statement": "By the autonomous territorial entities, I mean the autonomous communes, the autonomous regions and the indigenous territorial autonomies, endowed with political, administrative and financial autonomy, legal personality under public law, their own patrimony, and the powers needed to govern themselves, with human rights and the rights of nature as their limits.",
+  "proof": null,
+  "parent": null,
+  "source": "Son entidades territoriales autónomas las comunas autónomas, regiones autónomas y autonomías territoriales indígenas.",
+  "narrative": []
+ },
+ {
+  "id": "V.D4",
+  "part": "V",
+  "kind": "definition",
+  "number": 4,
+  "ref": "Art. 234 N° 1",
+  "statement": "By an indigenous territorial autonomy, I mean the territorial entity, with legal personality under public law and its own patrimony, in which indigenous peoples and nations exercise rights of autonomy in coordination with the other territorial entities.",
+  "proof": null,
+  "parent": null,
+  "source": "donde los pueblos y naciones indígenas ejercen derechos de autonomía en coordinación con las demás entidades territoriales",
+  "narrative": []
+ },
+ {
+  "id": "V.D5",
+  "part": "V",
+  "kind": "definition",
+  "number": 5,
+  "ref": "Arts. 236, 240",
+  "statement": "By the special territories, I mean Rapa Nui and the Juan Fernández archipelago, each governed by its own statute; the Chilean Antarctic Territory, including its maritime spaces; and those the law creates because of the geographic, climatic, environmental, economic, social or cultural particularities of an entity or part of one.",
+  "proof": null,
+  "parent": null,
+  "source": "Son territorios especiales Rapa Nui y el archipiélago Juan Fernández, los que se rigen por sus respectivos estatutos.",
+  "narrative": []
+ },
+ {
+  "id": "V.D6",
+  "part": "V",
+  "kind": "definition",
+  "number": 6,
+  "ref": "Art. 299 N° 1",
+  "statement": "By the Armed Forces, I mean the Army, the Navy and the Air Force, solely and exclusively, under the ministry in charge of national defence.",
+  "proof": null,
+  "parent": null,
+  "source": "Las Fuerzas Armadas están integradas única y exclusivamente por el Ejército, la Armada y la Fuerza Aérea.",
+  "narrative": []
+ },
+ {
+  "id": "V.D7",
+  "part": "V",
+  "kind": "definition",
+  "number": 7,
+  "ref": "Art. 297 N° 1",
+  "statement": "By the police, I mean the police institutions, not military, centralized and with competence over the whole territory, that depend on the ministry in charge of public security.",
+  "proof": null,
+  "parent": null,
+  "source": "son instituciones policiales, no militares, de carácter centralizado",
+  "narrative": []
+ },
+ {
+  "id": "V.D8",
+  "part": "V",
+  "kind": "definition",
+  "number": 8,
+  "ref": "Art. 387 N° 1",
+  "statement": "By the Constituent Assembly, I mean the body whose sole function is to draft a proposal for a new Constitution.",
+  "proof": null,
+  "parent": null,
+  "source": "La Asamblea Constituyente tendrá como única función la redacción de una propuesta de nueva Constitución.",
+  "narrative": []
+ },
+ {
+  "id": "V.A1",
+  "part": "V",
+  "kind": "axiom",
+  "number": 1,
+  "ref": "Art. 127 N° 1",
+  "statement": "Nature has rights.",
+  "proof": null,
+  "parent": null,
+  "source": "La naturaleza tiene derechos.",
+  "narrative": []
+ },
+ {
+  "id": "V.A2",
+  "part": "V",
+  "kind": "axiom",
+  "number": 2,
+  "ref": "Art. 140 N° 1",
+  "statement": "Water is essential for life and for the exercise of human rights and of the rights of nature.",
+  "proof": null,
+  "parent": null,
+  "source": "El agua es esencial para la vida y el ejercicio de los derechos humanos y de la naturaleza.",
+  "narrative": []
+ },
+ {
+  "id": "V.A3",
+  "part": "V",
+  "kind": "axiom",
+  "number": 3,
+  "ref": "Art. 145 N° 2",
+  "statement": "Mineral substances are finite and non-renewable, and their use is a matter of intergenerational public interest.",
+  "proof": null,
+  "parent": null,
+  "source": "su carácter finito, no renovable, de interés público intergeneracional",
+  "narrative": []
+ },
+ {
+  "id": "V.A4",
+  "part": "V",
+  "kind": "axiom",
+  "number": 4,
+  "ref": "Art. 295 N° 1",
+  "statement": "The State has the non-delegable monopoly of the legitimate use of force.",
+  "proof": null,
+  "parent": null,
+  "source": "El Estado tiene el monopolio indelegable del uso legítimo de la fuerza",
+  "narrative": []
+ },
+ {
+  "id": "V.P1",
+  "part": "V",
+  "kind": "proposition",
+  "number": 1,
+  "ref": "Arts. 127–128",
+  "statement": "The State and society must protect and respect the rights of nature. The State must adopt an ecologically responsible administration, guided at least by the principles of progressivity, precaution, prevention, environmental justice, intergenerational solidarity, responsibility and just climate action; and whoever damages the environment must repair it.",
+  "proof": "Nature has rights (V.A1). Persons and peoples form one inseparable whole with nature (I.A4), and the State's action must keep the balance among persons, nature and society (I.P11). A right that no one is bound to respect is no right; hence both the State and society bear the corresponding duty, and whoever breaks the balance must restore it. Q.E.D.",
+  "parent": [
+   "V.A1",
+   "I.A4",
+   "I.P11"
+  ],
+  "source": "El Estado y la sociedad tienen el deber de protegerlos y respetarlos.",
+  "narrative": [],
+  "scholium": "The current Constitution protects the environment only as the object of a human right, the right to live in an environment free of contamination (Art. 19 N° 8). Here nature itself is the holder of rights, and the duty binds society as well as the State."
+ },
+ {
+  "id": "V.P2",
+  "part": "V",
+  "kind": "proposition",
+  "number": 2,
+  "ref": "Art. 129",
+  "statement": "It is the duty of the State to take action to prevent, adapt to and mitigate the risks, vulnerabilities and effects of the climate and ecological crisis, and to promote international dialogue, cooperation and solidarity to face it and protect nature.",
+  "proof": "The State must protect nature's rights under the principles of precaution, prevention and just climate action (V.P1). A crisis that threatens them is therefore a matter of State duty, and because it crosses borders, that duty extends to the commitment to respect for nature that Chile assumes in its international relations (I.P18). Q.E.D.",
+  "parent": [
+   "V.P1",
+   "I.P18"
+  ],
+  "source": "Es deber del Estado adoptar acciones de prevención, adaptación y mitigación",
+  "narrative": [],
+  "scholium": "The current Constitution does not mention the climate crisis."
+ },
+ {
+  "id": "V.P3",
+  "part": "V",
+  "kind": "proposition",
+  "number": 3,
+  "ref": "Arts. 130, 131, 137",
+  "statement": "The State protects biodiversity, preserving and restoring the habitat of native wild species so as to prevent their extinction; it protects animals as subjects of special protection, recognizing their sentience and their right to a life free of mistreatment; and it guarantees the protection of glaciers and the glacial environment.",
+  "proof": "The State must protect the rights of nature (V.P1). Species, animals and glaciers are parts of nature whose loss cannot be repaired, so the duty takes the form of preservation and prevention for each of them. Q.E.D.",
+  "parent": [
+   "V.P1"
+  ],
+  "source": "reconociendo su sintiencia y el derecho a vivir una vida libre de maltrato",
+  "narrative": []
+ },
+ {
+  "id": "V.P4",
+  "part": "V",
+  "kind": "proposition",
+  "number": 4,
+  "ref": "Art. 134 N° 4",
+  "statement": "The State must preserve, conserve and, where appropriate, restore the inappropriable natural commons, and administer them democratically, with solidarity, participation and equity; over natural commons held in private ownership, its duty of custody implies the power to regulate their use and enjoyment.",
+  "proof": "The State is the custodian of the natural commons, for the rights of nature and the interest of future generations (V.D1). Where a common cannot be owned (V.D2), custody falls on the State alone and must be exercised for all, hence democratically and equitably. Where it is privately held, custody cannot be ownership and so becomes regulation of use. Either way the end is the protection of nature (V.P1). Q.E.D.",
+  "parent": [
+   "V.D1",
+   "V.D2",
+   "V.P1"
+  ],
+  "source": "el Estado debe preservarlos, conservarlos y, en su caso, restaurarlos",
+  "narrative": []
+ },
+ {
+  "id": "V.P4.C1",
+  "part": "V",
+  "kind": "corollary",
+  "number": 1,
+  "ref": "Art. 134 N° 6",
+  "statement": "Hence any person may demand compliance with the constitutional duties of custody over the natural commons.",
+  "proof": "Follows from V.P4: the custody is exercised in the interest of all, so anyone may hold the custodian to it. Q.E.D.",
+  "parent": [
+   "V.P4"
+  ],
+  "source": "Cualquier persona podrá exigir el cumplimiento de los deberes constitucionales de custodia de los bienes comunes naturales.",
+  "narrative": []
+ },
+ {
+  "id": "V.P5",
+  "part": "V",
+  "kind": "proposition",
+  "number": 5,
+  "ref": "Art. 134 N° 5",
+  "statement": "The State may grant administrative authorizations to use the inappropriable natural commons, but only temporarily, subject to lapse, extinction and revocation, with specific conservation obligations; and these authorizations, individual or collective, create no property rights.",
+  "proof": "What is inappropriable (V.D2) cannot become property by way of a permit. The State must conserve it and administer it for all (V.P4), so it can allow use only on terms it can withdraw and that keep the duty of conservation attached. Q.E.D.",
+  "parent": [
+   "V.D2",
+   "V.P4"
+  ],
+  "source": "Estas autorizaciones, ya sean individuales o colectivas, no generan derechos de propiedad.",
+  "narrative": []
+ },
+ {
+  "id": "V.P6",
+  "part": "V",
+  "kind": "proposition",
+  "number": 6,
+  "ref": "Art. 140",
+  "statement": "The State must protect the waters, in all their states and phases, and the hydrological cycle; the exercise of the human right to water and sanitation and the balance of ecosystems always prevail, and the law determines the other uses.",
+  "proof": "Water is essential for life and for human rights and the rights of nature (V.A2), and in every state it is an inappropriable common (V.D2). Uses that sustain life and ecosystems must therefore rank before any other use, which the law can only order beneath them. Q.E.D.",
+  "parent": [
+   "V.A2",
+   "V.D2"
+  ],
+  "source": "Siempre prevalecerá el ejercicio del derecho humano al agua, el saneamiento y el equilibrio de los ecosistemas.",
+  "narrative": []
+ },
+ {
+  "id": "V.P7",
+  "part": "V",
+  "kind": "proposition",
+  "number": 7,
+  "ref": "Arts. 142, 144",
+  "statement": "Water-use authorizations are granted by the National Water Agency, an autonomous organ; they are non-tradable, are granted on the basis of the water effectively available, and oblige the holder to the use that justified them. The Agency grants, reviews, modifies and revokes them, and supervises the sustainable use of water.",
+  "proof": "Use of an inappropriable common can only be a temporary, revocable authorization that creates no property (V.P5). What is not property cannot be sold, and since the human right to water and ecosystems come first (V.P6), an authorization can only be granted over water actually available beyond them, and only for the use that justified it. Q.E.D.",
+  "parent": [
+   "V.P5",
+   "V.P6"
+  ],
+  "source": "Las autorizaciones de uso de agua serán otorgadas por la Agencia Nacional del Agua, de carácter incomerciable",
+  "narrative": [],
+  "scholium": "This reverses the current Art. 19 N° 24, under which the rights of private persons over waters give their holders ownership of those rights. The thirty-fifth transitional provision converts all existing water-use rights into authorizations of use 'para todos los efectos legales' on entry into force."
+ },
+ {
+  "id": "V.P8",
+  "part": "V",
+  "kind": "proposition",
+  "number": 8,
+  "ref": "Art. 143",
+  "statement": "The State secures participatory and decentralized water governance through integrated basin management. The river basin is the minimum unit of management, and basin councils, made up at least of authorization holders, civil society and the territorial entities in the basin, administer the waters, so that no actor may gain control on its own.",
+  "proof": "The protection of water extends to its hydrological cycle (V.P6), which follows the basin rather than administrative borders. The territorial entities in a basin must take part in governing it (V.D3), and since water is administered for all, no single user may control it. Q.E.D.",
+  "parent": [
+   "V.D3",
+   "V.P6"
+  ],
+  "source": "La cuenca hidrográfica será la unidad mínima de gestión.",
+  "narrative": []
+ },
+ {
+  "id": "V.P9",
+  "part": "V",
+  "kind": "proposition",
+  "number": 9,
+  "ref": "Arts. 145–146",
+  "statement": "The State has absolute, exclusive, inalienable and imprescriptible dominion over all mines and mineral substances, fossil deposits and hydrocarbons, save surface clays; their exploration and exploitation are regulated in view of their finite character and environmental protection; and glaciers, protected areas and the areas the law sets for water protection are excluded from all mining activity.",
+  "proof": "Minerals are finite and of intergenerational public interest (V.A3), so their dominion cannot pass from the State and their use must be regulated with the future in view. Glaciers and protected areas are under the State's guarantee of protection (V.P3), which no exploitation may override; hence they are closed to mining. Q.E.D.",
+  "parent": [
+   "V.A3",
+   "V.P3"
+  ],
+  "source": "dominio absoluto, exclusivo, inalienable e imprescriptible de todas las minas",
+  "narrative": [],
+  "scholium": "The dominion formula repeats the current Art. 19 N° 24, but the long regime of judicial mining concessions, and the property the holder has over them, does not appear in the proposal. The exclusion of glaciers and protected areas from mining is new."
+ },
+ {
+  "id": "V.P10",
+  "part": "V",
+  "kind": "proposition",
+  "number": 10,
+  "ref": "Arts. 148–150",
+  "statement": "An autonomous organ, the Defensoría de la Naturaleza, promotes and protects the rights of nature and environmental rights against the acts and omissions of the State Administration and of private entities. It supervises them, receives complaints and brings constitutional and legal actions. Its head is appointed by the two chambers in joint session, by a majority of members in office, from a shortlist drawn up by environmental civil-society organizations.",
+  "proof": "The rights of nature bind both the State and society (V.P1), and custody of the commons must be enforceable (V.P4). Nature cannot sue for itself; it needs a standing organ independent of the parties it must watch, State and private alike. Q.E.D.",
+  "parent": [
+   "V.P1",
+   "V.P4"
+  ],
+  "source": "denominado Defensoría de la Naturaleza",
+  "narrative": [],
+  "scholium": "Drawing the shortlist from 'organizaciones ambientales de la sociedad civil' gives private associations a constitutional role in appointing the head of an autonomous organ, which no other organ in this Part shares."
+ },
+ {
+  "id": "V.P11",
+  "part": "V",
+  "kind": "proposition",
+  "number": 11,
+  "ref": "Art. 134 N° 1",
+  "statement": "In the proposal, nature is a subject of rights placed in the State's custody, not merely an object of ownership: its rights bind State and society, the crisis that threatens it is a State duty, its vital elements are removed from property, water ranks first for life and ecosystems, minerals stay with the State, and an autonomous organ defends it.",
+  "proof": "The climate crisis is a State duty (V.P2); species, animals and glaciers are protected for their own sake (V.P3); the commons are held in custody, not owned (V.P4); water is authorized, never sold (V.P7); minerals remain in inalienable dominion (V.P9); and an autonomous Defensoría enforces all of this (V.P10). Each provision treats nature as the bearer of an interest that ownership must yield to. Q.E.D.",
+  "parent": [
+   "V.P2",
+   "V.P3",
+   "V.P4",
+   "V.P7",
+   "V.P9",
+   "V.P10"
+  ],
+  "source": "con el fin de asegurar los derechos de la naturaleza y el interés de las generaciones presentes y futuras",
+  "narrative": []
+ },
+ {
+  "id": "V.P12",
+  "part": "V",
+  "kind": "proposition",
+  "number": 12,
+  "ref": "Art. 187",
+  "statement": "The autonomous territorial entities govern themselves in the general interest of the republic, within the Constitution and the law and with human rights and the rights of nature as limits; in no case may autonomy threaten the single and indivisible character of the State or permit territorial secession.",
+  "proof": "The territorial entities are autonomous (V.D3), but autonomy preserves the unity and integrity of the State (I.P9). A power to secede would turn autonomy into partition; hence it is excluded. Q.E.D.",
+  "parent": [
+   "V.D3",
+   "I.P9"
+  ],
+  "source": "ni permitirá la secesión territorial",
+  "narrative": [],
+  "scholium": "The current Art. 3 calls the State 'unitario' and its regions are administrative divisions. Here the State is 'regional', and its entities have political, not merely administrative, autonomy."
+ },
+ {
+  "id": "V.P13",
+  "part": "V",
+  "kind": "proposition",
+  "number": 13,
+  "ref": "Arts. 194, 196",
+  "statement": "Among territorial entities the principle of non-tutelage holds: no entity may exercise tutelage over another. Competences are located with priority for the local entity over the regional, and for the regional over the national; the central or regional Administration may only temporarily take the place of a lower entity in competences it cannot assume, when the general interest demands it.",
+  "proof": "The entities are autonomous (V.D3) within one State (V.P12). If one could direct another, the lower entity's autonomy would be only a delegation. The nearest entity is presumed competent, and the higher one may act only where the lower cannot, and only for a time. Q.E.D.",
+  "parent": [
+   "V.D3",
+   "V.P12"
+  ],
+  "source": "Entre entidades territoriales rige el principio de no tutela.",
+  "narrative": [],
+  "scholium": "Article 196 is a territorial version of subsidiarity. The current Constitution states that principle only for intermediate groups (Art. 1), not for levels of government."
+ },
+ {
+  "id": "V.P14",
+  "part": "V",
+  "kind": "proposition",
+  "number": 14,
+  "ref": "Art. 191",
+  "statement": "The territorial entities guarantee their inhabitants the right to take part, individually or collectively, in public decisions, from their formulation to their democratic control; and indigenous peoples and nations must be consulted and give their free, prior and informed consent in matters that affect their constitutional rights.",
+  "proof": "Sovereignty is exercised directly as well as through representatives (I.P3), and the autonomous entities govern themselves for their inhabitants (V.P12). So participation must reach every level of territorial government. The self-determination of indigenous peoples (I.P5) requires more than being heard: their consent. Q.E.D.",
+  "parent": [
+   "V.P12",
+   "I.P3",
+   "I.P5"
+  ],
+  "source": "otorgarán el consentimiento libre, previo e informado",
+  "narrative": [],
+  "scholium": "The wording is ambiguous. 'Deberán ser consultados y otorgarán el consentimiento' can be read as a requirement that consent be obtained, which would amount to a veto, or as a description of the purpose of the consultation. The text does not say what follows if consent is withheld."
+ },
+ {
+  "id": "V.P15",
+  "part": "V",
+  "kind": "proposition",
+  "number": 15,
+  "ref": "Arts. 201–202, 205",
+  "statement": "The autonomous commune is the basic political and territorial entity of the regional State. Its government resides in the municipality, made up of the mayor and the municipal council with the participation of the community; it has powers of self-government, including issuing general and binding norms on communal matters, providing municipal services and protecting the communal ecosystems and the rights of nature.",
+  "proof": "The commune is an autonomous entity (V.D3), and competences belong first to the local level (V.P13). It must therefore be the base of the territorial order and hold the powers of government its community needs. Q.E.D.",
+  "parent": [
+   "V.D3",
+   "V.P13"
+  ],
+  "source": "La comuna autónoma es la entidad política y territorial base del Estado regional",
+  "narrative": []
+ },
+ {
+  "id": "V.P16",
+  "part": "V",
+  "kind": "proposition",
+  "number": 16,
+  "ref": "Arts. 219, 222–223, 226",
+  "statement": "The autonomous region enjoys autonomy for the development of regional interests, the management of its economic resources and the exercise of legislative, regulatory, executive and supervisory attributions. Its organs are the regional government, headed by a governor elected by majority with a run-off below forty per cent, and the regional assembly, which may initiate bills of regional interest before the Chamber of the Regions and ask the Congress to transfer legislative power to it.",
+  "proof": "The region is an autonomous entity that governs itself (V.D3), within one State (V.P12). Self-government requires an executive of its own and a representative assembly with normative and supervisory powers. Since the law of the State remains one, its legislative share takes the form of initiative and transferred power. Q.E.D.",
+  "parent": [
+   "V.D3",
+   "V.P12"
+  ],
+  "source": "atribuciones legislativas, reglamentarias, ejecutivas y fiscalizadoras",
+  "narrative": [],
+  "scholium": "Article 219 grants the region 'atribuciones legislativas', but the assembly's list in Art. 226 contains no power to legislate of its own: it may only issue regional norms applying 'leyes de acuerdo regional', initiate bills, and request a transfer of legislative power. The legislative autonomy promised in Art. 219 therefore depends on what the national legislature chooses to transfer."
+ },
+ {
+  "id": "V.P17",
+  "part": "V",
+  "kind": "proposition",
+  "number": 17,
+  "ref": "Art. 221",
+  "statement": "Competences not expressly conferred on the autonomous region belong to the central Administration, without prejudice to the transfers the Constitution and the law regulate.",
+  "proof": "The region holds the competences the Constitution and the law give it (V.P16), and autonomy exists within the unity of the State (I.P9). What is not given to the part therefore remains with the whole. Q.E.D.",
+  "parent": [
+   "V.P16",
+   "I.P9"
+  ],
+  "source": "Las competencias no expresamente conferidas a la región autónoma corresponden a la Administración central",
+  "narrative": [],
+  "scholium": "The residual clause runs in favour of the centre. This is what distinguishes the 'regional' State from a federal one, in which the residue usually lies with the member states."
+ },
+ {
+  "id": "V.P18",
+  "part": "V",
+  "kind": "proposition",
+  "number": 18,
+  "ref": "Arts. 234–235",
+  "statement": "It is the duty of the State to recognize, promote and guarantee the indigenous territorial autonomies. They are constituted by a procedure set by law after consultation, which begins only at the request of the interested peoples through their representative authorities, and they must have the exclusive and shared competences and the financing needed for the free determination of those peoples.",
+  "proof": "The State must guarantee the self-determination of the indigenous peoples (I.P5). The indigenous territorial autonomy is the entity through which they exercise it (V.D4), within the single State (V.P12). Self-determination cannot be imposed, so the people must initiate it, and autonomy without competences or money would be empty. Q.E.D.",
+  "parent": [
+   "V.D4",
+   "V.P12",
+   "I.P5"
+  ],
+  "source": "Dicho procedimiento deberá iniciarse a requerimiento de los pueblos y naciones indígenas interesados",
+  "narrative": []
+ },
+ {
+  "id": "V.P19",
+  "part": "V",
+  "kind": "proposition",
+  "number": 19,
+  "ref": "Arts. 236–238",
+  "statement": "In the special territories, the law may establish differentiated economic and administrative regimes, and a Fund for Special Territories finances them. In Rapa Nui, the State guarantees the free determination and autonomy of the Rapanui people, by virtue of the 1888 Agreement of Wills through which it was incorporated into Chile, and recognizes the people's collective title to the territory, save the individual lands of its members.",
+  "proof": "The special territories are defined by particularities that the general regime does not fit (V.D5), so they require their own regimes and funds. Rapa Nui is also the homeland of an indigenous people whose self-determination the State must guarantee (I.P5); there autonomy takes the form of collective title over the territory. Q.E.D.",
+  "parent": [
+   "V.D5",
+   "I.P5"
+  ],
+  "source": "Se reconoce al pueblo Rapanui la titularidad colectiva de los derechos sobre el territorio",
+  "narrative": [],
+  "scholium": "Article 236.1 names only Rapa Nui and Juan Fernández as special territories, yet Art. 240 declares the Chilean Antarctic Territory 'un territorio especial y zona fronteriza' directly in the Constitution. The list in Art. 236.1 is therefore incomplete, and the definition (V.D5) adds the Antarctic Territory on the strength of Art. 240. The current Art. 126 bis also names only Rapa Nui and Juan Fernández."
+ },
+ {
+  "id": "V.P20",
+  "part": "V",
+  "kind": "proposition",
+  "number": 20,
+  "ref": "Arts. 245–246, 250",
+  "statement": "The autonomous territorial entities have financial autonomy in their revenues and expenditures, under the principles of sufficiency, coordination, budgetary balance, solidarity and interterritorial compensation, sustainability, responsibility and economic efficiency. The duty and power to secure macroeconomic and fiscal stability remain centralized, and regional and local governments may issue debt only as the law provides, never to finance current spending and without guarantees from the Treasury.",
+  "proof": "Political autonomy (V.P12) is empty without means to exercise it, and the competences located at the local level (V.P13) must be matched by resources. But the entities remain parts of one State whose stability they can endanger. So macroeconomic stability stays with the centre, and subnational borrowing is bounded. Q.E.D.",
+  "parent": [
+   "V.P12",
+   "V.P13"
+  ],
+  "source": "Las entidades territoriales autónomas cuentan con autonomía financiera en sus ingresos y gastos",
+  "narrative": [],
+  "scholium": "Article 250 lists the prohibition on spending borrowed funds on current expenditure twice, in letters a) and f)."
+ },
+ {
+  "id": "V.P21",
+  "part": "V",
+  "kind": "proposition",
+  "number": 21,
+  "ref": "Arts. 189, 249",
+  "statement": "The State secures to every person horizontal equity in access to public goods and services and to all State benefits, wherever they live. Hence the Administration and the territorial entities must help correct inequalities among them: compensation funds aid the entities with lower fiscal capacity, the central Administration makes direct unconditional transfers to entities whose revenue is below half the weighted average, and regions and communes above the average transfer resources to equivalent ones below it.",
+  "proof": "Financial autonomy is bound to solidarity and compensation (V.P20). Chile is a solidary republic (I.A6), and the State must secure just development among its territorial entities (I.P10). Autonomy over unequal tax bases would leave the poorer territories unable to secure equal rights, so the richer must share with the poorer. Q.E.D.",
+  "parent": [
+   "V.P20",
+   "I.A6",
+   "I.P10"
+  ],
+  "source": "transferirán recursos a aquellas equivalentes con ingresos bajo el promedio",
+  "narrative": [],
+  "scholium": "The horizontal transfer in Art. 249.5, from richer to poorer regions and communes, goes beyond the current Art. 122 common municipal fund. That fund redistributes only among municipalities."
+ },
+ {
+  "id": "V.P22",
+  "part": "V",
+  "kind": "proposition",
+  "number": 22,
+  "ref": "Art. 187 N° 2",
+  "statement": "The regional State distributes power without dividing sovereignty: the commune, the region and the indigenous autonomy govern themselves; the nearest level acts first and none is tutor of another; indigenous peoples and special territories have autonomy suited to them; the residue and macroeconomic stability stay with the centre; and solidarity binds the rich territories to the poor.",
+  "proof": "Competence runs from the local upwards without tutelage (V.P13), and the inhabitants and peoples take part in territorial decisions (V.P14). Communes (V.P15), regions (V.P16) and indigenous autonomies (V.P18) govern themselves, and the special territories have regimes of their own (V.P19). Yet the residue belongs to the centre (V.P17), and the richer entities must share with the poorer (V.P21). So power is shared among territories, but the State, and its single sovereignty, remain one. Q.E.D.",
+  "parent": [
+   "V.P13",
+   "V.P14",
+   "V.P15",
+   "V.P16",
+   "V.P17",
+   "V.P18",
+   "V.P19",
+   "V.P21"
+  ],
+  "source": "las potestades y competencias necesarias para gobernarse en atención al interés general de la república",
+  "narrative": []
+ },
+ {
+  "id": "V.P23",
+  "part": "V",
+  "kind": "proposition",
+  "number": 23,
+  "ref": "Arts. 298–299",
+  "statement": "The President conducts national defence and holds the supreme command of the Armed Forces, which the President exercises through the ministry of defence. The Armed Forces depend on that ministry and exist to safeguard the sovereignty, independence and territorial integrity of the republic against external aggression, as the Charter of the United Nations provides.",
+  "proof": "Force belongs to the State alone (V.A4), and the Armed Forces are its military instrument (V.D6); so they act only under the authority that represents the State, the President through a ministry. Chile's international relations rest on international law (I.P17), which allows force between States only in defence against aggression. Q.E.D.",
+  "parent": [
+   "V.D6",
+   "V.A4",
+   "I.P17"
+  ],
+  "source": "ante agresiones de carácter externo, según lo establecido en la Carta de Naciones Unidas",
+  "narrative": [],
+  "scholium": "The current Art. 101 says the Armed Forces 'existen para la defensa de la patria y son esenciales para la seguridad nacional'. The proposal confines their mission to external aggression and ties it to the UN Charter, and the notion of 'seguridad nacional' disappears from their mission."
+ },
+ {
+  "id": "V.P24",
+  "part": "V",
+  "kind": "proposition",
+  "number": 24,
+  "ref": "Arts. 296–297",
+  "statement": "The President conducts public security through the ministry in charge of it. The police depend on that ministry and exist to guarantee public security, give effect to the law and safeguard fundamental rights; in using force they must respect the principles of legality, necessity, precaution, proportionality, non-discrimination and accountability.",
+  "proof": "Force belongs to the State alone (V.A4), and the police are its civil instrument for internal order (V.D7). Their force is legitimate only as the State's, under the minister and within the rights the State exists to protect, so it must be used only when lawful, necessary and proportionate. Q.E.D.",
+  "parent": [
+   "V.D7",
+   "V.A4"
+  ],
+  "source": "dar eficacia al derecho y resguardar los derechos fundamentales",
+  "narrative": [],
+  "scholium": "The current Art. 101 names Carabineros and the Investigations Police. The proposal's articles on the police (Arts. 296–297) name no institution: they speak only of 'policías' and call them 'no militares'. But Art. 253 c) 4) names the 'general director de Carabineros de Chile' and the 'director general de la Policía de Investigaciones de Chile' among the officials the Congress of Deputies may impeach, and the transitional provisions name Carabineros again."
+ },
+ {
+  "id": "V.P25",
+  "part": "V",
+  "kind": "proposition",
+  "number": 25,
+  "ref": "Arts. 297 N° 3–4, 299 N° 3–4",
+  "statement": "The Armed Forces and the police are professional, hierarchical, disciplined, obedient and non-deliberative institutions, subject to controls of probity and transparency. Their members may not belong to political parties, join political, trade or union organizations, strike, or run for elected office, and their training is founded on respect for human rights.",
+  "proof": "The armed bodies hold the State's force only under civil command (V.P23, V.P24). No group, civil or military, may assume authority the Constitution does not confer (I.P23). A body that deliberated on politics, organized as a party or union, or struck would be using the State's arms to press its own will. Hence it must obey and not deliberate. Q.E.D.",
+  "parent": [
+   "V.P23",
+   "V.P24",
+   "I.P23"
+  ],
+  "source": "Son instituciones profesionales, jerarquizadas, disciplinadas, obedientes y no deliberantes.",
+  "narrative": [],
+  "scholium": "The formula 'obedientes y no deliberantes' repeats the current Art. 101. The explicit bans on unions, strikes and candidacy, the human-rights foundation of training, and the duty to promote parity are new."
+ },
+ {
+  "id": "V.P26",
+  "part": "V",
+  "kind": "proposition",
+  "number": 26,
+  "ref": "Art. 303 N° 4",
+  "statement": "Under a state of exception, the Armed Forces and the police must strictly obey the orders of the head of the state of exception in charge, who in a state of catastrophe must be a civil authority designated by the President.",
+  "proof": "Force belongs to the State alone (V.A4), and the armed bodies hold it only under the President's civil command (V.P23). They obey and do not deliberate (V.P25). An exception enlarges what the State may do, not what its armed bodies may decide, so even then they act under the authority the Constitution places over them, not as that authority. Q.E.D.",
+  "parent": [
+   "V.A4",
+   "V.P23",
+   "V.P25"
+  ],
+  "source": "Las Fuerzas Armadas y policías deberán cumplir estrictamente las órdenes de la jefa o del jefe de estado de excepción a cargo.",
+  "narrative": [],
+  "scholium": "Under the current Arts. 41–42, zones under catastrophe or emergency fall under a 'Jefe de la Defensa Nacional' designated by the President; the proposal requires that the head in a catastrophe be a civil authority (Art. 302.3). Art. 303.2 also lets the President exercise powers 'ordinariamente reservadas al nivel regional o comunal' during an exception when restoring normality requires it. This does not touch the non-tutelage principle of Art. 194, which governs relations among territorial entities; it is closer to Art. 196.2, which already lets the central Administration temporarily take over competences a regional or local entity cannot assume. Art. 303.2 differs in its trigger: the state of exception, not the entity's inability."
+ },
+ {
+  "id": "V.P27",
+  "part": "V",
+  "kind": "proposition",
+  "number": 27,
+  "ref": "Art. 295 N° 1",
+  "statement": "Force in the proposal belongs to the State alone and remains a civil instrument throughout: it is exercised only through institutions that obey and do not deliberate, under ministers of the President, for external defence or for public security within fundamental rights, and even in a state of exception it obeys a civil head.",
+  "proof": "The State holds the monopoly of legitimate force (V.A4). The police use it only within fundamental rights and under principles of legality and proportionality (V.P24). Those who bear arms obey and do not deliberate (V.P25), and in the exception they obey the head of the exception (V.P26). So at no point does force escape the Constitution, the law and human rights. Q.E.D.",
+  "parent": [
+   "V.A4",
+   "V.P24",
+   "V.P25",
+   "V.P26"
+  ],
+  "source": "conforme a esta Constitución, las leyes y con respeto a los derechos humanos",
+  "narrative": []
+ },
+ {
+  "id": "V.P28",
+  "part": "V",
+  "kind": "proposition",
+  "number": 28,
+  "ref": "Art. 383",
+  "statement": "Bills to reform the Constitution may be initiated by presidential message, by motion of deputies or regional representatives, or by popular or indigenous initiative; to be approved, they need the vote of four-sevenths of the members in office of the Congress of Deputies and of the Chamber of the Regions, and must state expressly which norm they add, modify, replace or repeal.",
+  "proof": "The Constitution is supreme (I.P21), so it may be changed only by a procedure harder than that of ordinary law. Sovereignty is exercised directly as well as through representatives (I.P3), and indigenous peoples take part in the exercise of power (I.P6). So the people and the indigenous peoples may initiate a reform, as the President and legislators may. Q.E.D.",
+  "parent": [
+   "I.P3",
+   "I.P6",
+   "I.P21"
+  ],
+  "source": "necesitará del voto conforme de las cuatro séptimas partes",
+  "narrative": [],
+  "scholium": "Four-sevenths is the current quorum (Art. 127); the 2023 proposal used three-fifths. Popular and indigenous initiative of reform are new."
+ },
+ {
+  "id": "V.P29",
+  "part": "V",
+  "kind": "proposition",
+  "number": 29,
+  "ref": "Art. 384",
+  "statement": "The President must call a ratifying referendum on reforms that substantially alter the political regime and the presidential term, the design and terms of the two chambers, the form of the regional State, the principles and fundamental rights, or the chapter on reform and replacement of the Constitution; unless the reform was approved by two-thirds of the members in office, in which case no referendum is held.",
+  "proof": "Reform by representatives requires four-sevenths (V.P28). But the people exercises sovereignty directly as well (I.P3). When a reform touches the foundations of the order, a qualified majority short of two-thirds does not suffice: the people must ratify it. Q.E.D.",
+  "parent": [
+   "V.P28",
+   "I.P3"
+  ],
+  "source": "deberá convocar a referéndum ratificatorio",
+  "narrative": [],
+  "scholium": "Three points are unclear. The text does not say who decides whether a reform alters these matters 'sustancialmente'. Article 384.4 reads as if every approved reform must go to referendum within thirty days, although 384.1 limits the duty to the listed matters. And the seventh transitional provision adds the chapters on Nature and the Environment and on Transitional Provisions to the list, but only until 11 March 2026; after that date, the permanent text protects the chapter on nature no more than any other."
+ },
+ {
+  "id": "V.P30",
+  "part": "V",
+  "kind": "proposition",
+  "number": 30,
+  "ref": "Art. 385",
+  "statement": "Ten per cent of the citizenry on the last electoral roll may present a proposal of constitutional reform to be voted in a national referendum together with the next election, and the proposal is approved if it obtains a majority in that vote.",
+  "proof": "Sovereignty resides in the people (I.D6) and is exercised directly (I.P3). The people, which gives itself the Constitution, may therefore also amend it by its own initiative and its own vote, without passing through the legislature. Q.E.D.",
+  "parent": [
+   "I.D6",
+   "I.P3"
+  ],
+  "source": "Un mínimo equivalente al diez por ciento de la ciudadanía",
+  "narrative": [],
+  "scholium": "Nothing in Art. 385 limits the subject of a popular reform, and the text does not say whether the four-sevenths rule or Art. 384 apply to it. So ten per cent of the roll and a simple majority could amend even Art. 386, although calling a Constituent Assembly under that article requires twenty-five per cent of the roll. It would be easier to rewrite the rules on replacement than to use them."
+ },
+ {
+  "id": "V.P31",
+  "part": "V",
+  "kind": "proposition",
+  "number": 31,
+  "ref": "Art. 386",
+  "statement": "The total replacement of the Constitution may be carried out only through a Constituent Assembly convened by referendum. The referendum may be called by popular initiative backed by twenty-five per cent of the electoral roll, by presidential decree approved by three-fifths of both chambers in joint session, or by a law of both chambers approved by two-thirds, and the call is approved by a majority of valid votes.",
+  "proof": "Reform changes the Constitution from within (V.P28), but sovereignty resides in the people (I.D6), and no individual and no sector may arrogate its exercise (I.P3.C1). Only the people may decide to replace the whole, and only a body it elects for that purpose may draft the replacement. Q.E.D.",
+  "parent": [
+   "V.P28",
+   "I.D6",
+   "I.P3.C1"
+  ],
+  "source": "El reemplazo total de la Constitución solo podrá realizarse a través de una Asamblea Constituyente convocada por medio de un referéndum.",
+  "narrative": [],
+  "scholium": "The current Constitution contains no permanent procedure for its replacement; the 2020–2023 processes were each opened by an ad hoc reform (current Arts. 130 and 144). The 2023 proposal had none either. The 2022 proposal makes replacement a standing procedure, and the only lawful route to a new text."
+ },
+ {
+  "id": "V.P32",
+  "part": "V",
+  "kind": "proposition",
+  "number": 32,
+  "ref": "Arts. 387–388",
+  "statement": "The Constituent Assembly is composed with parity and territorial equity, with independents and party members on equal terms and with seats reserved for indigenous peoples and nations; it sits for no less than eighteen months and dissolves by operation of law once it delivers its proposal, which is submitted to a referendum and is approved by more than half the valid votes.",
+  "proof": "The Assembly's only function is to draft (V.D8), and the people alone may decide on replacement (V.P31); so it must end with its draft, and the draft must return to the people. Since the indigenous peoples take part in the exercise of power (I.P6) and collegiate organs are composed with parity (I.P7), the Assembly is no exception. Q.E.D.",
+  "parent": [
+   "V.D8",
+   "V.P31",
+   "I.P6",
+   "I.P7"
+  ],
+  "source": "la Asamblea Constituyente se disolverá de pleno derecho",
+  "narrative": [],
+  "scholium": "Unlike the current Art. 135, which barred the Convention from assuming sovereignty or other powers and kept the Constitution in force until the new one, the proposal does not limit the Assembly's powers except through 'única función'. It sets no internal quorum, such as the Convention's two-thirds (Art. 133), and leaves the rest to a law."
+ },
+ {
+  "id": "V.P33",
+  "part": "V",
+  "kind": "proposition",
+  "number": 33,
+  "ref": "Disp. transitoria primera",
+  "statement": "The Constitution enters into force on its publication in the Diario Oficial within ten days of its promulgation, and from that date the 1980 Constitution, whose consolidated text is in Supreme Decree No. 100 of 2005, is repealed with its later reforms and its interpretive laws, save the rules of the transitional provisions.",
+  "proof": "The Constitution is supreme (I.P21), and two supreme norms cannot be in force at once. So the new text must take effect at a fixed date and, on that same date, repeal the text it replaces. Q.E.D.",
+  "parent": [
+   "I.P21"
+  ],
+  "source": "A partir de esta fecha quedará derogada la Constitución Política de la República de 1980",
+  "narrative": [],
+  "scholium": "The proposal was rejected in the plebiscite of 4 September 2022, so this clause never took effect. The second transitional provision kept all existing legislation in force until it was repealed or declared contrary to the Constitution."
+ },
+ {
+  "id": "V.P34",
+  "part": "V",
+  "kind": "proposition",
+  "number": 34,
+  "ref": "Ch. XI; Disp. transitoria primera",
+  "statement": "The proposal governs its own change, on two tracks. It may be reformed by four-sevenths of both chambers, with the people ratifying any reform of its foundations unless two-thirds concur, or by the people directly on the initiative of a tenth of the roll. It may be replaced only by a Constituent Assembly that the people convenes and whose draft the people approves. And it takes its own place by repealing its predecessor on the day of publication.",
+  "proof": "The Constitution is supreme (I.P21), and no organ may assume a power it does not confer (I.P23); so every power to change the Constitution is a power the Constitution itself grants. It grants reform by a qualified majority (V.P28), with the people as ratifier when the foundations are touched (V.P29) or as author on its own initiative (V.P30). It grants replacement only through an Assembly the people convenes (V.P31) and whose work the people approves (V.P32). And the proposal enters the order by displacing its predecessor at a fixed moment (V.P33), so that at no time are there two Constitutions or none. Q.E.D.",
+  "parent": [
+   "V.P28",
+   "V.P29",
+   "V.P30",
+   "V.P31",
+   "V.P32",
+   "V.P33",
+   "I.P21",
+   "I.P23"
+  ],
+  "source": "y el capítulo de reforma y reemplazo de la Constitución",
+  "narrative": [],
+  "scholium": "The 2023 proposal recognized only reform, by three-fifths, and offered no route to its own replacement. The 2022 proposal has three routes: reform by Congress, reform by the people, and replacement by an elected Assembly. It also protects the chapter that contains them, by requiring a referendum to change it. No content is unamendable in either proposal."
+ }
+]

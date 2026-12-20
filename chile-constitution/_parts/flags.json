@@ -1,0 +1,101 @@
+{
+ "I.P14": {
+  "kind": "contradiction",
+  "with": [],
+  "note": "Art. 14 is internally inconsistent: its first paragraph (as amended by Law 21.773, 2025) lets foreigners vote only after more than ten uninterrupted years counted from definitive residence, while the unamended second paragraph grants the same right after more than five years. The statement's 'long enough' hides two incompatible thresholds for the same right.",
+  "note_es": "El art. 14 es internamente contradictorio: su inciso primero (modificado por la Ley 21.773, de 2025) exige a los extranjeros más de diez años ininterrumpidos de avecindamiento, contados desde la residencia definitiva, mientras el inciso segundo, no modificado, les otorga el mismo derecho de sufragio tras más de cinco años. La expresión 'el tiempo suficiente' del enunciado encubre dos umbrales incompatibles para un mismo derecho."
+ },
+ "III.P10": {
+  "kind": "contradiction",
+  "with": [
+   "III.P15"
+  ],
+  "note": "Art. 39 says the exercise of constitutional rights may be affected only in the listed states of exception, yet Art. 32 No. 21, after declaring that the Armed Forces' protection of critical infrastructure restricts no right, goes on to regulate the 'afectaciones' that may occur under it, which are affectations outside any state of exception.",
+  "note_es": "El art. 39 dispone que el ejercicio de los derechos constitucionales sólo puede ser afectado bajo las situaciones de excepción que enumera; sin embargo, el art. 32 N° 21, tras declarar que la protección de la infraestructura crítica por las Fuerzas Armadas no implica restricción de derechos, regula a continuación las 'afectaciones' que pueden producirse en su ejercicio, esto es, afectaciones fuera de todo estado de excepción."
+ },
+ "III.P15": {
+  "kind": "contradiction",
+  "with": [
+   "III.P10",
+   "V.P2"
+  ],
+  "note": "Art. 32 No. 21 denies any restriction of rights but then admits 'afectaciones' framed in public-order powers outside a state of exception, against Art. 39 (III.P10). It also gives an Armed Forces general command over Carabineros and the PDI and responsibility for public order, while Art. 101 assigns public order to the police under the Ministry of Public Security and the Armed Forces to the defence of the homeland (V.P2).",
+  "note_es": "El art. 32 N° 21 niega toda restricción de derechos, pero luego admite 'afectaciones' enmarcadas en facultades de resguardo del orden público fuera de un estado de excepción, en tensión con el art. 39 (III.P10). Además, entrega a un oficial general de las Fuerzas Armadas el mando de Carabineros y de la PDI y la responsabilidad del orden público, mientras el art. 101 confía el orden público a las policías, dependientes del Ministerio encargado de la Seguridad Pública, y a las Fuerzas Armadas la defensa de la patria (V.P2)."
+ },
+ "V.P2": {
+  "kind": "contradiction",
+  "with": [
+   "III.P15"
+  ],
+  "note": "Art. 101 makes Carabineros and the PDI the public force charged with public order, dependent on the Ministry of Public Security, while Art. 32 No. 21 places them under the command of an Armed Forces general responsible for public order outside any state of exception.",
+  "note_es": "El art. 101 hace de Carabineros y la PDI la fuerza pública encargada del orden público, dependiente del Ministerio encargado de la Seguridad Pública, mientras el art. 32 N° 21 las somete al mando de un oficial general de las Fuerzas Armadas responsable del orden público fuera de todo estado de excepción."
+ },
+ "I.P8": {
+  "kind": "contradiction",
+  "with": [
+   "V.P5"
+  ],
+  "note": "Art. 8 allows the reserve or secrecy of State acts only by a law of qualified quorum and only on listed grounds, but Art. 107 lets a simple majority of the National Security Council keep its minutes secret, with no law and no stated ground.",
+  "note_es": "El art. 8 permite establecer la reserva o secreto de los actos de los órganos del Estado sólo mediante ley de quórum calificado y por las causales que señala; en cambio, el art. 107 faculta a la mayoría de los miembros del Consejo de Seguridad Nacional para declarar reservadas sus actas, sin ley y sin expresión de causal."
+ },
+ "V.P5": {
+  "kind": "contradiction",
+  "with": [
+   "I.P8"
+  ],
+  "note": "The proof grounds the publicity of the Council's minutes on I.P8 (Art. 8), but Art. 107 lets the Council's own majority make them secret, bypassing Art. 8's requirement of a qualified-quorum law and specified grounds.",
+  "note_es": "La demostración funda la publicidad de las actas del Consejo en I.P8 (art. 8), pero el art. 107 permite que la propia mayoría del Consejo las declare reservadas, eludiendo la exigencia del art. 8 de una ley de quórum calificado y de causales determinadas."
+ },
+ "IV.P1": {
+  "kind": "contradiction",
+  "with": [
+   "III.P20"
+  ],
+  "note": "Art. 76 forbids Congress 'en caso alguno' to exercise judicial functions, yet Art. 53 No. 1 has the Senate decide, as a jury, whether the accused (superior judges included) is guilty of a 'delito, infracción o abuso de poder', with removal and disqualification as effects, and Art. 53 No. 3 gives it jurisdiction over competence disputes with the superior courts.",
+  "note_es": "El art. 76 prohíbe al Congreso 'en caso alguno' ejercer funciones judiciales; no obstante, el art. 53 N° 1 encarga al Senado resolver, como jurado, si el acusado (incluidos los magistrados de los tribunales superiores) es culpable del 'delito, infracción o abuso de poder' imputado, con destitución e inhabilidad como efectos, y el art. 53 N° 3 le atribuye el conocimiento de las contiendas de competencia con los tribunales superiores de justicia."
+ },
+ "III.P20": {
+  "kind": "contradiction",
+  "with": [
+   "IV.P1"
+  ],
+  "note": "The Senate's judgment of a constitutional accusation (Art. 53 No. 1), a declaration of guilt with removal and five-year disqualification, is in tension with Art. 76's bar on Congress exercising judicial functions in any case (IV.P1).",
+  "note_es": "El juzgamiento de la acusación constitucional por el Senado (art. 53 N° 1), que declara la culpabilidad con destitución e inhabilidad por cinco años, está en tensión con la prohibición del art. 76 de que el Congreso ejerza, en caso alguno, funciones judiciales (IV.P1)."
+ },
+ "I.P13.C1": {
+  "kind": "weak",
+  "with": [],
+  "note": "Compulsory voting does not follow from suffrage being personal, equal and secret (Art. 15, first paragraph): the obligation is a separate paragraph added by Law 21.524 (2023, footnote 22), and the same first paragraph coexisted with voluntary voting before that. The corollary rests on an unstated premise ('the vote is a duty').",
+  "note_es": "La obligatoriedad del sufragio no se sigue de que éste sea personal, igualitario y secreto (art. 15, inciso primero): la obligación es un inciso distinto, incorporado por la Ley 21.524 (2023, nota 22), y el mismo inciso primero coexistió antes con el voto voluntario. El corolario descansa en una premisa no explicitada ('el voto es un deber')."
+ },
+ "II.P22.C1": {
+  "kind": "weak",
+  "with": [],
+  "note": "That the State may engage in business only under a qualified-quorum law and under common law (Art. 19 No. 21, second paragraph) does not follow from the person's right to carry on economic activity; a private freedom does not by itself exclude or condition State activity. It is an independent decree (the subsidiarity choice), so 'follows from II.P22' is a stretch.",
+  "note_es": "Que el Estado sólo pueda desarrollar actividades empresariales autorizado por ley de quórum calificado y sometido a la legislación común (art. 19 N° 21, inciso segundo) no se deduce del derecho de las personas a desarrollar actividades económicas: una libertad de los particulares no excluye ni condiciona por sí sola la actividad estatal. Se trata de una decisión autónoma del constituyente (la opción subsidiaria), por lo que derivarla de II.P22 es forzado."
+ },
+ "II.P30": {
+  "kind": "weak",
+  "with": [],
+  "note": "The proof's premise, that an unenforceable right is not secured in its essence, would also imply that Art. 19 Nos. 9, 10 and 18 are not secured at all, so it proves too much.",
+  "note_es": "La premisa de la demostración (un derecho no exigible no está asegurado en su esencia) implicaría que los números 9, 10 y 18 del art. 19 no están asegurados, de modo que prueba demasiado."
+ },
+ "III.P4": {
+  "kind": "weak",
+  "with": [],
+  "note": "The scholium presents 'the law is the exception, the decree the residual rule' as the Constitution's model, but Art. 63 No. 20 extends the domain of law to every general and binding norm establishing the essential bases of a legal order, which leaves the size of the residual regulatory power open; this is a contested doctrinal reading, not something the text settles.",
+  "note_es": "El escolio presenta 'la ley como excepción y el decreto como regla residual' como el modelo de la Constitución, pero el art. 63 N° 20 extiende el dominio legal a toda norma de carácter general y obligatorio que estatuya las bases esenciales de un ordenamiento jurídico, lo que deja abierta la extensión de la potestad reglamentaria autónoma; se trata de una lectura doctrinaria discutida y no de algo que el texto zanje."
+ },
+ "III.P33": {
+  "kind": "weak",
+  "with": [],
+  "note": "The statement says Ministers can be removed by accusation 'for unconstitutional acts' and the proof 'only for juridical, not political, faults', but Art. 52 No. 2(b) also lists gravely compromising the honour or security of the Nation and leaving the laws unexecuted, grounds that are not purely juridical. 'Never by a vote of confidence' is inferred from silence, not stated.",
+  "note_es": "El enunciado sostiene que los Ministros pueden ser removidos por acusación 'por actos inconstitucionales' y la demostración, 'sólo por faltas jurídicas y no políticas', pero el art. 52 N° 2 letra b) incluye también haber comprometido gravemente el honor o la seguridad de la Nación y haber dejado las leyes sin ejecución, causales que no son puramente jurídicas. La exclusión de todo voto de confianza se infiere del silencio del texto, no de una norma expresa."
+ },
+ "V.P23": {
+  "kind": "weak",
+  "with": [],
+  "note": "Art. 135 binds the new text to respect all international treaties ratified and in force and final judicial rulings, but the proof grounds the treaty limit on I.P5, which concerns only essential rights (human-rights treaties), and cites no parent for the respect owed to res judicata.",
+  "note_es": "El art. 135 obliga a la nueva Constitución a respetar todos los tratados internacionales ratificados por Chile y vigentes, así como las sentencias judiciales firmes y ejecutoriadas, pero la demostración funda el límite de los tratados en I.P5, que se refiere sólo a los derechos esenciales (tratados de derechos humanos), y no cita antecedente alguno para el respeto a la cosa juzgada."
+ }
+}

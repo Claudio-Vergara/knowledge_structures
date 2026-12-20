@@ -1,0 +1,7 @@
+{
+ "I":   {"label": "Part I",   "subtitle": "Of Foundations, Concessions and Permits",     "label_es": "Parte I",   "subtitle_es": "De los fundamentos, las concesiones y los permisos"},
+ "II":  {"label": "Part II",  "subtitle": "Of Coordination, Operation and Supply",       "label_es": "Parte II",  "subtitle_es": "De la coordinación, la operación y el suministro"},
+ "III": {"label": "Part III", "subtitle": "Of Transmission",                             "label_es": "Parte III", "subtitle_es": "De la transmisión"},
+ "IV":  {"label": "Part IV",  "subtitle": "Of Tariffs",                                  "label_es": "Parte IV",  "subtitle_es": "De las tarifas"},
+ "V":   {"label": "Part V",   "subtitle": "Of the Expert Panel, Penalties and Transition", "label_es": "Parte V",   "subtitle_es": "Del Panel de Expertos, las penas y el régimen transitorio"}
+}

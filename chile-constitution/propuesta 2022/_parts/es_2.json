@@ -1,0 +1,251 @@
+{
+ "II.D1": {
+  "statement": "Por derechos fundamentales entiendo los derechos inherentes a la persona humana, que son universales, inalienables, indivisibles e interdependientes.",
+  "proof": null
+ },
+ "II.D2": {
+  "statement": "Por derecho a la igualdad entiendo el derecho que comprende la igualdad sustantiva, la igualdad ante la ley y la no discriminación.",
+  "proof": null
+ },
+ "II.D3": {
+  "statement": "Por proceso razonable y justo entiendo el que se realiza ante el tribunal competente, independiente e imparcial, establecido con anterioridad por la ley, en que la persona es oída y juzgada en igualdad de condiciones y dentro de un plazo razonable, y que termina en una sentencia fundada contra la cual procede un recurso adecuado y efectivo.",
+  "proof": null
+ },
+ "II.D4": {
+  "statement": "Por educación entiendo un proceso de formación y aprendizaje permanente a lo largo de la vida, indispensable para el ejercicio de los demás derechos y para la actividad científica, tecnológica, económica y cultural del país.",
+  "proof": null
+ },
+ "II.D5": {
+  "statement": "Por libertad sindical entiendo el derecho de las trabajadoras y los trabajadores, tanto del sector público como del privado, que comprende el derecho a la sindicalización, a la negociación colectiva y a la huelga.",
+  "proof": null
+ },
+ "II.D6": {
+  "statement": "Por derecho al cuidado entiendo el derecho a cuidar, a ser cuidada y a cuidarse desde el nacimiento hasta la muerte.",
+  "proof": null
+ },
+ "II.D7": {
+  "statement": "Por cosas inapropiables entiendo aquellas que la naturaleza ha hecho comunes a todas las personas y las que la Constitución o la ley declaren inapropiables.",
+  "proof": null
+ },
+ "II.A1": {
+  "statement": "Las personas naturales son titulares de derechos fundamentales, y los derechos podrán ser ejercidos y exigidos individual o colectivamente.",
+  "proof": null
+ },
+ "II.A2": {
+  "statement": "El pleno ejercicio de los derechos fundamentales es esencial para la vida digna de las personas y los pueblos, la democracia, la paz y el equilibrio de la naturaleza.",
+  "proof": null
+ },
+ "II.A3": {
+  "statement": "En Chile no hay persona ni grupo privilegiado, y queda prohibida toda forma de esclavitud.",
+  "proof": null
+ },
+ "II.P1": {
+  "statement": "Los pueblos y naciones indígenas son titulares de derechos fundamentales colectivos.",
+  "proof": "Las personas son titulares de derechos y pueden ejercerlos colectivamente (II.A1). Pero los pueblos preexisten al Estado (I.A7), y el Estado debe garantizar su libre determinación y los derechos colectivos de que son titulares (I.P5). Un derecho que ejerce un pueblo en cuanto tal, y no solo sus integrantes en conjunto, requiere un titular colectivo. Luego los pueblos mismos son titulares de derechos. Q.E.D.",
+  "scholium": "La Constitución vigente no reconoce titulares colectivos de derechos; su Art. 19 asegura los derechos «a todas las personas». El Art. 18 de la propuesta reconoce tres clases de titulares: las personas naturales, los pueblos y la naturaleza (II.P2)."
+ },
+ "II.P2": {
+  "statement": "La naturaleza es titular de los derechos reconocidos en la Constitución que le sean aplicables, en especial del derecho a que se respete y proteja su existencia, y a la regeneración, mantención y restauración de sus funciones y equilibrios dinámicos; el Estado debe garantizarlos y promoverlos.",
+  "proof": "Las personas y los pueblos forman con la naturaleza un conjunto inseparable (I.A4), y la acción del Estado debe mantener el equilibrio con ella (I.P11). Ese equilibrio podría transarse si la naturaleza fuese solo objeto de los derechos humanos; queda asegurado únicamente si ella misma tiene un título. Luego la naturaleza es titular de derechos. Q.E.D.",
+  "scholium": "«Que le sean aplicables» deja abierto cuáles son esos derechos; el Art. 103 fija solo un núcleo. La legitimación para defenderlos la da el Art. 119 N° 8 (II.P35.C1)."
+ },
+ "II.P3": {
+  "statement": "El Estado debe respetar, promover, proteger y garantizar el pleno ejercicio y satisfacción de los derechos fundamentales, sin discriminación, así como adoptar las medidas necesarias para eliminar todos los obstáculos que entorpezcan su realización.",
+  "proof": "La protección y garantía de los derechos es el fundamento del Estado (I.P1), y este debe generar las condiciones y proveer los bienes y servicios para su igual goce (I.P2). Los derechos son universales e indivisibles (II.D1), y su pleno ejercicio es esencial para la vida digna (II.A2). Luego el deber del Estado no es solo abstenerse sino satisfacer, y remover lo que lo impide. Q.E.D."
+ },
+ "II.P3.C1": {
+  "statement": "De ahí que toda persona, institución, asociación o grupo deba respetar los derechos fundamentales, conforme a la Constitución y la ley.",
+  "proof": "Se sigue de II.P3: un Estado obligado a eliminar todo obstáculo a los derechos no puede dejar al poder privado libre para serlo."
+ },
+ "II.P4": {
+  "statement": "El Estado debe adoptar todas las medidas necesarias para lograr de manera progresiva la plena satisfacción de los derechos fundamentales, y ninguna de ellas podrá tener un carácter regresivo que disminuya, menoscabe o impida injustificadamente su ejercicio; el financiamiento de las prestaciones estatales vinculadas a esos derechos propenderá a la progresividad.",
+  "proof": "El Estado debe asegurar la plena satisfacción de los derechos (II.P3) proveyendo bienes y servicios (I.P2), que no pueden proveerse todos de una vez. Como el pleno ejercicio es esencial para la vida digna (II.A2), lo alcanzado no debe perderse. Luego la satisfacción avanza paso a paso y no puede retroceder. Q.E.D.",
+  "scholium": "Dos tensiones. (1) El Art. 20 hace progresiva la satisfacción, mientras el Art. 119 permite acudir a un tribunal que adoptará «de inmediato» las providencias necesarias para restablecer el imperio del derecho (II.P35). La inmediatez se refiere a amparar el «legítimo ejercicio» de un derecho frente a un acto u omisión, no a su plena satisfacción, y la acción procede solo cuando no hay otra disponible. Aun así, el texto no dice hasta dónde puede llegar el juez cuando la omisión reclamada es que el Estado no ha provisto un derecho social cuya plena satisfacción aún no es debida. (2) La prohibición de regresividad está calificada por «injustificadamente»: una regresión justificada se permite, y el texto no da criterio de justificación. El Capítulo II carece de una cláusula general de límites como el Art. 19 N° 26 vigente (no afectar los derechos «en su esencia»). La única autorización general para restringir es la ambiental del Art. 106 (II.P33). «Propenderá a la progresividad» en el N° 2 puede significar aumento progresivo del financiamiento o incidencia progresiva de los tributos que lo pagan; el texto no lo dice."
+ },
+ "II.P5": {
+  "statement": "Toda persona tiene derecho a la vida y a la integridad personal, física, psicosocial, sexual y afectiva; ninguna persona puede ser condenada a muerte o ejecutada, sometida a torturas, ni a penas o tratos crueles, inhumanos o degradantes.",
+  "proof": "Las personas nacen y permanecen iguales en dignidad (I.A2) y son titulares de derechos fundamentales que les son inherentes (II.D1, II.A1). La vida y la integridad son condición de todo otro derecho, y un derecho inalienable no puede quitarse a título de pena. Luego la vida se protege y la pena de muerte se suprime. Q.E.D.",
+  "scholium": "El Art. 19 N° 1 vigente admite la pena de muerte por delito contemplado en ley de quórum calificado y agrega «La ley protege la vida del que está por nacer». La propuesta suprime ambas cosas. El Art. 21 calla sobre el que está por nacer, y así coexiste con el Art. 61 (II.P15)."
+ },
+ "II.P6": {
+  "statement": "Ninguna persona será sometida a desaparición forzada, y toda víctima tiene derecho a ser buscada; la desaparición forzada, la tortura, los crímenes de guerra, los de lesa humanidad, el genocidio y el crimen de agresión son imprescriptibles e inamnistiables, y las víctimas tienen derecho a la verdad, la justicia, la reparación integral y la memoria.",
+  "proof": "Estos crímenes son los atentados más graves contra la vida y la integridad (II.P5), y el Estado debe prevenir, investigar, sancionar y reparar integralmente las violaciones a los derechos humanos (I.P20). Una violación que el tiempo o la amnistía pudieran extinguir sería una que el Estado no necesita investigar ni reparar. Luego no pueden extinguirse. Q.E.D.",
+  "scholium": "La Constitución vigente no contiene reglas sobre imprescriptibilidad ni amnistía. El Art. 24 N° 3 agrega que la investigación «no será susceptible de impedimento alguno», lo que, leído literalmente, impediría incluso la cosa juzgada del Art. 111 letra h) (non bis in idem)."
+ },
+ "II.P7": {
+  "statement": "Toda persona tiene derecho a la igualdad: el Estado garantiza la igualdad sustantiva y la igualdad de género, asegura la igualdad de trato y oportunidades, y está prohibida toda forma de discriminación, en especial por los motivos enumerados y cualquier otro que tenga por objeto o resultado anular o menoscabar la dignidad humana o el goce y ejercicio de los derechos.",
+  "proof": "La igualdad sustantiva es un valor intrínseco (I.A3), y no hay persona ni grupo privilegiado (II.A3). La sola igualdad ante la ley dejaría intacta la desventaja real; por eso el derecho comprende la igualdad sustantiva y la no discriminación (II.D2). Luego el Estado debe garantizarla de hecho, y toda discriminación está prohibida. Q.E.D.",
+  "scholium": "El Art. 19 N° 2 vigente asegura la igualdad ante la ley y prohíbe establecer «diferencias arbitrarias». La propuesta enumera los motivos de discriminación (más de veinte) y agrega la igualdad sustantiva como garantía a cargo del Estado."
+ },
+ "II.P7.C1": {
+  "statement": "De ahí que el Estado adoptará todas las medidas necesarias, incluidos los ajustes razonables, para corregir y superar la desventaja o el sometimiento de una persona o grupo, considerando especialmente los casos en que confluyan varios motivos.",
+  "proof": "Se sigue de II.P7: la igualdad sustantiva no puede garantizarse sin medidas que traten de modo distinto a quien está en desventaja."
+ },
+ "II.P8": {
+  "statement": "Niñas, niños y adolescentes son titulares de los derechos establecidos en la Constitución y en los tratados de derechos humanos; el Estado tiene el deber prioritario de promover, respetar y garantizar sus derechos, resguardando su interés superior, su autonomía progresiva y su derecho a ser escuchados.",
+  "proof": "Niñas, niños y adolescentes son personas naturales y, por tanto, titulares de derechos (II.A1). El Estado debe garantizar el pleno ejercicio de los derechos y eliminar los obstáculos (II.P3), y la dependencia propia de la niñez es uno de ellos. Luego el deber del Estado hacia ellos es prioritario. Q.E.D."
+ },
+ "II.P9": {
+  "statement": "Los pueblos y naciones indígenas y sus integrantes, en virtud de su libre determinación, tienen derecho al pleno ejercicio de sus derechos colectivos e individuales, en especial a la autonomía, al autogobierno, a su propia cultura, a la identidad, cosmovisión, patrimonio y lengua, al reconocimiento y protección de sus tierras, territorios y recursos, y al reconocimiento de sus instituciones, jurisdicciones y autoridades propias.",
+  "proof": "Los pueblos son titulares de derechos colectivos (II.P1), y el Estado debe garantizar su libre determinación (I.P5). La libre determinación se ejerce mediante la autonomía, el autogobierno y las instituciones, cultura y tierras propias del pueblo. Luego esos son sus contenidos. Q.E.D."
+ },
+ "II.P10": {
+  "statement": "Los pueblos y naciones indígenas tienen derecho a ser consultados previamente a la adopción de medidas administrativas y legislativas que les afectasen, y el Estado garantiza los medios para su efectiva participación, a través de sus instituciones representativas, de forma previa y libre, mediante procedimientos apropiados, informados y de buena fe.",
+  "proof": "Los pueblos tienen derecho a la libre determinación y al autogobierno (II.P9), y el Estado debe asegurar su participación efectiva en el ejercicio del poder (I.P6). Una medida que los afecta, adoptada sin oírlos, dispondría de sus asuntos desde fuera. Luego deben ser consultados previamente. Q.E.D.",
+  "scholium": "La Constitución vigente no contiene una cláusula de consulta. El artículo exige consulta, no consentimiento, de modo que la objeción de un pueblo no obliga al órgano que consulta. Ello no se aviene del todo con la «libre determinación» del Art. 34, que sugiere un poder de decisión."
+ },
+ "II.P11": {
+  "statement": "El Estado reconoce y garantiza el derecho de los pueblos y naciones indígenas a sus tierras, territorios y recursos; la propiedad de las tierras indígenas goza de especial protección, y la restitución constituye un mecanismo preferente de reparación, de utilidad pública e interés general.",
+  "proof": "Las tierras y territorios pertenecen a los contenidos de la libre determinación (II.P9). Donde fueron despojados, el Estado debe reparación integral (I.P20), y la reparación más plena de una cosa quitada es devolverla. Luego la restitución es el mecanismo preferente. Q.E.D.",
+  "scholium": "Declarar la restitución «de utilidad pública e interés general» emplea las mismas palabras que, según el Art. 78 N° 3, autorizan una expropiación (II.P31). Parece preparar la expropiación de tierras hoy en manos de particulares para restituirlas, con la indemnización por el justo precio del Art. 78 N° 4, aunque el texto no lo dice expresamente. El Art. 58 agrega el reconocimiento y la protección del uso tradicional de las aguas en territorios indígenas."
+ },
+ "II.P12": {
+  "statement": "Toda persona tiene derecho a la libertad de pensamiento, de conciencia, de religión y de cosmovisión, que incluye la libertad de profesar y cambiar de religión o creencias y su libre ejercicio en el espacio público o en el privado; las agrupaciones religiosas y espirituales pueden organizarse como personas jurídicas, pero tienen prohibida toda forma de lucro.",
+  "proof": "El Estado es laico y garantiza la libertad de religión y de creencias espirituales (I.P12). Toda persona natural es titular de derechos fundamentales (II.A1), y la convicción íntima es el más personal de ellos. Luego cada persona puede pensar, creer y cambiar de creencia libremente. Q.E.D.",
+  "scholium": "Junto a la religión se agrega la «cosmovisión», en línea con las de los pueblos indígenas del Art. 34. El Art. 19 N° 6 vigente sujeta el ejercicio de los cultos a «la moral, a las buenas costumbres o al orden público»; el Art. 67 suprime ese límite."
+ },
+ "II.P13": {
+  "statement": "Toda persona tiene derecho a la privacidad personal, familiar y comunitaria; los recintos privados son inviolables y solo puede entrarse en ellos con orden judicial previa, salvo flagrancia; toda documentación y comunicación privada, incluidos sus metadatos, solo puede interceptarse con orden judicial previa.",
+  "proof": "La privacidad es un derecho de la persona (II.A1), y los derechos son inalienables (II.D1). Una intromisión decidida por la misma autoridad que la quiere dejaría el derecho a merced de ella. Luego solo un juez puede autorizarla previamente. Q.E.D.",
+  "scholium": "Frente al Art. 19 N° 5 vigente, la propuesta agrega la privacidad «comunitaria» y los metadatos. Su propio Art. 87 añade un derecho distinto a la autodeterminación informativa y a la protección de datos personales."
+ },
+ "II.P14": {
+  "statement": "Toda persona, natural o jurídica, tiene derecho a la libertad de expresión y opinión, en cualquier forma y por cualquier medio, que comprende la libertad de buscar, recibir y difundir informaciones e ideas; no existirá censura previa, sino únicamente las responsabilidades ulteriores que determine la ley.",
+  "proof": "Las personas nacen y permanecen libres (I.A2) y son titulares de derechos fundamentales (II.A1). Una libertad que necesita permiso antes de hablar no es libertad. Luego no hay censura previa, sino solo responsabilidad posterior. Q.E.D."
+ },
+ "II.P15": {
+  "statement": "Toda persona tiene derecho a la autonomía personal y al libre desarrollo de su personalidad y de sus proyectos de vida, y es titular de derechos sexuales y reproductivos, que comprenden el derecho a decidir libremente sobre el propio cuerpo; el Estado asegura a todas las mujeres y personas con capacidad de gestar las condiciones para un embarazo, una interrupción voluntaria del embarazo, un parto y una maternidad voluntarios y protegidos.",
+  "proof": "Las personas son libres (I.A2) y titulares de derechos propios (II.A1); quien no pudiera decidir sobre su propio cuerpo no sería libre. La igualdad sustantiva y de género (II.P7) exige que esa decisión se garantice a quienes pueden gestar, que son quienes soportan sus consecuencias. Q.E.D.",
+  "scholium": "La Constitución vigente no dice nada semejante y, en cambio, protege «la vida del que está por nacer» (Art. 19 N° 1). La relación con el derecho a la vida del Art. 21 (II.P5) no queda resuelta en el texto. El Art. 21 no nombra titular antes del nacimiento, y el N° 3 del Art. 61 remite a la ley la regulación del derecho, sin decir si esta puede fijar plazos o causales."
+ },
+ "II.P16": {
+  "statement": "Toda persona tiene derecho al pleno acceso a la justicia y a requerir de los tribunales la tutela efectiva de sus derechos e intereses legítimos, de manera oportuna y eficaz; el Estado debe remover los obstáculos sociales, culturales y económicos que lo impidan, y asegura asesoría jurídica gratuita a quien no pueda obtenerla por sí mismo.",
+  "proof": "El Estado debe garantizar el ejercicio de los derechos y remover sus obstáculos (II.P3). Un derecho que ningún tribunal ampara no está garantizado, y un tribunal al que solo llegan quienes tienen medios vulnera la igualdad sustantiva (II.P7). Luego el acceso a la justicia es un derecho, y sus obstáculos deben removerse. Q.E.D."
+ },
+ "II.P17": {
+  "statement": "Toda persona tiene derecho a un proceso razonable y justo en que se salvaguarden las garantías de la Constitución, la ley y los tratados ratificados, incluido el derecho a defensa jurídica, que ninguna autoridad podrá impedir.",
+  "proof": "El acceso a la justicia (II.P16) sería vacío si el proceso que le sigue fuera arbitrario. Sus garantías son las de un proceso razonable y justo (II.D3). Luego toda persona tiene derecho a él. Q.E.D.",
+  "scholium": "El Art. 19 N° 3 vigente encarga al legislador establecer «las garantías de un procedimiento y una investigación racionales y justos». El Art. 109 enuncia las garantías en la propia Constitución (independencia, igualdad de condiciones, plazo razonable, sentencia fundada, recurso)."
+ },
+ "II.P18": {
+  "statement": "Ninguna persona puede ser privada de su libertad arbitrariamente; el arresto o la detención requiere orden judicial, salvo delito flagrante, y la persona detenida debe ser puesta a disposición del tribunal dentro de veinticuatro horas; se presume la inocencia, la libertad es la regla general y las medidas cautelares son excepcionales, y nadie puede ser condenado por un hecho que no esté descrito antes como delito por una ley clara y precisa.",
+  "proof": "La libertad personal es un derecho de la persona (II.A1). Su privación es el efecto más grave que puede tener un proceso, por lo que debe cumplir las garantías del proceso justo (II.P17) antes, y no después, de recaer sobre alguien. Luego orden judicial, control judicial pronto, presunción de inocencia y ley penal previa y precisa. Q.E.D.",
+  "scholium": "El Art. 111 letra g) hace de la libertad «la regla general» y de las medidas cautelares personales algo «excepcional, temporal y proporcional». El Art. 19 N° 7 letra e) vigente dice solo que la libertad del imputado procede salvo que la detención sea necesaria. El Art. 110 N° 5 mantiene la única excepción a la prohibición de prisión por deudas: los deberes alimentarios."
+ },
+ "II.P19": {
+  "statement": "Toda persona tiene derecho a la educación, que es un deber primordial e ineludible del Estado; la educación es de acceso universal en todos sus niveles y obligatoria desde el nivel básico hasta la educación media inclusive, y sus fines incluyen la construcción del bien común, la justicia social y el respeto de los derechos humanos y de la naturaleza.",
+  "proof": "La educación es indispensable para el ejercicio de los demás derechos (II.D4). El Estado debe garantizar el pleno ejercicio de los derechos (II.P3) y proveer los servicios que su goce requiere (I.P2). Luego la educación es a la vez un derecho de toda persona y un deber primordial del Estado. Q.E.D."
+ },
+ "II.P20": {
+  "statement": "El Sistema Nacional de Educación está integrado por los establecimientos creados o reconocidos por el Estado, todos de carácter democrático, sin discriminación en su acceso y con prohibición de toda forma de lucro; la educación pública es su eje estratégico, y el Estado debe articular y financiar, de forma permanente, directa y suficiente mediante aportes basales, un Sistema de Educación Pública laico y gratuito.",
+  "proof": "La educación es deber primordial del Estado (II.P19). El Estado lo cumple de modo más directo mediante sus propios establecimientos, que, siendo el Estado laico (I.D9), deben ser laicos; y, debiendo ser de acceso universal, gratuitos. Los establecimientos que el Estado reconoce se incorporan al mismo sistema y deben servir a sus fines, no al lucro. Luego la educación pública es el eje del sistema. Q.E.D.",
+  "scholium": "La prohibición de lucro obliga a toda institución del Sistema, pública o privada, y por tanto a todo establecimiento particular reconocido por el Estado. El Art. 19 N° 10 vigente obliga al Estado a «financiar un sistema gratuito» de educación básica y media sin decir quién lo presta, y no prohíbe el lucro. El Art. 36 N° 8, en cambio, vincula el financiamiento público gratuito a los establecimientos estatales y a «aportes basales»."
+ },
+ "II.P20.C1": {
+  "statement": "De ahí que los estudios de educación superior conducentes a títulos y grados académicos iniciales serán gratuitos en las instituciones públicas y en aquellas privadas que determine la ley.",
+  "proof": "Se sigue de II.P20: las instituciones de educación superior del Estado forman parte del Sistema de Educación Pública, que es gratuito."
+ },
+ "II.P21": {
+  "statement": "Se garantiza la libertad de enseñanza y es deber del Estado respetarla; comprende la libertad de madres, padres, apoderados y tutores para elegir el tipo de educación de las personas a su cargo, respetando el interés superior y la autonomía progresiva de niñas, niños y adolescentes, y la libertad de cátedra de profesores y educadores en el marco de los fines y principios de la educación.",
+  "proof": "La educación es un derecho de toda persona (II.P19), y la de niñas, niños y adolescentes corresponde en primer lugar a quienes los tienen a su cargo, dentro de su interés superior y autonomía progresiva (II.P8). Luego el Estado debe respetar su elección del tipo de educación. Q.E.D.",
+  "scholium": "Tensión con II.P20. El Art. 19 N° 11 vigente dice que la libertad de enseñanza «incluye el derecho de abrir, organizar y mantener establecimientos educacionales». El Art. 41 la reduce a elegir un «tipo de educación» y a la libertad de cátedra. Además, todo establecimiento reconocido queda sujeto al régimen común del Sistema, a su carácter democrático y a la prohibición de lucro (Art. 36 N° 3), de modo que la libertad de fundar un establecimiento con proyecto propio queda entregada a la ley. El Art. 19 N° 10 vigente da también a los padres «el derecho preferente» de educar a sus hijos; el Art. 41 conserva la elección pero no la preferencia."
+ },
+ "II.P22": {
+  "statement": "Toda persona tiene derecho a la salud y al bienestar integral, físico y mental; corresponde exclusivamente al Estado la rectoría del sistema de salud, y el Sistema Nacional de Salud es de carácter universal, público e integrado, regido entre otros por los principios de equidad, solidaridad, interculturalidad y progresividad.",
+  "proof": "El Estado debe garantizar la plena satisfacción de los derechos (II.P3) y proveer los servicios que su goce requiere (I.P2). La salud se debe a todos por igual, lo que asegura un sistema único, universal y público, y no un mercado segmentado por ingresos. Luego el Estado conduce un sistema nacional único. Q.E.D.",
+  "scholium": "El Art. 19 N° 9 vigente dice que las acciones de salud pueden prestarse «a través de instituciones públicas o privadas» y que «Cada persona tendrá el derecho a elegir el sistema de salud al que desee acogerse, sea éste estatal o privado». La propuesta suprime ese derecho de elección."
+ },
+ "II.P23": {
+  "statement": "El Sistema Nacional de Salud es financiado a través de las rentas generales de la nación, y la ley podrá establecer cotizaciones obligatorias de empleadores y trabajadores con el solo objeto de aportar solidariamente a su financiamiento, administrando un órgano público el conjunto de sus fondos; podrán integrarlo prestadores privados, y la atención primaria es su base.",
+  "proof": "Un sistema universal e integrado (II.P22) debe reunir sus fondos, o la segmentación que suprime en las prestaciones vuelve por su financiamiento. Luego rentas generales, cotizaciones solidarias y un único administrador público de los fondos. Los prestadores privados pueden, con todo, otorgar atención dentro del sistema. Q.E.D.",
+  "scholium": "La regla de mancomunidad («con el solo objeto de aportar solidariamente») no deja espacio a cotizaciones destinadas a aseguradores privados. Pueden integrarse prestadores privados, pero no fondos privados."
+ },
+ "II.P24": {
+  "statement": "Toda persona tiene derecho a la seguridad social, fundada en los principios de universalidad, solidaridad, integralidad, unidad, igualdad, suficiencia, participación, sostenibilidad y oportunidad; la ley establecerá un sistema de seguridad social público, financiado por cotizaciones obligatorias de trabajadores y empleadores y por rentas generales, cuyos recursos no podrán destinarse a fines distintos del pago de sus beneficios.",
+  "proof": "Chile es una república solidaria (I.A6), y el Estado debe garantizar la plena satisfacción de los derechos (II.P3). Un riesgo como la vejez, la enfermedad o el desempleo se soporta solidariamente solo si se mancomuna en un sistema regido por principios públicos. Luego el sistema es público y sus recursos quedan afectos a sus beneficios. Q.E.D.",
+  "scholium": "El Art. 19 N° 18 vigente permite otorgar las prestaciones básicas «a través de instituciones públicas o privadas». La propuesta exige un sistema público y calla sobre si las cotizaciones son propiedad individual. No crea ni prohíbe cuentas individuales, y la prohibición de destinar los recursos a otros fines es la única regla sobre su destino."
+ },
+ "II.P25": {
+  "statement": "Toda persona tiene derecho al trabajo y a su libre elección; el Estado garantiza el trabajo decente, una remuneración equitativa, justa y suficiente e igual remuneración por trabajo de igual valor, y se prohíben la discriminación laboral, el despido arbitrario y toda forma de precarización laboral.",
+  "proof": "Toda persona es titular de derechos fundamentales (II.A1), y la mayoría provee a su sustento y al de su familia mediante el trabajo. La igualdad y la no discriminación (II.P7) rigen en el trabajo como en todas partes. Luego el trabajo debe ser decente, justamente remunerado y libre de discriminación y despido arbitrario. Q.E.D.",
+  "scholium": "El Art. 19 N° 16 vigente asegura «La libertad de trabajo y su protección» y la libre elección del trabajo. La propuesta lo convierte en derecho al trabajo, con garantía de trabajo decente y prohibición expresa del despido arbitrario."
+ },
+ "II.P26": {
+  "statement": "Las organizaciones sindicales son titulares exclusivas del derecho a la negociación colectiva; corresponde a los trabajadores elegir el nivel de la negociación, incluida la ramal, sectorial y territorial; se garantiza el derecho a huelga, cuyos intereses deciden las organizaciones sindicales, y la ley no podrá prohibirla sino solo limitarla excepcionalmente para atender servicios esenciales que afecten la vida, salud o seguridad de la población; no podrán sindicalizarse ni ejercer la huelga quienes integren las policías y las Fuerzas Armadas.",
+  "proof": "La libertad sindical comprende sindicalizarse, negociar y hacer huelga (II.D5). Sin ellas el trabajador enfrenta solo al empleador, y la remuneración equitativa y el trabajo decente de II.P25 dependen de su poder de negociación. Luego negociación colectiva en el nivel que los trabajadores elijan, y una huelga que la ley no puede suprimir. Q.E.D.",
+  "scholium": "El Art. 19 N° 16 vigente dispone que «No podrán declararse en huelga los funcionarios del Estado ni de las municipalidades» y limita la negociación colectiva a la empresa. La propuesta extiende la huelga al sector público y abre la negociación por rama. Punto interno: el N° 6 dice que los intereses defendidos por la huelga «no podrán ser limitados por la ley», mientras el N° 7 permite a la ley limitar la huelga en servicios esenciales. Solo se concilian si el N° 6 se refiere a los fines de la huelga y el N° 7 a los servicios que deben continuar. El Art. 48 agrega el derecho de los trabajadores a participar, mediante sus sindicatos, en las decisiones de la empresa."
+ },
+ "II.P27": {
+  "statement": "El Estado reconoce que los trabajos domésticos y de cuidados son trabajos socialmente necesarios que contribuyen a las cuentas nacionales; toda persona tiene derecho al cuidado, que el Estado garantiza mediante un Sistema Integral de Cuidados de carácter estatal, paritario, solidario y universal, con financiamiento progresivo, suficiente y permanente.",
+  "proof": "Toda vida necesita cuidado desde el nacimiento hasta la muerte (II.D6), y este se presta sobre todo dentro de las familias en sus diversas formas (I.D10), en su mayor parte sin remuneración. El Estado debe eliminar los obstáculos a la satisfacción de los derechos (II.P3), y una carga de cuidados no compartida es uno de ellos para quien la soporta. Luego el cuidado es un derecho que el Estado garantiza mediante un sistema propio. Q.E.D.",
+  "scholium": "La Constitución vigente no contempla un derecho al cuidado. Su financiamiento debe ser a la vez «progresivo, suficiente y permanente», un caso de la tensión del Art. 20 (II.P4): suficiente ahora, progresivo en el tiempo."
+ },
+ "II.P28": {
+  "statement": "Toda persona tiene derecho a una vivienda digna y adecuada; el Estado tomará las medidas necesarias para asegurar su goce universal y oportuno, garantiza la disponibilidad del suelo necesario mediante un Sistema Integrado de Suelos Públicos con facultades de adquisición de terrenos privados, y establecerá mecanismos para impedir la especulación en materia de suelo y vivienda.",
+  "proof": "La vida digna requiere una morada, y el Estado debe proveer los bienes que su goce requiere (I.P2) y remover sus obstáculos (II.P3). El suelo es, por su precio, el primero de esos obstáculos. Luego el Estado garantiza la vivienda y el suelo para ella. Q.E.D.",
+  "scholium": "La Constitución vigente no contempla un derecho a la vivienda. El Art. 52 agrega el derecho colectivo a la ciudad y al territorio, fundado en «la función social y ecológica de la propiedad», en virtud del cual el Estado «participa en la plusvalía» que genera su propia acción urbanística."
+ },
+ "II.P29": {
+  "statement": "Toda persona tiene derecho humano al agua y al saneamiento suficiente, saludable, aceptable, asequible y accesible, y es deber del Estado garantizarlo para las actuales y futuras generaciones.",
+  "proof": "El agua es condición de la vida (II.P5), y las personas forman con la naturaleza un conjunto inseparable (I.A4), cuyas aguas sostienen por igual a las generaciones presentes y futuras. Luego un derecho a ella, de toda persona y garantizado en el tiempo. Q.E.D.",
+  "scholium": "El Art. 19 N° 24 vigente termina: «Los derechos de los particulares sobre las aguas, reconocidos o constituidos en conformidad a la ley, otorgarán a sus titulares la propiedad sobre ellos». La propuesta no tiene tal cláusula. En el Capítulo III el agua se declara inapropiable (Art. 134 N° 3) y solo caben autorizaciones de uso. El derecho humano del Art. 57 descansa en ese cambio."
+ },
+ "II.P30": {
+  "statement": "Toda persona, natural o jurídica, tiene derecho de propiedad en todas sus especies y sobre toda clase de bienes, salvo las cosas inapropiables; corresponde a la ley determinar el modo de adquirir la propiedad, su contenido, límites y deberes, conforme con su función social y ecológica.",
+  "proof": "La propiedad es un derecho de las personas (II.A1), pero no sobre lo que es común a todos o se declara inapropiable (II.D7). Y como la acción del Estado debe mantener el equilibrio con la naturaleza (I.P11), la ley que define el contenido de la propiedad debe responder a una función ecológica además de social. Q.E.D.",
+  "scholium": "El Art. 19 N° 24 vigente conoce solo una «función social»; lo «ecológico» es nuevo. El texto vigente asegura además, en el Art. 19 N° 23, la libertad para adquirir el dominio de «toda clase de bienes», con limitaciones solo por ley de quórum calificado; el Art. 78 permite a la ley, sin quórum especial, declarar cosas inapropiables."
+ },
+ "II.P31": {
+  "statement": "Ninguna persona puede ser privada de su propiedad, sino en virtud de una ley que autorice la expropiación por causa de utilidad pública o interés general declarado por el legislador; la propietaria o el propietario siempre tiene derecho a que se le indemnice por el justo precio del bien, el pago debe efectuarse antes de la toma de posesión material, la persona expropiada siempre podrá reclamar de la legalidad, del monto y de la modalidad de pago ante los tribunales, y la causa invocada debe estar debidamente fundada.",
+  "proof": "La propiedad es un derecho (II.P30), y su expropiación priva a una persona de lo que la ley le había asegurado. Ello es justo solo si el interés público lo declara la ley y la pérdida se repara, y solo si un tribunal puede revisarlo (II.P16). Luego ley, causa, justo precio pagado previamente y reclamo judicial. Q.E.D.",
+  "scholium": "Tres cambios frente al Art. 19 N° 24 vigente afectan la garantía. (1) El «justo precio» reemplaza al «daño patrimonial efectivamente causado». (2) Desaparece la regla según la cual, a falta de acuerdo, la indemnización «deberá ser pagada en dinero efectivo al contado»; la «modalidad de pago» pasa a ser materia de litigio. (3) Se suprime la protección contra la privación de «algunos de los atributos o facultades esenciales del dominio». Tensión interna: el N° 4 dice que el propietario «siempre» tiene derecho a indemnización, pero el N° 2 permite a la ley fijar el contenido, límites y deberes de la propiedad según su función social y ecológica. Una privación hecha redefiniendo el contenido, y no expropiando, escapa a la regla de indemnización."
+ },
+ "II.P32": {
+  "statement": "Toda persona, natural o jurídica, tiene libertad de emprender y desarrollar actividades económicas, cuyo ejercicio debe ser compatible con los derechos consagrados en la Constitución y la protección de la naturaleza, y cuyo contenido y límites determinan las leyes que regulen su ejercicio.",
+  "proof": "Las personas son libres de actuar para sus propios fines (II.A1), y la actividad económica es uno de ellos. Pero la acción del Estado debe mantener el equilibrio con la naturaleza (I.P11), de modo que esa actividad no puede ir contra la naturaleza ni contra los derechos de otros. Q.E.D.",
+  "scholium": "El Art. 19 N° 21 vigente asegura la actividad económica que no sea «contraria a la moral, al orden público o a la seguridad nacional», «respetando las normas legales que la regulen». El Art. 80 suprime la referencia a la moral, el orden público y la seguridad nacional y pone como límite la compatibilidad con los derechos y la naturaleza, entregando a la ley su contenido y sus límites."
+ },
+ "II.P33": {
+  "statement": "Toda persona tiene derecho a un ambiente sano y ecológicamente equilibrado, y la ley podrá establecer restricciones al ejercicio de determinados derechos para proteger el medioambiente y la naturaleza.",
+  "proof": "La naturaleza es titular de derechos (II.P2), y la acción del Estado debe mantener el equilibrio entre las personas y la naturaleza (I.P11). No puede mantenerse un equilibrio si todo derecho humano es ilimitado frente a la naturaleza. Luego la ley puede restringir derechos para protegerla. Q.E.D.",
+  "scholium": "El Art. 19 N° 8 vigente contiene una cláusula semejante («La ley podrá establecer restricciones específicas al ejercicio de determinados derechos o libertades para proteger el medio ambiente»). El Art. 106 suprime «específicas» y agrega «la naturaleza», y es la única cláusula general de limitación del Capítulo II."
+ },
+ "II.P34": {
+  "statement": "Toda persona tiene derecho de acceso responsable y universal a las montañas, riberas de ríos, mar, playas, lagos, lagunas y humedales, y la ley establecerá las obligaciones de los propietarios aledaños.",
+  "proof": "Esos lugares están entre los que la naturaleza ha hecho comunes a todas las personas (II.D7), y gozar de un ambiente sano (II.P33) incluye poder llegar a él. Un bien común al que solo llegan los propietarios vecinos es común solo de nombre. Luego hay un derecho de acceso, que esos propietarios deben soportar. Q.E.D.",
+  "scholium": "«Las obligaciones de los propietarios aledaños» son una carga legal sobre la propiedad que, conforme al Art. 78 N° 2, es un límite de su contenido y no una expropiación. Por eso no se indemniza."
+ },
+ "II.P35": {
+  "statement": "Toda persona que, por causa de un acto o una omisión, sufra una amenaza, perturbación o privación en el legítimo ejercicio de sus derechos fundamentales podrá concurrir por sí o por cualquiera en su nombre ante el tribunal que determine la ley, el que adoptará de inmediato todas las providencias necesarias para restablecer el imperio del derecho; la acción procede mientras la vulneración persista y cuando no exista otra acción o recurso, salvo casos de urgencia y gravedad.",
+  "proof": "Los derechos fundamentales son indivisibles (II.D1), y el Estado debe garantizarlos todos (II.P3), así como su tutela judicial (II.P16). Un derecho sin acción está garantizado solo de nombre. Luego una acción urgente que alcanza a todo derecho fundamental. Q.E.D.",
+  "scholium": "Frente al Art. 20 vigente (recurso de protección) hay tres cambios. (1) Alcanza a todos los derechos fundamentales, mientras el Art. 20 enumera ciertos números del Art. 19 y deja fuera la mayoría de los derechos sociales. (2) Basta «un acto o una omisión», sin que deba ser «arbitrario o ilegal». (3) Es subsidiaria («cuando la persona afectada no disponga de otra acción»), mientras el Art. 20 procede «sin perjuicio de los demás derechos». Relación con el Art. 20 de la propuesta (II.P4): el tribunal actúa «de inmediato» para amparar el legítimo ejercicio de un derecho, no para asegurar su plena satisfacción, que sigue siendo progresiva, y solo cuando no hay otra acción disponible; hasta dónde alcanza la acción a los derechos sociales aún en realización progresiva queda entregado a los tribunales."
+ },
+ "II.P35.C1": {
+  "statement": "De ahí que, tratándose de los derechos de la naturaleza y derechos ambientales, puedan ejercer la acción tanto la Defensoría de la Naturaleza como cualquier persona o grupo; y, tratándose de los derechos de los pueblos indígenas, sus instituciones representativas, sus integrantes o la Defensoría del Pueblo.",
+  "proof": "Se sigue de II.P35: un titular que no puede comparecer, como la naturaleza, o un titular colectivo, como un pueblo, necesita a alguien legitimado para accionar por él."
+ },
+ "II.P36": {
+  "statement": "Toda persona arrestada, detenida o presa con infracción a la Constitución o las leyes, o que ilegalmente sufra una amenaza a su libertad personal o seguridad individual, podrá concurrir sin formalidades ante la magistratura que señale la ley, la que podrá ordenar que sea traída a su presencia y decretar su libertad inmediata.",
+  "proof": "La libertad solo puede quitarla un juez y en las formas de la ley (II.P18), y todo derecho necesita una acción judicial (II.P16). Una detención fuera de esas formas debe, pues, poder detenerla un tribunal de inmediato y sin formalidades. Q.E.D."
+ },
+ "II.P37": {
+  "statement": "Un órgano autónomo, la Defensoría del Pueblo, promueve y protege los derechos humanos frente a los actos u omisiones de la Administración y de las entidades privadas que presten servicios de utilidad pública; los fiscaliza, tramita reclamos, deduce acciones cuando identifica patrones de violación, custodia los antecedentes de las comisiones de verdad y ejerce plenamente sus atribuciones durante los estados de excepción; quien la dirige es designado por la mayoría del Congreso y la Cámara de las Regiones en sesión conjunta, a partir de una terna elaborada por organizaciones sociales y de derechos humanos.",
+  "proof": "El Estado debe garantizar los derechos (II.P3) y prevenir, investigar y reparar sus violaciones (I.P20). Un órgano que custodia los derechos frente a la Administración no debe depender de ella, y debe actuar sobre todo cuando el poder está más concentrado, en los estados de excepción. Luego una Defensoría autónoma que conserva sus atribuciones en la emergencia. Q.E.D.",
+  "scholium": "La Constitución vigente no contempla un defensor del pueblo. La proposición de candidatos por «organizaciones sociales y de derechos humanos» da a la sociedad civil un papel constitucional en la designación de un órgano autónomo, sin otro igual en el Capítulo II. El Art. 126 agrega una Defensoría de los Derechos de la Niñez."
+ },
+ "II.P38": {
+  "statement": "Todo derecho fundamental es a la vez límite, deber y título: el Estado debe respetarlo, satisfacerlo sin discriminación ni regresión, y responder por él ante un tribunal y ante un defensor autónomo, de modo que las personas gozan de garantías eficaces, oportunas, pertinentes y universales.",
+  "proof": "El Estado debe respetar y satisfacer todo derecho fundamental (II.P3), progresivamente y sin regresión (II.P4), y por igual para todos (II.P7). La acción de tutela permite a cualquier titular exigirlo ante un tribunal (II.P35), y la Defensoría vela por él con independencia de la Administración (II.P37). Todo ello junto es lo que hace eficaz, oportuna y universal una garantía. Q.E.D.",
+  "scholium": "Aquí se aparta más la propuesta del Capítulo III vigente. Allí los derechos económicos y sociales son en su mayoría «libertades» o programas estatales fuera del recurso de protección; aquí todo derecho es en principio justiciable. Subsiste la tensión de II.P4 y II.P35: el texto dice que los derechos son a la vez progresivos e inmediatamente exigibles."
+ },
+ "II.P39": {
+  "statement": "Los derechos sociales se garantizan mediante sistemas públicos y universales de educación, salud, seguridad social y cuidados, organizados sobre la solidaridad y financiados principalmente con rentas generales, de modo que proveer lo que esos derechos requieren es una función pública y no un mercado.",
+  "proof": "Un Estado social debe asegurar las condiciones materiales para el igual goce de los derechos (I.D1). En educación lo hace mediante un sistema público gratuito como eje (II.P20), en salud mediante un sistema único, universal y público (II.P22), en pensiones mediante un sistema público de seguridad social (II.P24), y en cuidados mediante un sistema estatal (II.P27). En cada uno se repite la misma forma: universal, público, solidario. Q.E.D.",
+  "scholium": "La Constitución vigente organiza estos derechos como libertad de elegir entre prestadores públicos y privados (Art. 19 Nos. 9, 11 y 18), con el Estado como garante de un piso básico. La propuesta invierte el orden: el sistema público es la regla y los prestadores privados entran solo en la medida que la ley lo permita (Art. 44 N° 7)."
+ },
+ "II.P40": {
+  "statement": "La propiedad está garantizada pero acotada por todos lados: no alcanza a las cosas inapropiables, su contenido lo fija la ley conforme con su función social y ecológica, cede ante la restitución debida a los pueblos indígenas, ante las restricciones que protegen la naturaleza y ante el acceso de todos a los lugares comunes, y cuando se expropia se indemniza por el justo precio.",
+  "proof": "La propiedad excluye lo inapropiable y se define por su función social y ecológica (II.P30). Solo se expropia por ley y por el justo precio (II.P31), pero cede ante la restitución a los pueblos (II.P11), ante las restricciones en favor de la naturaleza (II.P33) y ante el acceso público a los bienes comunes (II.P34). Q.E.D.",
+  "scholium": "Leídos en conjunto, estos artículos protegen la propiedad como valor patrimonial, mediante el justo precio, más que como conjunto de facultades sobre una cosa, pues su contenido lo define el legislador. Es el énfasis opuesto al del Art. 19 N° 24 vigente, que protege además los «atributos o facultades esenciales del dominio»."
+ }
+}

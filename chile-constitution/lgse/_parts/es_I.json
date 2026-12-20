@@ -1,0 +1,298 @@
+{
+ "I.D1": {
+  "statement": "Por sistema eléctrico entiendo el conjunto de instalaciones de centrales eléctricas generadoras, sistemas de almacenamiento, líneas de transporte, subestaciones eléctricas y redes de distribución, interconectadas entre sí, que permite generar, almacenar, transportar y distribuir energía eléctrica.",
+  "proof": null
+ },
+ "I.D2": {
+  "statement": "Por sistema eléctrico nacional entiendo el sistema eléctrico interconectado único, destinado a cubrir la mayor parte de la demanda de clientes regulados y libres del país, que permite conformar un mercado eléctrico común.",
+  "proof": null,
+  "scholium": "El art. 225 no define 'cliente regulado' ni 'cliente libre'; la ley usa el par aquí y toma la frontera entre ambos de las reglas de fijación de precios (arts. 147 y 149, citados en el art. 16)."
+ },
+ "I.D3": {
+  "statement": "Los sistemas no conectados al sistema nacional son de tres clases: sistema mediano (capacidad instalada de generación superior a 1.500 kW), sistema aislado para pequeños consumidores (1.500 kW o menos, destinado esencialmente a consumos domiciliarios o comerciales de localidades apartadas) y sistema para procesos productivos (destinado esencialmente a la producción de bienes).",
+  "proof": null
+ },
+ "I.D4": {
+  "statement": "Por servicio público eléctrico entiendo el suministro que efectúa una empresa concesionaria de distribución a usuarios finales ubicados en sus zonas de concesión, o a usuarios fuera de ellas que se conecten a sus instalaciones mediante líneas propias o de terceros.",
+  "proof": null,
+  "scholium": "El art. 8 excluye del servicio público los suministros efectuados desde instalaciones de generación, la distribución de cooperativas no concesionarias y la distribución que se realice sin concesión. El art. 7 agrega el transporte por los sistemas de transmisión (I.P4)."
+ },
+ "I.D5": {
+  "statement": "Por concesión eléctrica entiendo el título, provisional o definitivo, para establecer centrales hidráulicas productoras, subestaciones o líneas de transporte, o para establecer, operar y explotar instalaciones de servicio público de distribución. La concesión provisional sólo permite estudiar el proyecto de la definitiva y no es requisito previo para obtenerla.",
+  "proof": null
+ },
+ "I.D6": {
+  "statement": "Por línea de distribución de servicio público entiendo la línea de distribución establecida por una empresa distribuidora haciendo uso de una concesión de servicio público.",
+  "proof": null
+ },
+ "I.D7": {
+  "statement": "Por usuario o consumidor final entiendo el usuario que utiliza el suministro de energía eléctrica para consumirlo.",
+  "proof": null
+ },
+ "I.D8": {
+  "statement": "Por usuario o cliente entiendo la persona natural o jurídica que acredite dominio sobre un inmueble o instalaciones que reciben servicio eléctrico.",
+  "proof": null,
+  "scholium": "El cliente se define por el dominio del inmueble servido, no por quien consume; la consecuencia es I.P35."
+ },
+ "I.D9": {
+  "statement": "Por Coordinador entiendo el Coordinador Independiente del Sistema Eléctrico Nacional, a cuya coordinación quedan sujetas las centrales generadoras interconectadas al sistema.",
+  "proof": null,
+  "scholium": "La organización y funciones del Coordinador están en el Título II bis (otra Parte); el art. 225 no lo define."
+ },
+ "I.D10": {
+  "statement": "Por autoridades de la ley entiendo la Superintendencia de Electricidad y Combustibles (la Superintendencia), a la que corresponde su aplicación, sin perjuicio de las atribuciones de la Comisión Nacional de Energía (la Comisión), de las Municipalidades y del Ministerio de Energía.",
+  "proof": null
+ },
+ "I.D11": {
+  "statement": "Por costo marginal de suministro entiendo el costo en que se incurre para suministrar una unidad adicional de producto para un nivel dado de producción; alternativamente, el costo que se evita al dejar de producir la última unidad.",
+  "proof": null
+ },
+ "I.D12": {
+  "statement": "Por instalación económicamente adaptada entiendo la instalación que permite producir una cantidad determinada al menor costo.",
+  "proof": null,
+  "scholium": "Es la vara de las Partes tarifarias: los precios regulados remuneran la instalación adaptada, no la efectivamente construida."
+ },
+ "I.D13": {
+  "statement": "Por potencia de punta entiendo la potencia máxima en la curva de carga anual, siendo la curva de carga el gráfico de la potencia producida en el sistema en función del tiempo.",
+  "proof": null
+ },
+ "I.D14": {
+  "statement": "Por energía firme entiendo la capacidad de producción anual esperada de energía eléctrica que una unidad de generación puede inyectar al sistema de manera segura, considerando la certidumbre de su fuente primaria y sus indisponibilidades programadas y forzadas; la Norma Técnica de la Comisión fija su cálculo por tecnología.",
+  "proof": null,
+  "scholium": "El art. 225 define la energía firme pero no la potencia firme ('potencia de suficiencia'), que la ley regula en otro lugar."
+ },
+ "I.D15": {
+  "statement": "Por confiabilidad entiendo la cualidad de un sistema eléctrico determinada conjuntamente por su suficiencia (sus instalaciones son adecuadas para abastecer su demanda), su seguridad y su calidad de servicio (calidad del producto, del suministro y del servicio comercial).",
+  "proof": null
+ },
+ "I.D16": {
+  "statement": "Por seguridad de servicio entiendo la capacidad de respuesta de un sistema eléctrico, o parte de él, para soportar contingencias y minimizar la pérdida de consumos, a través de respaldos y de servicios complementarios.",
+  "proof": null
+ },
+ "I.D17": {
+  "statement": "Por servicios complementarios entiendo las prestaciones que permiten efectuar la coordinación de la operación del sistema, al menos el control de frecuencia, el control de tensión y el plan de recuperación de servicio, en condiciones normales y ante contingencias.",
+  "proof": null
+ },
+ "I.D18": {
+  "statement": "Por energía renovable no convencional entiendo la energía eléctrica generada por medios de biomasa, hidráulicos de menos de 20.000 kW, geotérmicos, solares, eólicos o de los mares, u otros medios renovables que la Comisión determine fundadamente.",
+  "proof": null,
+  "scholium": "El numeral 7 de la letra aa) permite a la Comisión agregar otros medios 'fundadamente', conforme al procedimiento que fije el reglamento: una categoría abierta cuyos límites fija la ley (renovable, que diversifique, de bajo impacto)."
+ },
+ "I.D19": {
+  "statement": "Por sistema de almacenamiento de energía entiendo el equipamiento tecnológico capaz de retirar energía del sistema eléctrico, transformarla en otro tipo de energía, almacenarla e inyectarla nuevamente, contribuyendo a la seguridad, suficiencia o eficiencia económica del sistema.",
+  "proof": null
+ },
+ "I.D20": {
+  "statement": "Por autoproductor entiendo a quien explota a cualquier título centrales generadoras para abastecer consumos de procesos productivos propios o de terceros en el mismo punto de conexión a la red, y que puede tener excedentes para inyectar al sistema eléctrico.",
+  "proof": null
+ },
+ "I.D21": {
+  "statement": "Por sistema generación-consumo entiendo la infraestructura productiva (producción de hidrógeno, desalinización y otras) con capacidad de generación propia renovable, conectada al sistema eléctrico por un único punto de conexión, que puede retirar energía a través de un suministrador o inyectarle sus excedentes.",
+  "proof": null
+ },
+ "I.D22": {
+  "statement": "Por áreas típicas de distribución entiendo las áreas en que los costos de prestar el servicio de distribución y la densidad de clientes por kilómetro de red son similares entre sí; sectores de distribución son los territorios en que los precios máximos de distribución a usuarios finales son los mismos.",
+  "proof": null
+ },
+ "I.D23": {
+  "statement": "Por servidumbre eléctrica entiendo el gravamen que la concesión definitiva crea sobre un predio ajeno (el predio sirviente) en favor del concesionario, para ocuparlo, cerrarlo o atravesarlo con las obras de la concesión: obras hidroeléctricas, líneas aéreas o subterráneas y subestaciones.",
+  "proof": null
+ },
+ "I.D24": {
+  "statement": "Por permiso entiendo la autorización para que las líneas de transporte y distribución no sujetas a concesión puedan usar o cruzar calles, otras líneas eléctricas y otros bienes nacionales de uso público.",
+  "proof": null
+ },
+ "I.A1": {
+  "statement": "La LGSE es un decreto con fuerza de ley por el cual el Presidente fija el texto refundido, coordinado y sistematizado del DFL 1 (Minería, 1982) y sus modificaciones, en virtud de los artículos 32 N° 3 y 64 de la Constitución.",
+  "proof": "Un DFL es una norma con rango de ley que dicta el Presidente conforme al art. 64 (CPR:III.D7), que además de la delegación (CPR:III.P25) le permite, en su inc. 5°, fijar el texto refundido, coordinado y sistematizado de las leyes, sin alterar su verdadero sentido y alcance. El propio preámbulo de la ley invoca esa autoridad. Q.E.D.",
+  "scholium": "El texto es un refundido: su sustancia proviene del DFL 1 de 1982 y de las leyes enumeradas en los considerandos, y todo cambio posterior (leyes 20.936, 21.194, 21.804, 21.833 y otras) se hizo por ley, como registran las notas al margen."
+ },
+ "I.A2": {
+  "statement": "La producción, el transporte, la distribución, el régimen de concesiones y tarifas de la energía eléctrica y las funciones del Estado relacionadas con estas materias se rigen por esta ley, que comprende las concesiones, permisos, servidumbres, precios, condiciones de seguridad y las relaciones de las empresas eléctricas con el Estado, las Municipalidades y los particulares.",
+  "proof": null
+ },
+ "I.A3": {
+  "statement": "La concesión es voluntaria: no están sometidas a ella las centrales distintas de las hidráulicas, las líneas de distribución que no son de servicio público ni el alumbrado público, y aun las obras que admiten concesión pueden instalarse sin solicitarla, cuando el interesado así lo desee.",
+  "proof": "Toda persona puede desarrollar cualquier actividad económica lícita, respetando las normas legales que la regulen (CPR:II.P22); por eso el Estado no puede condicionar a su otorgamiento la construcción de una central o de una línea, y la concesión pasa a ser un título que se pide por las facultades que agrega, no una licencia para ingresar a la actividad. Q.E.D.",
+  "scholium": "Lo que la concesión agrega es la facultad de imponer servidumbres (I.A4) y, en distribución, el uso de bienes nacionales de uso público en su zona (I.P1)."
+ },
+ "I.A4": {
+  "statement": "Las concesiones eléctricas otorgan el derecho a imponer sobre predios de terceros las servidumbres que la ley enumera, cuya constitución y ejercicio se rigen por el Capítulo V del Título II.",
+  "proof": "Sólo la ley puede imponer a la propiedad las limitaciones y obligaciones que derivan de su función social (CPR:II.P25), y esa función comprende lo que exige la utilidad pública (CPR:II.D2). Las redes eléctricas deben atravesar terrenos que no pertenecen a quien las construye, de modo que la ley une a la concesión la facultad de gravarlos. Q.E.D.",
+  "scholium": "Si una servidumbre que ocupa el terreno en forma permanente con torres y cierros es una limitación (función social) o una privación parcial de un atributo esencial (expropiación) es la cuestión clásica. La ley la trata como servidumbre, pero la paga en términos expropiatorios (I.P31–I.P34)."
+ },
+ "I.A5": {
+  "statement": "Las concesiones se otorgan sin perjuicio del derecho de terceros legalmente establecido con permiso o concesión, y en lo que ellas no prevean quedan sometidas a las leyes, reglamentos y ordenanzas vigentes o que se dicten en el futuro sobre la materia.",
+  "proof": "Una vez otorgada, la concesión es un bien incorporal, y la propiedad se extiende a toda clase de bienes incorporales (CPR:II.D4); su contenido sólo puede configurarse por ley (CPR:II.P25). Por eso la ley declara de antemano que lo que el título deja abierto será llenado por las normas vigentes en cada momento. Q.E.D."
+ },
+ "I.A6": {
+  "statement": "Las concesiones definitivas se otorgan por decreto supremo del Ministerio de Energía 'por orden del Presidente de la República', y las provisionales por resolución de la Superintendencia; el otorgamiento no exime al concesionario de las normas legales y reglamentarias, en especial las medioambientales.",
+  "proof": "Los decretos del Presidente deben llevar la firma del Ministro respectivo (CPR:III.P6), lo que cumple la fórmula 'por orden del Presidente'. Y como el Estado debe tutelar el derecho a vivir en un medio ambiente libre de contaminación (CPR:II.P9), la concesión del derecho a construir no puede dispensar de las normas ambientales. Q.E.D."
+ },
+ "I.A7": {
+  "statement": "Los reglamentos que se dicten para la aplicación de esta ley indican los pliegos de normas técnicas que la Superintendencia debe dictar previa aprobación de la Comisión, los que pueden modificarse periódicamente en concordancia con los progresos de la técnica.",
+  "proof": "El Presidente puede dictar los reglamentos necesarios para la ejecución de las leyes (CPR:III.P4); las normas técnicas que cambian con la tecnología son el tipo de detalle que debe suplir la ejecución, no la legislación. Q.E.D."
+ },
+ "I.P1": {
+  "statement": "La concesión de servicio público de distribución otorga el derecho a usar bienes nacionales de uso público para tender líneas aéreas y subterráneas en la zona de concesión; y la distribución a usuarios ubicados en esa zona sólo puede efectuarse mediante dicha concesión, salvo los suministros a usuarios no sometidos a regulación de precios, los que no usan bienes nacionales de uso público, los efectuados mediante permisos anteriores a la concesión y los que se pacten directamente por contrato.",
+  "proof": "El servicio público es el suministro del concesionario en su zona (I.D4). Las calles y demás bienes nacionales de uso público pertenecen a la Nación toda y no son susceptibles de apropiación (CPR:II.P24), de modo que su uso para redes sólo puede provenir de un título que otorgue el Estado. La actividad económica es, por lo demás, libre (CPR:II.P22), y la concesión sólo agrega facultades (I.A3); por eso la reserva alcanza sólo al suministro que usa bienes públicos para servir a usuarios regulados, y toda otra forma de suministro queda abierta. Q.E.D."
+ },
+ "I.P2": {
+  "statement": "Pueden solicitarse y otorgarse otras concesiones de distribución por una parte o la totalidad del territorio de concesiones ya otorgadas, imponiendo el Ministro al nuevo concesionario las mismas obligaciones y derechos que otorgó al primero en el territorio compartido.",
+  "proof": "La concesión reserva la zona al suministro mediante concesión (I.P1), no a un concesionario. Como el Estado no puede discriminar arbitrariamente en materia económica (CPR:II.P23), un segundo concesionario en el mismo territorio debe recibir los mismos derechos y soportar las mismas cargas. Q.E.D."
+ },
+ "I.P3": {
+  "statement": "Las cooperativas de abastecimiento de energía eléctrica que operen como concesionarias de distribución pueden distribuir sin limitaciones de volumen a quienes no sean socios en su zona, pero en la explotación de la concesión no gozan de las franquicias tributarias ni de otra índole que tengan como cooperativas.",
+  "proof": "La cooperativa que sirve al público mediante concesión concurre en la misma actividad reservada que los demás concesionarios (I.P1). El Estado no puede otorgar beneficios arbitrarios a un sector (CPR:II.P23), y las cargas públicas se reparten con igualdad (CPR:II.P21); por eso los privilegios tributarios de la cooperativa no pueden seguirla a la concesión. Q.E.D."
+ },
+ "I.P4": {
+  "statement": "Es también servicio público eléctrico el transporte de electricidad por los sistemas de transmisión nacional, zonal y para polos de desarrollo de generación; las empresas propietarias u operadoras del sistema nacional deben constituirse como sociedades anónimas sujetas a obligaciones de información y publicidad, y no pueden dedicarse, por sí ni por personas relacionadas, a la generación ni a la distribución.",
+  "proof": "La transmisión es el eslabón del sistema eléctrico (I.D1) que todo generador y todo distribuidor necesita; quien la controle podría favorecer su propia generación o distribución. La actividad económica es libre sólo 'respetando las normas legales que la regulen' (CPR:II.P22), y la separación de segmentos es una de esas normas: regula quién puede combinar qué actividades, sin cerrar ninguna. Q.E.D.",
+  "scholium": "La ley 20.936 (2016) fijó el texto vigente. La 'transmisión' como tal no está definida en el art. 225; se define por sus sistemas en el Título III (otra Parte)."
+ },
+ "I.P5": {
+  "statement": "Ninguna empresa que opere en otro segmento del sistema eléctrico, ni usuario no sometido a fijación de precios, puede participar directa o indirectamente en más del 8% del valor de inversión total del sistema de transmisión nacional; y en conjunto generadoras, distribuidoras y usuarios no regulados no pueden exceder del 40%. La propia ley las llama 'limitaciones a la propiedad'.",
+  "proof": "La separación de segmentos (I.P4) sería vacía si un generador pudiera ser dueño de la transmisora en vez de serlo él mismo. La actividad económica es libre dentro de las normas que la regulan (CPR:II.P22), y la libertad para adquirir toda clase de bienes (CPR:II.P24) es la libertad que estos topes restringen. Q.E.D.",
+  "scholium": "El texto dice 'Estas limitaciones a la propiedad': limita la adquisición de acciones, no su uso, que es el caso que el art. 19 N° 23 inciso 2° reserva a una ley de quórum calificado."
+ },
+ "I.P6": {
+  "statement": "Los propietarios de instalaciones construidas antes de ser definidas como parte del sistema nacional pueden mantener su propiedad por sobre los topes, aunque ellas se computan en el límite del 40%; pero deben constituir sociedades de giro de transmisión dentro de un año desde el decreto que las declara nacionales, y no pueden participar en la propiedad de ninguna ampliación de ese sistema.",
+  "proof": "De otro modo los topes (I.P5) obligarían a vender instalaciones construidas lícitamente; y nadie puede ser privado de su propiedad sino por expropiación (CPR:II.P25). Por eso la ley permite a los dueños existentes conservar lo que tienen, pero les impone la forma societaria separada y los excluye del crecimiento futuro del sistema. Q.E.D."
+ },
+ "I.P7": {
+  "statement": "Quien explote centrales sujetas a la coordinación del Coordinador, o instalaciones de servicios complementarios o de almacenamiento interconectadas al sistema nacional, debe constituir una sociedad con domicilio en Chile; las concesionarias de distribución deben ser sociedades anónimas sujetas a obligaciones de información y a las normas sobre partes relacionadas, con giro exclusivo de distribución, mientras las de sistemas medianos y aislados y las cooperativas llevan contabilidad separada.",
+  "proof": "Las centrales coordinadas por el Coordinador (I.D9) y el servicio público (I.D4) son actividades cuyos costos y conducta el Estado debe poder ver; la ley que regula una actividad económica (CPR:II.P22) puede por tanto prescribir la forma del vehículo que la desarrolla, siempre que el requisito no impida su libre ejercicio (CPR:II.P29). Q.E.D."
+ },
+ "I.P8": {
+  "statement": "La Comisión categoriza los sistemas no interconectados al sistema nacional como medianos, aislados o para procesos productivos, cada cinco años y mediante un proceso transparente, público y participativo que concluye en una resolución exenta fundada; el procedimiento y los criterios los fija el reglamento, y el sistema que cambia de categoría cumple su nuevo régimen en forma progresiva según el plan que fije la Comisión.",
+  "proof": "Las categorías (I.D3) están definidas por la ley respecto del sistema nacional (I.D2) con umbrales numéricos, de modo que asignar un sistema a una de ellas es aplicar la ley, lo que corresponde a las autoridades que la ley señala (I.D10) en ejercicio de la potestad de ejecución de las leyes (CPR:III.P4). Q.E.D.",
+  "scholium": "Agregado por la ley 21.804 (2026)."
+ },
+ "I.P9": {
+  "statement": "Las concesiones eléctricas sólo pueden otorgarse a ciudadanos chilenos y a sociedades constituidas conforme a las leyes del país, y nunca a sociedades en comandita por acciones.",
+  "proof": "Como la concesión sólo agrega facultades a una actividad libre (I.A3), la ley puede fijar quién puede ser titular de esas facultades. Elige a los ciudadanos, en el sentido constitucional (CPR:I.D7), y a las sociedades chilenas, mientras la actividad misma sigue abierta a toda persona (CPR:II.P22). Q.E.D.",
+  "scholium": "Un extranjero puede obtener igualmente una concesión mediante una sociedad constituida en Chile, de modo que la regla afecta sobre todo a personas naturales extranjeras o a chilenos sin ciudadanía (menores de edad)."
+ },
+ "I.P10": {
+  "statement": "Si dos o más peticionarios, sean o no concesionarios provisionales, solicitan concesión definitiva en una misma área, el Ministro de Energía realiza una licitación pública por los derechos de concesión y determina a cuál o cuáles de ellos debe otorgarse.",
+  "proof": "La concesión definitiva (I.D5) se otorga por decreto ministerial (I.A6). Cuando los peticionarios compiten, el Estado debe elegir sin discriminación arbitraria (CPR:II.P23), y el Ministro sólo puede ejercer la potestad que la ley le confiere expresamente (CPR:I.P7); la ley responde con una licitación pública, pero deja la elección misma al Ministro. Q.E.D."
+ },
+ "I.P11": {
+  "statement": "La concesión provisional se solicita a la Superintendencia, que revisa su admisibilidad en quince días, publica la solicitud en su sitio electrónico, en diarios nacionales y regionales, por radio y en los municipios afectados, oye las observaciones de dueños e interesados y resuelve fundadamente; dura a lo más dos años, prorrogables por otros dos, y no impide otorgar otras provisionales en igual ubicación.",
+  "proof": "La concesión provisional sólo sirve para estudios (I.D5) y la otorga la Superintendencia (I.D10). Son públicos los actos de los órganos del Estado y sus fundamentos (CPR:I.P8), de modo que la solicitud se publica a todos los que pueda afectar y la decisión es fundada. Q.E.D.",
+  "scholium": "El art. 20 dispone que si la Superintendencia o los municipios no efectúan las publicaciones, el procedimiento no se ve afectado y sólo se compromete su responsabilidad."
+ },
+ "I.P12": {
+  "statement": "La concesión provisional da derecho a obtener del Juez de Letras respectivo el permiso para practicar, en terrenos fiscales, municipales o particulares, las mediciones y estudios necesarios para el proyecto definitivo; el mismo juez fija, a petición de los dueños, las indemnizaciones por los perjuicios causados, y puede exigir cauciones para asegurarlas.",
+  "proof": "La concesión provisional existe para estudiar el proyecto (I.P11), lo que exige entrar en terrenos ajenos. La entrada es un gravamen sobre la propiedad, admisible sólo por ley y con reparación del daño (CPR:II.P25); y resolver las contiendas sobre ella corresponde a los tribunales (CPR:IV.A1), de modo que es el juez, y no la Superintendencia, quien concede el permiso y fija la indemnización. Q.E.D."
+ },
+ "I.P13": {
+  "statement": "La concesión definitiva se solicita a la Superintendencia con los planos de las obras, los bienes nacionales de uso público que se ocuparán, las propiedades que se atravesarán y los planos especiales de servidumbres; declarada admisible, el solicitante debe notificar esos planos a cada dueño afectado, judicial o notarialmente, y publicar un extracto en diarios nacionales y regionales y por radio.",
+  "proof": "La concesión definitiva (I.D5) lleva consigo servidumbres sobre predios determinados (I.D23), de modo que quienes las soportarán deben conocerla antes de la decisión. La publicidad de los procedimientos del Estado (CPR:I.P8) y la garantía de un procedimiento racional y justo (CPR:II.D3) exigen notificación personal a cada dueño y publicidad para los demás. Q.E.D."
+ },
+ "I.P14": {
+  "statement": "Los dueños afectados y los interesados pueden formular observaciones u oposiciones dentro de treinta días; las observaciones sólo pueden basarse en la errónea identificación del predio o de su dueño, en que la franja de seguridad abarque predios no declarados o en el incumplimiento de algún requisito, y las oposiciones sólo en las exenciones de los arts. 53 y 54; las demás se desechan de plano.",
+  "proof": "La notificación (I.P13) da a los dueños la oportunidad de ser oídos, que el debido proceso exige (CPR:II.D3, CPR:II.P4). Pero la ley limita lo que pueden alegar a errores de identificación y a las exenciones legales, de modo que el trazado mismo de la línea, y la necesidad del gravamen, no pueden discutirse en el procedimiento. Q.E.D."
+ },
+ "I.P15": {
+  "statement": "El Ministro de Energía, previo informe de la Superintendencia y con autorización de la Dirección Nacional de Fronteras y Límites cuando corresponda, resuelve fundadamente la solicitud de concesión definitiva en quince días; el decreto de otorgamiento aprueba los planos de servidumbres y se publica en el Diario Oficial y en el sitio electrónico del Ministerio. Los proyectos de transmisión pueden dividirse en tramos.",
+  "proof": "Las concesiones definitivas se otorgan por decreto supremo (I.A6) después del procedimiento que informa a los dueños (I.P13). Un órgano actúa válidamente sólo dentro de su competencia y en la forma que prescribe la ley (CPR:I.D4), de modo que el Ministro resuelve con el informe que la ley exige, fundadamente y dentro de plazo. Q.E.D."
+ },
+ "I.P16": {
+  "statement": "Las dificultades entre titulares de concesiones eléctricas, o entre éstos y titulares de concesiones mineras, geotérmicas, derechos de aguas y títulos semejantes, con ocasión de su ejercicio, se someten a un árbitro de los del art. 223 del Código Orgánico de Tribunales; y en todo caso la existencia de otros derechos, permisos o concesiones de terceros en el predio no obsta al otorgamiento y ejercicio de concesiones o servidumbres eléctricas.",
+  "proof": "Las servidumbres eléctricas deben poder atravesar predios ya gravados con otros títulos (I.A4). Pero la concesión minera está protegida por la garantía de propiedad (CPR:II.P26.C1), y también los derechos de aguas (CPR:II.P27); la ley resuelve el conflicto subordinando los otros títulos al eléctrico y enviando la contienda a un árbitro, tribunal establecido por la ley (CPR:IV.A1). Q.E.D."
+ },
+ "I.P17": {
+  "statement": "Cuando en un juicio posesorio sumario el juez decreta la paralización de obras que se ejecutan en virtud de una concesión eléctrica, se suspenden los efectos de la orden si el concesionario consigna una caución, fijada por el juez, para responder de la demolición o de los perjuicios; los titulares de obras de generación renovable no convencional pueden hacer lo mismo frente a acciones fundadas en concesiones mineras o geotérmicas, salvo en tierras indígenas o de comunidades agrícolas sin acuerdo de sus dueños. Los derechos de servidumbre de los arts. 50 a 52 se ejercen plenamente, sin perjuicio de las acciones judiciales pendientes.",
+  "proof": "La concesión lleva consigo la facultad de construir en terreno ajeno (I.A4), que una orden de paralización podría congelar por años. La ley no sustrae la causa al tribunal (CPR:IV.P2), que sigue fijando la caución y resolviendo; pero da a los concesionarios, y no a otros constructores, una vía para continuar mientras el juicio sigue, diferencia que debe tener un fundamento razonable para no ser arbitraria (CPR:II.P3). Q.E.D."
+ },
+ "I.P18": {
+  "statement": "Los permisos para que líneas no sujetas a concesión usen bienes nacionales de uso público los otorga la Municipalidad, sobre solicitud publicada y previa consulta a la Superintendencia, por resolución fundada, por un plazo máximo de treinta años renovable; la Municipalidad puede suspender o dejar sin efecto el permiso por decreto fundado cuando compruebe que no se cumple la ley o sus reglamentos.",
+  "proof": "El permiso (I.D24) autoriza a una línea privada a ocupar bienes que pertenecen a la Nación toda (CPR:II.P24), de modo que es precario y temporal, nunca dominio. Las calles son asunto de la comuna, y la municipalidad es el órgano que satisface las necesidades locales (CPR:V.D6); sus decisiones, como actos de un órgano del Estado, son fundadas y públicas (CPR:I.P8). Q.E.D."
+ },
+ "I.P19": {
+  "statement": "La concesión definitiva caduca antes de entrar en explotación si no se inician los trabajos, o no se ejecutan dos tercios de las obras, dentro de los plazos fijados, salvo fuerza mayor u otra causal grave calificada por la Superintendencia; la caducidad se declara por decreto supremo fundado, y el ex concesionario puede retirar sus instalaciones dentro del plazo que fije la Superintendencia.",
+  "proof": "La concesión definitiva (I.D5) se otorga por decreto sobre la base de un proyecto con plazos (I.A6); un título que nunca se usa sólo bloquearía a otros. El Presidente puede dejarla sin efecto sólo por las causales que la ley enumera (CPR:I.P7), mediante decreto fundado. Q.E.D."
+ },
+ "I.P20": {
+  "statement": "El Presidente puede declarar por decreto supremo fundado la caducidad de una concesión de distribución en explotación si la calidad del servicio no corresponde a las exigencias legales, reglamentarias o del decreto de concesión y no se remedia en el plazo requerido, o si se transfirió sin autorización; la Superintendencia interviene entonces y se designa un administrador provisional, los bienes se licitan dentro de un año y el saldo, deducidos los gastos, se entrega al ex propietario, sin que acreedores ni litigantes puedan oponerse a la licitación.",
+  "proof": "Como la caducidad anterior a la explotación (I.P19), esta caducidad retira un título cuyo fin no se cumple, aquí el servicio público (I.D4), que no puede interrumpirse, de ahí la intervención. Pero la red del concesionario es de su propiedad, y nadie puede ser privado de su propiedad sino por expropiación con indemnización previa (CPR:II.P25); la ley responde con una venta forzada que restituye el precio neto, decidida por decreto sin que se explicite una audiencia previa (CPR:II.D3), dejando al concesionario el reclamo general ante los tribunales contra la Administración (CPR:III.P9). Q.E.D."
+ },
+ "I.P20.C1": {
+  "statement": "Por tanto, la concesión caducada por no haberse terminado sus obras puede, si el Presidente lo estima conveniente para el interés general, enajenarse en licitación pública conforme a las mismas reglas, obligándose el adquirente a terminar las obras.",
+  "proof": "El procedimiento de licitación de I.P20 se extiende a la concesión que caducó antes de terminar sus obras. Q.E.D.",
+  "scholium": "El art. 46 se remite a 'la causal del N° 3 del artículo 39°', pero el art. 39 vigente (nota al margen D.O. 07.07.2023) sólo tiene los números 1 y 2. La remisión quedó en el aire; la lectura más plausible es la caducidad por obras no terminadas, hoy el N° 2."
+ },
+ "I.P21": {
+  "statement": "No puede transferirse una concesión de distribución, o parte de ella, por ningún acto que transfiera el dominio o el derecho de explotación, sin autorización previa del Ministerio de Energía, oídas la Superintendencia y la Comisión; la Comisión informa si la transferencia genera pérdidas de eficiencia, las que, si se autoriza igualmente, no pueden reflejarse en las tarifas reguladas; el adquirente debe cumplir dentro de seis meses todas las condiciones para ser concesionario.",
+  "proof": "La concesión lleva consigo el servicio público (I.D4), cuyo costo pagan los clientes regulados. Sólo la ley puede establecer el modo de disponer de la propiedad (CPR:II.P25), y la actividad económica es libre dentro de las normas que la regulan (CPR:II.P22); por eso la ley puede sujetar la transferencia a autorización y mantener sus costos fuera de las tarifas, sin prohibirla. Q.E.D.",
+  "scholium": "El texto dice dos veces 'El el Ministerio de Energía', y en su inciso cuarto entrega la facultad de autorizar pese a las pérdidas de eficiencia al 'Ministerio de Economía, Fomento y Reconstrucción', aunque el inciso primero (modificado por la ley 20.402) entrega la autorización al Ministerio de Energía. Quedó una actualización pendiente."
+ },
+ "I.P22": {
+  "statement": "Las servidumbres se establecen conforme a los planos especiales aprobados en el decreto de concesión: las concesiones hidráulicas dan derecho a ocupar los terrenos para las obras, a ocupar y cerrar hasta media hectárea junto a la bocatoma y los terrenos para embalses, canales, centrales y caminos de acceso; las de líneas, subestaciones y distribución dan derecho a tender líneas aéreas o subterráneas a través de propiedades ajenas y a ocupar y cerrar los terrenos que requieren el transporte y las subestaciones.",
+  "proof": "La concesión otorga el derecho a imponer servidumbres (I.A4), y la servidumbre eléctrica es el gravamen de las obras sobre el predio sirviente (I.D23); su extensión la fijan los planos aprobados en el decreto de otorgamiento (I.P15), de modo que el concesionario no puede reclamar más terreno que el que muestran esos planos. Q.E.D."
+ },
+ "I.P23": {
+  "statement": "Los propietarios de líneas eléctricas que usan servidumbres o bienes nacionales de uso público deben permitir el uso de sus postes, torres y demás instalaciones para establecer otras líneas; y el dueño de un predio ya atravesado por líneas puede exigir que una nueva servidumbre aproveche las existentes, resolviendo la Superintendencia, oídos los interesados, si el nuevo concesionario debe aceptarlo.",
+  "proof": "Una línea que goza de servidumbre (I.P22) u ocupa bienes públicos ya disfruta de un gravamen impuesto a otros por utilidad pública, que la función social de la propiedad comprende (CPR:II.D2); la ley extiende esa función a la propia línea, obligándola a compartir sus apoyos, para que el predio se grave una sola vez. Pero los postes son propiedad del dueño de la línea, cuyas limitaciones sólo la ley puede fijar (CPR:II.P25), y el propio art. 52 no menciona compensación. Q.E.D."
+ },
+ "I.P24": {
+  "statement": "Los edificios no quedan sujetos a las servidumbres de obras hidroeléctricas ni de líneas de transporte y distribución; los corrales, huertos, parques, jardines o patios que dependan de edificios quedan sujetos sólo a ser cruzados por líneas aéreas de distribución de baja tensión, trazadas sin perjudicar su estética; y el dueño que desee construir bajo una línea puede exigir que se varíe su trazado, a su costa.",
+  "proof": "Las servidumbres (I.P22) gravan terrenos, no moradas: el hogar es inviolable (CPR:II.P6), y una limitación que alcanzara el edificio mismo tocaría la esencia del dominio (CPR:II.P29). Por eso los edificios quedan exentos y sus dependencias soportan sólo el gravamen más leve. Q.E.D."
+ },
+ "I.P25": {
+  "statement": "Pero tratándose de centrales hidráulicas de 25.000 kW o más, los edificios y los corrales, huertos, parques, jardines o patios que de ellos dependan quedan sujetos a la servidumbre de acueducto y de obras hidroeléctricas; y los terrenos que queden inutilizados se agregan a la servidumbre.",
+  "proof": "La exención de los edificios (I.P24) cede ante las grandes centrales hidráulicas, cuyos embalses y canales no pueden desviarse en torno a las casas. Una servidumbre sobre un edificio ocupado por un embalse ya no es una limitación sino que priva del uso entero del bien, lo que es una privación que sólo la expropiación puede producir (CPR:II.P25), y en ese punto está en juego la esencia del derecho (CPR:II.P29). La inviolabilidad del hogar (art. 19 N° 5) es un fundamento más débil: protege contra allanamientos, no contra gravámenes sobre el uso del suelo. Q.E.D."
+ },
+ "I.P26": {
+  "statement": "Las líneas pueden atravesar ríos, canales, vías férreas, puentes, caminos y otras líneas conforme a reglamentos que garanticen la seguridad de las personas y propiedades; y el dueño del predio sirviente debe permitir la entrada de inspectores, trabajadores y materiales para reparaciones, bajo responsabilidad del concesionario, regulando el juez, a petición del propietario, el tiempo y forma de la entrada, con apelación en ambos efectos.",
+  "proof": "La servidumbre (I.P22) es inútil si la línea no puede repararse, de modo que la entrada se sigue de ella. La vida privada y la inviolabilidad del hogar están protegidas (CPR:II.P6), de modo que la entrada se limita al terreno y sus condiciones, si se discuten, las fija un tribunal, al que corresponde la jurisdicción (CPR:IV.A1). Q.E.D."
+ },
+ "I.P27": {
+  "statement": "El dueño del predio sirviente no puede hacer plantaciones, construcciones ni obras que perturben el libre ejercicio de las servidumbres; si lo hace, o sus arboledas crecen de modo que lo perturben, el titular de la servidumbre puede subsanar la infracción a costa del dueño del suelo.",
+  "proof": "La servidumbre (I.P22) supone el deber de no estorbarla. Pero la ley permite al titular hacer cumplir ese deber por sí mismo, cortando o retirando a costa del dueño, sin sentencia previa, en circunstancias que resolver las contiendas y hacer ejecutar lo resuelto corresponde a los tribunales (CPR:IV.A1) tras un procedimiento racional y justo (CPR:II.D3). Q.E.D."
+ },
+ "I.P28": {
+  "statement": "Si no existen caminos adecuados entre las obras y el camino público más próximo, el concesionario tiene derecho a servidumbre de tránsito por los predios necesarios; y el Ministro puede imponer servidumbre de ocupación temporal de terrenos municipales o particulares para caminos provisorios, talleres y almacenes, mediante el pago de la renta de arrendamiento y de todos los perjuicios, fijados por el juez en juicio sumario si no hay acuerdo.",
+  "proof": "Construir las obras exige llegar a ellas y disponer de faenas, lo que cubre la facultad de imponer servidumbres (I.A4). La ocupación temporal grava la propiedad y debe indemnizarse por el daño efectivo (CPR:II.P25); si el monto se discute, lo fija un tribunal (CPR:IV.A1). Q.E.D."
+ },
+ "I.P29": {
+  "statement": "La servidumbre temporal de postación puede autorizarse en casos calificados por la Superintendencia, que fija también en cada caso el monto de pago correspondiente.",
+  "proof": "Como el uso compartido de apoyos (I.P23), este gravamen recae sobre instalaciones ajenas y debe compensarse (CPR:II.P25). Pero aquí el monto lo fija una autoridad administrativa, no un acuerdo ni un tribunal (CPR:IV.A1); el recurso del dueño es el reclamo general ante los tribunales contra la Administración (CPR:III.P9), y el art. 71 lleva al juicio sumario toda cuestión posterior a que den lugar las servidumbres de este Título. Q.E.D."
+ },
+ "I.P30": {
+  "statement": "Las gestiones para hacer efectivas las servidumbres deben iniciarse dentro de seis meses desde la publicación del decreto de concesión que aprobó los planos, so pena de caducidad del derecho a imponerlas; para su inscripción basta el decreto con firma electrónica avanzada o su copia autorizada.",
+  "proof": "El derecho a imponer servidumbres (I.A4) queda fijado por el decreto que aprueba sus planos (I.P15); debe ejercerse con prontitud, o los dueños quedarían indefinidamente bajo la amenaza de un gravamen. Q.E.D."
+ },
+ "I.P31": {
+  "statement": "Si el concesionario y el dueño no acuerdan el valor de los terrenos, el Superintendente designa comisiones tasadoras de tres profesionales sorteados públicamente de un Registro, con no más de un miembro de la administración del Estado y ninguno con interés en la tasación, que oyendo a las partes avalúan las indemnizaciones; el avalúo no considera el mayor valor que puedan adquirir los terrenos por las obras proyectadas, y los honorarios son de cargo del concesionario.",
+  "proof": "Una servidumbre impuesta en virtud de la concesión (I.A4) debe indemnizarse por el daño patrimonial efectivamente causado (CPR:II.P25), que se mide por el terreno tal como es, no como lo dejarían las obras. Los tasadores se designan por sorteo, son independientes de las partes y oyen a ambas (CPR:II.D3). Q.E.D.",
+  "scholium": "El art. 64 multa a los tasadores con una UTM por cada inasistencia y diez UTM por informe atrasado: una sanción administrativa que la Superintendencia impone a profesionales privados."
+ },
+ "I.P32": {
+  "statement": "El valor fijado por la comisión tasadora, más el veinte por ciento, se entrega al propietario o se consigna en el tribunal; exhibido el comprobante de pago o consignación, y sin perjuicio de cualquier reclamación pendiente, el juez pone al concesionario, sin más trámite, en posesión material de los terrenos, y puede decretar el auxilio de la fuerza pública, con facultad de descerrajamiento, para hacer cumplir el decreto de concesión.",
+  "proof": "La posesión sigue al pago del monto tasado (I.P31), tal como la Constitución exige que la indemnización se pague antes de la toma de posesión (CPR:II.P25); y los tribunales pueden impartir órdenes a la fuerza pública para hacer cumplir lo que resuelven (CPR:IV.P3). Q.E.D.",
+  "scholium": "La notificación de la orden puede dejarse en el predio si en dos días distintos no se encuentra a una persona adulta, lo que hace posible la toma de posesión contra un dueño que nunca llega a saberlo."
+ },
+ "I.P33": {
+  "statement": "El concesionario o los dueños pueden reclamar del avalúo ante los tribunales dentro de treinta días desde su notificación; toda dificultad posterior sobre las servidumbres se tramita en juicio sumario ante el juez de la comuna donde se encuentra el predio sirviente, y la apelación de la sentencia definitiva se concede sólo en el efecto devolutivo.",
+  "proof": "El avalúo de la comisión (I.P31) es administrativo, y quien es lesionado por la Administración puede reclamar ante los tribunales (CPR:III.P9), a los que corresponde la jurisdicción (CPR:IV.A1). El reclamo sigue un procedimiento fijado por la ley, sumario pero con apelación (CPR:II.D3). Q.E.D."
+ },
+ "I.P34": {
+  "statement": "Al dueño del predio sirviente se le paga el valor de todo terreno ocupado por las obras, torres, zanjas, edificios y caminos, con veinte por ciento de aumento; los perjuicios causados por la construcción, por las servidumbres y por las líneas aéreas; y una indemnización por el tránsito del concesionario para custodia y reparación, que no puede exceder el valor de una faja de dos metros de ancho en la parte ocupada por las líneas; los terrenos que queden inutilizados deben incluirse en la servidumbre.",
+  "proof": "El avalúo (I.P31) aplica una medida que fija la ley: terreno ocupado, perjuicios y tránsito. La Constitución garantiza una indemnización por el daño patrimonial efectivamente causado (CPR:II.P25); el veinte por ciento de aumento lo excede, pero el tope a la indemnización por tránsito puede quedar por debajo de él. Q.E.D."
+ },
+ "I.P35": {
+  "statement": "Todas las obligaciones derivadas del servicio quedan radicadas en el inmueble o instalación servido, sea quien sea el que consumió; pero si el concesionario no suspende el servicio por no pago, los consumos facturados desde la siguiente boleta o factura no quedan radicados en el inmueble sin autorización escrita del propietario.",
+  "proof": "El cliente es el dueño del inmueble servido (I.D8), de modo que la deuda sigue al inmueble y el dueño responde por el consumo de un arrendatario. Sólo la ley puede imponer obligaciones a la propiedad (CPR:II.P25), y lo hace; pero hacer pagar a una persona la deuda de otra es una diferencia de trato que requiere un fundamento razonable (CPR:II.P3), que la ley encuentra en que la red está ligada al inmueble, y que limita obligando al concesionario a suspender con prontitud. Q.E.D.",
+  "scholium": "La excepción se remite a la causal de suspensión del art. 141 (otra Parte)."
+ },
+ "I.P36": {
+  "statement": "Los retiros efectuados en el proceso de almacenamiento no están sujetos a los cargos asociados a clientes finales; y el sistema generación-consumo paga los cargos de cliente final sólo por la energía y potencia retirada del sistema, nunca por la autoabastecida, aplicándosele en lo demás las disposiciones de las centrales generadoras y de los clientes no sometidos a regulación de precios.",
+  "proof": "El sistema de almacenamiento (I.D19) retira energía sólo para devolverla, y el sistema generación-consumo (I.D21) retira sólo su déficit; ninguno consume del sistema lo que no toma de él. Cobrarles como clientes finales les impondría un gravamen sin relación con el uso que hacen de la red, lo que el Estado no puede hacer arbitrariamente (CPR:II.P23). Q.E.D."
+ },
+ "I.P37": {
+  "statement": "La concesión eléctrica es el instrumento con que la ley concilia una actividad libre con el uso de terrenos ajenos y de bienes públicos: quien quiere las facultades de imponer servidumbres y ocupar calles pide una concesión, mediante un procedimiento público y fundado; a cambio, el concesionario paga los terrenos en términos casi expropiatorios bajo control judicial, sirve al público y pierde el título si el servicio falla.",
+  "proof": "La actividad es libre y la concesión voluntaria (I.A3), pero sólo ella lleva consigo el derecho a gravar terrenos ajenos (I.A4) y a usar bienes públicos para distribuir (I.P1). Se otorga por decreto fundado tras un procedimiento público (I.P15); la posesión de los terrenos llega sólo tras el pago (I.P32), con recurso a los tribunales sobre el monto (I.P33); y el servicio público que lleva consigo se hace cumplir con la caducidad del título (I.P20). Q.E.D."
+ }
+}

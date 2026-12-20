@@ -1,0 +1,202 @@
+{
+ "I.D1": {
+  "statement": "Por Estado social y democrático de derecho entiendo un Estado sometido al derecho, cuyo poder proviene del pueblo, y que no solo debe respetar los derechos sino generar las condiciones necesarias para su igual goce.",
+  "proof": null
+ },
+ "I.D2": {
+  "statement": "Por Estado plurinacional entiendo aquel que reconoce la coexistencia de diversos pueblos y naciones en el marco de la unidad del Estado.",
+  "proof": null
+ },
+ "I.D3": {
+  "statement": "Por interculturalidad entiendo el diálogo horizontal y transversal entre las diversas cosmovisiones de los pueblos y naciones que conviven en el país, con dignidad y respeto recíprocos.",
+  "proof": null
+ },
+ "I.D4": {
+  "statement": "Por Estado regional entiendo aquel conformado por entidades territoriales autónomas y territorios especiales, en un marco de equidad y solidaridad.",
+  "proof": null
+ },
+ "I.D5": {
+  "statement": "Por buen vivir entiendo una relación de equilibrio armónico entre las personas, la naturaleza y la organización de la sociedad; y por Estado ecológico, el que lo reconoce y promueve.",
+  "proof": null
+ },
+ "I.D6": {
+  "statement": "Por soberanía entiendo el poder supremo de la comunidad política, que reside en el pueblo de Chile, conformado por diversas naciones.",
+  "proof": null
+ },
+ "I.D7": {
+  "statement": "Por derechos humanos entiendo los derechos, individuales y colectivos, en cuanto atributo que deriva de la dignidad humana.",
+  "proof": null
+ },
+ "I.D8": {
+  "statement": "Por democracia paritaria entiendo aquella en que mujeres, hombres, diversidades y disidencias sexuales y de género participan en condiciones de igualdad sustantiva, siendo su representación efectiva un principio y condición mínima para el ejercicio pleno y sustantivo de la democracia y la ciudadanía.",
+  "proof": null
+ },
+ "I.D9": {
+  "statement": "Por Estado laico entiendo aquel en que ninguna religión ni creencia es la oficial.",
+  "proof": null
+ },
+ "I.D10": {
+  "statement": "Por familias entiendo las familias en sus diversas formas, expresiones y modos de vida, sin restringirlas a vínculos exclusivamente filiativos o consanguíneos.",
+  "proof": null
+ },
+ "I.D11": {
+  "statement": "Por actuación regular de un órgano del Estado entiendo la que se realiza previa investidura regular de sus titulares e integrantes, dentro de los límites y competencias establecidos por la Constitución y las normas dictadas conforme a ella.",
+  "proof": null
+ },
+ "I.A1": {
+  "statement": "El pueblo de Chile, conformado por diversas naciones, se otorga libremente esta Constitución, acordada en un proceso participativo, paritario y democrático.",
+  "proof": null
+ },
+ "I.A2": {
+  "statement": "Las personas nacen y permanecen libres, interdependientes e iguales en dignidad y derechos.",
+  "proof": null
+ },
+ "I.A3": {
+  "statement": "La dignidad, la libertad, la igualdad sustantiva de los seres humanos y su relación indisoluble con la naturaleza son valores intrínsecos e irrenunciables.",
+  "proof": null
+ },
+ "I.A4": {
+  "statement": "Las personas y los pueblos son interdependientes con la naturaleza y forman con ella un conjunto inseparable.",
+  "proof": null
+ },
+ "I.A5": {
+  "statement": "Chile, en su diversidad geográfica, natural, histórica y cultural, forma un territorio único e indivisible.",
+  "proof": null
+ },
+ "I.A6": {
+  "statement": "Chile se constituye como una república solidaria.",
+  "proof": null
+ },
+ "I.A7": {
+  "statement": "Existen pueblos y naciones indígenas preexistentes al Estado: los Mapuche, Aymara, Rapanui, Lickanantay, Quechua, Colla, Diaguita, Chango, Kawésqar, Yagán, Selk'nam y otros que puedan ser reconocidos en la forma que establezca la ley.",
+  "proof": null
+ },
+ "I.A8": {
+  "statement": "La democracia de Chile es inclusiva y paritaria.",
+  "proof": null
+ },
+ "I.P1": {
+  "statement": "La protección y garantía de los derechos humanos individuales y colectivos son el fundamento del Estado.",
+  "proof": "Los derechos humanos son un atributo que deriva de la dignidad (I.D7), y la dignidad es un valor intrínseco e irrenunciable (I.A3). Un Estado de derecho que es además social (I.D1) no tiene otro título para su poder que la protección de lo debido a esa dignidad. Luego su protección y garantía es el fundamento del Estado. Q.E.D.",
+  "scholium": "La Constitución vigente funda el Estado en el servicio de la persona humana y el bien común (Art. 1). La propuesta pone en ese lugar los derechos humanos, individuales y colectivos, y la noción de bien común no aparece en el Capítulo I."
+ },
+ "I.P2": {
+  "statement": "Es deber del Estado generar las condiciones necesarias y proveer los bienes y servicios para asegurar el igual goce de los derechos y la integración de las personas en la vida política, económica, social y cultural para su pleno desarrollo.",
+  "proof": "El Estado se funda en la garantía de los derechos (I.P1), y un Estado social debe asegurar las condiciones de su goce, no solo abstenerse de violarlos (I.D1). Las personas son iguales en derechos (I.A2), de modo que ese goce ha de ser igual; y la república es solidaria (I.A6), de modo que los medios han de proveerse en común. Q.E.D.",
+  "scholium": "Este es el sentido operativo de la «igualdad sustantiva» (Art. 1 N° 2): una igualdad medida por el goce efectivo de los derechos, que el Estado debe procurar mediante condiciones, bienes y servicios. La Constitución vigente no enuncia un deber de provisión comparable; su Art. 1 habla de las condiciones para la realización de cada persona, con respeto a los grupos intermedios."
+ },
+ "I.P3": {
+  "statement": "La soberanía se ejerce democráticamente, de manera directa y representativa.",
+  "proof": "La soberanía reside en el pueblo (I.D6), el mismo pueblo que se otorgó la Constitución en un proceso participativo (I.A1). En un Estado democrático (I.D1) el poder del pueblo lo ejerce el pueblo, a veces por sí mismo y a veces por medio de quienes elige. Q.E.D.",
+  "scholium": "Frente al Art. 5 vigente, la soberanía pasa de «la Nación» a «el pueblo de Chile, conformado por diversas naciones», y el ejercicio directo se nombra a la par del representativo, en lugar de reducirse al plebiscito y a las elecciones periódicas."
+ },
+ "I.P3.C1": {
+  "statement": "De ahí que ningún individuo ni sector del pueblo puede atribuirse el ejercicio de la soberanía.",
+  "proof": "Se sigue de I.P3: la soberanía se ejerce solo en las formas democráticas allí nombradas."
+ },
+ "I.P4": {
+  "statement": "El ejercicio de la soberanía reconoce como límite los derechos humanos.",
+  "proof": "Los derechos humanos derivan de la dignidad humana (I.D7), valor intrínseco e irrenunciable (I.A3), y no de una decisión del soberano. Por eso ni siquiera el poder supremo (I.D6) puede disponer de ellos: lo limitan. Q.E.D."
+ },
+ "I.P5": {
+  "statement": "Es deber del Estado respetar, promover, proteger y garantizar el ejercicio de la libre determinación de los pueblos y naciones indígenas y los derechos colectivos e individuales de los cuales son titulares.",
+  "proof": "Los pueblos y naciones indígenas son preexistentes al Estado (I.A7), y el Estado los reconoce como pueblos y naciones en su seno (I.D2). El Estado se funda en la garantía de los derechos individuales y colectivos (I.P1). Luego debe garantizar los derechos de que son titulares en cuanto pueblos, el primero de ellos el de determinarse libremente. Q.E.D."
+ },
+ "I.P5.C1": {
+  "statement": "De ahí que la libre determinación de los pueblos se ejerce en el marco de la unidad del Estado y no divide su territorio.",
+  "proof": "Se sigue de I.P5, leída junto con I.D2 (los pueblos coexisten en el marco de la unidad del Estado) e I.A5 (el territorio es único e indivisible).",
+  "scholium": "El art. 5 N° 3 no define la «libre determinación», término que en derecho internacional incluye determinar libremente la condición política. Pero el texto la acota: el art. 5 N° 1 reconoce la coexistencia de los pueblos «en el marco de la unidad del Estado», el art. 3 hace único e indivisible el territorio, y el art. 187 N° 4 dispone que en ningún caso el ejercicio de la autonomía, incluidas las autonomías territoriales indígenas, podrá atentar contra «el carácter único e indivisible del Estado de Chile» ni permitir la secesión territorial. La libre determinación se encauza así en la autonomía y la participación dentro del Estado, no en una estatalidad separada."
+ },
+ "I.P6": {
+  "statement": "Es deber del Estado asegurar la efectiva participación de los pueblos y naciones indígenas en el ejercicio y distribución del poder, incorporando su representación política en órganos de elección popular a nivel comunal, regional y nacional, así como en la estructura del Estado.",
+  "proof": "El pueblo soberano está conformado por diversas naciones (I.D6), y la soberanía se ejerce democráticamente, en parte de manera representativa (I.P3). Si alguna de esas naciones faltara en los órganos que representan al pueblo, el pueblo no estaría representado tal como es. Sus derechos como pueblos (I.P5) incluyen, pues, una parte en el poder. Q.E.D."
+ },
+ "I.P7": {
+  "statement": "Todos los órganos colegiados del Estado, los autónomos constitucionales, los superiores y directivos de la Administración, así como los directorios de las empresas públicas y semipúblicas, deben tener una composición paritaria que asegure que, al menos, el cincuenta por ciento de sus integrantes sean mujeres.",
+  "proof": "La democracia es paritaria (I.A8), y la democracia paritaria hace de la representación efectiva una condición mínima de la democracia (I.D8). La igualdad, siendo sustantiva y no solo formal (I.A3), se mide en quiénes ocupan de hecho los órganos del poder. Luego la paridad se impone a su composición. Q.E.D.",
+  "scholium": "La regla es un piso, no una banda simétrica: «al menos» el cincuenta por ciento han de ser mujeres, de modo que un órgano puede integrarse solo por mujeres, pero no por más de la mitad de hombres. La Constitución vigente no contiene regla de paridad para los órganos del Estado."
+ },
+ "I.P8": {
+  "statement": "El Estado promueve la integración paritaria en sus demás instituciones y en todos los espacios públicos y privados, adopta medidas para la representación de personas de género diverso, y sus poderes y órganos deben incorporar transversalmente el enfoque de género en su diseño institucional, de política fiscal y presupuestaria y en el ejercicio de sus funciones.",
+  "proof": "La democracia paritaria pide igualdad sustantiva en toda esfera de participación (I.D8), y los órganos del Estado ya obligados a una composición paritaria (I.P7) no alcanzan la igualdad de género si las leyes, presupuestos y servicios que administran la ignoran. Por eso la paridad se promueve más allá de ellos, y la igualdad de género pasa a ser criterio transversal de su actuar. Q.E.D."
+ },
+ "I.P9": {
+  "statement": "La autonomía de las entidades territoriales preserva la unidad e integridad del Estado.",
+  "proof": "El Estado está conformado por entidades territoriales autónomas (I.D4), pero su territorio es único e indivisible (I.A5). La autonomía es, por tanto, de entidades dentro de un solo Estado, nunca una partición de la soberanía. Q.E.D.",
+  "scholium": "La propuesta suprime la fórmula del Art. 3 vigente, «El Estado de Chile es unitario». La unidad subsiste como «unidad del Estado» (Arts. 5 y 7) y como territorio indivisible (Art. 3), mientras el Estado pasa a llamarse «regional» (Art. 1)."
+ },
+ "I.P10": {
+  "statement": "El Estado promoverá la cooperación, la integración armónica y el desarrollo adecuado y justo entre las diversas entidades territoriales.",
+  "proof": "Las entidades territoriales son autónomas dentro de un solo Estado (I.P9), en un marco de equidad y solidaridad (I.D4), en una república solidaria (I.A6). Una autonomía sin cooperación dejaría que territorios desiguales se distanciaran; por eso el Estado debe unirlos mediante la cooperación y un desarrollo justo. Q.E.D."
+ },
+ "I.P11": {
+  "statement": "El Estado reconoce y promueve el buen vivir, y su acción debe preservar el equilibrio entre las personas, la naturaleza y la sociedad.",
+  "proof": "Las personas y los pueblos forman con la naturaleza un conjunto inseparable (I.A4), y esa relación es un valor irrenunciable (I.A3). Un Estado que sirviera a las personas degradando la naturaleza socavaría el conjunto mismo al que sirve; por eso debe promover el equilibrio que nombra el buen vivir (I.D5). Q.E.D.",
+  "scholium": "La naturaleza entra tres veces en los fundamentos: como valor (Art. 1 N° 2), como conjunto inseparable con las personas (Art. 8) y en el carácter «ecológico» del Estado (Art. 1 N° 1). La Constitución vigente no tiene nada comparable en su Capítulo I."
+ },
+ "I.P12": {
+  "statement": "El Estado es laico: en Chile se respeta y garantiza la libertad de religión y de creencias espirituales, cuyo reconocimiento y libre ejercicio no tiene más limitación que lo dispuesto por la Constitución y la ley.",
+  "proof": "Las personas son libres e iguales en derechos (I.A2). Un Estado que hiciera oficial una religión pondría a los creyentes en rangos desiguales; por eso ninguna creencia es la oficial (I.D9) y se garantiza la libertad de cada cual. Q.E.D.",
+  "scholium": "La Constitución vigente no declara laico al Estado; asegura la libertad de conciencia y de culto (Art. 19 N° 6). El texto de 2022 añade las creencias «espirituales», adecuadas a las cosmovisiones indígenas."
+ },
+ "I.P13": {
+  "statement": "El Estado reconoce y protege a las familias en sus diversas formas y les garantiza una vida digna.",
+  "proof": "Las familias se entienden en sus diversas formas (I.D10). La dignidad es un valor irrenunciable (I.A3), y el Estado debe generar las condiciones para el igual goce de los derechos (I.P2). Luego protege toda forma de familia, no una sola, y le asegura una vida digna. Q.E.D.",
+  "scholium": "El Art. 1 vigente llama a «la familia», en singular, «el núcleo fundamental de la sociedad». La propuesta usa el plural y desvincula expresamente la familia de la filiación y la sangre."
+ },
+ "I.P14": {
+  "statement": "El ejercicio de las funciones públicas debe garantizar los mecanismos institucionales y la promoción de políticas públicas que favorezcan el reconocimiento y la comprensión de la diversidad étnica y cultural, superando las asimetrías existentes en el acceso, la distribución y el ejercicio del poder.",
+  "proof": "Un Estado plurinacional alberga diversos pueblos y naciones (I.D2), cuya relación ha de ser un diálogo entre iguales (I.D3). Donde el poder está de hecho desigualmente repartido, la igualdad sustantiva (I.A3) exige que el Estado corrija la asimetría, y no solo que tolere la diversidad. Q.E.D."
+ },
+ "I.P15": {
+  "statement": "El Estado es plurilingüe: su idioma oficial es el castellano, los idiomas indígenas son oficiales en sus territorios y en zonas de alta densidad poblacional de cada pueblo y nación indígena, y la lengua de señas chilena es lengua natural y oficial de las personas sordas.",
+  "proof": "Los pueblos y naciones coexisten en el Estado (I.D2) en un diálogo de dignidad recíproca (I.D3), que no puede darse si solo una lengua es oficial. Las personas sordas son iguales en dignidad y derechos (I.A2), que no pueden ejercer en una lengua que no pueden usar. Luego el Estado reconoce más de una lengua oficial. Q.E.D."
+ },
+ "I.P16": {
+  "statement": "Son emblemas nacionales de Chile la bandera, el escudo y el himno nacional, y el Estado reconoce además los símbolos y emblemas de los pueblos y naciones indígenas.",
+  "proof": "El Estado es uno (I.D2), y por eso tiene emblemas comunes; pero contiene pueblos preexistentes a él (I.A7), cuyos símbolos propios reconoce junto a aquellos. Q.E.D."
+ },
+ "I.P17": {
+  "statement": "Las relaciones internacionales de Chile, como expresión de su soberanía, se fundan en el respeto al derecho internacional y a los principios de autodeterminación de los pueblos, no intervención, multilateralismo, solidaridad, cooperación, autonomía política e igualdad jurídica entre los Estados.",
+  "proof": "Las relaciones exteriores son ejercicio de la soberanía (I.D6), y la soberanía está limitada por los derechos humanos (I.P4), que en buena parte asegura el derecho internacional. Por eso esas relaciones quedan sujetas al derecho internacional y a los principios que hacen iguales a los Estados soberanos. Q.E.D."
+ },
+ "I.P18": {
+  "statement": "Chile se compromete con la democracia, los derechos humanos, la igualdad de género, la justicia social, el respeto a la naturaleza, la paz y los derechos de los pueblos y naciones indígenas y tribales, y declara a América Latina y el Caribe como zona prioritaria de paz e integración.",
+  "proof": "La política exterior expresa la misma soberanía (I.P17) cuyo fundamento son los derechos humanos (I.P1) y cuya acción debe preservar el equilibrio con la naturaleza (I.P11). Los compromisos hacia afuera repiten los fundamentos hacia adentro. Q.E.D."
+ },
+ "I.P19": {
+  "statement": "Los derechos y obligaciones establecidos en los tratados internacionales de derechos humanos ratificados y vigentes en Chile, los principios generales del derecho internacional de los derechos humanos y el derecho internacional consuetudinario de la misma materia forman parte integral de la Constitución y gozan de rango constitucional.",
+  "proof": "Los derechos humanos derivan de la dignidad (I.D7), no del legislador chileno; son el fundamento del Estado (I.P1) y el límite de la soberanía (I.P4). Su contenido, tal como lo reconoce el derecho internacional, no puede por tanto quedar bajo la Constitución que en ellos descansa. Q.E.D.",
+  "scholium": "El Art. 5 vigente dice solo que los órganos del Estado deben respetar y promover los derechos garantizados por los tratados ratificados y vigentes, y deja abierto su rango. La propuesta les da rango constitucional expreso y lo extiende a los principios generales y a la costumbre, que no requieren ratificación."
+ },
+ "I.P20": {
+  "statement": "El Estado debe prevenir, investigar, sancionar y reparar integralmente las violaciones a los derechos humanos.",
+  "proof": "Si los derechos humanos son el fundamento del Estado (I.P1) y tienen rango constitucional (I.P19), su violación quebranta el orden constitucional mismo, que el Estado debe prevenir y, cuando ocurre, investigar, sancionar y reparar. Q.E.D."
+ },
+ "I.P21": {
+  "statement": "El Estado se funda en el principio de supremacía constitucional y en el respeto a los derechos humanos.",
+  "proof": "La Constitución es el acto por el cual el pueblo soberano se dio su orden (I.A1, I.D6), de modo que ningún poder instituido por ella puede estar por encima de ella. Los derechos humanos son el fundamento del Estado (I.P1). Luego ambos, juntos, fundan el Estado. Q.E.D."
+ },
+ "I.P21.C1": {
+  "statement": "De ahí que los preceptos de la Constitución obligan a toda persona, grupo, autoridad o institución.",
+  "proof": "Se sigue de I.P21: una norma suprema obliga a todos, gobernantes y gobernados."
+ },
+ "I.P22": {
+  "statement": "Los órganos del Estado y sus titulares e integrantes someten su actuar a la Constitución y a las normas dictadas conforme a esta, dentro de los límites y competencias por ellas establecidos.",
+  "proof": "La Constitución es suprema (I.P21), y un órgano actúa regularmente solo dentro de las competencias que ella y sus normas le confieren (I.D11). Luego todo órgano somete a ellas su actuar. Q.E.D."
+ },
+ "I.P23": {
+  "statement": "Ninguna magistratura, persona ni grupo de personas, civiles o militares, pueden atribuirse otra autoridad, competencia o derechos que los que expresamente se les haya conferido en virtud de la Constitución y las leyes, ni aun a pretexto de circunstancias extraordinarias.",
+  "proof": "Los órganos actúan solo dentro de las competencias conferidas (I.P22), y ningún individuo ni sector puede atribuirse el ejercicio de la soberanía (I.P3.C1). Una emergencia no confiere título que la Constitución no haya dado. Q.E.D.",
+  "scholium": "Las palabras «civiles o militares» y «competencia» son nuevas frente al Art. 7 vigente; la mención expresa de los militares es elocuente a la luz de la historia de Chile."
+ },
+ "I.P24": {
+  "statement": "Todo acto en contravención a estas reglas es nulo y originará las responsabilidades y sanciones que la ley señale; la acción de nulidad se ejercerá en los plazos y condiciones establecidos por la Constitución y la ley.",
+  "proof": "Un acto fuera de la competencia conferida (I.P23) no es una actuación regular del Estado (I.D11); no puede obligar como tal, y quien lo ejecuta responde de él. Q.E.D.",
+  "scholium": "La última frase es nueva frente al Art. 7 vigente, que declara la nulidad sin referirse a acción ni plazo alguno. Someter la «acción de nulidad» a «plazos y condiciones» permite a la ley hacerla caducar."
+ },
+ "I.P25": {
+  "statement": "Los derechos humanos orientan toda la actividad del Estado: todo poder público proviene de un pueblo plurinacional, está limitado por los derechos humanos, se comparte con los pueblos y entre mujeres y hombres, se distribuye entre territorios autónomos, debe preservar el equilibrio con la naturaleza y es nulo fuera de la competencia conferida.",
+  "proof": "Los derechos humanos fundan el Estado (I.P1) y limitan la soberanía (I.P4). El mismo pueblo que es titular de la soberanía debe encontrar a sus naciones en los órganos del poder (I.P6) y a sus mujeres en al menos la mitad de sus asientos (I.P7). El poder se reparte entre entidades autónomas que siguen siendo un solo Estado (I.P9), debe preservar el equilibrio con la naturaleza (I.P11), y todo acto fuera de competencia es nulo (I.P24). Cada uno de estos es un modo en que el fundamento alcanza la acción del Estado. Q.E.D."
+ }
+}

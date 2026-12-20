@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>__TITLE__ — Narrative Timeline</title>
+<script src="https://d3js.org/d3.v7.min.js"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #0f1117; color: #c9d1d9;
+    font-family: 'Segoe UI', system-ui, sans-serif; font-size: 13px;
+    overflow: hidden; height: 100vh; display: flex; flex-direction: column;
+  }
+  #header {
+    padding: 10px 18px; background: #161b22; border-bottom: 1px solid #30363d;
+    display: flex; align-items: center; gap: 14px; flex-shrink: 0; flex-wrap: wrap;
+  }
+  #header h1 { font-size: 14px; font-weight: 600; color: #e6edf3; white-space: nowrap; }
+  #header .meta { color: #8b949e; font-size: 12px; white-space: nowrap; }
+  .btn-group { display: flex; gap: 6px; margin-left: auto; flex-wrap: wrap; }
+  .sep { width: 1px; background: #30363d; margin: 0 4px; }
+  .ctl-label { color: #8b949e; font-size: 11px; text-transform: uppercase; letter-spacing: .04em; align-self: center; white-space: nowrap; }
+  button {
+    background: #21262d; border: 1px solid #30363d; color: #c9d1d9;
+    padding: 4px 10px; border-radius: 6px; cursor: pointer; font-size: 12px;
+  }
+  button:hover { background: #30363d; border-color: #8b949e; }
+  button.active { background: #1f6feb; border-color: #388bfd; color: #fff; }
+  #main { display: flex; flex: 1; overflow: hidden; }
+  #canvas { flex: 1; position: relative; overflow: hidden; }
+  svg#svg { width: 100%; height: 100%; display: block; }
+  #panel {
+    width: 290px; background: #161b22; border-left: 1px solid #30363d;
+    padding: 14px; overflow-y: auto; flex-shrink: 0;
+  }
+  #panel.hidden { display: none; }
+  #panel h2 { font-size: 13px; font-weight: 600; color: #e6edf3; margin-bottom: 10px; line-height: 1.4; }
+  #panel-placeholder { color: #484f58; text-align: center; margin-top: 40px; line-height: 1.8; }
+  .detail-row { display: flex; gap: 8px; margin-bottom: 6px; font-size: 12px; }
+  .detail-key { color: #8b949e; min-width: 70px; font-size: 11px; text-transform: uppercase; letter-spacing: .04em; }
+  .detail-val { color: #c9d1d9; }
+  .badge { padding: 1px 7px; border-radius: 10px; font-size: 11px; }
+  .badge-actor { background: #58a6ff22; color: #58a6ff; }
+  .badge-event { background: #3fb95022; color: #3fb950; }
+  .badge-time  { background: #e3b34122; color: #e3b341; }
+  .conn-item {
+    font-size: 12px; padding: 5px 8px; margin-bottom: 4px; background: #0d1117;
+    border-left: 3px solid #555; border-radius: 3px; cursor: pointer; line-height: 1.4;
+  }
+  .conn-item:hover { background: #21262d; }
+  #legend { margin-top: 18px; padding-top: 12px; border-top: 1px solid #30363d; font-size: 11px; }
+  #legend h3 { font-size: 11px; color: #8b949e; text-transform: uppercase; letter-spacing: .06em; margin-bottom: 6px; }
+  .legend-row { display: flex; align-items: center; gap: 7px; margin-bottom: 4px; color: #c9d1d9; }
+  .legend-line { width: 22px; height: 2px; flex-shrink: 0; }
+  #tooltip {
+    position: absolute; background: #161b22ee; border: 1px solid #30363d; border-radius: 7px;
+    padding: 8px 11px; font-size: 12px; pointer-events: none; opacity: 0;
+    max-width: 260px; line-height: 1.55; z-index: 100;
+  }
+  #tooltip.visible { opacity: 1; }
+  #tooltip strong { color: #e6edf3; display: block; margin-bottom: 3px; }
+
+  .link { fill: none; stroke-width: 1.5; opacity: .75; }
+  .link.dimmed, .anchor.dimmed, .marker.dimmed, .connector.dimmed { opacity: .08; }
+  .link.highlighted { stroke-width: 2.6; opacity: 1; }
+  .node { cursor: pointer; }
+  .node.dimmed, .lane.dimmed, .span.dimmed { opacity: .2; }
+  .node.highlighted rect, .node.highlighted circle { filter: drop-shadow(0 0 6px currentColor); }
+  .node-id { font-size: 10px; fill: #e6edf3; text-anchor: middle; dominant-baseline: central; pointer-events: none; font-weight: 600; }
+  .node-text { font-size: 9.5px; fill: #8b949e; text-anchor: middle; pointer-events: none; }
+  .lane-label { font-size: 11px; fill: #c9d1d9; dominant-baseline: central; pointer-events: none; }
+  .axis-text { font-size: 10px; fill: #6e7681; }
+  .edge-label { font-size: 8.5px; pointer-events: none; }
+  .hide-text .node-text { display: none; }
+  .hide-edge-labels .edge-label { display: none; }
+</style>
+</head>
+<body>
+<div id="header">
+  <h1 id="title"></h1>
+  <span class="meta" id="subtitle"></span>
+  <div class="btn-group">
+    <span class="ctl-label">Events sequencing</span>
+    <button data-seq="causal" class="active"
+      title="Inferred chronology: order derived from temporal links, then causal links. Causes always precede their effects (past → present). A thought about the future sits where the thought happens.">Causal</button>
+    <button data-seq="story"
+      title="Narration order: events placed where they appear in the text. Causal and temporal arrows may point backwards (flashbacks, anticipations).">Story</button>
+    <div class="sep"></div>
+    <button data-filter="all" class="active">All edges</button>
+    <button data-filter="SemanticRoleLink">Semantic</button>
+    <button data-filter="TemporalLink">Temporal</button>
+    <button data-filter="CausalLink">Causal</button>
+    <button data-filter="SubordinationLink">Subord.</button>
+    <div class="sep"></div>
+    <button id="btn-text" class="active" title="Show event descriptions under event boxes">Event text</button>
+    <button id="btn-elabels" title="Show relation names on edges">Edge labels</button>
+    <button id="btn-panel" title="Toggle detail panel">Detail panel</button>
+    <button id="btn-reset" title="Fit graph to window">Fit</button>
+  </div>
+</div>
+<div id="main">
+  <div id="canvas">
+    <svg id="svg"></svg>
+    <div id="tooltip"></div>
+  </div>
+  <div id="panel">
+    <h2 id="panel-title">Node detail</h2>
+    <div id="panel-content"><div id="panel-placeholder">Click any node<br>to see its details<br>and connections.</div></div>
+    <div id="legend">
+    <h3>Reading the timeline</h3>
+    <div class="legend-row" id="legend-order"></div>
+    <div class="legend-row">Each actor has a lane; ● = takes part in event</div>
+    <div class="legend-row"><svg width="22" height="10"><rect x="1" y="2" width="20" height="6" rx="3" fill="#e3b341" fill-opacity=".25" stroke="#e3b341"/></svg> Time expression span</div>
+    <div class="legend-row"><svg width="22" height="10"><rect x="1" y="1" width="20" height="8" rx="2" fill="#3fb950" fill-opacity=".18" stroke="#3fb950"/></svg> Event</div>
+    <div class="legend-row"><svg width="22" height="10"><rect x="1" y="1" width="20" height="8" rx="2" fill="#3fb950" fill-opacity=".06" stroke="#3fb950" stroke-dasharray="3,2"/></svg> Projected / not yet happened</div>
+    <div class="legend-row"><div class="legend-line" style="background:#e3b341"></div> Temporal</div>
+    <div class="legend-row"><div class="legend-line" style="background:#f85149"></div> Causal</div>
+    <div class="legend-row"><div class="legend-line" style="background:repeating-linear-gradient(90deg,#bc8cff 0 5px,transparent 5px 8px)"></div> Subordination</div>
+    <div class="legend-row"><div class="legend-line" style="background:#58a6ff"></div> Semantic role</div>
+  </div>
+  </div>
+</div>
+<script>
+// ── Data (injected by render_graph.py) ─────────────────────────────────────
+const graphData = /*__GRAPH_DATA__*/;
+
+document.getElementById("title").textContent = graphData.metadata.source || "Narrative graph";
+// Legend rows for named tracks (only when the graph has any).
+[...new Set(graphData.nodes.filter(n => n.track).map(n => n.track))].forEach((t, i) => {
+  const c = ["#f0883e", "#db61a2", "#39c5cf"][i % 3];
+  const row = document.createElement("div");
+  row.className = "legend-row";
+  row.innerHTML = `<svg width="22" height="10"><rect x="1" y="1" width="20" height="8" rx="2" fill="${c}" fill-opacity=".18" stroke="${c}"/></svg>`;
+  row.append(` ${t} track`);
+  document.getElementById("legend-order").after(row);
+});
+document.getElementById("subtitle").textContent =
+  [graphData.metadata.framework, graphData.metadata.segment].filter(Boolean).join("  |  ");
+
+// ── Config ─────────────────────────────────────────────────────────────────
+const EDGE_COLORS = { SemanticRoleLink: "#58a6ff", TemporalLink: "#e3b341", CausalLink: "#f85149", SubordinationLink: "#bc8cff" };
+const actorColor = d => (d.subtype === "person" ? "#58a6ff" : "#bc8cff");
+const EVENT_W = 84, EVENT_H = 26;
+const COL_W = 130;          // horizontal distance between story-time columns
+const LANE_H = 84;          // vertical distance between actor lanes
+const STACK_GAP = 52;       // min vertical distance between events sharing a column
+const ACTOR_X = 40, LANE_START_X = 170, FIRST_COL_X = 250;
+const TIME_ROW_H = 28, TIME_TOP = 10;
+const short = (s, n) => (s.length > n ? s.slice(0, n - 1) + "…" : s);
+const shortActor = s => s.replace(/\s*\(.*\)\s*$/, "");
+// Events that have not happened in the story world (forecasts' content,
+// scenarios, prescriptions): drawn dashed.
+const isProjected = d => /^(projection|projected|scenario|recommendation)$/i.test(d.modality || "");
+// Optional named tracks (e.g. a company's own storyline) get their own colour.
+const TRACK_COLORS = ["#f0883e", "#db61a2", "#39c5cf"];
+const tracks = [...new Set(graphData.nodes.filter(n => n.track).map(n => n.track))];
+const eventColor = d => (d.track ? TRACK_COLORS[tracks.indexOf(d.track) % TRACK_COLORS.length] : "#3fb950");
+
+const nodes = graphData.nodes.map(d => Object.assign({}, d));
+const nodeById = Object.fromEntries(nodes.map(n => [n.id, n]));
+const edges = graphData.edges
+  .filter(e => nodeById[e.from] && nodeById[e.to])
+  .map(e => Object.assign({}, e, { source: nodeById[e.from], target: nodeById[e.to] }));
+
+// ── 1. Event sequencing ────────────────────────────────────────────────────
+// Two ways to give every event / time node an integer column:
+//   "causal" — inferred chronology. Temporal links first, then causal links
+//              (a cause always precedes its effect: past → present).
+//   "story"  — narration order: where each event appears in the text.
+const SEQ_MODES = {
+  causal: { axis: "inferred chronology →", legend: "Inferred chronology runs left → right; causes precede effects" },
+  story:  { axis: "order in the text →",   legend: "Narration order runs left → right; arrows may point back" },
+};
+const num = id => parseInt(String(id).replace(/\D/g, ""), 10) || 0;
+// Position in the text: explicit text_order / offset if the JSON has one,
+// otherwise the ID number (events are numbered in order of appearance).
+const textPos = n => n.text_order ?? n.offset ?? num(n.id);
+
+function computeColumns(mode) {
+  return mode === "story" ? storyColumns() : causalColumns();
+}
+
+// Narration order: one column per event, in order of appearance. A time
+// expression sits at the first event it is temporally linked to.
+function storyColumns() {
+  const evs = nodes.filter(n => n.type === "event")
+    .sort((a, b) => textPos(a) - textPos(b) || num(a.id) - num(b.id));
+  evs.forEach((n, i) => { n.col = i; });
+  nodes.filter(n => n.type === "time").forEach(t => {
+    const cols = edges.filter(e => e.link_type === "TemporalLink" && (e.from === t.id || e.to === t.id))
+      .map(e => (e.from === t.id ? e.target : e.source))
+      .filter(o => o.type === "event").map(o => o.col);
+    t.col = cols.length ? Math.min(...cols) : 0;
+  });
+  return Math.max(evs.length, 1);
+}
+
+// Inferred chronology. Constraints (a, b, w) mean col(b) >= col(a) + w.
+// Temporal links are added first, causal links (cause precedes effect)
+// after; any constraint that would contradict the ones already accepted
+// (a cycle) is skipped and reported in the console. Subordination links
+// (e.g. a thought about a future event) do not order anything: the thought
+// is placed when it happens and its causal effects follow it.
+function causalColumns() {
+  const temporalNodes = nodes.filter(n => n.type === "event" || n.type === "time");
+  const ids = temporalNodes.map(n => n.id);
+  const parent = Object.fromEntries(ids.map(id => [id, id]));
+  const find = x => (parent[x] === x ? x : (parent[x] = find(parent[x])));
+  edges.forEach(e => {
+    if (e.link_type === "TemporalLink" && /SIMULTANEOUS|IDENTITY/i.test(e.relation)
+        && parent[e.from] && parent[e.to]) parent[find(e.from)] = find(e.to);
+  });
+
+  const cands = [];
+  edges.forEach(e => {
+    if (!(e.from in parent) || !(e.to in parent)) return;
+    const a = find(e.from), b = find(e.to);
+    if (a === b) return;
+    const r = (e.relation || "").toUpperCase();
+    if (e.link_type === "TemporalLink") {
+      if (r === "BEFORE") cands.push([a, b, 1, e]);
+      else if (r === "AFTER") cands.push([b, a, 1, e]);
+      else if (r === "INCLUDES" || r === "BEGINS" || r === "BEGUN_BY") cands.push([a, b, 0, e]);
+      else if (r === "IS_INCLUDED" || r === "DURING") cands.push([b, a, 0, e]);
+    }
+  });
+  edges.forEach(e => {
+    if (e.link_type !== "CausalLink" || !(e.from in parent) || !(e.to in parent)) return;
+    const a = find(e.from), b = find(e.to);
+    if (a !== b) cands.push([a, b, 1, e]);
+  });
+
+  const roots = [...new Set(ids.map(find))];
+  const relax = cons => {
+    const rank = Object.fromEntries(roots.map(r => [r, 0]));
+    for (let pass = 0; pass <= roots.length + 1; pass++) {
+      let changed = false;
+      for (const [a, b, w] of cons) if (rank[b] < rank[a] + w) { rank[b] = rank[a] + w; changed = true; }
+      if (!changed) return rank;
+    }
+    return null; // positive cycle
+  };
+  const accepted = [];
+  let rank = relax(accepted);
+  for (const c of cands) {
+    const r = relax([...accepted, c]);
+    if (r) { accepted.push(c); rank = r; }
+    else console.warn("Timeline: skipped contradictory constraint", c[3].from, c[3].relation, c[3].to);
+  }
+
+  // Pull nodes that only constrain later nodes (e.g. scene-setting time
+  // expressions) right, next to what they precede/contain.
+  const incoming = new Set(accepted.map(c => c[1]));
+  for (let it = 0; it < roots.length; it++) {
+    let changed = false;
+    for (const r of roots) {
+      // Moving a node right never breaks its incoming constraints; events
+      // with predecessors stay put, time expressions always hug their content.
+      if (incoming.has(r) && nodeById[r].type !== "time") continue;
+      const outs = accepted.filter(c => c[0] === r);
+      if (!outs.length) continue;
+      const v = Math.min(...outs.map(c => rank[c[1]] - c[2]));
+      if (v > rank[r]) { rank[r] = v; changed = true; }
+    }
+    if (!changed) break;
+  }
+
+  // Nodes with no temporal/causal constraint at all: place them where they
+  // appear in the text (after the preceding node in ID order).
+  const constrained = new Set(accepted.flatMap(c => [c[0], c[1]]));
+  ["event", "time"].forEach(type => {
+    const list = temporalNodes.filter(n => n.type === type).sort((a, b) => textPos(a) - textPos(b) || num(a.id) - num(b.id));
+    let last = 0;
+    list.forEach(n => {
+      const r = find(n.id);
+      if (constrained.has(r)) last = rank[r];
+      else { rank[r] = last; constrained.add(r); }
+    });
+  });
+
+  const distinct = [...new Set(roots.map(r => rank[r]))].sort((a, b) => a - b);
+  const colOf = Object.fromEntries(distinct.map((v, i) => [v, i]));
+  temporalNodes.forEach(n => { n.col = colOf[rank[find(n.id)]]; });
+  return distinct.length;
+}
+const colX = c => FIRST_COL_X + c * COL_W;
+
+// ── SVG setup ──────────────────────────────────────────────────────────────
+const svg = d3.select("#svg");
+const g = svg.append("g");
+const zoom = d3.zoom().scaleExtent([0.15, 4]).on("zoom", e => g.attr("transform", e.transform));
+svg.call(zoom).on("dblclick.zoom", null);
+const defs = svg.append("defs");
+Object.entries(EDGE_COLORS).forEach(([lt, color]) => {
+  defs.append("marker").attr("id", `arrow-${lt}`).attr("viewBox", "0 -5 10 10")
+    .attr("refX", 9).attr("refY", 0).attr("markerWidth", 6).attr("markerHeight", 6)
+    .attr("orient", "auto").append("path").attr("d", "M0,-5L10,0L0,5").attr("fill", color);
+});
+defs.append("marker").attr("id", "axis-arrow").attr("viewBox", "0 -5 10 10").attr("refX", 8)
+  .attr("markerWidth", 7).attr("markerHeight", 7).attr("orient", "auto")
+  .append("path").attr("d", "M0,-5L10,0L0,5").attr("fill", "#6e7681");
+
+let seqMode = "causal";
+try { if (localStorage.getItem("t2s-seq") === "story") seqMode = "story"; } catch (_) {}
+let laneSel, linkSel, linkLabelSel, anchorSel, markerSel, spanSel, nodeSel;
+
+// Lays out and draws the whole graph for the current sequencing mode.
+function render() {
+  g.selectAll("*").remove();
+  nodes.forEach(n => { delete n.col; });
+  const nCols = computeColumns(seqMode);
+  document.getElementById("legend-order").textContent = SEQ_MODES[seqMode].legend;
+
+  // ── 2. Time-expression spans (top band) ────────────────────────────────────
+  const timeNodes = nodes.filter(n => n.type === "time");
+  timeNodes.forEach(t => {
+    const cols = [t.col];
+    edges.forEach(e => {
+      if (e.link_type !== "TemporalLink") return;
+      const r = (e.relation || "").toUpperCase();
+      if (e.from === t.id && r === "INCLUDES" && nodeById[e.to].col != null) cols.push(nodeById[e.to].col);
+      if (e.to === t.id && r === "IS_INCLUDED" && nodeById[e.from].col != null) cols.push(nodeById[e.from].col);
+    });
+    t.c0 = Math.min(...cols); t.c1 = Math.max(...cols);
+    t.x0 = colX(t.c0) - COL_W * 0.42; t.x1 = colX(t.c1) + COL_W * 0.42;
+  });
+  const rowsEnd = [];
+  timeNodes.slice().sort((a, b) => a.x0 - b.x0).forEach(t => {
+    let row = rowsEnd.findIndex(end => end < t.x0 - 6);
+    if (row < 0) { row = rowsEnd.length; rowsEnd.push(0); }
+    rowsEnd[row] = t.x1; t.row = row;
+    t.y = TIME_TOP + row * TIME_ROW_H + TIME_ROW_H / 2;
+    t.x = t.x0 + 12;
+  });
+  const axisY = TIME_TOP + Math.max(rowsEnd.length, 1) * TIME_ROW_H + 18;
+
+  // ── 3. Actor lanes ─────────────────────────────────────────────────────────
+  const actors = nodes.filter(n => n.type === "actor");
+  const roleEdges = edges.filter(e => e.link_type === "SemanticRoleLink");
+  const actorOfRole = e => (e.source.type === "actor" ? e.source : e.target);
+  const eventOfRole = e => (e.source.type === "actor" ? e.target : e.source);
+  actors.forEach(a => {
+    const cols = roleEdges.filter(e => actorOfRole(e) === a && eventOfRole(e).col != null).map(e => eventOfRole(e).col);
+    a.degree = cols.length;
+    a.first = cols.length ? Math.min(...cols) : Infinity;
+    a.last = cols.length ? Math.max(...cols) : -Infinity;
+  });
+  // Most involved actors on top (keeps role connectors short); ties by first appearance.
+  actors.sort((a, b) => b.degree - a.degree || a.first - b.first);
+  const lanesTop = axisY + 56;
+  actors.forEach((a, i) => { a.lane = i; a.x = ACTOR_X; a.y = lanesTop + i * LANE_H; });
+  const orphanLaneY = lanesTop + actors.length * LANE_H;
+
+  // ── 4. Event positions ─────────────────────────────────────────────────────
+  const events = nodes.filter(n => n.type === "event");
+  events.forEach(ev => {
+    const ys = roleEdges.filter(e => eventOfRole(e) === ev).map(e => actorOfRole(e).y);
+    ev.targetY = ys.length ? ys.reduce((s, y) => s + y, 0) / ys.length : orphanLaneY;
+    ev.x = colX(ev.col);
+  });
+  d3.groups(events, e => e.col).forEach(([, list]) => {
+    list.sort((a, b) => a.targetY - b.targetY || a.id.localeCompare(b.id, undefined, { numeric: true }));
+    list.forEach((e, i) => { e.y = i ? Math.max(e.targetY, list[i - 1].y + STACK_GAP) : e.targetY; });
+    const shift = d3.mean(list, e => e.y - e.targetY);
+    const minY = lanesTop - LANE_H / 2;
+    const s = Math.min(shift, list[0].y - minY);
+    list.forEach(e => { e.y -= s; });
+  });
+  const usesOrphanLane = events.some(e => e.targetY === orphanLaneY);
+
+  // Column guides + time axis
+  const lastX = colX(nCols - 1);
+  const bottomY = (usesOrphanLane ? orphanLaneY : lanesTop + (actors.length - 1) * LANE_H) + LANE_H / 2;
+  const guides = g.append("g");
+  for (let c = 0; c < nCols; c++) {
+    guides.append("line").attr("x1", colX(c)).attr("x2", colX(c)).attr("y1", axisY).attr("y2", bottomY)
+      .attr("stroke", "#21262d").attr("stroke-dasharray", "2,4");
+    guides.append("text").attr("class", "axis-text").attr("x", colX(c)).attr("y", axisY - 6)
+      .attr("text-anchor", "middle").text(c + 1);
+  }
+  guides.append("line").attr("x1", FIRST_COL_X - COL_W / 2).attr("x2", lastX + COL_W / 2)
+    .attr("y1", axisY).attr("y2", axisY).attr("stroke", "#6e7681").attr("marker-end", "url(#axis-arrow)");
+  guides.append("text").attr("class", "axis-text").attr("x", LANE_START_X - 10).attr("y", axisY + 4)
+    .attr("text-anchor", "end").text(SEQ_MODES[seqMode].axis);
+
+  // Actor lanes
+  laneSel = g.append("g").selectAll("g").data(actors).join("g").attr("class", "lane");
+  laneSel.append("line")
+    .attr("x1", LANE_START_X).attr("x2", d => (d.degree ? colX(d.first) : LANE_START_X))
+    .attr("y1", d => d.y).attr("y2", d => d.y)
+    .attr("stroke", actorColor).attr("stroke-opacity", .25).attr("stroke-dasharray", "2,4");
+  laneSel.append("line")
+    .attr("x1", d => (d.degree ? colX(d.first) : 0)).attr("x2", d => (d.degree ? colX(d.last) : 0))
+    .attr("y1", d => d.y).attr("y2", d => d.y)
+    .attr("stroke", actorColor).attr("stroke-opacity", .45).attr("stroke-width", 3).attr("stroke-linecap", "round");
+  if (usesOrphanLane) {
+    g.append("text").attr("class", "lane-label").attr("x", ACTOR_X - 16).attr("y", orphanLaneY)
+      .attr("fill", "#6e7681").style("fill", "#6e7681").text("(no actor)");
+  }
+
+  // ── Edges ──────────────────────────────────────────────────────────────────
+  const isTimeAnchor = e => e.link_type === "TemporalLink" && (e.source.type === "time" || e.target.type === "time")
+    && !(e.source.type === "time" && e.target.type === "time");
+  const eventEdges = edges.filter(e => e.link_type !== "SemanticRoleLink" && !isTimeAnchor(e));
+  const anchorEdges = edges.filter(isTimeAnchor);
+
+  function boxHalf(n) {
+    if (n.type === "event") return [EVENT_W / 2 + 2, EVENT_H / 2 + 2];
+    if (n.type === "time") return [12, 12];
+    return [18, 18];
+  }
+  function clip(n, fx, fy) {               // point on n's border, coming from (fx, fy)
+    const dx = n.x - fx, dy = n.y - fy, [hw, hh] = boxHalf(n);
+    if (!dx && !dy) return [n.x, n.y];
+    const t = Math.min(dx ? hw / Math.abs(dx) : Infinity, dy ? hh / Math.abs(dy) : Infinity);
+    return [n.x - dx * t, n.y - dy * t];
+  }
+  const BULGE = { TemporalLink: -0.22, CausalLink: 0.22, SubordinationLink: -0.4 };
+  function arc(e) {
+    const s = e.source, t = e.target;
+    const dx = t.x - s.x, dy = t.y - s.y, len = Math.hypot(dx, dy) || 1;
+    let k = BULGE[e.link_type] || 0.2;
+    if (Math.abs(dx) < 1) k = Math.abs(k) * 1.6;     // same column: bulge sideways
+    const off = Math.max(28, len * Math.abs(k)) * Math.sign(k);
+    const cx = (s.x + t.x) / 2 + (-dy / len) * off, cy = (s.y + t.y) / 2 + (dx / len) * off;
+    const [x1, y1] = clip(s, cx, cy), [x2, y2] = clip(t, cx, cy);
+    e.lx = 0.25 * x1 + 0.5 * cx + 0.25 * x2; e.ly = 0.25 * y1 + 0.5 * cy + 0.25 * y2;
+    return `M${x1},${y1} Q${cx},${cy} ${x2},${y2}`;
+  }
+  linkSel = g.append("g").selectAll("path").data(eventEdges).join("path")
+    .attr("class", "link").attr("d", arc)
+    .attr("stroke", d => EDGE_COLORS[d.link_type] || "#555")
+    .attr("stroke-width", d => (d.link_type === "CausalLink" ? 1.8 : 1.4))
+    .attr("stroke-dasharray", d => (d.link_type === "SubordinationLink" ? "5,3" : null))
+    .attr("marker-end", d => `url(#arrow-${d.link_type})`);
+  linkLabelSel = g.append("g").selectAll("text").data(eventEdges).join("text")
+    .attr("class", "edge-label").attr("x", d => d.lx).attr("y", d => d.ly).attr("text-anchor", "middle")
+    .attr("fill", d => EDGE_COLORS[d.link_type]).text(d => d.relation);
+
+  // Time anchors: dashed vertical drop from the span to the event
+  const anchorPos = e => {
+    const t = e.source.type === "time" ? e.source : e.target;
+    const ev = t === e.source ? e.target : e.source;
+    return { t, ev, x: Math.max(t.x0 + 4, Math.min(t.x1 - 4, ev.x)) };
+  };
+  anchorSel = g.append("g").selectAll("line").data(anchorEdges).join("line")
+    .attr("class", "anchor")
+    .attr("x1", d => anchorPos(d).x).attr("y1", d => anchorPos(d).t.y + 7)
+    .attr("x2", d => anchorPos(d).ev.x).attr("y2", d => anchorPos(d).ev.y - (anchorPos(d).ev.type === "event" ? EVENT_H / 2 : 12))
+    .attr("stroke", EDGE_COLORS.TemporalLink).attr("stroke-opacity", .35).attr("stroke-dasharray", "1,3");
+
+  // Semantic roles: dot on the actor's lane + short connector to the event
+  markerSel = g.append("g").selectAll("g").data(roleEdges).join("g").attr("class", "marker");
+  markerSel.append("line").attr("class", "connector")
+    .attr("x1", d => eventOfRole(d).x).attr("y1", d => actorOfRole(d).y)
+    .attr("x2", d => eventOfRole(d).x)
+    .attr("y2", d => { const ev = eventOfRole(d), a = actorOfRole(d);
+      return Math.abs(ev.y - a.y) <= EVENT_H / 2 ? a.y : ev.y + (a.y > ev.y ? EVENT_H / 2 : -EVENT_H / 2); })
+    .attr("stroke", EDGE_COLORS.SemanticRoleLink).attr("stroke-opacity", .5);
+  markerSel.append("circle")
+    .attr("cx", d => eventOfRole(d).x).attr("cy", d => actorOfRole(d).y).attr("r", 4)
+    .attr("fill", d => actorColor(actorOfRole(d)));
+  markerSel.append("text").attr("class", "edge-label")
+    .attr("x", d => eventOfRole(d).x + 7).attr("y", d => actorOfRole(d).y - 6)
+    .attr("fill", EDGE_COLORS.SemanticRoleLink).text(d => d.relation);
+
+  // ── Nodes ──────────────────────────────────────────────────────────────────
+  spanSel = g.append("g").selectAll("rect").data(timeNodes).join("rect")
+    .attr("class", "span").attr("x", d => d.x0).attr("y", d => d.y - 7)
+    .attr("width", d => d.x1 - d.x0).attr("height", 14).attr("rx", 7)
+    .attr("fill", "#e3b341").attr("fill-opacity", .12).attr("stroke", "#e3b341").attr("stroke-opacity", .5);
+
+  nodeSel = g.append("g").selectAll("g").data(nodes).join("g")
+    .attr("class", "node").attr("transform", d => `translate(${d.x},${d.y})`)
+    .on("click", nodeClick).on("mouseover", nodeHover).on("mouseout", nodeOut);
+
+  const maxDeg = d3.max(actors, a => a.degree) || 0;
+  nodeSel.filter(d => d.type === "actor").append("circle")
+    .attr("r", d => (d.degree >= maxDeg * 0.6 ? 18 : 14))
+    .attr("fill", actorColor).attr("fill-opacity", .18).attr("stroke", actorColor)
+    .attr("stroke-width", d => (d.degree >= maxDeg * 0.6 ? 2.5 : 1.5)).style("color", actorColor);
+  nodeSel.filter(d => d.type === "actor").append("text").attr("class", "lane-label")
+    .attr("x", 26).text(d => short(shortActor(d.label), 14))
+    .attr("font-weight", d => (d.degree >= maxDeg * 0.6 ? 700 : 400));
+
+  nodeSel.filter(d => d.type === "event").append("rect")
+    .attr("x", -EVENT_W / 2).attr("y", -EVENT_H / 2).attr("width", EVENT_W).attr("height", EVENT_H).attr("rx", 4)
+    .attr("fill", "#0f1117").attr("stroke", eventColor).attr("stroke-width", 1.5).style("color", eventColor)
+    .attr("stroke-dasharray", d => (isProjected(d) ? "5,3" : null));
+  nodeSel.filter(d => d.type === "event").append("rect")
+    .attr("x", -EVENT_W / 2).attr("y", -EVENT_H / 2).attr("width", EVENT_W).attr("height", EVENT_H).attr("rx", 4)
+    .attr("fill", eventColor).attr("fill-opacity", d => (isProjected(d) ? .06 : .18)).attr("pointer-events", "none");
+  nodeSel.filter(d => d.type === "event").append("text").attr("class", "node-id").text(d => d.id);
+  nodeSel.filter(d => d.type === "event").append("text").attr("class", "node-text")
+    .attr("y", EVENT_H / 2 + 12).text(d => short(d.label, 22));
+
+  nodeSel.filter(d => d.type === "time").append("rect")
+    .attr("x", -8).attr("y", -8).attr("width", 16).attr("height", 16).attr("transform", "rotate(45)")
+    .attr("fill", "#0f1117").attr("stroke", "#e3b341").attr("stroke-width", 1.5).style("color", "#e3b341");
+  nodeSel.filter(d => d.type === "time").append("text").attr("class", "node-id").attr("font-size", "8px").text(d => d.id);
+  nodeSel.filter(d => d.type === "time").append("text").attr("class", "node-text")
+    .attr("x", 16).attr("y", 3.5).style("text-anchor", "start").style("fill", "#e3b341").style("display", "inline")
+    .text(d => short(d.label, Math.max(10, Math.floor((d.x1 - d.x0 - 34) / 5.4))));
+}
+
+// ── Interaction ────────────────────────────────────────────────────────────
+let activeFilter = "all", selectedNode = null, panelOpen = true;
+const neighbours = Object.fromEntries(nodes.map(n => [n.id, new Set()]));
+edges.forEach(e => { neighbours[e.from].add(e.to); neighbours[e.to].add(e.from); });
+const touches = (e, id) => e.from === id || e.to === id;
+const visible = e => activeFilter === "all" || e.link_type === activeFilter;
+
+function applyFilter() {
+  linkSel.attr("display", d => (visible(d) ? null : "none"));
+  linkLabelSel.attr("display", d => (visible(d) ? null : "none"));
+  anchorSel.attr("display", d => (visible(d) ? null : "none"));
+  markerSel.attr("display", d => (visible(d) ? null : "none"));
+}
+document.querySelectorAll("[data-filter]").forEach(btn => btn.addEventListener("click", () => {
+  activeFilter = btn.dataset.filter;
+  document.querySelectorAll("[data-filter]").forEach(b => b.classList.toggle("active", b === btn));
+  applyFilter();
+}));
+function setSequencing(mode) {
+  seqMode = mode;
+  try { localStorage.setItem("t2s-seq", mode); } catch (_) {}
+  document.querySelectorAll("[data-seq]").forEach(b => b.classList.toggle("active", b.dataset.seq === mode));
+  render();
+  applyFilter();
+  if (selectedNode) select(selectedNode);
+}
+document.querySelectorAll("[data-seq]").forEach(btn => btn.addEventListener("click", () => {
+  if (btn.dataset.seq !== seqMode) { setSequencing(btn.dataset.seq); fitGraph(); }
+}));
+document.getElementById("btn-text").addEventListener("click", e => {
+  e.currentTarget.classList.toggle("active");
+  document.getElementById("svg").classList.toggle("hide-text");
+});
+document.getElementById("svg").classList.add("hide-edge-labels");
+document.getElementById("btn-elabels").addEventListener("click", e => {
+  e.currentTarget.classList.toggle("active");
+  document.getElementById("svg").classList.toggle("hide-edge-labels");
+});
+document.getElementById("btn-panel").addEventListener("click", e => {
+  panelOpen = !panelOpen;
+  document.getElementById("panel").classList.toggle("hidden", !panelOpen);
+  e.currentTarget.classList.toggle("active", !panelOpen);
+  fitGraph(false);
+});
+document.getElementById("btn-reset").addEventListener("click", () => fitGraph());
+
+function fitGraph(animate = true) {
+  const el = document.getElementById("svg"), w = el.clientWidth || 800, h = el.clientHeight || 600;
+  const b = g.node().getBBox(); if (!b.width) return;
+  const pad = 40, k = Math.min((w - pad * 2) / b.width, (h - pad * 2) / b.height, 1.4);
+  const tr = d3.zoomIdentity.translate(w / 2 - k * (b.x + b.width / 2), h / 2 - k * (b.y + b.height / 2)).scale(k);
+  (animate ? svg.transition().duration(500) : svg).call(zoom.transform, tr);
+}
+
+const tooltip = document.getElementById("tooltip");
+function nodeHover(event, d) {
+  let html = `<strong>${d.id} · ${d.label}</strong>Type: ${d.type}${d.subtype ? " / " + d.subtype : ""}`;
+  if (d.col != null) html += `<br>${seqMode === "story" ? "Narration" : "Chronology"} column: ${d.col + 1}`;
+  if (d.tense) html += `<br>Tense: ${d.tense} · Aspect: ${d.aspect}`;
+  if (d.modality) html += `<br>Modality: ${d.modality}`;
+  if (d.story_time) html += `<br>When: ${d.story_time}`;
+  if (d.source) html += `<br>Source: ${d.source}`;
+  if (d.time_type) html += `<br>Time type: ${d.time_type}`;
+  if (d.narrative_level) html += `<br>Narrative level: ${d.narrative_level}`;
+  tooltip.innerHTML = html; tooltip.classList.add("visible"); moveTooltip(event);
+}
+function nodeOut() { tooltip.classList.remove("visible"); }
+document.getElementById("canvas").addEventListener("mousemove", e => { if (tooltip.classList.contains("visible")) moveTooltip(e); });
+function moveTooltip(e) {
+  const r = document.getElementById("canvas").getBoundingClientRect();
+  let x = e.clientX - r.left + 12, y = e.clientY - r.top + 12;
+  if (x + 270 > r.width) x -= 290; if (y + 110 > r.height) y -= 130;
+  tooltip.style.left = x + "px"; tooltip.style.top = y + "px";
+}
+
+function nodeClick(event, d) {
+  event.stopPropagation();
+  if (selectedNode === d.id) return clearSelection();
+  select(d.id);
+}
+svg.on("click", clearSelection);
+function select(id) {
+  selectedNode = id;
+  const nb = neighbours[id];
+  nodeSel.classed("highlighted", d => d.id === id).classed("dimmed", d => d.id !== id && !nb.has(d.id));
+  laneSel.classed("dimmed", d => d.id !== id && !nb.has(d.id));
+  spanSel.classed("dimmed", d => d.id !== id && !nb.has(d.id));
+  linkSel.classed("highlighted", d => touches(d, id)).classed("dimmed", d => !touches(d, id));
+  anchorSel.classed("dimmed", d => !touches(d, id));
+  markerSel.classed("dimmed", d => !touches(d, id));
+  showPanel(nodeById[id]);
+}
+function clearSelection() {
+  selectedNode = null;
+  nodeSel.classed("highlighted dimmed", false);
+  [laneSel, spanSel, linkSel, anchorSel, markerSel].forEach(s => s.classed("highlighted dimmed", false));
+  document.getElementById("panel-title").textContent = "Node detail";
+  document.getElementById("panel-content").innerHTML =
+    `<div id="panel-placeholder">Click any node<br>to see its details<br>and connections.</div>`;
+}
+function showPanel(d) {
+  if (!panelOpen) return;
+  document.getElementById("panel-title").textContent = d.label;
+  const row = (k, v) => `<div class="detail-row"><span class="detail-key">${k}</span><span class="detail-val">${v}</span></div>`;
+  let html = row("ID", d.id) + row("Type", `<span class="badge badge-${d.type}">${d.type}</span>`);
+  if (d.subtype) html += row("Subtype", d.subtype);
+  if (d.col != null) html += row("Column", d.col + 1);
+  if (d.tense) html += row("Tense", d.tense);
+  if (d.aspect) html += row("Aspect", d.aspect);
+  if (d.modality) html += row("Modality", d.modality);
+  if (d.story_time) html += row("When", d.story_time);
+  if (d.source) html += row("Source", d.source);
+  if (d.evidence) html += row("Evidence", d.evidence);
+  if (d.change) html += row("Change", d.change);
+  if (d.time_type) html += row("Time type", d.time_type);
+  const item = (e, other, text) => `<div class="conn-item" style="border-left-color:${EDGE_COLORS[e.link_type]}"
+      onclick="focusNode('${other.id}')">${text}</div>`;
+  const out = edges.filter(e => e.from === d.id), inc = edges.filter(e => e.to === d.id);
+  if (out.length) html += `<div class="detail-key" style="margin:10px 0 5px">Outgoing (${out.length})</div>` +
+    out.map(e => item(e, e.target, `<span style="color:${EDGE_COLORS[e.link_type]}">${e.relation}</span> → ${e.target.label}`)).join("");
+  if (inc.length) html += `<div class="detail-key" style="margin:10px 0 5px">Incoming (${inc.length})</div>` +
+    inc.map(e => item(e, e.source, `${e.source.label} <span style="color:${EDGE_COLORS[e.link_type]}">→ ${e.relation}</span>`)).join("");
+  document.getElementById("panel-content").innerHTML = html;
+}
+window.focusNode = id => {
+  const d = nodeById[id]; if (!d) return;
+  select(id);
+  const el = document.getElementById("svg"), t = d3.zoomTransform(svg.node());
+  svg.transition().duration(400).call(zoom.transform,
+    d3.zoomIdentity.translate(el.clientWidth / 2 - t.k * d.x, el.clientHeight / 2 - t.k * d.y).scale(t.k));
+};
+
+setSequencing(seqMode);
+fitGraph(false);
+window.addEventListener("resize", () => fitGraph(false));
+</script>
+</body>
+</html>

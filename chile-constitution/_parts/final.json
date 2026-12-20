@@ -1,0 +1,22 @@
+[
+ {
+  "id": "V.P29",
+  "part": "V",
+  "kind": "proposition",
+  "number": 29,
+  "ref": "Art. 6",
+  "statement": "The institutional order of the Republic guarantees itself: rights are protected in their essential content, the Government answers to Congress, constitutional disputes end in a Court whose rulings admit no appeal, the armed bodies obey the civil power, and the Constitution can be changed only by its own procedures.",
+  "proof": "Every organ must guarantee the institutional order (I.P6). The guarantees cannot be emptied by law (II.P29). The Government answers to Congress by oversight and accusation (III.P33). The Constitutional Court's rulings are final (IV.P15). The armed bodies are subordinate to the civil power (V.P3). And the Constitution governs its own change (V.P28). Each power is checked by another, and the last check is the Constitution itself. Q.E.D.",
+  "parent": [
+   "I.P6",
+   "II.P29",
+   "III.P33",
+   "IV.P15",
+   "V.P3",
+   "V.P28"
+  ],
+  "source": "garantizar el orden institucional de la República",
+  "narrative": [],
+  "scholium": "This is the system's endpoint, a reconstruction like the culminating propositions of the other systems in this repo. Double-click it in the viewer to see how much of the Constitution lies in its ancestry."
+ }
+]

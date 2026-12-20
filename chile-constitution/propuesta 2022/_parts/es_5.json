@@ -1,0 +1,214 @@
+{
+ "V.D1": {
+  "statement": "Por bienes comunes naturales entiendo los elementos o componentes de la naturaleza sobre los cuales el Estado tiene un deber especial de custodia, con el fin de asegurar los derechos de la naturaleza y el interés de las generaciones presentes y futuras: el mar territorial y su fondo marino, las playas, las aguas, glaciares y humedales, los campos geotérmicos, el aire y la atmósfera, la alta montaña, las áreas protegidas y los bosques nativos, el subsuelo, y los demás que declaren la Constitución y la ley.",
+  "proof": null
+ },
+ "V.D2": {
+  "statement": "Por bienes comunes naturales inapropiables entiendo, entre aquellos, el agua en todos sus estados, el aire, el mar territorial y las playas, los reconocidos por el derecho internacional y los que la Constitución o las leyes declaren como tales.",
+  "proof": null
+ },
+ "V.D3": {
+  "statement": "Por entidades territoriales autónomas entiendo las comunas autónomas, las regiones autónomas y las autonomías territoriales indígenas, dotadas de autonomía política, administrativa y financiera, de personalidad jurídica de derecho público, de patrimonio propio y de las potestades necesarias para gobernarse, teniendo como límites los derechos humanos y de la naturaleza.",
+  "proof": null
+ },
+ "V.D4": {
+  "statement": "Por autonomía territorial indígena entiendo la entidad territorial dotada de personalidad jurídica de derecho público y patrimonio propio, donde los pueblos y naciones indígenas ejercen derechos de autonomía en coordinación con las demás entidades territoriales.",
+  "proof": null
+ },
+ "V.D5": {
+  "statement": "Por territorios especiales entiendo Rapa Nui y el archipiélago Juan Fernández, que se rigen por sus respectivos estatutos; el territorio chileno antártico, incluidos sus espacios marítimos; y los que la ley cree en virtud de las particularidades geográficas, climáticas, ambientales, económicas, sociales y culturales de una entidad territorial o parte de ella.",
+  "proof": null
+ },
+ "V.D6": {
+  "statement": "Por Fuerzas Armadas entiendo el Ejército, la Armada y la Fuerza Aérea, única y exclusivamente, dependientes del ministerio a cargo de la defensa nacional.",
+  "proof": null
+ },
+ "V.D7": {
+  "statement": "Por policías entiendo las instituciones policiales, no militares, de carácter centralizado y con competencia en todo el territorio, que dependen del ministerio a cargo de la seguridad pública.",
+  "proof": null
+ },
+ "V.D8": {
+  "statement": "Por Asamblea Constituyente entiendo el órgano cuya única función es la redacción de una propuesta de nueva Constitución.",
+  "proof": null
+ },
+ "V.A1": {
+  "statement": "La naturaleza tiene derechos.",
+  "proof": null
+ },
+ "V.A2": {
+  "statement": "El agua es esencial para la vida y el ejercicio de los derechos humanos y de la naturaleza.",
+  "proof": null
+ },
+ "V.A3": {
+  "statement": "Las sustancias minerales tienen carácter finito y no renovable, y su aprovechamiento es de interés público intergeneracional.",
+  "proof": null
+ },
+ "V.A4": {
+  "statement": "El Estado tiene el monopolio indelegable del uso legítimo de la fuerza.",
+  "proof": null
+ },
+ "V.P1": {
+  "statement": "El Estado y la sociedad tienen el deber de proteger y respetar los derechos de la naturaleza. El Estado debe adoptar una administración ecológicamente responsable, regida a lo menos por los principios de progresividad, precautorio, preventivo, de justicia ambiental, de solidaridad intergeneracional, de responsabilidad y de acción climática justa; y quien dañe el medioambiente tiene el deber de repararlo.",
+  "proof": "La naturaleza tiene derechos (V.A1). Las personas y los pueblos forman con ella un todo inseparable (I.A4), y la acción del Estado debe mantener el equilibrio entre las personas, la naturaleza y la sociedad (I.P11). Un derecho que nadie está obligado a respetar no es derecho; luego tanto el Estado como la sociedad cargan con el deber correlativo, y quien rompe el equilibrio debe restablecerlo. Q.E.D.",
+  "scholium": "La Constitución vigente protege el medioambiente solo como objeto de un derecho humano, el de vivir en un medio ambiente libre de contaminación (art. 19 N° 8). Aquí la naturaleza misma es titular de derechos, y el deber obliga a la sociedad tanto como al Estado."
+ },
+ "V.P2": {
+  "statement": "Es deber del Estado adoptar acciones de prevención, adaptación y mitigación de los riesgos, las vulnerabilidades y los efectos provocados por la crisis climática y ecológica, y promover el diálogo, la cooperación y la solidaridad internacional para afrontarla y proteger la naturaleza.",
+  "proof": "El Estado debe proteger los derechos de la naturaleza conforme a los principios precautorio, preventivo y de acción climática justa (V.P1). Una crisis que los amenaza es, por tanto, materia de deber estatal; y como cruza las fronteras, ese deber se extiende al compromiso con el respeto a la naturaleza que Chile asume en sus relaciones internacionales (I.P18). Q.E.D.",
+  "scholium": "La Constitución vigente no menciona la crisis climática."
+ },
+ "V.P3": {
+  "statement": "El Estado protege la biodiversidad, preservando y restaurando el hábitat de las especies nativas silvestres para asegurar su supervivencia y no extinción; protege a los animales como sujetos de especial protección, reconociendo su sintiencia y el derecho a vivir una vida libre de maltrato; y garantiza la protección de los glaciares y del entorno glaciar.",
+  "proof": "El Estado debe proteger los derechos de la naturaleza (V.P1). Las especies, los animales y los glaciares son partes de la naturaleza cuya pérdida no admite reparación; por eso el deber toma, respecto de cada uno, la forma de preservación y prevención. Q.E.D."
+ },
+ "V.P4": {
+  "statement": "El Estado debe preservar, conservar y, en su caso, restaurar los bienes comunes naturales inapropiables, y administrarlos de forma democrática, solidaria, participativa y equitativa; respecto de los que se encuentren en el dominio privado, el deber de custodia implica la facultad de regular su uso y goce.",
+  "proof": "El Estado es custodio de los bienes comunes naturales, para asegurar los derechos de la naturaleza y el interés de las generaciones futuras (V.D1). Cuando el bien no puede apropiarse (V.D2), la custodia recae solo en el Estado y debe ejercerse para todos, luego democrática y equitativamente. Cuando está en dominio privado, la custodia no puede ser dominio y se vuelve regulación del uso. En ambos casos el fin es la protección de la naturaleza (V.P1). Q.E.D."
+ },
+ "V.P4.C1": {
+  "statement": "De ahí que cualquier persona pueda exigir el cumplimiento de los deberes constitucionales de custodia de los bienes comunes naturales.",
+  "proof": "Se sigue de V.P4: la custodia se ejerce en interés de todos, de modo que cualquiera puede exigirla al custodio. Q.E.D."
+ },
+ "V.P5": {
+  "statement": "El Estado podrá otorgar autorizaciones administrativas para el uso de los bienes comunes naturales inapropiables, pero solo de manera temporal, sujetas a causales de caducidad, extinción y revocación, con obligaciones específicas de conservación; y estas autorizaciones, individuales o colectivas, no generan derechos de propiedad.",
+  "proof": "Lo inapropiable (V.D2) no puede volverse propiedad por la vía de un permiso. El Estado debe conservarlo y administrarlo para todos (V.P4); luego solo puede permitir su uso en términos que pueda retirar y que mantengan adherido el deber de conservación. Q.E.D."
+ },
+ "V.P6": {
+  "statement": "El Estado debe proteger las aguas, en todos sus estados y fases, y su ciclo hidrológico; siempre prevalecerá el ejercicio del derecho humano al agua, el saneamiento y el equilibrio de los ecosistemas, y la ley determinará los demás usos.",
+  "proof": "El agua es esencial para la vida y para los derechos humanos y de la naturaleza (V.A2), y en todos sus estados es un bien común inapropiable (V.D2). Los usos que sostienen la vida y los ecosistemas deben, pues, preceder a cualquier otro, que la ley solo puede ordenar por debajo de ellos. Q.E.D."
+ },
+ "V.P7": {
+  "statement": "Las autorizaciones de uso de agua son otorgadas por la Agencia Nacional del Agua, órgano autónomo; son incomerciables, se conceden según la disponibilidad efectiva de las aguas y obligan al titular al uso que justifica su otorgamiento. La Agencia las otorga, revisa, modifica, caduca o revoca, y fiscaliza el uso sostenible del agua.",
+  "proof": "El uso de un bien común inapropiable solo puede ser una autorización temporal y revocable que no genera propiedad (V.P5). Lo que no es propiedad no puede venderse; y como el derecho humano al agua y los ecosistemas prevalecen (V.P6), la autorización solo puede concederse sobre el agua efectivamente disponible más allá de ellos, y solo para el uso que la justificó. Q.E.D.",
+  "scholium": "Esto invierte el art. 19 N° 24 vigente, conforme al cual los derechos de los particulares sobre las aguas otorgan a sus titulares la propiedad sobre ellos. La disposición transitoria trigésima quinta convierte todos los derechos de aprovechamiento existentes en autorizaciones de uso «para todos los efectos legales» desde la entrada en vigencia."
+ },
+ "V.P8": {
+  "statement": "El Estado asegura un sistema de gobernanza de las aguas participativo y descentralizado, mediante el manejo integrado de cuencas. La cuenca hidrográfica es la unidad mínima de gestión, y los consejos de cuenca, integrados a lo menos por los titulares de autorizaciones, la sociedad civil y las entidades territoriales de la cuenca, administran las aguas, velando por que ningún actor pueda alcanzar el control por sí solo.",
+  "proof": "La protección del agua se extiende a su ciclo hidrológico (V.P6), que sigue la cuenca y no los límites administrativos. Las entidades territoriales de una cuenca deben participar en su gobierno (V.D3), y como el agua se administra para todos, ningún usuario puede controlarla solo. Q.E.D."
+ },
+ "V.P9": {
+  "statement": "El Estado tiene el dominio absoluto, exclusivo, inalienable e imprescriptible de todas las minas y las sustancias minerales, los depósitos de sustancias fósiles e hidrocarburos, salvo las arcillas superficiales; su exploración y explotación se sujetan a una regulación que considera su carácter finito y la protección ambiental; y quedan excluidos de toda actividad minera los glaciares, las áreas protegidas y las que por razones de protección hidrográfica establezca la ley.",
+  "proof": "Los minerales son finitos y de interés público intergeneracional (V.A3); luego su dominio no puede salir del Estado y su aprovechamiento debe regularse con vista al futuro. Los glaciares y las áreas protegidas están bajo la garantía de protección del Estado (V.P3), que ninguna explotación puede vencer; luego quedan cerrados a la minería. Q.E.D.",
+  "scholium": "La fórmula del dominio repite el art. 19 N° 24 vigente, pero el extenso régimen de concesiones mineras judiciales, y la propiedad del titular sobre ellas, no aparece en la propuesta. La exclusión de glaciares y áreas protegidas de la minería es nueva."
+ },
+ "V.P10": {
+  "statement": "Un órgano autónomo, la Defensoría de la Naturaleza, promueve y protege los derechos de la naturaleza y los derechos ambientales frente a los actos u omisiones de los órganos de la Administración del Estado y de entidades privadas: los fiscaliza, tramita reclamos y deduce acciones constitucionales y legales. Su dirección la designa el Congreso de Diputadas y Diputados con la Cámara de las Regiones, en sesión conjunta y por la mayoría de sus integrantes en ejercicio, a partir de una terna elaborada por las organizaciones ambientales de la sociedad civil.",
+  "proof": "Los derechos de la naturaleza obligan al Estado y a la sociedad (V.P1), y la custodia de los bienes comunes debe ser exigible (V.P4). La naturaleza no puede demandar por sí misma; necesita un órgano permanente e independiente de las partes que debe vigilar, públicas y privadas. Q.E.D.",
+  "scholium": "Que la terna provenga de «organizaciones ambientales de la sociedad civil» da a asociaciones privadas un papel constitucional en la designación de la jefatura de un órgano autónomo, cosa que ningún otro órgano de esta Parte comparte."
+ },
+ "V.P11": {
+  "statement": "En la propuesta, la naturaleza es sujeto de derechos puesto bajo la custodia del Estado, y no mero objeto de dominio: sus derechos obligan al Estado y a la sociedad, la crisis que la amenaza es deber estatal, sus elementos vitales quedan fuera de la propiedad, el agua es primero para la vida y los ecosistemas, los minerales permanecen en el Estado y un órgano autónomo la defiende.",
+  "proof": "La crisis climática es deber del Estado (V.P2); las especies, los animales y los glaciares se protegen por sí mismos (V.P3); los bienes comunes se custodian, no se poseen (V.P4); el agua se autoriza, nunca se vende (V.P7); los minerales siguen en dominio inalienable (V.P9); y una Defensoría autónoma hace cumplir todo ello (V.P10). Cada disposición trata a la naturaleza como portadora de un interés ante el cual el dominio debe ceder. Q.E.D."
+ },
+ "V.P12": {
+  "statement": "Las entidades territoriales autónomas se gobiernan en atención al interés general de la república, conforme a la Constitución y la ley y con los derechos humanos y de la naturaleza como límites; en ningún caso el ejercicio de la autonomía podrá atentar contra el carácter único e indivisible del Estado ni permitirá la secesión territorial.",
+  "proof": "Las entidades territoriales son autónomas (V.D3), pero la autonomía preserva la unidad e integridad del Estado (I.P9). Una facultad de secesión convertiría la autonomía en partición; luego queda excluida. Q.E.D.",
+  "scholium": "El art. 3 vigente declara el Estado «unitario», y sus regiones son divisiones administrativas. Aquí el Estado es «regional», y sus entidades tienen autonomía política, no solo administrativa."
+ },
+ "V.P13": {
+  "statement": "Entre entidades territoriales rige el principio de no tutela: ninguna puede ejercer tutela sobre otra. Las competencias se radican priorizando la entidad local sobre la regional y esta sobre la nacional; la Administración central o regional solo puede subrogar transitoriamente a la entidad inferior en las competencias que esta no pueda asumir, cuando así lo exija el interés general.",
+  "proof": "Las entidades son autónomas (V.D3) dentro de un solo Estado (V.P12). Si una pudiera dirigir a otra, la autonomía de la inferior sería mera delegación. Se presume competente la entidad más cercana, y la superior solo puede actuar donde la inferior no puede, y solo por un tiempo. Q.E.D.",
+  "scholium": "El art. 196 es una versión territorial de la subsidiariedad. La Constitución vigente enuncia ese principio solo respecto de los grupos intermedios (art. 1), no de los niveles de gobierno."
+ },
+ "V.P14": {
+  "statement": "Las entidades territoriales garantizan el derecho de sus habitantes a participar, individual o colectivamente, en las decisiones públicas, desde su formulación hasta su control democrático; y los pueblos y naciones indígenas deberán ser consultados y otorgarán el consentimiento libre, previo e informado en las materias que afecten sus derechos reconocidos en la Constitución.",
+  "proof": "La soberanía se ejerce de manera directa y representativa (I.P3), y las entidades autónomas se gobiernan para sus habitantes (V.P12). La participación debe, pues, alcanzar todos los niveles del gobierno territorial. La libre determinación de los pueblos indígenas (I.P5) exige más que ser oídos: exige su consentimiento. Q.E.D.",
+  "scholium": "La redacción es ambigua. «Deberán ser consultados y otorgarán el consentimiento» puede leerse como exigencia de obtener el consentimiento, lo que equivaldría a un veto, o como descripción del fin de la consulta. El texto no dice qué ocurre si el consentimiento se niega."
+ },
+ "V.P15": {
+  "statement": "La comuna autónoma es la entidad política y territorial base del Estado regional. Su gobierno reside en la municipalidad, constituida por la alcaldesa o el alcalde y el concejo municipal con la participación de la comunidad; cuenta con potestades de autogobierno, entre ellas dictar normas generales y obligatorias en materias comunales, prestar los servicios públicos municipales y proteger los ecosistemas comunales y los derechos de la naturaleza.",
+  "proof": "La comuna es una entidad autónoma (V.D3), y las competencias corresponden primero al nivel local (V.P13). Debe, por tanto, ser la base del orden territorial y tener las potestades de gobierno que su comunidad necesita. Q.E.D."
+ },
+ "V.P16": {
+  "statement": "La región autónoma goza de autonomía para el desarrollo de los intereses regionales, la gestión de sus recursos económicos y el ejercicio de atribuciones legislativas, reglamentarias, ejecutivas y fiscalizadoras. Sus órganos son el gobierno regional, dirigido por una gobernadora o un gobernador elegido por mayoría, con segunda vuelta si nadie alcanza el cuarenta por ciento, y la asamblea regional, que puede iniciar ante la Cámara de las Regiones el trámite legislativo en materias de interés regional y solicitar al Congreso la transferencia de la potestad legislativa.",
+  "proof": "La región es una entidad autónoma que se gobierna a sí misma (V.D3), dentro de un solo Estado (V.P12). El autogobierno exige un ejecutivo propio y una asamblea representativa con potestades normativas y fiscalizadoras. Como la ley del Estado sigue siendo una, su parte legislativa toma la forma de iniciativa y de potestad transferida. Q.E.D.",
+  "scholium": "El art. 219 otorga a la región «atribuciones legislativas», pero la lista de la asamblea en el art. 226 no contiene potestad legislativa propia: solo dictar normas regionales que hagan aplicables las «leyes de acuerdo regional», iniciar proyectos y solicitar la transferencia de la potestad legislativa. La autonomía legislativa prometida en el art. 219 depende así de lo que el legislador nacional decida transferir."
+ },
+ "V.P17": {
+  "statement": "Las competencias no expresamente conferidas a la región autónoma corresponden a la Administración central, sin perjuicio de las transferencias de competencias que regulan la Constitución y la ley.",
+  "proof": "La región tiene las competencias que la Constitución y la ley le confieren (V.P16), y la autonomía existe dentro de la unidad del Estado (I.P9). Lo que no se da a la parte queda, pues, en el todo. Q.E.D.",
+  "scholium": "La cláusula residual favorece al centro. Es lo que distingue al Estado «regional» de uno federal, en el que el residuo suele quedar en los estados miembros."
+ },
+ "V.P18": {
+  "statement": "Es deber del Estado reconocer, promover y garantizar las autonomías territoriales indígenas. Se constituyen por un procedimiento que la ley crea mediante participación y consulta previa, el cual solo se inicia a requerimiento de los pueblos interesados a través de sus autoridades representativas; y deben tener las competencias exclusivas y compartidas y el financiamiento necesarios para el ejercicio de la libre determinación de esos pueblos.",
+  "proof": "El Estado debe garantizar la libre determinación de los pueblos indígenas (I.P5). La autonomía territorial indígena es la entidad por la cual la ejercen (V.D4), dentro del Estado único (V.P12). La libre determinación no puede imponerse, de modo que el pueblo debe iniciarla; y una autonomía sin competencias ni recursos sería vacía. Q.E.D."
+ },
+ "V.P19": {
+  "statement": "En los territorios especiales la ley puede establecer regímenes económicos y administrativos diferenciados, y un Fondo para Territorios Especiales los financia. En Rapa Nui, el Estado garantiza la libre determinación y autonomía del pueblo nación polinésico Rapanui, en virtud del Acuerdo de Voluntades de 1888 por el cual se incorpora a Chile, y le reconoce la titularidad colectiva de los derechos sobre el territorio, salvo las tierras individuales de sus miembros.",
+  "proof": "Los territorios especiales se definen por particularidades que el régimen general no acoge (V.D5); requieren, pues, regímenes y fondos propios. Rapa Nui es además el territorio de un pueblo indígena cuya libre determinación el Estado debe garantizar (I.P5); allí la autonomía toma la forma de titularidad colectiva sobre el territorio. Q.E.D.",
+  "scholium": "El art. 236.1 nombra como territorios especiales solo a Rapa Nui y Juan Fernández, pero el art. 240 declara directamente en la Constitución que el territorio chileno antártico es «un territorio especial y zona fronteriza». La lista del art. 236.1 es, por tanto, incompleta, y la definición (V.D5) añade el territorio antártico con base en el art. 240. El art. 126 bis vigente también nombra solo a Rapa Nui y Juan Fernández."
+ },
+ "V.P20": {
+  "statement": "Las entidades territoriales autónomas cuentan con autonomía financiera en sus ingresos y gastos, conforme a los principios de suficiencia, coordinación, equilibrio presupuestario, solidaridad y compensación interterritorial, sostenibilidad, responsabilidad y eficiencia económica. El deber y la facultad de velar por la estabilidad macroeconómica y fiscal son centralizados, y los gobiernos regionales y locales solo pueden emitir deuda conforme a la ley, nunca para financiar gasto corriente y sin garantías del fisco.",
+  "proof": "La autonomía política (V.P12) es vacía sin medios para ejercerla, y las competencias radicadas en lo local (V.P13) deben ir acompañadas de recursos. Pero las entidades siguen siendo partes de un Estado cuya estabilidad pueden poner en riesgo. Por eso la estabilidad macroeconómica queda en el centro y el endeudamiento subnacional tiene límites. Q.E.D.",
+  "scholium": "El art. 250 enuncia dos veces la prohibición de destinar los fondos de la deuda a gasto corriente, en las letras a) y f)."
+ },
+ "V.P21": {
+  "statement": "El Estado asegura a todas las personas la equidad horizontal en el acceso a los bienes y servicios públicos y a todas las prestaciones estatales, sin perjuicio del lugar que habiten. Por eso la Administración y las entidades territoriales deben contribuir a corregir las desigualdades entre ellas: fondos de compensación asisten a las entidades de menor capacidad fiscal, la Administración central hace transferencias directas incondicionales a las que tengan ingresos inferiores a la mitad del promedio ponderado, y las regiones y comunas sobre el promedio transfieren recursos a las equivalentes bajo él.",
+  "proof": "La autonomía financiera está sujeta a la solidaridad y la compensación (V.P20). Chile es una república solidaria (I.A6), y el Estado debe procurar un desarrollo justo entre sus entidades territoriales (I.P10). La autonomía sobre bases tributarias desiguales dejaría a los territorios pobres sin medios para asegurar iguales derechos; luego los ricos deben compartir con los pobres. Q.E.D.",
+  "scholium": "La transferencia horizontal del art. 249.5, de regiones y comunas ricas a pobres, va más allá del fondo común municipal del art. 122 vigente. Ese fondo redistribuye solo entre municipalidades."
+ },
+ "V.P22": {
+  "statement": "El Estado regional distribuye el poder sin dividir la soberanía: la comuna, la región y la autonomía indígena se gobiernan a sí mismas; el nivel más cercano actúa primero y ninguno tutela a otro; los pueblos indígenas y los territorios especiales tienen una autonomía a su medida; el residuo y la estabilidad macroeconómica quedan en el centro; y la solidaridad obliga a los territorios ricos con los pobres.",
+  "proof": "La competencia sube desde lo local sin tutela (V.P13), y los habitantes y los pueblos participan en las decisiones territoriales (V.P14). Las comunas (V.P15), las regiones (V.P16) y las autonomías indígenas (V.P18) se gobiernan a sí mismas, y los territorios especiales tienen regímenes propios (V.P19). Pero el residuo pertenece al centro (V.P17), y las entidades más ricas deben compartir con las más pobres (V.P21). Así el poder se reparte entre los territorios, pero el Estado y su soberanía única siguen siendo uno. Q.E.D."
+ },
+ "V.P23": {
+  "statement": "A la Presidenta o al Presidente de la República le corresponde la conducción de la defensa nacional y la jefatura suprema de las Fuerzas Armadas, cuyo mando ejerce a través del ministerio a cargo de la defensa. Las Fuerzas Armadas dependen de ese ministerio y están destinadas al resguardo de la soberanía, independencia e integridad territorial de la república ante agresiones de carácter externo, según lo establecido en la Carta de Naciones Unidas.",
+  "proof": "La fuerza pertenece solo al Estado (V.A4), y las Fuerzas Armadas son su instrumento militar (V.D6); luego actúan solo bajo la autoridad que representa al Estado, la Presidencia por medio de un ministerio. Las relaciones internacionales de Chile se fundan en el derecho internacional (I.P17), que solo permite la fuerza entre Estados en defensa frente a una agresión. Q.E.D.",
+  "scholium": "El art. 101 vigente dice que las Fuerzas Armadas «existen para la defensa de la patria y son esenciales para la seguridad nacional». La propuesta limita su misión a la agresión externa y la vincula a la Carta de Naciones Unidas, y la noción de «seguridad nacional» desaparece de su misión."
+ },
+ "V.P24": {
+  "statement": "A la Presidenta o al Presidente de la República le corresponde la conducción de la seguridad pública a través del ministerio correspondiente. Las policías dependen de ese ministerio y están destinadas a garantizar la seguridad pública, dar eficacia al derecho y resguardar los derechos fundamentales; en el uso de la fuerza deben respetar los principios de legalidad, necesidad, precaución, proporcionalidad, no discriminación y rendición de cuentas.",
+  "proof": "La fuerza pertenece solo al Estado (V.A4), y las policías son su instrumento civil para el orden interno (V.D7). Su fuerza es legítima solo en cuanto es del Estado, bajo el ministro y dentro de los derechos que el Estado existe para proteger; luego solo puede usarse cuando es legal, necesaria y proporcionada. Q.E.D.",
+  "scholium": "El art. 101 vigente nombra a Carabineros y a la Policía de Investigaciones. Los artículos de la propuesta sobre las policías (arts. 296 y 297) no nombran institución alguna: hablan solo de «policías» y las califican de «no militares». Pero el art. 253 letra c) N° 4 menciona al «general director de Carabineros de Chile» y al «director general de la Policía de Investigaciones de Chile» entre las autoridades que el Congreso de Diputadas y Diputados puede acusar, y las disposiciones transitorias vuelven a nombrar a Carabineros."
+ },
+ "V.P25": {
+  "statement": "Las Fuerzas Armadas y las policías son instituciones profesionales, jerarquizadas, disciplinadas, obedientes y no deliberantes, sujetas a controles de probidad y transparencia. Sus integrantes no pueden pertenecer a partidos políticos, asociarse en organizaciones políticas, gremiales o sindicales, ejercer el derecho a huelga ni postularse a cargos de elección popular, y su formación se funda en el respeto a los derechos humanos.",
+  "proof": "Los cuerpos armados tienen la fuerza del Estado solo bajo mando civil (V.P23, V.P24). Ningún grupo, civil o militar, puede asumir una autoridad que la Constitución no confiere (I.P23). Un cuerpo que deliberara en política, se organizara como partido o sindicato o fuera a la huelga estaría usando las armas del Estado para imponer su propia voluntad. Luego debe obedecer y no deliberar. Q.E.D.",
+  "scholium": "La fórmula «obedientes y no deliberantes» repite el art. 101 vigente. Son nuevas las prohibiciones expresas de sindicarse, de la huelga y de postular a cargos, el fundamento de la formación en los derechos humanos y el deber de promover la paridad."
+ },
+ "V.P26": {
+  "statement": "Bajo un estado de excepción, las Fuerzas Armadas y las policías deben cumplir estrictamente las órdenes de la jefa o del jefe de estado de excepción a cargo, quien en el estado de catástrofe deberá ser una autoridad civil designada por la Presidencia de la República.",
+  "proof": "La fuerza pertenece solo al Estado (V.A4), y los cuerpos armados la tienen solo bajo el mando civil de la Presidencia (V.P23). Obedecen y no deliberan (V.P25). La excepción amplía lo que el Estado puede hacer, no lo que sus cuerpos armados pueden decidir; de modo que aun entonces actúan bajo la autoridad que la Constitución pone sobre ellos, y no como esa autoridad. Q.E.D.",
+  "scholium": "Conforme a los arts. 41 y 42 vigentes, las zonas en catástrofe o emergencia quedan bajo un «Jefe de la Defensa Nacional» que designa el Presidente; la propuesta exige que en la catástrofe esa jefatura sea una autoridad civil (art. 302.3). El art. 303.2 permite además a la Presidencia ejercer potestades «ordinariamente reservadas al nivel regional o comunal» durante la excepción, cuando el restablecimiento de la normalidad así lo requiera. Esto no afecta el principio de no tutela del art. 194, que rige las relaciones entre entidades territoriales; se asemeja más al art. 196.2, que ya permite a la Administración central subrogar transitoriamente a la entidad regional o local en las competencias que esta no pueda asumir. El art. 303.2 difiere en su causa: el estado de excepción, no la incapacidad de la entidad."
+ },
+ "V.P27": {
+  "statement": "En la propuesta, la fuerza pertenece solo al Estado y sigue siendo un instrumento civil en todo momento: se ejerce solo por instituciones que obedecen y no deliberan, bajo ministros de la Presidencia, para la defensa externa o la seguridad pública dentro de los derechos fundamentales; e incluso en estado de excepción obedece a una jefatura civil.",
+  "proof": "El Estado tiene el monopolio de la fuerza legítima (V.A4). Las policías la usan solo dentro de los derechos fundamentales y conforme a los principios de legalidad y proporcionalidad (V.P24). Quienes portan las armas obedecen y no deliberan (V.P25), y en la excepción obedecen a la jefatura del estado de excepción (V.P26). Así, en ningún momento la fuerza escapa a la Constitución, a las leyes y a los derechos humanos. Q.E.D."
+ },
+ "V.P28": {
+  "statement": "Los proyectos de reforma de la Constitución pueden ser iniciados por mensaje presidencial, por moción de diputadas y diputados o representantes regionales, o por iniciativa popular o indígena; para su aprobación necesitan el voto conforme de las cuatro séptimas partes de integrantes en ejercicio del Congreso de Diputadas y Diputados y de la Cámara de las Regiones, y deben señalar expresamente de qué forma agregan, modifican, reemplazan o derogan una norma.",
+  "proof": "La Constitución es suprema (I.P21); luego solo puede cambiarse por un procedimiento más exigente que el de la ley. La soberanía se ejerce de manera directa y representativa (I.P3), y los pueblos indígenas participan en el ejercicio del poder (I.P6). Así, el pueblo y los pueblos indígenas pueden iniciar una reforma, como pueden hacerlo la Presidencia y los legisladores. Q.E.D.",
+  "scholium": "Cuatro séptimos es el quorum vigente (art. 127); la propuesta de 2023 usaba tres quintos. La iniciativa popular e indígena de reforma es nueva."
+ },
+ "V.P29": {
+  "statement": "La Presidenta o el Presidente deberá convocar a referéndum ratificatorio las reformas que alteren sustancialmente el régimen político y el período presidencial, el diseño de las dos cámaras y la duración de sus integrantes, la forma de Estado regional, los principios y los derechos fundamentales, o el capítulo de reforma y reemplazo de la Constitución; salvo que la reforma haya sido aprobada por dos tercios de los integrantes en ejercicio, en cuyo caso no se somete a referéndum.",
+  "proof": "La reforma por los representantes exige cuatro séptimos (V.P28). Pero el pueblo ejerce también la soberanía directamente (I.P3). Cuando una reforma toca los fundamentos del orden, una mayoría calificada inferior a dos tercios no basta: el pueblo debe ratificarla. Q.E.D.",
+  "scholium": "Hay tres puntos oscuros. El texto no dice quién decide si una reforma altera estas materias «sustancialmente». El art. 384.4 se lee como si toda reforma aprobada debiera someterse a referéndum dentro de treinta días, aunque el 384.1 limita el deber a las materias enumeradas. Y la disposición transitoria séptima agrega a la lista los capítulos de Naturaleza y Medioambiente y de Disposiciones Transitorias, pero solo hasta el 11 de marzo de 2026; después de esa fecha el texto permanente no protege el capítulo sobre la naturaleza más que a cualquier otro."
+ },
+ "V.P30": {
+  "statement": "Un mínimo equivalente al diez por ciento de la ciudadanía del último padrón electoral puede presentar una propuesta de reforma constitucional para ser votada en referéndum nacional junto con la próxima elección, y la propuesta se entiende aprobada si alcanza la mayoría en esa votación.",
+  "proof": "La soberanía reside en el pueblo (I.D6) y se ejerce de manera directa (I.P3). El pueblo, que se da la Constitución, puede pues también reformarla por su propia iniciativa y su propio voto, sin pasar por el legislador. Q.E.D.",
+  "scholium": "Nada en el art. 385 limita la materia de una reforma popular, y el texto no dice si se le aplican la regla de los cuatro séptimos o el art. 384. Así, el diez por ciento del padrón y una mayoría simple podrían reformar incluso el art. 386, aunque convocar una Asamblea Constituyente conforme a ese artículo exige el veinticinco por ciento del padrón. Sería más fácil reescribir las reglas del reemplazo que usarlas."
+ },
+ "V.P31": {
+  "statement": "El reemplazo total de la Constitución solo podrá realizarse a través de una Asamblea Constituyente convocada por medio de un referéndum. El referéndum puede ser convocado por iniciativa popular patrocinada por el veinticinco por ciento del padrón electoral, por decreto presidencial aprobado por tres quintos de ambas cámaras en sesión conjunta, o por ley de ambas cámaras aprobada por dos tercios; y la convocatoria se aprueba por la mayoría de los votos válidamente emitidos.",
+  "proof": "La reforma cambia la Constitución desde dentro (V.P28), pero la soberanía reside en el pueblo (I.D6), y ningún individuo ni sector puede atribuirse su ejercicio (I.P3.C1). Solo el pueblo puede decidir reemplazar el todo, y solo un órgano que elige para ese fin puede redactar el reemplazo. Q.E.D.",
+  "scholium": "La Constitución vigente no contiene un procedimiento permanente para su reemplazo; los procesos de 2020 a 2023 se abrieron cada uno por una reforma ad hoc (arts. 130 y 144 vigentes). La propuesta de 2023 tampoco lo tenía. La propuesta de 2022 hace del reemplazo un procedimiento permanente, y la única vía lícita hacia un nuevo texto."
+ },
+ "V.P32": {
+  "statement": "La Asamblea Constituyente se integra paritariamente y con equidad territorial, con participación en igualdad de condiciones entre independientes e integrantes de partidos y con escaños reservados para pueblos y naciones indígenas; dura no menos de dieciocho meses y se disuelve de pleno derecho al entregar su propuesta, la cual se somete a referéndum y se aprueba por más de la mitad de los sufragios válidamente emitidos.",
+  "proof": "La única función de la Asamblea es redactar (V.D8), y solo el pueblo puede decidir el reemplazo (V.P31); luego debe terminar con su propuesta, y la propuesta debe volver al pueblo. Como los pueblos indígenas participan en el ejercicio del poder (I.P6) y los órganos colegiados se integran con paridad (I.P7), la Asamblea no es excepción. Q.E.D.",
+  "scholium": "A diferencia del art. 135 vigente, que prohibía a la Convención atribuirse la soberanía u otras atribuciones y mantenía en vigor la Constitución hasta la nueva, la propuesta no limita las atribuciones de la Asamblea sino por su «única función». No fija quorum interno, como los dos tercios de la Convención (art. 133), y deja lo demás a una ley."
+ },
+ "V.P33": {
+  "statement": "La Constitución entra en vigencia desde su publicación en el Diario Oficial, dentro de los diez días siguientes a su promulgación, y desde esa fecha queda derogada la Constitución Política de la República de 1980, cuyo texto refundido se encuentra en el decreto supremo N° 100 de 2005, con sus reformas posteriores y sus leyes interpretativas, sin perjuicio de las reglas de las disposiciones transitorias.",
+  "proof": "La Constitución es suprema (I.P21), y no pueden regir a la vez dos normas supremas. Luego el nuevo texto debe entrar en vigor en una fecha fija y, en esa misma fecha, derogar el texto que reemplaza. Q.E.D.",
+  "scholium": "La propuesta fue rechazada en el plebiscito del 4 de septiembre de 2022, de modo que esta cláusula nunca produjo efecto. La disposición transitoria segunda mantenía en vigor toda la normativa vigente mientras no fuera derogada o declarada contraria a la Constitución."
+ },
+ "V.P34": {
+  "statement": "La propuesta gobierna su propio cambio por dos vías. Puede reformarse por cuatro séptimos de ambas cámaras, con el pueblo ratificando toda reforma de sus fundamentos salvo que concurran dos tercios, o por el pueblo directamente a iniciativa de un décimo del padrón. Solo puede reemplazarse por una Asamblea Constituyente que el pueblo convoca y cuya propuesta el pueblo aprueba. Y ocupa su propio lugar derogando a su predecesora el día de su publicación.",
+  "proof": "La Constitución es suprema (I.P21), y ningún órgano puede asumir una potestad que ella no confiere (I.P23); luego toda potestad de cambiar la Constitución es una potestad que ella misma otorga. Otorga la reforma por mayoría calificada (V.P28), con el pueblo como ratificador cuando se tocan los fundamentos (V.P29) o como autor por su propia iniciativa (V.P30). Otorga el reemplazo solo por una Asamblea que el pueblo convoca (V.P31) y cuya obra el pueblo aprueba (V.P32). Y la propuesta entra al orden desplazando a su predecesora en un momento fijo (V.P33), de modo que en ningún instante hay dos Constituciones ni ninguna. Q.E.D.",
+  "scholium": "La propuesta de 2023 solo reconocía la reforma, por tres quintos, y no ofrecía vía alguna para su propio reemplazo. La de 2022 tiene tres vías: la reforma por el Congreso, la reforma por el pueblo y el reemplazo por una Asamblea elegida. Además protege el capítulo que las contiene, exigiendo referéndum para cambiarlo. En ninguna de las dos propuestas hay contenido irreformable."
+ }
+}

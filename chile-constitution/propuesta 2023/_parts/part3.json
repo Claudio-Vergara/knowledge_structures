@@ -1,0 +1,889 @@
+[
+ {
+  "id": "III.D1",
+  "part": "III",
+  "kind": "definition",
+  "number": 1,
+  "ref": "Art. 41 N° 1",
+  "statement": "By political parties, I mean autonomous and voluntary associations, democratically organized and with public-law legal personality, made up of natural persons who share the same ideological and political principles, whose end is to contribute to the functioning of the democratic system, to represent groups of society and to influence the conduct of the State.",
+  "proof": null,
+  "parent": null,
+  "source": "Los partidos políticos son asociaciones autónomas y voluntarias organizadas democráticamente, dotadas de personalidad jurídica de derecho público",
+  "narrative": []
+ },
+ {
+  "id": "III.D2",
+  "part": "III",
+  "kind": "definition",
+  "number": 2,
+  "ref": "Art. 46 N° 1",
+  "statement": "By a citizen initiative of law, I mean a bill that one hundred persons entitled to vote register on the Electoral Service's platform, and which reaches Congress only if it gathers the support the Constitution requires.",
+  "proof": null,
+  "parent": null,
+  "source": "Un grupo de cien personas habilitadas para sufragar podrá registrar en la plataforma del Servicio Electoral una iniciativa ciudadana de ley.",
+  "narrative": []
+ },
+ {
+  "id": "III.D3",
+  "part": "III",
+  "kind": "definition",
+  "number": 3,
+  "ref": "Art. 51 N° 1",
+  "statement": "By the National Congress, I mean the legislature of two branches, the Chamber of Deputies and the Senate.",
+  "proof": null,
+  "parent": null,
+  "source": "El Congreso Nacional se compone de dos ramas: la Cámara de Diputadas y Diputados y el Senado.",
+  "narrative": []
+ },
+ {
+  "id": "III.D4",
+  "part": "III",
+  "kind": "definition",
+  "number": 4,
+  "ref": "Art. 74 s)",
+  "statement": "By the domain of law, I mean the closed list of matters that only a law may regulate, ending with every other general and binding norm that lays down the essential bases of a legal order.",
+  "proof": null,
+  "parent": null,
+  "source": "Toda otra norma de carácter general y obligatoria que establezca las bases esenciales de un ordenamiento jurídico.",
+  "narrative": []
+ },
+ {
+  "id": "III.D5",
+  "part": "III",
+  "kind": "definition",
+  "number": 5,
+  "ref": "Art. 90 N° 1–2",
+  "statement": "By the President of the Republic, I mean the Head of State and Head of Government, to whom the government and the Administration of the State belong, and whose authority extends to everything that aims to preserve public order at home and the external security of the Republic.",
+  "proof": null,
+  "parent": null,
+  "source": "El gobierno y la Administración del Estado corresponden al Presidente o Presidenta de la República, quien es el Jefe del Estado y el Jefe del Gobierno.",
+  "narrative": []
+ },
+ {
+  "id": "III.D6",
+  "part": "III",
+  "kind": "definition",
+  "number": 6,
+  "ref": "Art. 101 N° 1",
+  "statement": "By Ministers of State, I mean the direct and immediate collaborators of the President in governing and administering the State.",
+  "proof": null,
+  "parent": null,
+  "source": "Las ministras y ministros de Estado son los colaboradores directos e inmediatos del Presidente de la República en el gobierno y la administración del Estado.",
+  "narrative": []
+ },
+ {
+  "id": "III.D7",
+  "part": "III",
+  "kind": "definition",
+  "number": 7,
+  "ref": "Art. 113 N° 1",
+  "statement": "By critical infrastructure, I mean the installations, physical systems and essential or public-utility services, and those whose disruption would gravely harm the health or supply of the population, essential economic activity, the environment or the security of the country, such as energy, gas, water, telecommunications, transport links and health systems.",
+  "proof": null,
+  "parent": null,
+  "source": "la infraestructura crítica comprende el conjunto de instalaciones, sistemas físicos o servicios esenciales y de utilidad pública",
+  "narrative": []
+ },
+ {
+  "id": "III.D8",
+  "part": "III",
+  "kind": "definition",
+  "number": 8,
+  "ref": "Art. 17 N° 1",
+  "statement": "Chileans are those born in Chilean territory (save children of foreigners in their government's service or in transit, who may opt for Chilean nationality), children of a Chilean father or mother born abroad provided an ascendant of the first or second degree acquired Chilean nationality by birth in the territory or by naturalization, and those nationalized by letter or by special grace of law.",
+  "proof": null,
+  "parent": null,
+  "source": "Los nacidos en el territorio de Chile, con excepción de los hijos de extranjeros que se encuentren en Chile en servicio de su Gobierno",
+  "narrative": []
+ },
+ {
+  "id": "III.D9",
+  "part": "III",
+  "kind": "definition",
+  "number": 9,
+  "ref": "Art. 19 N° 1",
+  "statement": "Citizens are Chileans who have turned eighteen and have not been sentenced to an afflictive penalty.",
+  "proof": null,
+  "parent": null,
+  "source": "Son ciudadanos los chilenos que hayan cumplido dieciocho años de edad y que no hayan sido condenados a pena aflictiva.",
+  "narrative": []
+ },
+ {
+  "id": "III.D10",
+  "part": "III",
+  "kind": "definition",
+  "number": 10,
+  "ref": "Art. 30",
+  "statement": "By constitutional states of exception, I mean the situations (external or internal war, grave internal commotion, emergency and public calamity, when they gravely affect the normal working of the institutions of the State) under which alone the exercise of constitutional rights and guarantees may be affected, and then only the rights the Constitution expressly names.",
+  "proof": null,
+  "parent": null,
+  "source": "El ejercicio de los derechos y garantías que la Constitución asegura a todas las personas solo puede ser afectado bajo las siguientes situaciones de excepción",
+  "narrative": []
+ },
+ {
+  "id": "III.A1",
+  "part": "III",
+  "kind": "axiom",
+  "number": 1,
+  "ref": "Art. 51 N° 1",
+  "statement": "Both branches of Congress take part in making the laws.",
+  "proof": null,
+  "parent": null,
+  "source": "Ambas concurren a la formación de las leyes en conformidad con esta Constitución",
+  "narrative": []
+ },
+ {
+  "id": "III.A2",
+  "part": "III",
+  "kind": "axiom",
+  "number": 2,
+  "ref": "Art. 43 N° 1",
+  "statement": "The Constitution guarantees political pluralism.",
+  "proof": null,
+  "parent": null,
+  "source": "La Constitución garantiza el pluralismo político.",
+  "narrative": []
+ },
+ {
+  "id": "III.P1",
+  "part": "III",
+  "kind": "proposition",
+  "number": 1,
+  "ref": "Arts. 17 N° 3, 18",
+  "statement": "Chilean nationality is lost only by voluntary renunciation before a Chilean authority (effective only if the person has already been naturalized abroad), by supreme decree for serving the enemies of Chile or its allies in a foreign war, or by cancellation or revocation of naturalization; it may be restored only by law; and neither the loss of nationality nor the exception for children of foreigners leaves anyone stateless while statelessness lasts.",
+  "proof": "Nationality is the bond by which a person is Chilean (III.D8), and persons are equal in dignity and rights (I.A1), which statelessness would leave with no State to secure them. Hence the bond can be undone only by the person's own will or for grave and lawful cause, and never so as to leave someone without a country. Q.E.D.",
+  "parent": [
+   "III.D8",
+   "I.A1"
+  ],
+  "source": "La pérdida de nacionalidad no producirá efecto respecto de quien por ello deviene en apátrida y mientras dure esa circunstancia.",
+  "narrative": [],
+  "scholium": "New: the current Arts. 10–11 have no rule against statelessness. The two-generation limit on nationality by descent is carried over from the current Art. 10 No. 2."
+ },
+ {
+  "id": "III.P2",
+  "part": "III",
+  "kind": "proposition",
+  "number": 2,
+  "ref": "Arts. 19 N° 2–4, 21, 22",
+  "statement": "Citizenship confers the right to vote, the right to stand for elected office and the other rights the Constitution or the law confer. Citizens abroad may vote in presidential primaries, presidential elections and national plebiscites; Chileans by descent or by grace exercise these rights only after more than a year's residence in Chile; foreigners resident for more than five years and holding permanent residence may vote as the law determines; the naturalized may stand for office only five years after naturalization; and the right to stand is suspended only by an accusation for an offence carrying an afflictive penalty.",
+  "proof": "Citizens are the adult Chileans not sentenced to an afflictive penalty (III.D9), and the people exercise sovereignty through elections and plebiscites (I.P8); so the citizen is the one who votes and may be voted for. Those whose bond with the national community is looser (Chileans by descent abroad, foreigners, the recently naturalized) take part on conditions of residence or time. Q.E.D.",
+  "parent": [
+   "III.D9",
+   "I.P8"
+  ],
+  "source": "La calidad de ciudadano otorga los derechos de sufragio, de optar a cargos de elección popular y los demás que la Constitución o la ley confieran.",
+  "narrative": [],
+  "scholium": "Foreigners' suffrage keeps 'más de cinco años' of residence and adds the requirement of a current permanent residence (Art. 21). The current Art. 14, as amended in 2025, requires ten years in its first paragraph while its second still says five; the proposal is internally consistent on five."
+ },
+ {
+  "id": "III.P3",
+  "part": "III",
+  "kind": "proposition",
+  "number": 3,
+  "ref": "Art. 20",
+  "statement": "Citizenship is lost by loss of nationality, by a sentence to an afflictive penalty, or by conviction, with an afflictive penalty, for terrorist conduct, drug trafficking, trafficking in persons, or offences committed by officials in the exercise of their functions. In the second case it is recovered according to law once criminal liability is extinguished; in the third, only by rehabilitation from the Senate after the sentence is served.",
+  "proof": "Citizenship presupposes not having been sentenced to an afflictive penalty (III.D9), so such a sentence takes it away. Terrorism is contrary to human rights and the security of the Nation (I.A11), and corruption in office is contrary to the common good (I.P18); for these offences the loss is graver, and only the Senate can lift it. Q.E.D.",
+  "parent": [
+   "III.D9",
+   "I.A11",
+   "I.P18"
+  ],
+  "source": "Los que la hubieren perdido por las causales previstas en el literal c) podrán solicitar su rehabilitación al Senado, una vez cumplida su condena.",
+  "narrative": [],
+  "scholium": "The current Art. 17 No. 3 names only terrorist conduct and drug trafficking; trafficking in persons and offences of officials in office are new."
+ },
+ {
+  "id": "III.P4",
+  "part": "III",
+  "kind": "proposition",
+  "number": 4,
+  "ref": "Art. 38",
+  "statement": "Persons have the right to take part in matters of public interest through the election of representatives, plebiscites and the participation mechanisms the Constitution establishes; the organs of the State must respect and promote that right, favouring broad citizen deliberation.",
+  "proof": "Sovereignty is exercised by the people through elections, plebiscites and mechanisms of participation (I.P8), and the State must promote persons' participation in national life (I.P19). What the people exercise as sovereign, each person holds as a right; what the State must promote, its organs must respect. Q.E.D.",
+  "parent": [
+   "I.P8",
+   "I.P19"
+  ],
+  "source": "Las personas tienen derecho a participar en los asuntos de interés público, mediante la elección de representantes, plebiscitos y mecanismos de participación que la Constitución establece.",
+  "narrative": []
+ },
+ {
+  "id": "III.P5",
+  "part": "III",
+  "kind": "proposition",
+  "number": 5,
+  "ref": "Art. 39",
+  "statement": "In popular votes and plebiscites suffrage is personal, equal, secret, informed and compulsory, and the electoral law fixes the sanctions for failing that duty; it is voluntary only in primaries. A popular vote may be called only for the elections and plebiscites the Constitution expressly provides.",
+  "proof": "Persons are equal in dignity and rights (I.A1), so each vote counts alike and belongs to the one who casts it, and citizenship confers it (III.P2). Sovereignty is exercised through elections and plebiscites (I.P8), which the people cannot exercise if it abstains; hence participation (III.P4) becomes, at the ballot box, a duty as well as a right. And since the channels of sovereignty are those the Constitution establishes (I.P8), no other vote may be called. Q.E.D.",
+  "parent": [
+   "I.A1",
+   "I.P8",
+   "III.P2",
+   "III.P4"
+  ],
+  "source": "el sufragio será personal, igualitario, secreto, informado y obligatorio",
+  "narrative": [],
+  "scholium": "The proposal adds 'informado' to the attributes of suffrage and keeps it compulsory, as the current Art. 15 already does, with the same exemption for primaries. What changes is the seat of the sanctions: the electoral law instead of an organic constitutional law."
+ },
+ {
+  "id": "III.P6",
+  "part": "III",
+  "kind": "proposition",
+  "number": 6,
+  "ref": "Arts. 41 N° 2, 42",
+  "statement": "Political parties express political pluralism, mediate between persons and the State, and take part in forming and expressing the popular will; they are the fundamental instrument of democratic political participation, and every citizen has the right to join them freely.",
+  "proof": "A party is a voluntary association of persons who share political principles and seek to influence the conduct of the State (III.D1). Where pluralism is guaranteed (III.A2), the several principles need bodies that carry them to the State; and those bodies, as intermediate groups, enjoy the autonomy their ends require (I.P5). Q.E.D.",
+  "parent": [
+   "III.D1",
+   "III.A2",
+   "I.P5"
+  ],
+  "source": "Los partidos políticos expresan el pluralismo político, son mediadores entre las personas y el Estado y participan en la formación y expresión de la voluntad popular.",
+  "narrative": []
+ },
+ {
+  "id": "III.P7",
+  "part": "III",
+  "kind": "proposition",
+  "number": 7,
+  "ref": "Art. 43 N° 2",
+  "statement": "Parties, movements or other organizations whose aims, acts or conduct do not respect the basic principles of the democratic regime, or which use, advocate or incite violence, shall be declared unconstitutional by the Constitutional Court.",
+  "proof": "Parties mediate between persons and the State within a pluralism the Constitution guarantees (III.P6). But the constitutional order presupposes peaceful methods of political action (I.A10). An organization that rejects democratic principles or resorts to violence turns the freedom of association against the order that grants it, and so loses its protection. Q.E.D.",
+  "parent": [
+   "III.P6",
+   "I.A10"
+  ],
+  "source": "Los partidos políticos, movimientos u otras formas de organización cuyos objetivos, actos o conductas no respeten los principios básicos del régimen democrático",
+  "narrative": [],
+  "scholium": "The current Constitution has the same rule in Art. 19 No. 15. The proposal moves it to the chapter on representation; it sits beside Art. 15 N° 4, under which groups whose members are convicted of terrorist conduct are declared unconstitutional."
+ },
+ {
+  "id": "III.P8",
+  "part": "III",
+  "kind": "proposition",
+  "number": 8,
+  "ref": "Art. 44",
+  "statement": "Parties may receive only national income, from natural persons and from the public funds the institutional law authorizes, and their accounts are public; their statutes must secure effective internal democracy, a balanced participation of women and men in their collegiate organs, and party discipline with specific sanctions; their internal elections are supervised by the Electoral Service; and the primaries they use bind them, so that a candidate defeated in a primary cannot run for that office in that election.",
+  "proof": "A party is democratically organized and seeks to influence the conduct of the State (III.D1). Because it takes part in public power, the principles of probity, transparency and accountability bind it too (I.P16), which requires public accounts and an income that neither foreign nor corporate money can capture. And the balanced access of women and men to political life (I.P9) must begin inside the bodies that nominate the candidates. Q.E.D.",
+  "parent": [
+   "III.D1",
+   "I.P9",
+   "I.P16"
+  ],
+  "source": "Sus ingresos solo podrán ser de origen nacional y solo podrán recibir el financiamiento privado, proveniente de personas naturales, y público que autorice la referida ley institucional.",
+  "narrative": [],
+  "scholium": "Binding primaries and the bar on defeated candidates are carried over from the current Art. 19 No. 15. New at the constitutional level are the ban on income from legal persons, the demand for party discipline with specific sanctions, and the review of expulsions by the Electoral Court."
+ },
+ {
+  "id": "III.P9",
+  "part": "III",
+  "kind": "proposition",
+  "number": 9,
+  "ref": "Art. 46",
+  "statement": "A citizen initiative of law reaches Congress if, within one hundred and eighty days, it gathers support equal to four per cent of the last electoral roll and not above six per cent; the Electoral Service then sends it to Congress, where it follows the procedure for forming a law and the urgency rules apply to it; otherwise it is archived.",
+  "proof": "The right to participate includes the mechanisms the Constitution establishes (III.P4), and the citizen initiative is one of them (III.D2). But laws are made by both branches of Congress (III.A1), so the initiative can only propose: it enters the process of forming a law and does not replace it. Q.E.D.",
+  "parent": [
+   "III.D2",
+   "III.P4",
+   "III.A1"
+  ],
+  "source": "deberá, en todo caso, reunir un apoyo equivalente al cuatro por ciento del último padrón electoral",
+  "narrative": [],
+  "scholium": "New: the current Constitution has no popular initiative of law. The support is set as 'equivalente al cuatro por ciento ... y no superior al seis por ciento', a range rather than a threshold. The text does not say whether the law is to choose a figure within that band or whether signatures beyond six per cent are simply not counted."
+ },
+ {
+  "id": "III.P9.C1",
+  "part": "III",
+  "kind": "corollary",
+  "number": 1,
+  "ref": "Art. 46 N° 1",
+  "statement": "Hence no citizen initiative may reform the Constitution, repeal a law, or deal with matters of the President's exclusive initiative or with international treaties.",
+  "proof": "Follows from III.P9: the initiative only opens the ordinary process of forming a law, and the Constitution confines it to proposing new law within that process.",
+  "parent": [
+   "III.P9"
+  ],
+  "source": "no serán procedentes las iniciativas ciudadanas de ley para reformar la Constitución, para derogar una ley",
+  "narrative": [],
+  "scholium": "The bar on repealing a law is not implied by the ordinary process, in which a law may repeal another; it rests on the text alone."
+ },
+ {
+  "id": "III.P10",
+  "part": "III",
+  "kind": "proposition",
+  "number": 10,
+  "ref": "Arts. 45, 47–50",
+  "statement": "Besides the vote, the law must provide for participation in law-making (with a repository that informs parliamentary debate), in the management and oversight of the Administration (including public hearings or consultations on general norms), and in consultative citizen deliberation forums whose members are chosen by lot. Regional and communal plebiscites, called by the governor or mayor or by eight per cent of the local roll, bind the local authorities when approved by an absolute majority, but cannot alter budgets or affect other territories; budget consultations are held at least once per term and do not bind.",
+  "proof": "The organs of the State must promote participation and broad deliberation (III.P4). Regional and communal governments are autonomous in managing their own affairs (I.P14), so the people of a region or commune may decide those affairs directly; but only those, and not at the expense of other territories. Q.E.D.",
+  "parent": [
+   "III.P4",
+   "I.P14"
+  ],
+  "source": "Lo aprobado en estos plebiscitos por la mayoría absoluta de los sufragios válidamente emitidos será vinculante para las autoridades regionales o comunales",
+  "narrative": [],
+  "scholium": "Deliberation forums chosen by lot (Art. 48) and compulsory participatory budget consultations (Art. 50) are new."
+ },
+ {
+  "id": "III.P11",
+  "part": "III",
+  "kind": "proposition",
+  "number": 11,
+  "ref": "Arts. 52, 55 N° 3, 56 N° 2–3",
+  "statement": "The Chamber of Deputies is elected by direct vote in plurinominal districts of two to six seats each and is renewed entirely every four years; the distribution of seats tends to equitable representation by population, and the Electoral Service's board updates it every ten years. The Constitution does not fix the number of deputies; the electoral law sets the districts. Deputies may be successively re-elected for up to two terms.",
+  "proof": "The Chamber is one of the two branches of Congress (III.D3), and sovereignty is exercised through periodic elections (I.P8). An elected assembly represents the people only if its seats follow population and the people renew it at fixed intervals. Q.E.D.",
+  "parent": [
+   "III.D3",
+   "I.P8"
+  ],
+  "source": "La distribución de los escaños entre los distritos tenderá a la representación equitativa según la población del territorio electoral.",
+  "narrative": [],
+  "scholium": "Neither Art. 52 nor Art. 56 fixes the number of deputies. The current Art. 47 hands 'el número de diputados' expressly to an organic constitutional law; the proposal drops the phrase and hands only the districts to the electoral law (four-sevenths, Art. 79), so the size of the Chamber follows only indirectly from the districts and the band of two to six seats. That band and the ten-yearly reallocation by the Electoral Service are new; the re-election limits repeat the current Art. 51."
+ },
+ {
+  "id": "III.P12",
+  "part": "III",
+  "kind": "proposition",
+  "number": 12,
+  "ref": "Arts. 53, 55 N° 3",
+  "statement": "The Senate is elected by direct vote in senatorial constituencies based on the regions, each region forming at least one; the electoral law sets the number of senators; senators serve eight years, are renewed by halves every four, and may be successively re-elected once.",
+  "proof": "The Senate is the other branch of Congress (III.D3). The State is unitary but decentralized into regions (I.A6), so one branch represents the people by territory rather than by population; its longer, staggered term gives it continuity across the Chamber's renewals. Q.E.D.",
+  "parent": [
+   "III.D3",
+   "I.A6"
+  ],
+  "source": "Los senadores durarán ocho años en su cargo y se renovarán por mitades cada cuatro años",
+  "narrative": []
+ },
+ {
+  "id": "III.P13",
+  "part": "III",
+  "kind": "proposition",
+  "number": 13,
+  "ref": "Art. 55 N° 4–10",
+  "statement": "A vacant seat is filled by the citizen designated by the party to which the departing member belonged when elected, or by the party that declared the candidacy of an associated independent; independents elected without a party are not replaced; and by-elections never take place.",
+  "proof": "Deputies and senators are elected on lists by direct vote (III.P11, III.P12), and parties are the mediators through which the popular will is formed (III.P6). The seat therefore follows the party's share of the vote, and the party fills it; where no party carried the candidacy, there is no one to fill it. Q.E.D.",
+  "parent": [
+   "III.P6",
+   "III.P11",
+   "III.P12"
+  ],
+  "source": "En ningún caso procederán elecciones complementarias.",
+  "narrative": []
+ },
+ {
+  "id": "III.P14",
+  "part": "III",
+  "kind": "proposition",
+  "number": 14,
+  "ref": "Art. 56 N° 1, 4–5",
+  "statement": "Only parties that obtain at least five per cent of the valid votes nationally in the election of the Chamber share in the allocation of its seats, unless they reach at least eight members of Congress counting the senators still in office; the votes of excluded parties pass to the qualifying parties of their pact, in proportion to their district votes; independents on a party list follow its fate; and lists made up only of independents cannot be declared.",
+  "proof": "Parties are the fundamental instrument of representation (III.P6), and the Chamber is chosen in plurinominal districts (III.P11). Where many small parties win seats district by district, the mediation they exist to provide fragments; a national threshold makes a seat in the Chamber depend on a party's national weight, not only on local success. Q.E.D.",
+  "parent": [
+   "III.P6",
+   "III.P11"
+  ],
+  "source": "Solo los partidos políticos que alcancen, al menos, el cinco por ciento de los votos válidamente emitidos, a nivel nacional",
+  "narrative": [],
+  "scholium": "New: the current Constitution has no electoral threshold. It applies only to the Chamber, and its escape clause counts senators, so a party strong in the Senate keeps deputies it would otherwise lose. Votes of excluded parties are not wasted but redistributed within their pact."
+ },
+ {
+  "id": "III.P15",
+  "part": "III",
+  "kind": "proposition",
+  "number": 15,
+  "ref": "Art. 69 N° 10–12",
+  "statement": "A deputy or senator who resigns from the party that declared their candidacy loses the seat, and a member-elect who does so after election day may not be sworn in; the Electoral Court decides.",
+  "proof": "Seats are won through parties, which mediate the popular will (III.P6), and a vacant seat returns to the party (III.P13). A member who leaves the party would carry away a seat the vote gave through it; so leaving the party costs the seat. Q.E.D.",
+  "parent": [
+   "III.P6",
+   "III.P13"
+  ],
+  "source": "Cesará en sus funciones el diputado o senador que renuncie al partido político que hubiera declarado su candidatura.",
+  "narrative": [],
+  "scholium": "New. The rule reaches only resignation: a member expelled by the party keeps the seat, and nothing is said of an independent elected on a party's list who later breaks with it. Since the vacancy is then filled by the party (Art. 55 N° 4), the sanction also hands the seat back to the party that was left."
+ },
+ {
+  "id": "III.P16",
+  "part": "III",
+  "kind": "proposition",
+  "number": 16,
+  "ref": "Arts. 66–70",
+  "statement": "The office of deputy or senator is incompatible with any publicly paid post and with directing state enterprises; a member loses the seat for contracting with the State, acting as agent in administrative or labour matters, inciting the disturbance of public order or advocating change of the institutional order by violent means, gravely breaching the rules on electoral spending, or losing a requirement of eligibility, and the Electoral Court decides. Members are inviolable only for the opinions and votes they express in sessions of the floor or of committees.",
+  "proof": "A member of Congress exercises a public function (III.D3) and is bound by probity and transparency (I.P16), which forbid serving the State and private interests at once. And the constitutional order presupposes peaceful political action (I.A10), so a representative who incites violence forfeits the office the peaceful order conferred. Q.E.D.",
+  "parent": [
+   "III.D3",
+   "I.A10",
+   "I.P16"
+  ],
+  "source": "Los diputados y senadores solo son inviolables por las opiniones que manifiesten y los votos que emitan en el desempeño de sus cargos, en sesiones de sala o de comisión.",
+  "narrative": [],
+  "scholium": "As in the current Constitution (Arts. 60–61), inviolability for opinions stands beside loss of the seat for whoever 'de palabra o por escrito' incites disorder (Art. 69 N° 5). The proposal narrows the current cause, advocating change 'por medios distintos de los que establece esta Constitución', to violent means, which eases the tension without removing it. New are the loss of seat for grave breaches of electoral-spending rules (N° 7) and an Ethics Control Council that may sanction members (Art. 65)."
+ },
+ {
+  "id": "III.P17",
+  "part": "III",
+  "kind": "proposition",
+  "number": 17,
+  "ref": "Arts. 57 a), 58 N° 2",
+  "statement": "Oversight of the Government belongs exclusively to the Chamber of Deputies: it may adopt resolutions that the President must answer within thirty days, request information with one third of the members present, summon a Minister to answer questions at the request of one third of members in office (no more than three times a year without an absolute majority), and create special investigating commissions at the request of two-fifths, for sixty days extendable by thirty. The Senate and its organs may not oversee the Government.",
+  "proof": "Holders of public functions are bound to accountability (I.P16). Of the two branches of Congress (III.D3), the Constitution entrusts the scrutiny of the Government to one only, so that accountability has a single forum and the other branch is free to judge the accusations the first brings. Q.E.D.",
+  "parent": [
+   "III.D3",
+   "I.P16"
+  ],
+  "source": "Ejercer la potestad fiscalizadora. Para ello, la Cámara puede:",
+  "narrative": []
+ },
+ {
+  "id": "III.P17.C1",
+  "part": "III",
+  "kind": "corollary",
+  "number": 1,
+  "ref": "Art. 57 a) 1)",
+  "statement": "Hence the Chamber's resolutions, observations and requests for information never affect the political responsibility of Ministers.",
+  "proof": "Follows from III.P17: the oversight described there consists in asking and answering, not in withdrawing confidence.",
+  "parent": [
+   "III.P17"
+  ],
+  "source": "En ningún caso los acuerdos, observaciones o solicitudes de antecedentes afectarán la responsabilidad política de los ministros de Estado.",
+  "narrative": []
+ },
+ {
+  "id": "III.P18",
+  "part": "III",
+  "kind": "proposition",
+  "number": 18,
+  "ref": "Art. 57 b)",
+  "statement": "The Chamber declares whether there are grounds for accusations brought by fifteen to twenty deputies against the President (in office and for six months after), Ministers, superior judges and the Comptroller, generals and admirals, and regional governors and presidential representatives; a majority of deputies in office is required and no party order may bind the vote. Against a Minister, the accusation requires that the Minister first have been summoned to answer questions.",
+  "proof": "Infringing the Constitution gives rise to the responsibilities the law determines (I.P12.C1), and the Chamber holds the power to oversee the Government (III.P17). Accusation is that oversight carried to its sanction, for the highest officers whom no ordinary forum reaches. Since oversight comes first, the questioning of a Minister must precede the accusation. Q.E.D.",
+  "parent": [
+   "III.P17",
+   "I.P12.C1"
+  ],
+  "source": "Declarar si han o no lugar las acusaciones que no menos de quince ni más de veinte de sus miembros formulen en contra de las siguientes personas:",
+  "narrative": [],
+  "scholium": "Against the current Art. 52 No. 2: fifteen deputies instead of ten must sign; a majority of deputies in office is required in every case, not only for the President and regional governors; party orders on the vote are forbidden; the accused may act through counsel; and the prior summoning of a Minister becomes a precondition."
+ },
+ {
+  "id": "III.P19",
+  "part": "III",
+  "kind": "proposition",
+  "number": 19,
+  "ref": "Art. 58 N° 1 a)",
+  "statement": "The Senate hears the accusation as a jury and only declares guilt: two-thirds of senators in office are needed against the President and four-sevenths in other cases, without party orders. The guilty party is removed and barred from public office for five years, remains subject to the ordinary courts, and may be pardoned only by Congress.",
+  "proof": "The Chamber's declaration (III.P18) accuses; it does not judge. Judgment falls to the other branch, which hears as a jury and pronounces only on guilt, with a supermajority so that removal is not the work of a bare majority. Q.E.D.",
+  "parent": [
+   "III.P18"
+  ],
+  "source": "El Senado resolverá como jurado y se limitará a declarar si el acusado es o no culpable del delito, infracción o abuso de poder que se le imputa.",
+  "narrative": [],
+  "scholium": "Four-sevenths in cases other than the President replaces the current majority of senators in office (Art. 53 No. 1), so Ministers, judges and generals become harder to remove."
+ },
+ {
+  "id": "III.P20",
+  "part": "III",
+  "kind": "proposition",
+  "number": 20,
+  "ref": "Arts. 59 a), 100 n)",
+  "statement": "The President conducts foreign relations and concludes and ratifies treaties, but Congress must approve them before ratification, with the quorum their subject matter requires; and Congress's consent is also needed to withdraw from, denounce or terminate a treaty it approved, which is deemed given if Congress does not decide within sixty days.",
+  "proof": "Government, including relations with other nations, belongs to the President (III.D5); but laws are made by both branches of Congress (III.A1), and a treaty that binds the country acts as law within it. Hence what enters the legal order by Congress's approval can leave it only with Congress's consent. Q.E.D.",
+  "parent": [
+   "III.A1",
+   "III.D5"
+  ],
+  "source": "Será necesario el acuerdo del Congreso para el retiro, denuncia o terminación de común acuerdo de un tratado que haya aprobado",
+  "narrative": [],
+  "scholium": "New: under the current Art. 54 No. 1 the President need only inform Congress within fifteen days of denouncing or withdrawing from a treaty it approved."
+ },
+ {
+  "id": "III.P21",
+  "part": "III",
+  "kind": "proposition",
+  "number": 21,
+  "ref": "Art. 74",
+  "statement": "Only the matters the Constitution lists are matters of law: among them the codes, the bases of the labour and social-security regimes, the bases of administrative procedure, public borrowing, amnesties and general pardons, the forces of peace and war, and the laws that limit or restrict fundamental rights and freedoms.",
+  "proof": "No authority may assume powers beyond those the Constitution or the laws expressly confer (I.P13). The legislature's power is itself such a grant, and the domain of law marks its extent (III.D4); in particular, since only the law may limit a right, every limit on a right must lie within that domain. Q.E.D.",
+  "parent": [
+   "III.D4",
+   "I.P13"
+  ],
+  "source": "Las que limiten o restrinjan los derechos y libertades fundamentales establecidos en esta Constitución.",
+  "narrative": []
+ },
+ {
+  "id": "III.P22",
+  "part": "III",
+  "kind": "proposition",
+  "number": 22,
+  "ref": "Arts. 79, 74 f)",
+  "statement": "Laws interpreting the Constitution need the quorum of a constitutional reform; electoral laws, and those developing the public electoral system, need four-sevenths of deputies and senators in office; institutional and qualified-quorum laws need a majority of members in office; other laws need a majority of members present. Amnesties and general pardons always need a qualified quorum, and two-thirds of members in office for terrorist conduct, drug trafficking, trafficking in persons, and crimes of officials in office.",
+  "proof": "Within the domain of law (III.P21) not all matters weigh the same. The nearer a law stands to the Constitution, or to the rules by which power is won, the larger the majority it needs, so that a passing majority cannot rewrite the terms of its own competition. For terrorist conduct, which the Constitution excludes from pardon (I.P26), the bar to amnesty rises highest. Q.E.D.",
+  "parent": [
+   "III.P21",
+   "I.P26"
+  ],
+  "source": "requerirán para su aprobación, modificación o derogación del voto conforme de los cuatro séptimos de los diputados y senadores en ejercicio.",
+  "narrative": [],
+  "scholium": "Two points. First, the reform quorum is three-fifths (Art. 214), so interpretive laws move from the current four-sevenths to three-fifths, electoral laws gain a four-sevenths quorum of their own, and organic constitutional laws become institutional laws. Second, an inconsistency: Art. 15 N° 2 says those responsible for terrorist offences 'no podrán ser beneficiarios de indulto alguno', yet Art. 74 f) provides for general pardons ('indultos generales') by two-thirds for the offences of Art. 20 N° 1 c), which include terrorist conduct. Either the two-thirds rule is idle for terrorism or the ban of Art. 15 yields to a general pardon by law; amnesty, which Art. 15 does not mention, stays open."
+ },
+ {
+  "id": "III.P23",
+  "part": "III",
+  "kind": "proposition",
+  "number": 23,
+  "ref": "Art. 75",
+  "statement": "Congress may authorize the President, for up to one year, to issue decrees with force of law on matters within the domain of law, but never on nationality, citizenship, elections, plebiscites, fundamental rights or matters of institutional or qualified-quorum law, nor on the organization of the courts, Congress, the Constitutional Court, the Central Bank, the Public Prosecutor's Office or the Comptroller, which rejects decrees that exceed the authorization. In the first three months of a term the President may also reorganize the ministries by such decrees, without cutting staff, raising spending or adding ministries.",
+  "proof": "Matters of law belong to Congress (III.P21), and the President governs (III.D5); delegation lets the one lend its pen to the other, but only where an ordinary majority could pass the law. What needs a higher quorum (III.P22), or touches rights and the independent organs, cannot be handed to a single will. Q.E.D.",
+  "parent": [
+   "III.D5",
+   "III.P21",
+   "III.P22"
+  ],
+  "source": "Esta autorización no podrá extenderse a la nacionalidad, la ciudadanía, las elecciones, plebiscitos",
+  "narrative": [],
+  "scholium": "The power to reorganize ministries by decree in the first three months of a term (Art. 75 N° 5) is new."
+ },
+ {
+  "id": "III.P24",
+  "part": "III",
+  "kind": "proposition",
+  "number": 24,
+  "ref": "Arts. 76, 82–84",
+  "statement": "Laws originate in either Chamber by presidential message or members' motion (signed by no more than ten deputies or five senators); tax, budget and recruitment laws originate only in the Chamber of Deputies, and amnesty, general-pardon, regional and local government and territorial-division laws only in the Senate. Amendments must relate directly to the bill's central ideas; disagreements go to a mixed commission, and failing agreement the President may ask the Chamber of origin to insist by two-thirds, which the other Chamber can overturn only by two-thirds.",
+  "proof": "Both branches concur in forming the laws (III.A1), so every bill must pass through both, and their disagreements must have an exit. The President, who governs (III.D5), takes part through messages and is the one who can reopen a bill on which the Chambers deadlock. Q.E.D.",
+  "parent": [
+   "III.A1",
+   "III.D5"
+  ],
+  "source": "pero en ningún caso se admitirán las que no tengan relación directa con las ideas matrices o fundamentales del proyecto.",
+  "narrative": [],
+  "scholium": "New: the President may submit the central ideas of a bill not yet filed to the committees of both Chambers for a joint report within sixty days, after public hearings (Art. 76 N° 3), and every bill must carry a regulatory-impact and, where relevant, a fiscal report (Art. 77 N° 1)."
+ },
+ {
+  "id": "III.P25",
+  "part": "III",
+  "kind": "proposition",
+  "number": 25,
+  "ref": "Art. 78",
+  "statement": "The President has exclusive initiative over the political and administrative division, the financial and budgetary administration of the State, taxes, the creation of public services and paid posts, public borrowing, remunerations and pensions, minimum wages, social security and collective bargaining. Congress may only accept, reduce or reject what the President proposes; motions on these matters are declared inadmissible, a ruling of admissibility being reversible by a majority in office and one of inadmissibility only by four-sevenths; and no new expenditure may be approved without indicating its source of funds.",
+  "proof": "The President administers the State (III.D5), and social rights advance subject to fiscal responsibility (I.P6). If every member could propose spending, no one would answer for the totals. Hence, in the process of forming the laws (III.P24), the initiative over money is the President's, and Congress's power over it is to accept, reduce or reject. Q.E.D.",
+  "parent": [
+   "III.D5",
+   "III.P24",
+   "I.P6"
+  ],
+  "source": "El Congreso Nacional solo podrá aceptar, disminuir o rechazar los servicios, empleos, emolumentos, préstamos, beneficios, gastos y demás iniciativas sobre la materia que proponga el Presidente de la República.",
+  "narrative": [],
+  "scholium": "New: the inadmissibility procedure, whose asymmetric majorities make it easier to strike a motion than to rescue it."
+ },
+ {
+  "id": "III.P26",
+  "part": "III",
+  "kind": "proposition",
+  "number": 26,
+  "ref": "Art. 80",
+  "statement": "The President submits the Budget Bill by 30 September; if Congress has not passed it within sixty days, the President's bill takes effect. Congress may neither raise nor lower the estimate of revenue, which belongs to the President, and may only reduce expenditure not fixed by permanent law; if the funding Congress provides for a new expense falls short, the President must cut all expenses proportionally.",
+  "proof": "Initiative over the State's finances is the President's (III.P25), and fiscal responsibility governs the State (I.P6). A budget that could lapse for want of a vote, or swell beyond its revenue, would breach both; so the President's bill becomes law by default, and Congress may only trim it. Q.E.D.",
+  "parent": [
+   "III.P25",
+   "I.P6"
+  ],
+  "source": "si el Congreso no lo despachare dentro de los sesenta días contados desde su presentación, regirá el proyecto presentado por el Presidente de la República.",
+  "narrative": []
+ },
+ {
+  "id": "III.P27",
+  "part": "III",
+  "kind": "proposition",
+  "number": 27,
+  "ref": "Arts. 85–86, 89",
+  "statement": "A bill passed by both Chambers goes to the President, who may return it with observations within thirty days (additive ones only if related to its central ideas); if the Chambers reject them and insist by two-thirds of members present, the bill is promulgated; thirty days' silence is approval. Once a law is published, no court may hear claims based on defects of form in its passage.",
+  "proof": "The President takes part in forming the laws (III.P24) and governs (III.D5); the veto lets the government check a bill it will have to carry out, and the two-thirds override leaves the last word with a qualified Congress. Once the procedure closes with publication, its formal regularity is not reopened. Q.E.D.",
+  "parent": [
+   "III.D5",
+   "III.P24"
+  ],
+  "source": "Si las dos Cámaras desecharen todas o algunas de las observaciones e insistieren por los dos tercios de sus miembros presentes en la totalidad o parte del proyecto aprobado por ellas, se devolverá al Presidente de la República para su promulgación.",
+  "narrative": [],
+  "scholium": "The bar on suits for formal defects after publication (Art. 89 N° 4) has no counterpart in the current text."
+ },
+ {
+  "id": "III.P28",
+  "part": "III",
+  "kind": "proposition",
+  "number": 28,
+  "ref": "Arts. 87–88",
+  "statement": "The President may declare a bill urgent in one or all of its stages; the Chamber must then decide within the period the institutional law sets, never over sixty days, and failure is sanctioned, including by fines, on the presiding officers. Each 1 June the President names up to three bills as a priority agenda that must finish their passage within a year; if committees miss the agreed deadlines, the bill goes to the floor in its latest version by operation of the Constitution.",
+  "proof": "The President governs (III.D5) and needs laws in time; the process of forming the laws (III.P24) otherwise leaves the pace to the Chambers. Urgency and the priority agenda let the government set the pace, and sanctions make the deadlines bind. Q.E.D.",
+  "parent": [
+   "III.D5",
+   "III.P24"
+  ],
+  "source": "El 1 de junio de cada año, el Presidente de la República informará al país hasta tres proyectos de ley que integrarán la agenda legislativa prioritaria",
+  "narrative": [],
+  "scholium": "Against the current Art. 74, the ceiling of an urgency rises from thirty to sixty days but becomes enforceable through sanctions on the presiding officers. The annual priority agenda is new."
+ },
+ {
+  "id": "III.P29",
+  "part": "III",
+  "kind": "proposition",
+  "number": 29,
+  "ref": "Art. 91",
+  "statement": "To be President one must be Chilean by birth in the territory or by descent, be thirty-five years old, and have the other qualities of a citizen with the right to vote. The President serves four years, cannot be re-elected for the immediately following term, and no one may hold the office more than twice.",
+  "proof": "Chile is a democratic republic with a presidential regime (I.A5), which places government in one person (III.D5). That person must belong to the Nation by birth or descent (III.D8), not by later naturalization. A republic guards against the perpetuation of that one person: hence a fixed and short term, no immediate re-election, and a lifetime limit. Q.E.D.",
+  "parent": [
+   "III.D5",
+   "III.D8",
+   "I.A5"
+  ],
+  "source": "Con todo, una persona solo podrá ejercer el cargo de Presidente de la República hasta dos veces.",
+  "narrative": [],
+  "scholium": "New: the current Art. 25 forbids only immediate re-election, so a person may serve any number of non-consecutive terms; the proposal caps it at two. The requirement of nationality by birth or descent (Art. 17 N° 1 a) or b)) excludes the nationalized."
+ },
+ {
+  "id": "III.P30",
+  "part": "III",
+  "kind": "proposition",
+  "number": 30,
+  "ref": "Art. 92",
+  "statement": "The President is elected by direct vote and an absolute majority of valid votes, together with Congress, on the third Sunday of November; if no candidate obtains it, a runoff between the two highest is held four Sundays later; blank and null votes count as not cast.",
+  "proof": "Suffrage is personal, equal and compulsory (III.P5), and the office is held by one person (III.P29); so it must rest on a majority of those who choose among the candidates, obtained, if necessary, in a second round. Q.E.D.",
+  "parent": [
+   "III.P5",
+   "III.P29"
+  ],
+  "source": "El Presidente de la República será elegido en votación directa y por mayoría absoluta de los sufragios válidamente emitidos.",
+  "narrative": [],
+  "scholium": "Because Congress is elected with the first round (Art. 55 N° 2), its composition is known before the runoff."
+ },
+ {
+  "id": "III.P31",
+  "part": "III",
+  "kind": "proposition",
+  "number": 31,
+  "ref": "Art. 100 l)",
+  "statement": "The President issues the regulations, decrees and instructions the President judges convenient for implementing the laws.",
+  "proof": "The President governs and administers (III.D5), and laws cover the matters of the domain of law (III.P21) in general terms; their execution needs rules, which the head of the Administration issues. Q.E.D.",
+  "parent": [
+   "III.D5",
+   "III.P21"
+  ],
+  "source": "Dictar los reglamentos, decretos e instrucciones que crea convenientes para la implementación de las leyes.",
+  "narrative": [],
+  "scholium": "A notable silence. The current Art. 32 No. 6 grants an autonomous regulatory power over 'todas aquellas materias que no sean propias del dominio legal'. The proposal keeps the closed domain of law ('Solo son materias de ley', Art. 74) but grants only implementing regulations, so matters outside that domain have no express regulator. Art. 59 a) 3) nonetheless still speaks of treaties concluded 'en el ejercicio de su potestad reglamentaria'."
+ },
+ {
+  "id": "III.P32",
+  "part": "III",
+  "kind": "proposition",
+  "number": 32,
+  "ref": "Art. 100 f)",
+  "statement": "The President appoints and removes at will the Ministers, under-secretaries, the President's representatives in the regions and provinces, and the officials of exclusive confidence.",
+  "proof": "Ministers are the President's direct and immediate collaborators (III.D6), and government belongs to the President (III.D5). A collaborator who could not be removed would be a co-ruler; so Ministers depend on the President's confidence alone. Q.E.D.",
+  "parent": [
+   "III.D5",
+   "III.D6"
+  ],
+  "source": "Nombrar y remover a su voluntad a los ministros de Estado",
+  "narrative": []
+ },
+ {
+  "id": "III.P33",
+  "part": "III",
+  "kind": "proposition",
+  "number": 33,
+  "ref": "Art. 103",
+  "statement": "The President's regulations, decrees and instructions must be signed by the respective Minister and are not to be obeyed without that essential requirement.",
+  "proof": "The President's regulatory power (III.P31) is exercised through the Ministers, the President's collaborators in administration (III.D6). The Minister's signature shows that a responsible officer answers for the act; without it, the act is not one of the Administration. Q.E.D.",
+  "parent": [
+   "III.D6",
+   "III.P31"
+  ],
+  "source": "deberán firmarse por el Ministro respectivo y no serán obedecidos sin este esencial requisito.",
+  "narrative": []
+ },
+ {
+  "id": "III.P33.C1",
+  "part": "III",
+  "kind": "corollary",
+  "number": 1,
+  "ref": "Art. 104",
+  "statement": "Hence Ministers are individually responsible for the acts they sign and jointly responsible for those they agree with other Ministers.",
+  "proof": "Follows from III.P33: whoever must sign answers for what is signed.",
+  "parent": [
+   "III.P33"
+  ],
+  "source": "Los ministros serán responsables individualmente de los actos que firmaren y solidariamente de los que suscribieren o acordaren con los otros ministros.",
+  "narrative": []
+ },
+ {
+  "id": "III.P34",
+  "part": "III",
+  "kind": "proposition",
+  "number": 34,
+  "ref": "Arts. 59 b), 60 N° 2, 100 k)",
+  "statement": "The President declares the constitutional states of exception in the cases and forms the Constitution sets; Congress pronounces on them where the Constitution so provides, and is always convened by right to hear their declaration.",
+  "proof": "The President's authority extends to the preservation of public order and external security (III.D5), so it is the President who declares the exception. But even extraordinary circumstances confer no power beyond what the Constitution grants (I.P13), and Congress (III.D3) holds the check the Constitution assigns; it must therefore be able to meet at once, whatever its schedule. Q.E.D.",
+  "parent": [
+   "III.D3",
+   "III.D5",
+   "I.P13"
+  ],
+  "source": "En todo caso, se entenderá siempre convocado de pleno derecho para conocer de la declaración de estados de excepción constitucional.",
+  "narrative": [],
+  "scholium": "The substance of the states of exception is in Chapter II (Arts. 30–36); it is set out in the three propositions that follow."
+ },
+ {
+  "id": "III.P35",
+  "part": "III",
+  "kind": "proposition",
+  "number": 35,
+  "ref": "Art. 31",
+  "statement": "The states of assembly (external war) and of siege (internal war, grave internal commotion or terrorist act) are declared by the President with the agreement of Congress, which must accept or reject the proposal within five days without amending it, silence counting as approval; meanwhile the President may apply them at once, but under siege may then restrict only the right of assembly. Siege lasts fifteen days; each extension needs Congress's agreement, and from the third an absolute majority of members in office. Under assembly the President may suspend or restrict personal liberty, assembly and freedom of work, restrict association, intercept communications, requisition goods and limit property; under siege, restrict movement, arrest persons in their homes or in places that are not prisons, and suspend or restrict assembly.",
+  "proof": "Rights may be affected only in the situations of exception (III.D10), which the President declares before a Congress always convened to hear them (III.P34). The graver the affectation, the larger the share of Congress: war and internal commotion, which may suspend liberty itself, need its agreement, and their prolongation a growing majority. Q.E.D.",
+  "parent": [
+   "III.D10",
+   "III.P34"
+  ],
+  "source": "guerra interna, grave conmoción interior o acto terrorista, serán declarados por el Presidente de la República, con acuerdo del Congreso Nacional.",
+  "narrative": [],
+  "scholium": "New: a 'terrorist act' becomes a ground for the state of siege, and the third and later extensions need an absolute majority of members in office. As in the current Art. 40, Congress's silence for five days counts as approval."
+ },
+ {
+  "id": "III.P36",
+  "part": "III",
+  "kind": "proposition",
+  "number": 36,
+  "ref": "Arts. 32–34",
+  "statement": "The states of catastrophe (public calamity) and of emergency (grave disturbance of public order or grave harm to internal security) are declared by the President, and the areas affected come under a Head of National Defence whom the President designates and who must act with the civil authorities as the law provides. Catastrophe needs Congress's agreement to exceed one year at its first declaration and for any extension, and Congress may lift it after one hundred and eighty days if its causes have wholly ceased; emergency lasts fifteen days, extendable once by the President alone and thereafter only with Congress. Under either the President may restrict movement and assembly; under catastrophe also requisition goods, limit property and take the extraordinary administrative measures the prompt return to normality requires.",
+  "proof": "Calamity and grave disorder are situations of exception (III.D10) that the President declares (III.P34). Since they touch fewer rights than war, the President may act alone at first; but the longer they last, the more Congress must consent, so that the exception does not become the rule. Q.E.D.",
+  "parent": [
+   "III.D10",
+   "III.P34"
+  ],
+  "source": "El estado de emergencia no podrá extenderse por más de quince días, sin perjuicio de que el Presidente de la República pueda prorrogarlo por igual período.",
+  "narrative": [],
+  "scholium": "Art. 32 N° 2 and N° 3 pull in different directions: the first lets the President declare catastrophe alone for up to a year, while the second has Congress accept or reject 'la declaración de estado de catástrofe' within five days. Read together, the five-day vote seems to apply only to declarations or extensions beyond the year, but the text does not say so."
+ },
+ {
+  "id": "III.P37",
+  "part": "III",
+  "kind": "proposition",
+  "number": 37,
+  "ref": "Arts. 35–36",
+  "statement": "A qualified-quorum law regulates the states of exception, limited to what is strictly necessary for the prompt return to constitutional normality and without affecting the competences of constitutional organs or the rights and immunities of their holders; measures cannot outlast the state; the President reports to Congress; a bicameral commission advises on every renewal; decrees must name the rights they restrict or suspend; and requisitions, and limits that deprive property of an essential attribute, are compensated. The courts may not assess the grounds or facts invoked for a declaration, but recourse to them always lies against particular measures that affect constitutional rights.",
+  "proof": "The states of assembly, siege, catastrophe and emergency allow rights to be affected (III.P35, III.P36), but essential rights limit every exercise of sovereignty (I.P10). The exception can therefore justify only what restores normality, and only while it lasts; and each measure that touches a right stays answerable before the courts, though the judgment that the exception exists belongs to the political organs. Q.E.D.",
+  "parent": [
+   "III.P35",
+   "III.P36",
+   "I.P10"
+  ],
+  "source": "Dicha ley considerará lo estrictamente necesario para el pronto restablecimiento de la normalidad constitucional",
+  "narrative": [],
+  "scholium": "Against the current Arts. 43–45, the bicameral commission on renewals and the duty to name the rights affected are new. The bar on judicial review of the grounds holds 'sin perjuicio de lo dispuesto en el artículo 30', which seems to leave open whether the situation is one Art. 30 admits at all."
+ },
+ {
+  "id": "III.P38",
+  "part": "III",
+  "kind": "proposition",
+  "number": 38,
+  "ref": "Arts. 100 r), 113",
+  "statement": "By founded supreme decree, signed by the Ministers of Public Security and of Defence, the President may entrust the Armed Forces with protecting critical infrastructure in grave or imminent danger, and also border areas; a general officer commands the armed and police forces in the areas defined, for up to ninety days, extendable for equal periods with Congress's agreement while the danger lasts, and the President reports at the end of each period. The measure suspends, restricts or limits no rights; any effects on them must stay within the powers of preserving public order, the defined area and the rules on the use of force.",
+  "proof": "The President's authority extends to public order and external security (III.D5), and critical infrastructure is that whose disruption would gravely harm the population and the country (III.D7); so its protection falls within that authority. But essential rights limit every exercise of sovereignty (I.P10), and outside the states of exception (III.D10) they may not be affected: a measure that is not a state of exception cannot suspend them, and it needs Congress to outlast ninety days. Q.E.D.",
+  "parent": [
+   "III.D5",
+   "III.D7",
+   "III.D10",
+   "I.P10"
+  ],
+  "source": "El ejercicio de esta atribución no implicará la suspensión, restricción o limitación de los derechos y garantías consagrados en esta Constitución",
+  "narrative": [],
+  "scholium": "An inconsistency carried over from the current Art. 32 No. 21: the measure is said to imply no 'suspensión, restricción o limitación' of rights, yet the next sentence admits 'afectaciones' framed by public-order powers, while Art. 30 allows rights to be affected only in the states of exception. The proposal adds border areas (Art. 113 N° 5) and puts the definition of critical infrastructure in the Constitution itself."
+ },
+ {
+  "id": "III.P39",
+  "part": "III",
+  "kind": "proposition",
+  "number": 39,
+  "ref": "Arts. 108–110",
+  "statement": "The Administration of the State serves persons and society and aims to promote the common good by meeting public needs, providing or guaranteeing continuous, timely and permanent public services; transfers to private parties go, as a rule, by public tender; and the civil service is a professional and technical regime of public, competitive and merit-based selection, with stability subject to performance.",
+  "proof": "The State serves persons and society (I.A3), and its end is the common good (I.P2); the Administration is the State in daily action, so it shares that service and that end. Probity and transparency (I.P16) require that public money and public posts go by open competition and merit, not by favour. Q.E.D.",
+  "parent": [
+   "I.A3",
+   "I.P2",
+   "I.P16"
+  ],
+  "source": "La Administración del Estado está al servicio de las personas y de la sociedad y tendrá por objeto promover el bien común",
+  "narrative": [],
+  "scholium": "Stability 'conforme al desempeño' (Art. 110 N° 4) and grounded dismissal with insurance or severance (N° 5) replace the current guarantee of an administrative career (Art. 38). A Council for the Evaluation of Laws and Public Policies (Art. 112) is new."
+ },
+ {
+  "id": "III.P40",
+  "part": "III",
+  "kind": "proposition",
+  "number": 40,
+  "ref": "Art. 111",
+  "statement": "Any person injured in their rights or interests by the Administration may claim in court, and anyone harmed by the Administration's fault of service ('falta de servicio') or other grounds of imputation, including regional governments and municipalities, has a right to compensation, without prejudice to the liability of the official at fault.",
+  "proof": "The Administration exists to serve persons (III.P39), and infringing the constitutional order gives rise to responsibility (I.P12.C1). A service that injures those it serves must answer to them before a court. Q.E.D.",
+  "parent": [
+   "III.P39",
+   "I.P12.C1"
+  ],
+  "source": "tendrá derecho a ser indemnizada, sin perjuicio de las responsabilidades que pudieren afectar al funcionario que hubiere causado el daño.",
+  "narrative": [],
+  "scholium": "The proposal names 'falta de servicio' as a ground of State liability, which the current Art. 38 does not; 'u otros títulos de imputación' leaves room for others."
+ },
+ {
+  "id": "III.P41",
+  "part": "III",
+  "kind": "proposition",
+  "number": 41,
+  "ref": "Art. 100 g)",
+  "statement": "The President is a co-legislator: the President takes part in forming the laws, sanctions and promulgates them, holds exclusive initiative over the purse, makes the budget law by default, may veto, and sets the pace of Congress through urgencies and the priority agenda.",
+  "proof": "The President holds exclusive initiative over the finances of the State (III.P25), the budget becomes law if Congress fails to act (III.P26), the President may return bills with observations (III.P27), and may impose urgencies and a priority agenda (III.P28). One who initiates, paces and can stop the laws is a legislator alongside Congress. Q.E.D.",
+  "parent": [
+   "III.P25",
+   "III.P26",
+   "III.P27",
+   "III.P28"
+  ],
+  "source": "Concurrir a la formación de las leyes con arreglo a la Constitución, sancionarlas y promulgarlas.",
+  "narrative": [],
+  "scholium": "The proposal reinforces the current co-legislative presidency: it keeps exclusive initiative and the budget default, and adds the priority agenda, enforceable urgencies, the inadmissibility procedure and the decree power over ministries."
+ },
+ {
+  "id": "III.P42",
+  "part": "III",
+  "kind": "proposition",
+  "number": 42,
+  "ref": "Art. 73",
+  "statement": "Representation in Congress is organized through parties: seats in the Chamber are won past a party threshold, a vacant seat returns to the party, a member who leaves the party loses the seat, and independents not elected through a party must join a parliamentary group.",
+  "proof": "Parties discipline their members and bind them to their primaries (III.P8); seats in the Chamber go only to parties that pass the threshold (III.P14); a vacant seat returns to the party (III.P13); and leaving the party costs the seat (III.P15). So the unit of representation is the party, not the member, and even independents must sit within a group. Q.E.D.",
+  "parent": [
+   "III.P8",
+   "III.P13",
+   "III.P14",
+   "III.P15"
+  ],
+  "source": "Los parlamentarios elegidos como independientes y que no hayan postulado asociados a un partido político, deberán incorporarse a alguna bancada en conformidad con el reglamento de la Cámara que integren.",
+  "narrative": [],
+  "scholium": "Of these devices the current Constitution has only the filling of vacancies by the party. The threshold, the loss of seat for leaving the party, compulsory groups and constitutional party discipline are new; their price is the member's independence from the party."
+ },
+ {
+  "id": "III.P43",
+  "part": "III",
+  "kind": "proposition",
+  "number": 43,
+  "ref": "Art. 57 b)",
+  "statement": "The Government answers to Congress by oversight, questioning and accusation, never by a vote of confidence: Ministers may be questioned and, once questioned, accused for unlawful acts, but they stand or fall by the President's will, not by the Chamber's.",
+  "proof": "The regime is presidential (I.A5). The Chamber's resolutions never touch the political responsibility of Ministers (III.P17.C1); a Minister can be removed against the President's will only by accusation in the Chamber (III.P18) and conviction by a supermajority of the Senate (III.P19); otherwise Ministers hold office at the President's pleasure (III.P32). Their responsibility to Congress is legal, not political. Q.E.D.",
+  "parent": [
+   "I.A5",
+   "III.P17.C1",
+   "III.P18",
+   "III.P19",
+   "III.P32"
+  ],
+  "source": "En el caso de los ministros de Estado será requisito previo para la interposición de la acusación constitucional haberse ejercido la facultad referida en el número 2) del literal a) de este artículo.",
+  "narrative": []
+ }
+]

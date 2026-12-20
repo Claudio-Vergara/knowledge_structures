@@ -1,0 +1,155 @@
+{
+  "III.P38": {
+    "kind": "contradiction",
+    "with": [
+      "III.D10",
+      "V.P5"
+    ],
+    "note": "Art. 113 N° 3 says the protection of critical infrastructure implies no suspension, restriction or limitation of rights, yet regulates the 'afectaciones' it may cause, while Art. 30 allows rights to be affected only in the states of exception (III.D10). Art. 113 N° 2 also puts the police assigned to that protection under the command of an Armed Forces general, against their direct dependence on the Public Security ministry under Art. 117 N° 1 (V.P5).",
+    "note_es": "El art. 113 N° 3 declara que la protección de la infraestructura crítica no implica suspensión, restricción ni limitación de derechos, pero regula las 'afectaciones' que puede producir, en circunstancias que el art. 30 solo permite afectar el ejercicio de los derechos bajo los estados de excepción (III.D10). Además, el art. 113 N° 2 somete a las policías destinadas a esa protección al mando de un oficial general de las Fuerzas Armadas, en tensión con su dependencia directa del ministerio a cargo de la Seguridad Pública según el art. 117 N° 1 (V.P5)."
+  },
+  "III.D10": {
+    "kind": "contradiction",
+    "with": [
+      "III.P38"
+    ],
+    "note": "Art. 30 N° 1 provides that the exercise of constitutional rights 'solo puede ser afectado' in the listed states of exception, yet Art. 113 N° 3 admits 'afectaciones' framed in public-order powers when the Armed Forces protect critical infrastructure, which requires no state of exception.",
+    "note_es": "El art. 30 N° 1 dispone que el ejercicio de los derechos 'solo puede ser afectado' bajo las situaciones de excepción que enumera; sin embargo, el art. 113 N° 3 admite 'afectaciones' enmarcadas en facultades de resguardo del orden público cuando las Fuerzas Armadas protegen la infraestructura crítica, medida que no supone estado de excepción alguno."
+  },
+  "V.P5": {
+    "kind": "contradiction",
+    "with": [
+      "III.P38"
+    ],
+    "note": "Art. 117 N° 1 makes Carabineros and the PDI depend 'directamente' on the Public Security ministry and charges them with public order, while Art. 113 N° 2 places the police deployed to protect critical infrastructure under the command of an Armed Forces general responsible for public order there, outside any state of exception (the ministry only issues instructions).",
+    "note_es": "El art. 117 N° 1 hace depender 'directamente' a Carabineros y a la PDI del ministerio a cargo de la Seguridad Pública y les encomienda el orden público, mientras el art. 113 N° 2 somete a las policías dispuestas para proteger la infraestructura crítica al mando de un oficial general de las Fuerzas Armadas, responsable del orden público en esas áreas, fuera de todo estado de excepción (el ministerio solo imparte instrucciones)."
+  },
+  "I.P26": {
+    "kind": "contradiction",
+    "with": [
+      "III.P22"
+    ],
+    "note": "Art. 15 N° 2 says those responsible for terrorist offences 'no podrán ser beneficiarios de indulto alguno', yet Art. 74 f) lets a law grant general pardons ('indultos generales') for the offences of Art. 20 N° 1 c), which include terrorist conduct, by two-thirds of members in office.",
+    "note_es": "El art. 15 N° 2 dispone que los responsables de delitos terroristas 'no podrán ser beneficiarios de indulto alguno'; sin embargo, el art. 74 f) permite conceder por ley indultos generales respecto de los delitos del art. 20 N° 1 c), entre ellos las conductas terroristas, con el voto de los dos tercios de los diputados y senadores en ejercicio."
+  },
+  "III.P22": {
+    "kind": "contradiction",
+    "with": [
+      "I.P26"
+    ],
+    "note": "Art. 74 f) contemplates general pardons for the offences of Art. 20 N° 1 c), terrorist conduct included, by two-thirds, against Art. 15 N° 2, which excludes terrorists from 'indulto alguno'. The proof reads the two-thirds rule as a heightened bar for a pardon the Constitution elsewhere forbids outright.",
+    "note_es": "El art. 74 f) contempla indultos generales para los delitos del art. 20 N° 1 c), incluidas las conductas terroristas, por los dos tercios, en contra del art. 15 N° 2, que excluye a los terroristas de 'indulto alguno'. La demostración lee la regla de los dos tercios como una barrera reforzada para un indulto que la Constitución prohíbe en otra parte de modo absoluto."
+  },
+  "IV.P10": {
+    "kind": "contradiction",
+    "with": [
+      "IV.P14.C1"
+    ],
+    "note": "For an upheld question under Art. 172 a), Art. 173 N° 2 says the uncured provisions 'no podrán convertirse en ley', while Art. 173 N° 5 says that once the ruling is published the provision 'se entenderá derogado', two incompatible effects for the same ruling. The proof also limits preventive review to special-quorum laws, whereas Art. 172 a) reaches any bill.",
+    "note_es": "Acogida una cuestión del art. 172 a), el art. 173 N° 2 dispone que los preceptos no enmendados 'no podrán convertirse en ley', mientras el art. 173 N° 5 señala que, publicada la sentencia, el precepto 'se entenderá derogado': dos efectos incompatibles para una misma sentencia. La demostración, además, restringe el control preventivo a las leyes de quorum especial, en circunstancias que el art. 172 a) alcanza a cualquier proyecto de ley."
+  },
+  "IV.P14.C1": {
+    "kind": "contradiction",
+    "with": [
+      "IV.P10"
+    ],
+    "note": "Art. 173 N° 2 says provisions declared unconstitutional under Art. 172 a) and not cured 'no podrán convertirse en ley', but Art. 173 N° 5 treats the same provisions as law repealed from the publication of the ruling.",
+    "note_es": "El art. 173 N° 2 dispone que los preceptos declarados inconstitucionales conforme al art. 172 a) y no enmendados 'no podrán convertirse en ley', pero el art. 173 N° 5 trata esos mismos preceptos como ley que se entiende derogada desde la publicación de la sentencia."
+  },
+  "IV.P19": {
+    "kind": "contradiction",
+    "with": [
+      "IV.P18"
+    ],
+    "note": "Art. 183 N° 3 gives the Supraterritorial Prosecutor a fixed eight-year term, while N° 4 keeps them in office only 'mientras cuente con la confianza del Fiscal Nacional'; and Art. 188 N° 1 allows their removal only by the Supreme Court for cause (IV.P18).",
+    "note_es": "El art. 183 N° 3 fija al Fiscal Supraterritorial un período de ocho años, mientras el N° 4 lo mantiene en el cargo solo 'mientras cuente con la confianza del Fiscal Nacional'; a su vez, el art. 188 N° 1 dispone que solo puede ser removido por la Corte Suprema por causales determinadas (IV.P18)."
+  },
+  "IV.P18": {
+    "kind": "contradiction",
+    "with": [
+      "IV.P19"
+    ],
+    "note": "Art. 188 N° 1 says the Supraterritorial Prosecutor, like the Fiscal Nacional, may be removed only by the Supreme Court for listed causes, yet Art. 183 N° 4 makes that prosecutor serve at the Fiscal Nacional's confidence.",
+    "note_es": "El art. 188 N° 1 dispone que el Fiscal Supraterritorial, al igual que el Fiscal Nacional, solo podrá ser removido por la Corte Suprema por las causales que indica; sin embargo, el art. 183 N° 4 lo hace permanecer en el cargo mientras cuente con la confianza del Fiscal Nacional."
+  },
+  "V.P25": {
+    "kind": "contradiction",
+    "with": [
+      "V.P26"
+    ],
+    "note": "Art. 215 N° 2 lets the chambers override a total rejection of a reform by three-fifths, while N° 4 requires two-thirds to insist against partial observations, so a President opposed to a reform is better placed observing every article than rejecting the bill.",
+    "note_es": "El art. 215 N° 2 permite a las Cámaras superar el rechazo total de una reforma por los tres quintos, mientras el N° 4 exige los dos tercios para insistir frente a observaciones parciales, de modo que al Presidente que se opone a una reforma le conviene más observar cada artículo que rechazar el proyecto."
+  },
+  "V.P26": {
+    "kind": "contradiction",
+    "with": [
+      "V.P25"
+    ],
+    "note": "Art. 215 N° 4 requires two-thirds to insist against partial observations, more than the three-fifths that overrides a total rejection under N° 2; the lesser veto is the harder one to overcome.",
+    "note_es": "El art. 215 N° 4 exige los dos tercios para insistir frente a observaciones parciales, más que los tres quintos con que el N° 2 permite superar el rechazo total; el veto menor resulta ser el más difícil de superar."
+  },
+  "III.P16": {
+    "kind": "contradiction",
+    "with": [],
+    "note": "Art. 70 N° 1 makes deputies and senators inviolable for the opinions they express in floor or committee sessions, while Art. 69 N° 5 removes a member who 'de palabra o por escrito' incites public disorder or advocates violent change, without excepting what is said in session. The statement joins both without resolving the conflict.",
+    "note_es": "El art. 70 N° 1 declara inviolables a diputados y senadores por las opiniones que manifiesten en sesiones de sala o de comisión, mientras el art. 69 N° 5 hace cesar en el cargo a quien 'de palabra o por escrito' incite a la alteración del orden público o propicie el cambio del orden institucional por medios violentos, sin exceptuar lo dicho en sesión. El enunciado reúne ambas reglas sin resolver el conflicto."
+  },
+  "IV.D1": {
+    "kind": "contradiction",
+    "with": [
+      "III.P19"
+    ],
+    "note": "Art. 155 N° 1 places the jurisdictional function of hearing and deciding 'asuntos, causas y conflictos de relevancia jurídica' exclusively in the courts, yet Art. 58 a) has the Senate decide as a jury whether the accused is guilty, and Art. 58 c) has it decide competence disputes between political or administrative authorities and the superior courts.",
+    "note_es": "El art. 155 N° 1 radica exclusivamente en los tribunales la función de conocer y resolver los asuntos, causas y conflictos de relevancia jurídica; sin embargo, el art. 58 a) encarga al Senado declarar, como jurado, la culpabilidad del acusado, y el art. 58 c) le atribuye conocer de las contiendas de competencia entre las autoridades políticas o administrativas y los tribunales superiores de justicia."
+  },
+  "III.P19": {
+    "kind": "contradiction",
+    "with": [
+      "IV.D1"
+    ],
+    "note": "Art. 58 a) has the Senate resolve 'como jurado' whether the accused is guilty of an offence or abuse of power, a judgment carrying removal and five years' disqualification, while Art. 155 N° 1 reserves the deciding of legally relevant conflicts exclusively to the courts.",
+    "note_es": "El art. 58 a) dispone que el Senado resuelva 'como jurado' si el acusado es culpable del delito, infracción o abuso de poder, con destitución e inhabilitación por cinco años, mientras el art. 155 N° 1 reserva exclusivamente a los tribunales la resolución de los conflictos de relevancia jurídica."
+  },
+  "IV.P12": {
+    "kind": "weak",
+    "with": [],
+    "note": "The proof says a provision whose every application is unconstitutional is removed for all, but Art. 173 N° 3 attaches the repeal effect only to rulings under literals g), h) and l) of Art. 172 and never to literal f), so the text gives the abstract declaration no stated effect. The same paragraph also sends supreme decrees to literal k), which concerns autos acordados (decrees are literal j)).",
+    "note_es": "La demostración afirma que el precepto cuyas aplicaciones son todas inconstitucionales queda eliminado con efectos generales, pero el art. 173 N° 3 atribuye efecto derogatorio solo a las sentencias de los literales g), h) y l) del art. 172 y nunca al literal f), de modo que el texto no asigna efecto expreso a la declaración de inconstitucionalidad. El mismo inciso remite los decretos supremos al literal k), relativo a los autos acordados, siendo que corresponden al literal j)."
+  },
+  "II.P35": {
+    "kind": "weak",
+    "with": [],
+    "note": "The proof rests on the premise that 'a right that cannot be enforced is affected in its essence', which is neither in Art. 23 N° 3 (a limit on what may be imposed on a right) nor in the parents. Taken literally, it would condemn Art. 26 N° 1's own exclusion of the social rights from the protection action.",
+    "note_es": "La demostración descansa en la premisa de que 'un derecho que no puede hacerse valer queda afectado en su esencia', que no está en el art. 23 N° 3 (límite a lo que puede imponerse a un derecho) ni en los antecedentes. Tomada al pie de la letra, condenaría la propia exclusión de los derechos sociales de la acción de protección que hace el art. 26 N° 1."
+  },
+  "I.P14": {
+    "kind": "weak",
+    "with": [],
+    "note": "Art. 4 N° 1 says the Administration is 'funcional y territorialmente descentralizada o desconcentrada, en su caso'; the statement drops the alternative of deconcentration and so says more than the article.",
+    "note_es": "El art. 4 N° 1 dispone que la Administración será 'funcional y territorialmente descentralizada o desconcentrada, en su caso'; el enunciado omite la alternativa de la desconcentración y, con ello, dice más que el artículo."
+  },
+  "II.P38": {
+    "kind": "weak",
+    "with": [],
+    "note": "The statement makes voting a duty of 'all persons', but Art. 37 N° 5 places it on 'los habitantes de la República' and only 'de conformidad con la Constitución y la ley', that is, on those whom Arts. 19 and 21 allow to vote. III.P5 then relies on that overstatement.",
+    "note_es": "El enunciado hace del sufragio un deber de 'todas las personas', pero el art. 37 N° 5 lo impone a 'los habitantes de la República' y solo 'de conformidad con la Constitución y la ley', esto es, a quienes los arts. 19 y 21 habilitan para sufragar. La III.P5 se apoya luego en esa extensión."
+  },
+  "I.P7": {
+    "kind": "weak",
+    "with": [],
+    "note": "The scholium's claim that the State 'may not reserve their provision to itself' cannot be verified: Art. 1 N° 3 says only that social rights are developed 'a través de instituciones estatales y privadas', and Art. 24 f) qualifies that with 'según corresponda'. The proof's step from the autonomy of intermediate groups (I.P5) to mixed provision is not in the text.",
+    "note_es": "La afirmación del escolio de que el Estado 'no puede reservarse su provisión' no es verificable: el art. 1 N° 3 dice solo que los derechos sociales se desarrollan 'a través de instituciones estatales y privadas', y el art. 24 f) lo matiza con un 'según corresponda'. El paso de la demostración desde la autonomía de los grupos intermedios (I.P5) a la provisión mixta no está en el texto."
+  },
+  "III.P43": {
+    "kind": "weak",
+    "with": [],
+    "note": "The statement says Ministers may be accused 'for unlawful acts' and the proof concludes their responsibility to Congress is 'legal, not political', but Art. 57 b) 2) also allows accusation for having 'comprometido gravemente el honor o la seguridad de la Nación', and the Senate decides as a jury (Art. 58 a) 1)).",
+    "note_es": "El enunciado sostiene que los ministros pueden ser acusados 'por actos ilícitos' y la demostración concluye que su responsabilidad ante el Congreso es 'jurídica, no política'; sin embargo, el art. 57 b) 2) permite acusarlos también por haber 'comprometido gravemente el honor o la seguridad de la Nación', y el Senado resuelve como jurado (art. 58 a) 1))."
+  },
+  "IV.P1": {
+    "kind": "weak",
+    "with": [],
+    "note": "The proof concludes that Congress and the President are 'excluded from judging', but Art. 155 N° 2 bars only hearing pending cases, reviewing judicial decisions or reopening closed proceedings; the proposal itself has the Senate judge accusations as a jury and decide competence disputes (Art. 58 a) and c)).",
+    "note_es": "La demostración concluye que el Congreso y el Presidente 'quedan excluidos de juzgar', pero el art. 155 N° 2 solo prohíbe conocer causas pendientes, revisar resoluciones judiciales o reabrir procesos concluidos; la propia propuesta encarga al Senado juzgar las acusaciones como jurado y resolver contiendas de competencia (art. 58 a) y c))."
+  }
+}

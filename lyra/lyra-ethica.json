@@ -1,0 +1,406 @@
+{
+  "metadata": {
+    "title": "Lyra — Ordine Geometrico Demonstrata",
+    "subtitle": "The Active Grid Interface, set out in the geometric order",
+    "source": "Lyra IPO PRFAQ v4 (IPO day, October 2033) — Lyra_IPO_PRFAQ_v4.docx",
+    "source_text": "prfaq.txt",
+    "source_label": "In the PRFAQ",
+    "narrative_graph": "../narrative_modeling/lyra-ipo-prfaq.json",
+    "method": "Modelled on spinoza-ethics-visualization/ethics.json. Every statement is grounded in a verbatim PRFAQ quote (`source`). The `parent` links are a reconstruction: the PRFAQ argues in prose, so the demonstrations make explicit the premises the prose leaves implicit.",
+    "parts": {
+      "I":   { "label": "Part I",   "subtitle": "Of the Interface" },
+      "II":  { "label": "Part II",  "subtitle": "Of the Grid" },
+      "III": { "label": "Part III", "subtitle": "Of the Fleet" },
+      "IV":  { "label": "Part IV",  "subtitle": "Of Customers and Utilities" },
+      "V":   { "label": "Part V",   "subtitle": "Of the Public Company" }
+    }
+  },
+  "elements": [
+    {
+      "id": "I.D1", "part": "I", "kind": "definition", "number": 1,
+      "statement": "By the interconnection stack, I mean the conventional assembly of transformers, capacitor banks, harmonic filters, reactors and protection that stands between a facility and the grid.",
+      "proof": null, "parent": null,
+      "source": "in place of the conventional stack of transformers, capacitor banks, harmonic filters, reactors, and protection",
+      "narrative": []
+    },
+    {
+      "id": "I.D2", "part": "I", "kind": "definition", "number": 2,
+      "statement": "By a passive interface, I mean one whose behaviour is fixed by its iron and copper, so that it can be only the one device it was built to be.",
+      "proof": null, "parent": null,
+      "source": "a wall of passive iron and copper",
+      "narrative": ["E10"]
+    },
+    {
+      "id": "I.D3", "part": "I", "kind": "definition", "number": 3,
+      "statement": "By an active interface (a Lyra Interface), I mean a single device in the place of the interconnection stack whose behaviour is determined by the model running on it, and whose model adapts over time to the facility and feeder it serves.",
+      "proof": null, "parent": null,
+      "source": "The device's behavior is determined by the model running on it, and that model adapts over time to the specific facility and feeder it serves.",
+      "narrative": ["E10"]
+    },
+    {
+      "id": "I.D4", "part": "I", "kind": "definition", "number": 4,
+      "statement": "By emulation, I mean the configuring of an active interface to behave like any device of the stack, or any combination of them, with the same impedances, parasitics and saturation behaviour.",
+      "proof": null, "parent": null,
+      "source": "It can be configured to behave like any of those devices, or any combination of them",
+      "narrative": []
+    },
+    {
+      "id": "I.D5", "part": "I", "kind": "definition", "number": 5,
+      "statement": "An interconnection is called well-behaved when, during a disturbance, it does not slam off, but rides through and supports voltage and frequency, and can be enrolled in coordinated grid services.",
+      "proof": null, "parent": null,
+      "source": "it does not slam off, it can ride through and support voltage and frequency, and it can be enrolled in coordinated grid services",
+      "narrative": []
+    },
+    {
+      "id": "I.A1", "part": "I", "kind": "axiom", "number": 1,
+      "statement": "Whatever a device does by virtue of a model, it can be made to do otherwise by changing the model, without new equipment.",
+      "proof": null, "parent": null,
+      "source": "software-enabled capability additions that do not require new equipment",
+      "narrative": []
+    },
+    {
+      "id": "I.A2", "part": "I", "kind": "axiom", "number": 2,
+      "statement": "Fewer devices cost less to buy, wait for, install and commission than many.",
+      "proof": null, "parent": null,
+      "source": "driven by collapsing many devices into one, by reducing lead times for interconnection components, and by reducing on-site installation and commissioning work",
+      "narrative": []
+    },
+    {
+      "id": "I.P1", "part": "I", "kind": "proposition", "number": 1,
+      "statement": "An active interface can replace the entire interconnection stack with a single device.",
+      "proof": "Every device of the stack (I.D1) can be emulated (I.D4), and so can any combination of them. But an active interface is a single device whose behaviour is that of its model (I.D3). Therefore one active interface can stand where the whole stack stood. Q.E.D.",
+      "parent": ["I.D1", "I.D3", "I.D4"],
+      "source": "the Lyra Interface replaces the entire interconnection stack with a single device whose behavior is adaptively synthesized, not fixed",
+      "narrative": []
+    },
+    {
+      "id": "I.P2", "part": "I", "kind": "proposition", "number": 2,
+      "statement": "The same hardware can be a different device at every site.",
+      "proof": "The behaviour of an active interface is that of its model (I.D3), and the model can be changed without new equipment (I.A1). By emulation (I.D4) the model may be that of a transformer here, a transformer with filter and power-factor correction there, a feeder-bridging link elsewhere. Q.E.D.",
+      "parent": ["I.D3", "I.D4", "I.A1"],
+      "source": "The same hardware can be a transformer at one site, a transformer plus harmonic filter plus power-factor correction at another, and a feeder-bridging asynchronous link at a third.",
+      "narrative": []
+    },
+    {
+      "id": "I.P2.C1", "part": "I", "kind": "corollary", "number": 1,
+      "statement": "Hence an active interface is not merely a solid-state transformer, which replaces one piece of equipment with a smaller, faster version of itself.",
+      "proof": "A solid-state transformer is still one device of fixed kind, and in this respect is like a passive interface (I.D2). But an active interface is any device of the stack (I.P2). Q.E.D.",
+      "parent": ["I.P2", "I.D2"],
+      "source": "Solid-state transformers replace one piece of equipment with a smaller, faster version of itself.",
+      "narrative": []
+    },
+    {
+      "id": "I.P3", "part": "I", "kind": "proposition", "number": 3,
+      "statement": "An active interface costs less than the stack it replaces — about 30% less in capital for a typical 15 kV / 480 V, 1 MW interconnection.",
+      "proof": "It replaces many devices with one (I.P1), and fewer devices cost less to buy, wait for and install (I.A2). Q.E.D.",
+      "parent": ["I.P1", "I.A2"],
+      "source": "Lyra customers report capital savings of approximately 30% relative to assembling the legacy equipment stack",
+      "narrative": []
+    },
+    {
+      "id": "I.P4", "part": "I", "kind": "proposition", "number": 4,
+      "statement": "An active interface can be paralleled with an existing transformer and share its load instantaneously, without the measurements, communications or feedback loops that paralleling normally requires.",
+      "proof": "By emulation (I.D4) the interface can be configured as an identical copy of the existing transformer — same impedances, parasitics and saturation — and this is a configuration open to it (I.P2). Two identical transformers on one bus share load by their physics alone. Q.E.D.",
+      "parent": ["I.D4", "I.P2"],
+      "source": "sharing load instantaneously without the measurements, communications, or feedback loops that paralleling normally requires",
+      "narrative": ["E12"]
+    },
+    {
+      "id": "I.P4.C1", "part": "I", "kind": "corollary", "number": 1,
+      "statement": "Hence capacity can be unlocked where the existing transformer is full, without waiting years for its replacement.",
+      "proof": "Follows from I.P4. (So the California Water Conservation District doubled its pumping capacity.)",
+      "parent": ["I.P4"],
+      "source": "This unlocks capacity at sites where the existing transformer is full and a replacement would take years.",
+      "narrative": ["E11", "E12", "E13"]
+    },
+    {
+      "id": "I.P5", "part": "I", "kind": "proposition", "number": 5,
+      "statement": "An active interface can bridge two utility feeders as a power-only link, passing energy between them while keeping their waveforms fully decoupled.",
+      "proof": "A feeder-bridging asynchronous link is among the devices an active interface can be (I.P2, I.D4). Q.E.D.",
+      "parent": ["I.P2", "I.D4"],
+      "source": "passing energy between sections of the facility while keeping the waveforms on either side fully decoupled",
+      "narrative": ["E7"]
+    },
+
+    {
+      "id": "II.D1", "part": "II", "kind": "definition", "number": 1,
+      "statement": "By inverter-based resources, I mean the loads and resources that connect to the grid through power electronics rather than through rotating machines.",
+      "proof": null, "parent": null,
+      "source": "inverter-based loads and resources",
+      "narrative": []
+    },
+    {
+      "id": "II.D2", "part": "II", "kind": "definition", "number": 2,
+      "statement": "An interface is called grid-forming when it can itself establish voltage and frequency, so that a site may run as an island through an outage.",
+      "proof": null, "parent": null,
+      "source": "to operate sites in grid-forming island mode through outages",
+      "narrative": []
+    },
+    {
+      "id": "II.A1", "part": "II", "kind": "axiom", "number": 1,
+      "statement": "Electrification of transport, industry and computing drives commercial and industrial demand past what distribution systems were planned for.",
+      "proof": null, "parent": null,
+      "source": "Electrification of transport, industry, and computing has driven C&I demand past what most distribution systems were planned for",
+      "narrative": ["E5"]
+    },
+    {
+      "id": "II.A2", "part": "II", "kind": "axiom", "number": 2,
+      "statement": "Inverter-based resources make up the majority of new interconnections.",
+      "proof": null, "parent": null,
+      "source": "which now make up the majority of new interconnections",
+      "narrative": ["E6"]
+    },
+    {
+      "id": "II.A3", "part": "II", "kind": "axiom", "number": 3,
+      "statement": "Inverter-based resources can destabilize the grid in ways legacy equipment was never designed to handle.",
+      "proof": null, "parent": null,
+      "source": "can destabilize the grid in ways legacy equipment was never designed to handle",
+      "narrative": ["E6"]
+    },
+    {
+      "id": "II.P1", "part": "II", "kind": "proposition", "number": 1,
+      "statement": "A grid rich in inverter-based resources is structurally less stable without active interface devices.",
+      "proof": "Inverter-based resources (II.D1) are the majority of what is now connected (II.A2) and can destabilize the grid in ways legacy equipment cannot handle (II.A3). Passive interfaces are only what their iron and copper make them (I.D2), and so cannot answer a disturbance their designers never foresaw. Therefore stability requires interfaces whose behaviour is not fixed. Q.E.D.",
+      "parent": ["II.D1", "II.A2", "II.A3", "I.D2"],
+      "source": "an inverter-based resource-rich grid is structurally less stable without active interface devices",
+      "narrative": ["E10", "E29"],
+      "scholium": "This is the founders' bet of 2026 — that the interface 'had to become an active, intelligent device rather than a wall of passive iron and copper' — which the PRFAQ reports has since become consensus."
+    },
+    {
+      "id": "II.P1.C1", "part": "II", "kind": "corollary", "number": 1,
+      "statement": "Hence a well-behaved interface has shifted from a nice-to-have to a system-stability requirement.",
+      "proof": "Follows from II.P1 and I.D5.",
+      "parent": ["II.P1", "I.D5"],
+      "source": "this kind of well-behaved interface has shifted from a nice-to-have to a system-stability requirement",
+      "narrative": ["E29"]
+    },
+    {
+      "id": "II.P2", "part": "II", "kind": "proposition", "number": 2,
+      "statement": "An active interface acts on both sides of the meter at once: it shields the customer from grid disturbances and harmonics, and presents a controlled, grid-supportive face to the utility.",
+      "proof": "Its behaviour is that of its model (I.D3), and the model may emulate filtering toward the facility (I.D4) while presenting a well-behaved interconnection toward the grid (I.D5). Q.E.D.",
+      "parent": ["I.D3", "I.D4", "I.D5"],
+      "source": "The Lyra Interface acts on both sides of the meter at once",
+      "narrative": []
+    },
+    {
+      "id": "II.P3", "part": "II", "kind": "proposition", "number": 3,
+      "statement": "An active interface is grid-forming and grid-cooperative by default.",
+      "proof": "An active interface can be configured to establish voltage and frequency (II.D2) and to ride through and support them (I.D5), and what it can be configured to do it may do by default (I.D3). Q.E.D.",
+      "parent": ["I.D3", "I.D5", "II.D2"],
+      "source": "A Lyra Interface is grid-forming and grid-cooperative by default.",
+      "narrative": []
+    },
+    {
+      "id": "II.P4", "part": "II", "kind": "proposition", "number": 4,
+      "statement": "Every active interface deployed makes the network around it more stable and controllable than before.",
+      "proof": "The grid, rich in inverter-based resources, lacks stability where interfaces are passive (II.P1). Each active interface is well-behaved toward the grid (II.P2) and grid-forming by default (II.P3); each therefore adds to the grid the very thing it lacked. Q.E.D.",
+      "parent": ["II.P1", "II.P2", "II.P3"],
+      "source": "every Lyra deployment makes the network around it more stable and controllable than before",
+      "narrative": []
+    },
+    {
+      "id": "II.P5", "part": "II", "kind": "proposition", "number": 5,
+      "statement": "Demand that has outgrown the distribution system can be served without waiting on utility upgrades.",
+      "proof": "Demand outruns what the system was planned for (II.A1). But an active interface unlocks capacity behind a full transformer (I.P4.C1) and bridges feeders to share generation, storage and load (I.P5) — both without new utility equipment. Q.E.D.",
+      "parent": ["II.A1", "I.P4.C1", "I.P5"],
+      "source": "we doubled our pumping capacity without a single utility upgrade",
+      "narrative": ["E11", "E13"]
+    },
+
+    {
+      "id": "III.D1", "part": "III", "kind": "definition", "number": 1,
+      "statement": "By Lyra OS, I mean the behind-the-meter software that coordinates a facility's loads and on-site distributed energy resources against three objectives at once: power quality, energy cost, and the behaviour the utility has specified.",
+      "proof": null, "parent": null,
+      "source": "coordinates the facility's loads and on-site distributed energy resources",
+      "narrative": ["E9"],
+      "scholium": "The PRFAQ calls this product 'Director' in three places; the two names refer to the same thing."
+    },
+    {
+      "id": "III.D2", "part": "III", "kind": "definition", "number": 2,
+      "statement": "By Lyra Pulse, I mean the utility-facing software comprising an API to the fleet of interfaces in a service territory and a distributed power system stabilizer.",
+      "proof": null, "parent": null,
+      "source": "Pulse is the utility-facing counterpart. It has two components.",
+      "narrative": ["E9"]
+    },
+    {
+      "id": "III.D3", "part": "III", "kind": "definition", "number": 3,
+      "statement": "By penetration, I mean the share of a feeder's interconnections that are active interfaces.",
+      "proof": null, "parent": null,
+      "source": "in feeders with sufficient penetration of Lyra Interfaces",
+      "narrative": []
+    },
+    {
+      "id": "III.A1", "part": "III", "kind": "axiom", "number": 1,
+      "statement": "A coordinated population of devices can do what no single device can do on its own.",
+      "proof": null, "parent": null,
+      "source": "that no single device could deliver on its own",
+      "narrative": []
+    },
+    {
+      "id": "III.P1", "part": "III", "kind": "proposition", "number": 1,
+      "statement": "An active interface with Lyra OS turns a site into a coherent system around the interface.",
+      "proof": "The interface alone is a smart bridge whose behaviour is set by its model (I.D3); Lyra OS sets the behaviour of everything behind it toward the same three objectives (III.D1). Q.E.D.",
+      "parent": ["I.D3", "III.D1"],
+      "source": "The interface alone is a smart bridge; Director turns the site into a coherent system around that bridge.",
+      "narrative": ["E9"]
+    },
+    {
+      "id": "III.P2", "part": "III", "kind": "proposition", "number": 2,
+      "statement": "Where penetration is high enough, Pulse makes the network itself a stabilizing asset, providing small-signal and voltage stability that no single interface could.",
+      "proof": "Each active interface is grid-forming and grid-cooperative (II.P3). Pulse coordinates the response of all interfaces in a territory against the real-time state of the grid (III.D2), and where they are many (III.D3), coordination achieves what no single device can (III.A1). Q.E.D.",
+      "parent": ["II.P3", "III.D2", "III.D3", "III.A1"],
+      "source": "The network itself becomes a stabilizing asset rather than just a collection of well-behaved interconnections.",
+      "narrative": []
+    },
+    {
+      "id": "III.P2.C1", "part": "III", "kind": "corollary", "number": 1,
+      "statement": "Hence a fleet of active interfaces complements the stabilizers connected to large synchronous machines.",
+      "proof": "Follows from III.P2.",
+      "parent": ["III.P2"],
+      "source": "complement stabilizers connected to large synchronous machines",
+      "narrative": []
+    },
+    {
+      "id": "III.P3", "part": "III", "kind": "proposition", "number": 3,
+      "statement": "An active interface is worth more in the second year of its life than in the first.",
+      "proof": "Capability is added by changing the model, without new equipment (I.A1); the model adapts to its site and feeder over time (I.D3); and the software accumulates value around it on the site (III.P1) and across the network (III.P2). Q.E.D.",
+      "parent": ["I.A1", "I.D3", "III.P1", "III.P2"],
+      "source": "The software products are why a Lyra Interface is worth more in the second year of its life than in the first.",
+      "narrative": []
+    },
+
+    {
+      "id": "IV.D1", "part": "IV", "kind": "definition", "number": 1,
+      "statement": "By a utility-class interface (Lyra LX), I mean an active interface at 34.5 kV or 66 kV, placed in distribution substations and built on the same emulation engine as the 15 kV C&I product.",
+      "proof": null, "parent": null,
+      "source": "both built on the same emulation engine as the original 15 kV C&I product",
+      "narrative": ["E15", "E16"]
+    },
+    {
+      "id": "IV.A1", "part": "IV", "kind": "axiom", "number": 1,
+      "statement": "Customers given a general tool extend it to uses its maker did not foresee.",
+      "proof": null, "parent": null,
+      "source": "driven by the creativity of customers",
+      "narrative": ["E7"]
+    },
+    {
+      "id": "IV.A2", "part": "IV", "kind": "axiom", "number": 2,
+      "statement": "Utilities adopt what they have watched work in the field.",
+      "proof": null, "parent": null,
+      "source": "Once enough field hours had accumulated at C&I scale, that question became a procurement conversation.",
+      "narrative": ["E14", "E22", "E23"]
+    },
+    {
+      "id": "IV.P1", "part": "IV", "kind": "proposition", "number": 1,
+      "statement": "An active interface creates demand for problems that had no viable off-the-shelf solution — about 40% of 2032 unit shipments.",
+      "proof": "The same hardware can be any device (I.P2), including a parallel transformer (I.P4) and a feeder bridge (I.P5); and customers extend a general tool to uses unforeseen (IV.A1). Q.E.D.",
+      "parent": ["I.P2", "I.P4", "I.P5", "IV.A1"],
+      "source": "Roughly 40% of 2032 unit shipments addressed problems that did not have a viable off-the-shelf solution before Lyra existed.",
+      "narrative": ["E7", "E8"],
+      "scholium": "An EPC chief engineer: 'it's like having a USB-C cable for MW-scale power'."
+    },
+    {
+      "id": "IV.P2", "part": "IV", "kind": "proposition", "number": 2,
+      "statement": "A C&I active interface leads to a utility-class active interface.",
+      "proof": "Each C&I deployment makes its network more stable (II.P4), in plain view of utility engineers; utilities adopt what they have watched work (IV.A2); and the utility product is the same emulation engine at higher voltage (IV.D1). Q.E.D.",
+      "parent": ["II.P4", "IV.A2", "IV.D1"],
+      "source": "Lyra released a 34.5 kV utility-class interface in 2029 and a 66 kV variant in 2031",
+      "narrative": ["E14", "E22", "E23", "E15", "E16", "E21"]
+    },
+    {
+      "id": "IV.P2.C1", "part": "IV", "kind": "corollary", "number": 1,
+      "statement": "Hence utilities become the fastest-growing segment — about 18% of 2032 revenue, from a business line that did not exist three years before.",
+      "proof": "Follows from IV.P2.",
+      "parent": ["IV.P2"],
+      "source": "Roughly 18% of 2032 revenue came from utility customers",
+      "narrative": ["E17"]
+    },
+    {
+      "id": "IV.P3", "part": "IV", "kind": "proposition", "number": 3,
+      "statement": "The same modular design serves AC and DC data centers, with DC loads between 800 V and 1800 V.",
+      "proof": "The hardware is general and becomes what its model makes it (I.P2); the track record watched in the field (IV.A2) carries the design to a new class of customer. Q.E.D.",
+      "parent": ["I.P2", "IV.A2"],
+      "source": "Lyra's modular design can also be used for DC loads between 800 V and 1800 V",
+      "narrative": ["E18", "E19"]
+    },
+    {
+      "id": "IV.P4", "part": "IV", "kind": "proposition", "number": 4,
+      "statement": "An interface in the field earns more than its sale: about 1.6 times the lifetime revenue of the hardware alone, through hardware, software and services.",
+      "proof": "The hardware sale is the entry point; the interface then grows in worth (III.P3) through software sold to site operators (III.D1) and utilities (III.D2). Q.E.D.",
+      "parent": ["III.P3", "III.D1", "III.D2"],
+      "source": "a Lyra Interface in the field generates roughly 1.6x the lifetime revenue of the hardware sale alone",
+      "narrative": ["E24"]
+    },
+    {
+      "id": "IV.P5", "part": "IV", "kind": "proposition", "number": 5,
+      "statement": "Lyra is an electrical infrastructure company, not a clean-energy company: it enables clean-energy outcomes without being a generation or storage asset.",
+      "proof": "Its product is an interface (I.D3), which generates and stores nothing; but each one stabilizes its network (II.P4), allowing more solar and storage to connect. Q.E.D.",
+      "parent": ["I.D3", "II.P4"],
+      "source": "Lyra is an electrical infrastructure company.",
+      "narrative": []
+    },
+
+    {
+      "id": "V.D1", "part": "V", "kind": "definition", "number": 1,
+      "statement": "By defensibility, I mean that part of the company's value which a competitor cannot obtain by building the same box.",
+      "proof": null, "parent": null,
+      "source": "not in the box",
+      "narrative": []
+    },
+    {
+      "id": "V.A1", "part": "V", "kind": "axiom", "number": 1,
+      "statement": "Utilities require their critical-infrastructure suppliers to be publicly reporting, audited entities.",
+      "proof": null, "parent": null,
+      "source": "generally require their critical-infrastructure suppliers to be publicly reporting, audited entities",
+      "narrative": ["E25"]
+    },
+    {
+      "id": "V.A2", "part": "V", "kind": "axiom", "number": 2,
+      "statement": "At sufficient revenue scale, public markets price patient, long-duration capital more efficiently than late-stage private rounds.",
+      "proof": null, "parent": null,
+      "source": "public markets price more efficiently at our current revenue scale than late-stage private rounds",
+      "narrative": ["E20"]
+    },
+    {
+      "id": "V.P1", "part": "V", "kind": "proposition", "number": 1,
+      "statement": "Lyra should go public now rather than stay private longer.",
+      "proof": "Utilities are the fastest-growing segment (IV.P2.C1) and require public suppliers (V.A1), so remaining private would limit how fast the LX line can scale. The scale-up of LX and the software needs patient capital (V.A2). Q.E.D.",
+      "parent": ["IV.P2.C1", "V.A1", "V.A2"],
+      "source": "Going public removes a procurement obstacle",
+      "narrative": ["E25", "E26", "E20", "E27", "E1"],
+      "scholium": "A third reason is given: acquisition currency for tuck-ins around grid orchestration and edge analytics."
+    },
+    {
+      "id": "V.P2", "part": "V", "kind": "proposition", "number": 2,
+      "statement": "Lyra's defensibility lives in the emulation engine, the network data, the software, and the customer-utility relationships these produce — not in the box.",
+      "proof": "The behaviour of an interface, and so what it is, lies in its model (I.D3); its worth grows after the sale through software (III.P3, IV.P4); and the relationships with utilities arise from the field record (IV.P2). None of these is obtained by building the same box (V.D1). Q.E.D.",
+      "parent": ["V.D1", "I.D3", "III.P3", "IV.P4", "IV.P2"],
+      "source": "Our defensibility lives in the emulation engine",
+      "narrative": ["E28"]
+    },
+    {
+      "id": "V.P2.C1", "part": "V", "kind": "corollary", "number": 1,
+      "statement": "Hence investment in those layers should outpace investment in the hardware.",
+      "proof": "Follows from V.P2.",
+      "parent": ["V.P2"],
+      "source": "Investment in those layers should outpace investment in the hardware.",
+      "narrative": ["E28"]
+    },
+    {
+      "id": "V.P3", "part": "V", "kind": "proposition", "number": 3,
+      "statement": "Lyra provides the device the problem requires, at scale, before the rest of the industry — and the software that lets a fleet of such devices act as one stabilizing asset.",
+      "proof": "The problem — an IBR-rich grid made unstable by passive interfaces — is now consensus (II.P1, II.P1.C1); the active interface is the device it requires; and Pulse makes the fleet a stabilizing asset (III.P2). Q.E.D.",
+      "parent": ["II.P1", "II.P1.C1", "III.P2"],
+      "source": "we provide the device the problem requires, at scale, before the rest of the industry",
+      "narrative": ["E29"]
+    },
+    {
+      "id": "V.P4", "part": "V", "kind": "proposition", "number": 4,
+      "statement": "The active grid interface becomes infrastructure that customers and utilities can depend on for generations.",
+      "proof": "Each deployment stabilizes its network (II.P4) and grows in worth over its life (III.P3); utilities have adopted it inside their substations (IV.P2); Lyra supplies it first and at scale (V.P3); and going public makes it a supplier utilities can depend on (V.P1). Q.E.D.",
+      "parent": ["II.P4", "III.P3", "IV.P2", "V.P3", "V.P1"],
+      "source": "this capability becomes infrastructure that customers and utilities can depend on for generations to come",
+      "narrative": ["E1", "E10"]
+    }
+  ]
+}

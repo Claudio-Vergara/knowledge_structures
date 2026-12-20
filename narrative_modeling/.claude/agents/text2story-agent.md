@@ -104,6 +104,10 @@ Extract all narrative entities using the Text2Story schema. Present as markdown 
 |----|------|-------|--------|
 | E1 | ... | past / present / future | perfective / progressive / stative |
 
+Number events **in order of appearance in the text** (E1 is the first event narrated). The visualization's *Story* sequencing uses this order.
+
+**Mentions of future (or hypothetical) events:** the event is the mental or speech act, placed when it happens, not the event it refers to. In *"he thought of all the money he could make next year and decided to buy a house now"*, the events are *thinking of the money* (this year) and *buying the house* (this year), with a CausalLink thinking → buying. If the character later does make the money, that is a separate event, placed next year. The anticipated content may be linked to the thought with a SubordinationLink, which never orders events in time.
+
 **TIME EXPRESSIONS** — Explicit or implicit temporal references:
 
 | ID | Text | Type |
@@ -155,6 +159,8 @@ Valid relations: `BEFORE`, `AFTER`, `INCLUDES`, `IS_INCLUDED`, `SIMULTANEOUS`
 | E2 | ENABLES | E5 |
 
 Valid types: `CAUSES`, `ENABLES`, `PREVENTS`, `MOTIVATES`
+
+Causality always runs from past to present in the sequence of events inferred from the story: a cause never happens after its effect. A character's expectation of the future causes things through the act of expecting, which happens now (see Stage 3).
 
 **SUBORDINATION LINKS** — Part-whole event relationships:
 
@@ -213,26 +219,24 @@ Then immediately proceed to Stage 6 without asking.
 
 ## Stage 6 — D3 Visualization
 
-Generate a self-contained HTML file named `<base-name>-graph.html` (e.g. `great-expectations-ch1-graph.html`) in the current directory using the Write tool. The file must:
+Do **not** hand-write the HTML. Render it from the Stage 5 JSON with the bundled renderer, which lives next to `sanitise.py`:
 
-- Load D3 v7 from `https://d3js.org/d3.v7.min.js`
-- Embed the full graph JSON from Stage 5 inline in a `<script>` block (no external fetch)
-- When building the D3 edges array, always map `from`/`to` to `source`/`target`: `graphData.edges.map(d => Object.assign({}, d, { source: d.from, target: d.to }))` — D3 forceLink requires `source`/`target` and will silently fail to connect nodes otherwise
-- Render a **force-directed graph** with:
-  - **Node shapes by type:** circles for actors, rectangles (rx=4) for events, rotated squares/diamonds for time expressions
-  - **Node color by type:** blue (`#58a6ff`) for person actors, purple (`#bc8cff`) for abstract/creature actors, green (`#3fb950`) for events, gold (`#e3b341`) for time expressions
-  - **Node fill:** always `fill-opacity: 0.18` with a solid colored stroke — never dark solid fills
-  - **Node size:** actors use circles r=22 for the two most connected actors, r=18 for others; event rects 80×26; time diamonds 28×28 rotated 45°
-  - **Edge color by link_type:** blue (`#58a6ff`) for SemanticRoleLink, gold (`#e3b341`) for TemporalLink, red (`#f85149`) for CausalLink, purple (`#bc8cff`) dashed for SubordinationLink
-  - **Directional arrowhead markers** per edge color
-  - **Node labels:** actors show their name, events show their ID (e.g. `E1`), time expressions show their ID (e.g. `T1`) — full descriptions go in the tooltip only
-  - **Hover tooltip** showing full label and node type
-  - **Click on node** shows its relations in a side panel
-  - **Drag**, **zoom**, and **pan** interactions
-  - **Legend** (top-right) for node shapes/colors and edge types
-  - **Buttons** to reset zoom, toggle node labels, toggle edge relation labels
-  - Dark background (`#0f1117`) with high-contrast text
-- Use the `source` and `segment` metadata fields as the page title and subtitle
+```bash
+python render_graph.py <base-name>.json
+```
+
+This writes `<base-name>-graph.html` (e.g. `great-expectations-ch1-graph.html`) from `graph_template.html`. The page is a **timeline** with an **Events sequencing** selector in the header:
+
+- **Causal** (default): events and time expressions are placed in columns left → right by inferred chronology, derived from TemporalLinks (`BEFORE`/`AFTER` advance a column, `INCLUDES`/`IS_INCLUDED` share or follow the container's column, `SIMULTANEOUS` share a column) and then CausalLinks (cause before effect). Constraints that contradict earlier ones are skipped and logged to the browser console as `Timeline: skipped contradictory constraint …`. SubordinationLinks do not affect placement.
+- **Story**: events are placed in narration order, one column per event, using an optional `text_order` (or `offset`) field on the node, otherwise the event ID number. Time expressions sit at the first event they are linked to. Flashbacks and anticipations show up as arrows pointing left.
+- The chosen mode is remembered per browser.
+- Each actor gets a horizontal lane (most-involved actors on top); a dot on the lane marks each semantic role, and events sit between the lanes of their participants.
+- Time expressions are gold spans above the axis covering the events they include.
+- Temporal / causal / subordination links are drawn as arcs between events; filters, labels, detail panel and zoom/pan are built in.
+
+Because the layout depends on them, make sure every event has at least one TemporalLink or CausalLink placing it relative to another event where the text allows. Unanchored events fall back to text (ID) order.
+
+To change the look for all graphs, edit `graph_template.html` and re-run the renderer on the existing JSON files.
 
 After saving, print only:
 ```

@@ -1,0 +1,578 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lyra Ordine Geometrico</title>
+<style>
+:root, :root[data-theme="dark"] {
+  --bg:#080705; --panel:rgba(8,7,5,0.96); --border:#2a200888; --divider:#1f1a0e;
+  --accent:#D4A85A; --text:#f0e8d8; --gold:#c8a96e; --t2:#9a8a64; --t4:#6a5a3a; --t6:#4a3a20;
+  --node:#100e0a; --nodebox:#181410; --dim:#2a2010; --tint:rgba(200,169,110,0.12);
+  --I:#D4A85A; --II:#5AABCC; --III:#B06AC8; --IV:#CC6A6A; --V:#5CC47A;
+  --flag:#ff4d4d; --flagbg:rgba(255,77,77,0.10);
+}
+:root[data-theme="light"] {
+  --bg:#f6f2ea; --panel:rgba(252,250,245,0.97); --border:#c3b58e99; --divider:#e0d8c4;
+  --accent:#8a5e12; --text:#241c10; --gold:#5a4012; --t2:#43381f; --t4:#665740; --t6:#a08d70;
+  --node:#fdfbf6; --nodebox:#f0e8d6; --dim:#d6cbb0; --tint:rgba(138,94,18,0.10);
+  --I:#9a6a14; --II:#1f7a9c; --III:#8a2fa8; --IV:#b43636; --V:#2a8048;
+  --flag:#d40000; --flagbg:rgba(212,0,0,0.07);
+}
+* { box-sizing:border-box; }
+html, body { margin:0; height:100%; background:var(--bg); color:var(--text);
+  font-family: Georgia, "Times New Roman", serif; overflow:hidden; }
+button, input { font:inherit; }
+#app { display:grid; grid-template-columns: 280px 1fr 380px; grid-template-rows:auto 1fr; height:100vh; }
+header { grid-column:1/-1; padding:12px 18px 10px; border-bottom:1px solid var(--divider);
+  display:flex; align-items:flex-end; gap:18px; flex-wrap:wrap; }
+header .who { font-size:11px; letter-spacing:.18em; text-transform:uppercase; color:var(--t4); }
+header h1 { margin:2px 0 0; font-size:22px; font-weight:normal; color:var(--accent); letter-spacing:.04em; }
+header .sub { font-size:12px; color:var(--t2); font-style:italic; }
+header .tools { margin-left:auto; display:flex; gap:6px; flex-wrap:wrap; align-items:center; }
+.btn { background:transparent; color:var(--t2); border:1px solid var(--border); border-radius:3px;
+  padding:4px 9px; font-size:12px; cursor:pointer; }
+.btn:hover { color:var(--text); background:var(--tint); }
+.btn.on { background:var(--accent); color:var(--bg); border-color:var(--accent); }
+aside { overflow:auto; padding:12px 14px; background:var(--panel); }
+#left { border-right:1px solid var(--divider); }
+#right { border-left:1px solid var(--divider); }
+#filter { width:100%; padding:6px 8px; background:transparent; color:var(--text);
+  border:1px solid var(--border); border-radius:3px; margin-bottom:10px; }
+.parts { display:flex; flex-wrap:wrap; gap:4px; margin-bottom:10px; }
+.parts .btn { padding:3px 7px; }
+.ptitle { margin:14px 0 4px; font-size:12px; letter-spacing:.12em; text-transform:uppercase; }
+.psub { color:var(--t4); font-style:italic; text-transform:none; letter-spacing:0; }
+.grp { font-size:10px; color:var(--t6); letter-spacing:.14em; text-transform:uppercase; margin:6px 0 2px 2px; }
+.item { display:flex; gap:7px; padding:3px 5px; border-radius:3px; cursor:pointer; font-size:12.5px;
+  color:var(--t2); line-height:1.3; }
+.item:hover, .item.sel { background:var(--tint); color:var(--text); }
+.item .id { flex:0 0 58px; font-family: ui-monospace, Consolas, monospace; font-size:11px; padding-top:1px; }
+.item.c { padding-left:16px; }
+#stage { position:relative; overflow:hidden; touch-action:none; }
+svg { width:100%; height:100%; display:block; cursor:grab; user-select:none; }
+svg.dragging { cursor:grabbing; }
+.node { cursor:pointer; }
+.node text { font-family: ui-monospace, Consolas, monospace; font-size:11px; pointer-events:none; }
+.edge { fill:none; }
+#legend { position:absolute; left:12px; bottom:10px; font-size:11px; color:var(--t4); line-height:1.6;
+  background:var(--panel); border:1px solid var(--divider); border-radius:3px; padding:6px 10px; }
+#tip { position:absolute; pointer-events:none; max-width:320px; font-size:12px; line-height:1.4;
+  background:var(--panel); border:1px solid var(--border); border-radius:3px; padding:7px 9px; display:none; }
+#right h2 { margin:0 0 2px; font-weight:normal; font-size:20px; }
+#right .kind { font-size:11px; letter-spacing:.16em; text-transform:uppercase; color:var(--t4); }
+#right .stmt { font-size:15px; line-height:1.55; margin:10px 0 14px; }
+#right h3 { font-size:11px; letter-spacing:.16em; text-transform:uppercase; color:var(--t4);
+  font-weight:normal; margin:16px 0 5px; border-top:1px solid var(--divider); padding-top:10px; }
+#right .proof { font-size:13.5px; line-height:1.6; color:var(--t2); }
+#right blockquote { margin:0; padding:6px 10px; border-left:2px solid var(--accent); font-size:13px;
+  line-height:1.5; font-style:italic; color:var(--gold); background:var(--tint); }
+#right .ref { cursor:pointer; text-decoration:underline dotted; text-underline-offset:2px; }
+#right .ref:hover { color:var(--text); }
+#right ul { margin:0; padding-left:0; list-style:none; }
+#right li { font-size:12.5px; line-height:1.4; margin:3px 0; color:var(--t2); }
+#right li .id { font-family: ui-monospace, Consolas, monospace; font-size:11px; margin-right:6px; }
+#right .empty { color:var(--t4); font-style:italic; font-size:13px; line-height:1.6; }
+#right .trace { font-size:12.5px; color:var(--t2); margin-top:6px; }
+.chips { display:flex; flex-wrap:wrap; gap:4px; }
+.chip { font-size:11.5px; border:1px solid var(--divider); border-radius:10px; padding:2px 8px; color:var(--t2); }
+.stats { font-size:11px; color:var(--t4); margin-top:14px; line-height:1.5; }
+.flagbox { margin:0 0 14px; padding:8px 10px; border:1px solid var(--flag); border-left-width:3px; border-radius:3px;
+  background:var(--flagbg); font-size:13px; line-height:1.5; color:var(--text); }
+.flagbox b { color:var(--flag); font-size:11px; letter-spacing:.14em; text-transform:uppercase; font-weight:normal; display:block; margin-bottom:3px; }
+.flagbox .with { margin-top:5px; font-size:12px; color:var(--t2); }
+.item .fl { color:var(--flag); font-size:10px; margin-left:auto; padding-left:4px; }
+.flagmark { color:var(--flag); }
+.btn.flagbtn.on { background:var(--flag); border-color:var(--flag); color:#fff; }
+@media (max-width: 900px) {
+  #app { grid-template-columns: 1fr; grid-template-rows:auto 55vh auto; height:auto; }
+  html, body { overflow:auto; }
+  #left { display:none; }
+  #right { border-left:none; border-top:1px solid var(--divider); }
+  header { padding:10px 16px; }
+}
+</style>
+</head>
+<body>
+<div id="app">
+  <header>
+    <div>
+      <div class="who" id="who"></div>
+      <h1 id="title"></h1>
+      <div class="sub" id="subtitle"></div>
+    </div>
+    <div class="tools">
+      <span style="font-size:11px;color:var(--t4)" id="layoutLbl">Layout</span>
+      <button class="btn on" data-layout="parts">By Part</button>
+      <button class="btn" data-layout="order">Demonstration order</button>
+      <button class="btn flagbtn" id="flagsOnly" style="display:none">Flagged only</button>
+      <button class="btn" id="fit">Fit</button>
+      <button class="btn" id="theme">Light</button>
+      <span id="langBtns" style="display:none"></span>
+    </div>
+  </header>
+  <aside id="left">
+    <input id="filter" placeholder="Filter…" autocomplete="off">
+    <div class="parts" id="partBtns"></div>
+    <div id="contents"></div>
+    <div class="stats" id="stats"></div>
+  </aside>
+  <div id="stage">
+    <svg id="svg"><defs id="defs"></defs><g id="vp"><g id="labels"></g><g id="edges"></g><g id="tension"></g><g id="nodes"></g></g></svg>
+    <div id="legend"></div>
+    <div id="tip"></div>
+  </div>
+  <aside id="right"></aside>
+</div>
+<script>
+const DATA = {"metadata": {"title": "Lyra × Energy 2040 — Ordine Geometrico", "subtitle": "Lyra's PRFAQ, grounded in Divan & Sharma's ENERGY 2040", "source": "Lyra IPO PRFAQ v4 + D. Divan & S. Sharma, ENERGY 2040 (Springer, 2024)", "method": "Lyra-centric. All of Lyra's system is kept; only the ENERGY 2040 elements that bear directly on a Lyra element are imported (Part E40, ids prefixed E40:). Each grey edge says the book grounds that Lyra element. Several of Lyra's axioms, given in the PRFAQ, are propositions demonstrated in the book. Premises of imported elements that were not imported are named like II·P9 and listed as 'not shown'.", "sources": {"lyra": {"text": "prfaq.txt", "label": "In the PRFAQ", "title": "the PRFAQ", "narrative_graph": "../narrative_modeling/lyra-ipo-prfaq.json"}, "e40": {"text": "../energy-2040/energy-2040.txt", "label": "In Energy 2040", "title": "Energy 2040", "narrative_graph": "../narrative_modeling/energy-2040.json"}}, "parts": {"E40": {"label": "Energy 2040", "subtitle": "Grounds from the book", "color": {"light": "#6b6358", "dark": "#a89f92"}}, "I": {"label": "Part I", "subtitle": "Of the Interface"}, "II": {"label": "Part II", "subtitle": "Of the Grid"}, "III": {"label": "Part III", "subtitle": "Of the Fleet"}, "IV": {"label": "Part IV", "subtitle": "Of Customers and Utilities"}, "V": {"label": "Part V", "subtitle": "Of the Public Company"}}}, "elements": [{"id": "E40:II.D4", "part": "E40", "kind": "definition", "number": 4, "ref": "Ch. 4", "statement": "By balance of system, I mean the parts of an installation other than its exponential core (wiring, racking, transformers, permitting, civil works), which do not follow a steep learning curve.", "proof": null, "parent": null, "source": "costs that are generally not following a steep learning curve, and where more innovation is needed", "narrative": [], "src": "e40", "external_parents": []}, {"id": "E40:II.P1", "part": "E40", "kind": "proposition", "number": 1, "ref": "Ch. 2", "statement": "Power electronics rides the learning curve of Moore's Law, because power semiconductors share its fabrication processes.", "proof": "Semiconductors are the first exponential technology (II·D2), and anything made with their fabrication processes inherits their learning rate (II·D1). Custom low-volume grid equipment such as HVDC and FACTS does not. Q.E.D.", "parent": null, "source": "power electronics was seeing unprecedented growth because it used power semiconductors that used similar technologies and fabrication processes that benefited from Moore’s Law", "narrative": ["E7"], "src": "e40", "external_parents": [{"id": "II.D1", "statement": "By a learning rate, I mean the steady fall in the cost of a product or technology as its cumulative volume grows."}, {"id": "II.D2", "statement": "By an exponential technology, I mean one whose performance improves year after year while its cost falls, so that its market keeps growing."}]}, {"id": "E40:II.P6.C1", "part": "E40", "kind": "corollary", "number": 1, "ref": "Ch. 4", "statement": "Hence falling price opens markets; growing volume drives price down further and attracts new entrants. The cycle feeds itself.", "proof": "Follows from II·P6.", "parent": null, "source": "This potential for exponential growth in volume drives rapid price declines and fuels further market expansion, attracting new entrants with technologies that are novel and competitive.", "narrative": [], "src": "e40", "external_parents": [{"id": "II.P6", "statement": "Every unexpected growth story of the energy transition shares a steep, sustained learning curve on a value-based, technology-agnostic metric."}]}, {"id": "E40:II.P10", "part": "E40", "kind": "proposition", "number": 10, "ref": "Ch. 6", "statement": "We have reached the tipping point: the new solutions often perform better and cost less than the ones they replace.", "proof": "Steep learners succeed (II·P9), and PV's sixty-year curve (II·A3) has carried solar below the cost of coal and gas. Q.E.D.", "parent": null, "source": "We have reached the tipping point where these new better performing solutions are often lower cost than the existing solutions", "narrative": ["E3"], "src": "e40", "external_parents": [{"id": "II.A3", "statement": "PV solar has sustained a learning rate of about 23% for more than 60 years, through a succession of materials and technologies."}, {"id": "II.P9", "statement": "Technologies with steep, sustained learning rates that are close to economic breakeven, address global markets and move at high velocity are likely to succeed, whatever incumbents do."}]}, {"id": "E40:II.P13", "part": "E40", "kind": "proposition", "number": 13, "ref": "Ch. 4", "statement": "For the first time, economics and climate can be aligned rather than traded off.", "proof": "The Faustian bargain (I·P1) rested on clean energy costing more. At the tipping point (E40:II.P10) it costs less, and economics, not climate concern, now drives the transition (II·P11). Since no one wants CO2 for its own sake (I·A2), people will choose the clean option once it is also the cheap one. Q.E.D.", "parent": ["E40:II.P10"], "source": "not by being in conflict with each other, but by aligning the two goals of economics and climate!", "narrative": [], "src": "e40", "external_parents": [{"id": "I.A2", "statement": "No one wants to emit CO2; it is the undesired by-product of people living their lives."}, {"id": "I.P1", "statement": "With twentieth-century technology, mitigating climate change is a Faustian bargain between economics and sustainability."}, {"id": "II.P11", "statement": "The decline of fossil fuels is driven by the exponential growth and steep learning curves of batteries, PV and wind, not by climate concern."}]}, {"id": "E40:III.D4", "part": "E40", "kind": "definition", "number": 4, "ref": "Ch. 4", "statement": "By an inverter-based resource, I mean generation or storage connected through power-electronic inverters instead of synchronous generators.", "proof": null, "parent": null, "source": "Renewables (now controlled by power electronic inverters and not synchronous generators) introduced something new onto the grid", "narrative": [], "src": "e40", "external_parents": []}, {"id": "E40:III.D5", "part": "E40", "kind": "definition", "number": 5, "ref": "Ch. 4", "statement": "By grid forming, I mean inverters taking on the role of establishing the grid's voltage and frequency, rather than following a grid that rotating generators establish.", "proof": null, "parent": null, "source": "as inverters become a larger part of the system, they also have to play a role in “forming” the grid, because rotating generators may be few", "narrative": [], "src": "e40", "external_parents": []}, {"id": "E40:III.A5", "part": "E40", "kind": "axiom", "number": 5, "ref": "Ch. 4", "statement": "Millisecond-level control cannot rely on communications, which have latency and drop packets.", "proof": null, "parent": null, "source": "One cannot rely on communications to realize control at the millisecond level, as there may be latencies.", "narrative": [], "src": "e40", "external_parents": []}, {"id": "E40:III.A7", "part": "E40", "kind": "axiom", "number": 7, "ref": "Ch. 8", "statement": "Validating a new technology with a utility takes five to ten years, where the commercial world takes three to six months.", "proof": null, "parent": null, "source": "What would have been a 3–6-month validation exercise in the commercial world was now taking five, even ten years.", "narrative": [], "src": "e40", "external_parents": []}, {"id": "E40:III.P4", "part": "E40", "kind": "proposition", "number": 4, "ref": "Ch. 4", "statement": "As millions of inverters replace rotating machines, the grid loses rotational inertia and fault current, and faults cause steep frequency excursions.", "proof": "Inertia came from synchronous machines (III·A2), and inverter-based resources (E40:III.D4) have none. Q.E.D.", "parent": ["E40:III.D4"], "source": "As millions of inverters replace rotating machines (already happening in Europe and in parts of the USA), there is a substantial loss of rotational inertia on the system", "narrative": ["E29", "E28"], "src": "e40", "external_parents": [{"id": "III.A2", "statement": "Synchronous generators on one grid rotate as one massive machine, and that inertia gives the grid its intrinsic stability through faults."}]}, {"id": "E40:III.P5", "part": "E40", "kind": "proposition", "number": 5, "ref": "Ch. 5", "statement": "When inverters dominate, they must work together to form the grid, not merely follow it, and they must coordinate without relying on fast communications.", "proof": "The grid is real-time must-run (III·D3) and has lost the inertia that kept it stable (E40:III.P4). So inverters must take over grid forming (E40:III.D5), and at millisecond speed they cannot count on communications (E40:III.A5). Q.E.D.", "parent": ["E40:III.D5", "E40:III.A5", "E40:III.P4"], "source": "the inverters have to work together to actually form the grid, not just to follow it.", "narrative": ["E29", "E43"], "src": "e40", "external_parents": [{"id": "III.D3", "statement": "By a real-time must-run (RTMR) system, I mean one in which every element must keep functioning automatically, with millisecond precision, between operator updates and even if none arrives."}]}, {"id": "E40:III.P6", "part": "E40", "kind": "proposition", "number": 6, "ref": "Ch. 5", "statement": "The grid must move from a centralized passive paradigm to a decentralized active one, a control paradigm still unproven.", "proof": "A real-time must-run system (III·D3) whose stability must come from cooperating inverters (E40:III.P5) is no longer centrally and passively controlled. Q.E.D.", "parent": ["E40:III.P5"], "source": "The grid also needs to transition from a centralized passive grid to a decentralized active grid, representing a new and as yet unproven control and operating paradigm", "narrative": [], "src": "e40", "external_parents": [{"id": "III.D3", "statement": "By a real-time must-run (RTMR) system, I mean one in which every element must keep functioning automatically, with millisecond precision, between operator updates and even if none arrives."}]}, {"id": "E40:III.P7", "part": "E40", "kind": "proposition", "number": 7, "ref": "Ch. 8", "statement": "Unlike the internet, the grid couples its components through real-time physics, so centralized control of millions of autonomous inverters is very hard.", "proof": "The grid is a physics-constrained network (III·A6), and its fast dynamics cannot wait on communications (E40:III.A5). Q.E.D.", "parent": ["E40:III.A5"], "source": "makes centralized control of millions of autonomous inverter devices very challenging", "narrative": ["E30"], "src": "e40", "external_parents": [{"id": "III.A6", "statement": "The grid is the hard-wired, physics-constrained network that connects most energy resources and loads."}]}, {"id": "E40:III.P9", "part": "E40", "kind": "proposition", "number": 9, "ref": "Ch. 4", "statement": "Grid codes for inverters run 8–10 years behind inverter technology.", "proof": "Inverter-based resources (E40:III.D4) can scale only under common codes (III·P8), and those codes are written after problems appear in the field and then pass through long consensus cycles. Q.E.D.", "parent": ["E40:III.D4"], "source": "This also suggested that these standards were invariably 8–10 years behind the fast-moving technology cycles that inverters were following.", "narrative": ["E18", "E28"], "scholium": "Germany had to retrofit 315,000 PV inverters after they threatened a near-blackout in 2008 (Ch. 4).", "src": "e40", "external_parents": [{"id": "III.P8", "statement": "Stand-alone devices such as cars scale fast because they work alone; grid-connected converters scale only once they are designed and certified to work together."}]}, {"id": "E40:III.P10", "part": "E40", "kind": "proposition", "number": 10, "ref": "Ch. 4", "statement": "Coincident EV fast-charging could require about 1000 GW of new peak generation — doubling US capacity — even though little energy is added.", "proof": "Grid cost follows peak power (III·A4), and EV charging arrives at the grid edge (III·D6) as large coincident peaks. Q.E.D.", "parent": null, "source": "we would need additional peak generation of 1000 GW to serve this new coincident peak load", "narrative": ["E25", "E24", "E26"], "src": "e40", "external_parents": [{"id": "III.D6", "statement": "By the grid edge, I mean the distribution network where customers, distributed resources, EVs and new loads connect, where utilities have poor visibility and poorer control."}, {"id": "III.A4", "statement": "Grid infrastructure is sized for peak power, so the cost of a connection follows the peak drawn, not the energy delivered."}]}, {"id": "E40:III.P13", "part": "E40", "kind": "proposition", "number": 13, "ref": "Ch. 5", "statement": "Interconnection queues have grown past 2000 GW, with waits of four years or more.", "proof": "Developers move fast, but interconnection rests with utilities that resist the change (III·P11) and with a transmission system that cannot keep up (III·P12). Q.E.D.", "parent": null, "source": "As a result, interconnection queues have grown dramatically to over 2000 GW, with estimated times of over 4+ years in many places.", "narrative": ["E37"], "src": "e40", "external_parents": [{"id": "III.P11", "statement": "Utilities have long pushed back on the renewable revolution."}, {"id": "III.P12", "statement": "The fast pace of building renewables and retiring fossil plants is out of step with the glacial pace of building transmission."}]}, {"id": "E40:III.P15", "part": "E40", "kind": "proposition", "number": 15, "ref": "Ch. 4", "statement": "The grid edge will be the area of highest stress.", "proof": "New generation, storage and bidirectional loads arrive at the grid edge (III·D6), with peaks such as coincident EV charging (E40:III.P10), and utilities lack the incentive to innovate there (III·P2). Q.E.D.", "parent": ["E40:III.P10"], "source": "The area of highest stress will be the grid-edge", "narrative": ["E33", "E23", "E27"], "src": "e40", "external_parents": [{"id": "III.D6", "statement": "By the grid edge, I mean the distribution network where customers, distributed resources, EVs and new loads connect, where utilities have poor visibility and poorer control."}, {"id": "III.P2", "statement": "A regulated utility has little incentive to adopt innovations that reduce capital cost, because they can reduce its earnings."}]}, {"id": "E40:IV.P8", "part": "E40", "kind": "proposition", "number": 8, "ref": "Ch. 4", "statement": "Most new grid technologies, such as storage, suffered death by pilot and died on the vine.", "proof": "Utilities had no incentive to move past pilots (III·P2) and validated over years (E40:III.A7), and the companies, with no other market to scale in, met the fate defined in IV·D4. Q.E.D.", "parent": ["E40:III.A7"], "source": "As a result, most of these technologies suffered from “death by pilot” and died on the vine.", "narrative": ["E20", "E49"], "src": "e40", "external_parents": [{"id": "IV.D4", "statement": "By death by pilot, I mean the fate of new technology sold to utilities: each successful pilot leads only to more pilots, until the company runs out of cash before deploying at scale."}, {"id": "III.P2", "statement": "A regulated utility has little incentive to adopt innovations that reduce capital cost, because they can reduce its earnings."}]}, {"id": "E40:IV.P8.C1", "part": "E40", "kind": "corollary", "number": 1, "ref": "Ch. 8", "statement": "Hence deployment at scale goes to mature vendors whose incremental solutions are already in utility plans approved by commissions, which by definition exclude disruptive ideas.", "proof": "Follows from E40:IV.P8.", "parent": ["E40:IV.P8"], "source": "which had been approved by the public utility commissions—which, by definition, could not include disruptive ideas.", "narrative": [], "src": "e40", "external_parents": []}, {"id": "E40:IV.P10", "part": "E40", "kind": "proposition", "number": 10, "ref": "Ch. 8", "statement": "Disruptive energy technologies will be brought to market by entrepreneurs and investors, not by incumbent market leaders.", "proof": "Incumbent corporations will not disrupt themselves (IV·P2.C1), and utilities will not lead (IV·P9). Q.E.D.", "parent": null, "source": "These new disruptive technologies will not be introduced into the market by incumbent market leaders, but instead needs entrepreneurs and investors for success.", "narrative": [], "src": "e40", "external_parents": [{"id": "IV.P2.C1", "statement": "Hence large corporations, without externally subsidized R&D, are poorly motivated to disrupt their own business."}, {"id": "IV.P9", "statement": "A utility-led transformation of the grid is very unlikely."}]}, {"id": "E40:V.D2", "part": "E40", "kind": "definition", "number": 2, "ref": "Ch. 8", "statement": "By an autonomous intelligent energy device, I mean a device at the grid edge that senses conditions and acts on its own, without low-latency central coordination.", "proof": null, "parent": null, "source": "intelligent devices at the edge that can sense and effect change autonomously without low-latency central coordination", "narrative": ["E48"], "src": "e40", "external_parents": []}, {"id": "E40:V.D3", "part": "E40", "kind": "definition", "number": 3, "ref": "Ch. 9", "statement": "By a grid ecosystem, I mean a grid that acts as an autonomous, secure marketplace for energy and power, in which every element acts locally and in real time, by common rules, to keep the system stable.", "proof": null, "parent": null, "source": "The future grid needs to act like an ecosystem, an autonomous and secure marketplace", "narrative": ["E57"], "src": "e40", "external_parents": []}, {"id": "E40:V.P1", "part": "E40", "kind": "proposition", "number": 1, "ref": "Ch. 8", "statement": "The grid transformation is almost certain to occur, because in the long term its economics and functionality cannot be denied.", "proof": "The new solutions punch through incumbent resistance (II·P12), and economics is now a steady tailwind (II·P13.C1). Q.E.D.", "parent": null, "source": "We think it is almost certain that the future grid transformation will occur, because in the long term, the economics and functionality cannot be denied.", "narrative": ["E59"], "src": "e40", "external_parents": [{"id": "II.P12", "statement": "The economics of twenty-first-century solutions is so compelling that their adoption punches through regulatory and incumbent resistance."}, {"id": "II.P13.C1", "statement": "Hence, once new technologies reach economic breakeven, economics itself becomes a steady tailwind for sustainable solutions worldwide."}]}, {"id": "E40:V.P4", "part": "E40", "kind": "proposition", "number": 4, "ref": "Ch. 6", "statement": "If adequate transmission is not built, new generation will be forced to the grid edge.", "proof": "The grid edge does not wait (V·A1); transmission lags (III·P12); and the interconnection queue (E40:III.P13) makes waiting costlier than self-generation. Q.E.D.", "parent": ["E40:III.P13"], "source": "If adequate new transmission capacity is not built, it will force the deployment of new generation at the grid edge.", "narrative": ["E45", "E46"], "src": "e40", "external_parents": [{"id": "V.A1", "statement": "The grid edge is not waiting for anyone: distributed generation, storage, EVs and new loads arrive whether or not the grid is ready."}, {"id": "III.P12", "statement": "The fast pace of building renewables and retiring fossil plants is out of step with the glacial pace of building transmission."}]}, {"id": "E40:V.P5", "part": "E40", "kind": "proposition", "number": 5, "ref": "Ch. 4", "statement": "The resources at the grid edge are single-purpose devices serving one owner and decoupled from the system; this is perhaps the biggest opportunity for a paradigm shift.", "proof": "Generation is moving to the grid edge (E40:V.P4), where utilities see and control little (III·D6); together these resources exceed US generating capacity, yet serve no one but their owners. Q.E.D.", "parent": ["E40:V.P4"], "source": "all these resources are single purpose devices, deployed in the service of one owner for one purpose, decoupled from the rest of the system", "narrative": ["E56"], "src": "e40", "external_parents": [{"id": "III.D6", "statement": "By the grid edge, I mean the distribution network where customers, distributed resources, EVs and new loads connect, where utilities have poor visibility and poorer control."}]}, {"id": "E40:V.P8", "part": "E40", "kind": "proposition", "number": 8, "ref": "Ch. 4", "statement": "Grid investment should be no-regret: it should allow pivots and course corrections as information and technology advance.", "proof": "The future may be unknowable (II·A4), and large centralized commitments are brittle (II·P8). Q.E.D.", "parent": null, "source": "a way of making no-regret investments that can allow pivots or course corrections as new information becomes available, or as new technology advances", "narrative": [], "src": "e40", "external_parents": [{"id": "II.A4", "statement": "Where many fast-moving technologies meet, the future is not merely hard to predict; it may be unknowable."}, {"id": "II.P8", "statement": "Large centralized systems built over many years for economies of scale become brittle and fragile under fast change."}]}, {"id": "E40:V.P9", "part": "E40", "kind": "proposition", "number": 9, "ref": "Ch. 8", "statement": "The first objective of grid augmentation should be to maximize the use of existing assets and infrastructure.", "proof": "Action at the grid level is needed (V·P7); new transmission is slow (III·P12); and investment should be no-regret (E40:V.P8). Q.E.D.", "parent": ["E40:V.P8"], "source": "The first objective for grid augmentation should be to maximize utilization of existing assets and infrastructure.", "narrative": [], "src": "e40", "external_parents": [{"id": "III.P12", "statement": "The fast pace of building renewables and retiring fossil plants is out of step with the glacial pace of building transmission."}, {"id": "V.P7", "statement": "Because the new technologies connect to the grid, something must be done at the grid level if chaos is to be avoided."}]}, {"id": "E40:V.P10", "part": "E40", "kind": "proposition", "number": 10, "ref": "Ch. 9", "statement": "The existing grid should be augmented with new dynamic grid control devices and inverter-based resources, in front of and behind the meter, that act autonomously in coordination under light supervision.", "proof": "Existing assets come first (E40:V.P9). Transformers, substations and grid connections are balance of system, off the learning curve (E40:II.D4); power-electronic devices placed beside them bring the grid onto it. Inverters must form the grid (E40:III.P5), but central control of millions of them is impractical (E40:III.P7). So the devices must be autonomous (E40:V.D2). Q.E.D.", "parent": ["E40:II.D4", "E40:III.P5", "E40:III.P7", "E40:V.D2", "E40:V.P9"], "source": "augment the existing grid infrastructure with new dynamic grid control devices and a new generation of inverter-based resources", "narrative": ["E50", "E53", "E48"], "scholium": "This is the opening that the Lyra PRFAQ (../lyra) builds on: an active, grid-forming interface that augments existing transformers rather than replacing them.", "src": "e40", "external_parents": []}, {"id": "E40:V.P11", "part": "E40", "kind": "proposition", "number": 11, "ref": "Ch. 8", "statement": "Earning revenue from grid services would change the economics of distributed resources and make uprating the distribution system a win-win.", "proof": "Edge resources are single-purpose and decoupled (E40:V.P5); paid to serve the grid, they would strengthen it rather than drive the death spiral (V·P4.C1). Q.E.D.", "parent": ["E40:V.P5"], "source": "The ability to earn revenues from grid services can dramatically change the economic viability for these distributed resources—creating a win-win scenario.", "narrative": ["E41"], "src": "e40", "external_parents": [{"id": "V.P4.C1", "statement": "Hence, if those who can self-generate defect, only those who cannot will remain, and utilities face a death spiral."}]}, {"id": "E40:V.P12", "part": "E40", "kind": "proposition", "number": 12, "ref": "Ch. 6", "statement": "The future system can be built from modular plug-and-play building blocks using steep-learning-curve technologies.", "proof": "Modularity is required to compete (V·P6.C1), and steep learners win (II·P9). Q.E.D.", "parent": null, "source": "build the future system using modular plug-and-play building blocks that use twenty-first-century technologies with steep learning curves", "narrative": [], "src": "e40", "external_parents": [{"id": "II.P9", "statement": "Technologies with steep, sustained learning rates that are close to economic breakeven, address global markets and move at high velocity are likely to succeed, whatever incumbents do."}, {"id": "V.P6.C1", "statement": "Hence modularity and distribution are a critical requirement for any new solution that hopes to compete in the twenty-first century."}]}, {"id": "I.D1", "part": "I", "kind": "definition", "number": 1, "statement": "By the interconnection stack, I mean the conventional assembly of transformers, capacitor banks, harmonic filters, reactors and protection that stands between a facility and the grid.", "proof": null, "parent": null, "source": "in place of the conventional stack of transformers, capacitor banks, harmonic filters, reactors, and protection", "narrative": [], "src": "lyra"}, {"id": "I.D2", "part": "I", "kind": "definition", "number": 2, "statement": "By a passive interface, I mean one whose behaviour is fixed by its iron and copper, so that it can be only the one device it was built to be.", "proof": "Energy 2040 places this equipment off the learning curve: transformers and grid connections are balance of system (E40:II.D4).", "parent": ["E40:II.D4"], "source": "a wall of passive iron and copper", "narrative": ["E10"], "src": "lyra"}, {"id": "I.D3", "part": "I", "kind": "definition", "number": 3, "statement": "By an active interface (a Lyra Interface), I mean a single device in the place of the interconnection stack whose behaviour is determined by the model running on it, and whose model adapts over time to the facility and feeder it serves.", "proof": "In the book's terms it is power electronics riding the learning curve of Moore's Law (E40:II.P1), made an autonomous intelligent energy device (E40:V.D2).", "parent": ["E40:II.P1", "E40:V.D2"], "source": "The device's behavior is determined by the model running on it, and that model adapts over time to the specific facility and feeder it serves.", "narrative": ["E10"], "src": "lyra"}, {"id": "I.D4", "part": "I", "kind": "definition", "number": 4, "statement": "By emulation, I mean the configuring of an active interface to behave like any device of the stack, or any combination of them, with the same impedances, parasitics and saturation behaviour.", "proof": null, "parent": null, "source": "It can be configured to behave like any of those devices, or any combination of them", "narrative": [], "src": "lyra"}, {"id": "I.D5", "part": "I", "kind": "definition", "number": 5, "statement": "An interconnection is called well-behaved when, during a disturbance, it does not slam off, but rides through and supports voltage and frequency, and can be enrolled in coordinated grid services.", "proof": null, "parent": null, "source": "it does not slam off, it can ride through and support voltage and frequency, and it can be enrolled in coordinated grid services", "narrative": [], "src": "lyra"}, {"id": "I.A1", "part": "I", "kind": "axiom", "number": 1, "statement": "Whatever a device does by virtue of a model, it can be made to do otherwise by changing the model, without new equipment.", "proof": null, "parent": null, "source": "software-enabled capability additions that do not require new equipment", "narrative": [], "src": "lyra"}, {"id": "I.A2", "part": "I", "kind": "axiom", "number": 2, "statement": "Fewer devices cost less to buy, wait for, install and commission than many.", "proof": null, "parent": null, "source": "driven by collapsing many devices into one, by reducing lead times for interconnection components, and by reducing on-site installation and commissioning work", "narrative": [], "src": "lyra"}, {"id": "I.P1", "part": "I", "kind": "proposition", "number": 1, "statement": "An active interface can replace the entire interconnection stack with a single device.", "proof": "Every device of the stack (I.D1) can be emulated (I.D4), and so can any combination of them. But an active interface is a single device whose behaviour is that of its model (I.D3). Therefore one active interface can stand where the whole stack stood. Q.E.D.", "parent": ["I.D1", "I.D3", "I.D4"], "source": "the Lyra Interface replaces the entire interconnection stack with a single device whose behavior is adaptively synthesized, not fixed", "narrative": [], "src": "lyra"}, {"id": "I.P2", "part": "I", "kind": "proposition", "number": 2, "statement": "The same hardware can be a different device at every site.", "proof": "The behaviour of an active interface is that of its model (I.D3), and the model can be changed without new equipment (I.A1). By emulation (I.D4) the model may be that of a transformer here, a transformer with filter and power-factor correction there, a feeder-bridging link elsewhere. Q.E.D. Energy 2040 asks for exactly this: modular plug-and-play building blocks (E40:V.P12), and no-regret investment that can pivot as needs change (E40:V.P8).", "parent": ["I.D3", "I.D4", "I.A1", "E40:V.P8", "E40:V.P12"], "source": "The same hardware can be a transformer at one site, a transformer plus harmonic filter plus power-factor correction at another, and a feeder-bridging asynchronous link at a third.", "narrative": [], "src": "lyra"}, {"id": "I.P2.C1", "part": "I", "kind": "corollary", "number": 1, "statement": "Hence an active interface is not merely a solid-state transformer, which replaces one piece of equipment with a smaller, faster version of itself.", "proof": "A solid-state transformer is still one device of fixed kind, and in this respect is like a passive interface (I.D2). But an active interface is any device of the stack (I.P2). Q.E.D.", "parent": ["I.P2", "I.D2"], "source": "Solid-state transformers replace one piece of equipment with a smaller, faster version of itself.", "narrative": [], "src": "lyra"}, {"id": "I.P3", "part": "I", "kind": "proposition", "number": 3, "statement": "An active interface costs less than the stack it replaces — about 30% less in capital for a typical 15 kV / 480 V, 1 MW interconnection.", "proof": "It replaces many devices with one (I.P1), and fewer devices cost less to buy, wait for and install (I.A2). Q.E.D. The book explains the direction of the saving: the device rides the power-electronics learning curve (E40:II.P1), while the stack it replaces is balance of system, off the curve (E40:II.D4).", "parent": ["I.P1", "I.A2", "E40:II.D4", "E40:II.P1"], "source": "Lyra customers report capital savings of approximately 30% relative to assembling the legacy equipment stack", "narrative": [], "src": "lyra"}, {"id": "I.P4", "part": "I", "kind": "proposition", "number": 4, "statement": "An active interface can be paralleled with an existing transformer and share its load instantaneously, without the measurements, communications or feedback loops that paralleling normally requires.", "proof": "By emulation (I.D4) the interface can be configured as an identical copy of the existing transformer — same impedances, parasitics and saturation — and this is a configuration open to it (I.P2). Two identical transformers on one bus share load by their physics alone. Q.E.D. It meets the book's requirement that grid devices not rely on communications at millisecond speed (E40:III.A5), and its first objective for augmentation: use existing assets fully (E40:V.P9).", "parent": ["I.D4", "I.P2", "E40:III.A5", "E40:V.P9"], "source": "sharing load instantaneously without the measurements, communications, or feedback loops that paralleling normally requires", "narrative": ["E12"], "src": "lyra"}, {"id": "I.P4.C1", "part": "I", "kind": "corollary", "number": 1, "statement": "Hence capacity can be unlocked where the existing transformer is full, without waiting years for its replacement.", "proof": "Follows from I.P4. (So the California Water Conservation District doubled its pumping capacity.)", "parent": ["I.P4"], "source": "This unlocks capacity at sites where the existing transformer is full and a replacement would take years.", "narrative": ["E11", "E12", "E13"], "src": "lyra"}, {"id": "I.P5", "part": "I", "kind": "proposition", "number": 5, "statement": "An active interface can bridge two utility feeders as a power-only link, passing energy between them while keeping their waveforms fully decoupled.", "proof": "A feeder-bridging asynchronous link is among the devices an active interface can be (I.P2, I.D4). Q.E.D.", "parent": ["I.P2", "I.D4"], "source": "passing energy between sections of the facility while keeping the waveforms on either side fully decoupled", "narrative": ["E7"], "src": "lyra"}, {"id": "II.D1", "part": "II", "kind": "definition", "number": 1, "statement": "By inverter-based resources, I mean the loads and resources that connect to the grid through power electronics rather than through rotating machines.", "proof": null, "parent": null, "source": "inverter-based loads and resources", "narrative": [], "src": "lyra"}, {"id": "II.D2", "part": "II", "kind": "definition", "number": 2, "statement": "An interface is called grid-forming when it can itself establish voltage and frequency, so that a site may run as an island through an outage.", "proof": "As defined in Energy 2040 (E40:III.D5).", "parent": ["E40:III.D5"], "source": "to operate sites in grid-forming island mode through outages", "narrative": [], "src": "lyra"}, {"id": "II.A1", "part": "II", "kind": "axiom", "number": 1, "statement": "Electrification of transport, industry and computing drives commercial and industrial demand past what distribution systems were planned for.", "proof": "Energy 2040 demonstrates it: coincident EV charging alone could add about 1000 GW of peak (E40:III.P10), and the grid edge becomes the area of highest stress (E40:III.P15).", "parent": ["E40:III.P10", "E40:III.P15"], "source": "Electrification of transport, industry, and computing has driven C&I demand past what most distribution systems were planned for", "narrative": ["E5"], "src": "lyra"}, {"id": "II.A2", "part": "II", "kind": "axiom", "number": 2, "statement": "Inverter-based resources make up the majority of new interconnections.", "proof": "In the book this follows from the tipping point (E40:II.P10): inverter-based resources (E40:III.D4) now win on cost.", "parent": ["E40:II.P10", "E40:III.D4"], "source": "which now make up the majority of new interconnections", "narrative": ["E6"], "src": "lyra"}, {"id": "II.A3", "part": "II", "kind": "axiom", "number": 3, "statement": "Inverter-based resources can destabilize the grid in ways legacy equipment was never designed to handle.", "proof": "The book demonstrates it: inverters erode inertia and fault current (E40:III.P4), and grid codes lag the technology by 8–10 years (E40:III.P9).", "parent": ["E40:III.P4", "E40:III.P9"], "source": "can destabilize the grid in ways legacy equipment was never designed to handle", "narrative": ["E6"], "src": "lyra"}, {"id": "II.P1", "part": "II", "kind": "proposition", "number": 1, "statement": "A grid rich in inverter-based resources is structurally less stable without active interface devices.", "proof": "Inverter-based resources (II.D1) are the majority of what is now connected (II.A2) and can destabilize the grid in ways legacy equipment cannot handle (II.A3). Passive interfaces are only what their iron and copper make them (I.D2), and so cannot answer a disturbance their designers never foresaw. Therefore stability requires interfaces whose behaviour is not fixed. Q.E.D. Energy 2040 reaches the same conclusion: inverters must form the grid (E40:III.P5), and the grid must move from passive to active (E40:III.P6).", "parent": ["II.D1", "II.A2", "II.A3", "I.D2", "E40:III.P5", "E40:III.P6"], "source": "an inverter-based resource-rich grid is structurally less stable without active interface devices", "narrative": ["E10", "E29"], "scholium": "This is the founders' bet of 2026 — that the interface 'had to become an active, intelligent device rather than a wall of passive iron and copper' — which the PRFAQ reports has since become consensus.", "src": "lyra"}, {"id": "II.P1.C1", "part": "II", "kind": "corollary", "number": 1, "statement": "Hence a well-behaved interface has shifted from a nice-to-have to a system-stability requirement.", "proof": "Follows from II.P1 and I.D5.", "parent": ["II.P1", "I.D5"], "source": "this kind of well-behaved interface has shifted from a nice-to-have to a system-stability requirement", "narrative": ["E29"], "src": "lyra"}, {"id": "II.P2", "part": "II", "kind": "proposition", "number": 2, "statement": "An active interface acts on both sides of the meter at once: it shields the customer from grid disturbances and harmonics, and presents a controlled, grid-supportive face to the utility.", "proof": "Its behaviour is that of its model (I.D3), and the model may emulate filtering toward the facility (I.D4) while presenting a well-behaved interconnection toward the grid (I.D5). Q.E.D.", "parent": ["I.D3", "I.D4", "I.D5"], "source": "The Lyra Interface acts on both sides of the meter at once", "narrative": [], "src": "lyra"}, {"id": "II.P3", "part": "II", "kind": "proposition", "number": 3, "statement": "An active interface is grid-forming and grid-cooperative by default.", "proof": "An active interface can be configured to establish voltage and frequency (II.D2) and to ride through and support them (I.D5), and what it can be configured to do it may do by default (I.D3). Q.E.D. This is the role the book assigns to inverters once they dominate (E40:III.P5).", "parent": ["I.D3", "I.D5", "II.D2", "E40:III.P5"], "source": "A Lyra Interface is grid-forming and grid-cooperative by default.", "narrative": [], "src": "lyra"}, {"id": "II.P4", "part": "II", "kind": "proposition", "number": 4, "statement": "Every active interface deployed makes the network around it more stable and controllable than before.", "proof": "The grid, rich in inverter-based resources, lacks stability where interfaces are passive (II.P1). Each active interface is well-behaved toward the grid (II.P2) and grid-forming by default (II.P3); each therefore adds to the grid the very thing it lacked. Q.E.D.", "parent": ["II.P1", "II.P2", "II.P3"], "source": "every Lyra deployment makes the network around it more stable and controllable than before", "narrative": [], "src": "lyra"}, {"id": "II.P5", "part": "II", "kind": "proposition", "number": 5, "statement": "Demand that has outgrown the distribution system can be served without waiting on utility upgrades.", "proof": "Demand outruns what the system was planned for (II.A1). But an active interface unlocks capacity behind a full transformer (I.P4.C1) and bridges feeders to share generation, storage and load (I.P5) — both without new utility equipment. Q.E.D. Against interconnection queues of 2000 GW and four years or more (E40:III.P13), it does what the book puts first: maximize existing assets (E40:V.P9).", "parent": ["II.A1", "I.P4.C1", "I.P5", "E40:III.P13", "E40:V.P9"], "source": "we doubled our pumping capacity without a single utility upgrade", "narrative": ["E11", "E13"], "src": "lyra"}, {"id": "III.D1", "part": "III", "kind": "definition", "number": 1, "statement": "By Lyra OS, I mean the behind-the-meter software that coordinates a facility's loads and on-site distributed energy resources against three objectives at once: power quality, energy cost, and the behaviour the utility has specified.", "proof": null, "parent": null, "source": "coordinates the facility's loads and on-site distributed energy resources", "narrative": ["E9"], "scholium": "The PRFAQ calls this product 'Director' in three places; the two names refer to the same thing.", "src": "lyra"}, {"id": "III.D2", "part": "III", "kind": "definition", "number": 2, "statement": "By Lyra Pulse, I mean the utility-facing software comprising an API to the fleet of interfaces in a service territory and a distributed power system stabilizer.", "proof": null, "parent": null, "source": "Pulse is the utility-facing counterpart. It has two components.", "narrative": ["E9"], "src": "lyra"}, {"id": "III.D3", "part": "III", "kind": "definition", "number": 3, "statement": "By penetration, I mean the share of a feeder's interconnections that are active interfaces.", "proof": null, "parent": null, "source": "in feeders with sufficient penetration of Lyra Interfaces", "narrative": [], "src": "lyra"}, {"id": "III.A1", "part": "III", "kind": "axiom", "number": 1, "statement": "A coordinated population of devices can do what no single device can do on its own.", "proof": "The book grounds this: central control of millions of inverters is impractical (E40:III.P7), so the grid must become an ecosystem whose elements act locally by common rules (E40:V.D3).", "parent": ["E40:III.P7", "E40:V.D3"], "source": "that no single device could deliver on its own", "narrative": [], "src": "lyra"}, {"id": "III.P1", "part": "III", "kind": "proposition", "number": 1, "statement": "An active interface with Lyra OS turns a site into a coherent system around the interface.", "proof": "The interface alone is a smart bridge whose behaviour is set by its model (I.D3); Lyra OS sets the behaviour of everything behind it toward the same three objectives (III.D1). Q.E.D. It answers what the book calls perhaps the biggest opportunity: edge resources that are single-purpose and decoupled from the system (E40:V.P5).", "parent": ["I.D3", "III.D1", "E40:V.P5"], "source": "The interface alone is a smart bridge; Director turns the site into a coherent system around that bridge.", "narrative": ["E9"], "src": "lyra"}, {"id": "III.P2", "part": "III", "kind": "proposition", "number": 2, "statement": "Where penetration is high enough, Pulse makes the network itself a stabilizing asset, providing small-signal and voltage stability that no single interface could.", "proof": "Each active interface is grid-forming and grid-cooperative (II.P3). Pulse coordinates the response of all interfaces in a territory against the real-time state of the grid (III.D2), and where they are many (III.D3), coordination achieves what no single device can (III.A1). Q.E.D. This is the book's prescription realized: dynamic grid devices acting autonomously, in coordination, under light supervision (E40:V.P10).", "parent": ["II.P3", "III.D2", "III.D3", "III.A1", "E40:V.P10"], "source": "The network itself becomes a stabilizing asset rather than just a collection of well-behaved interconnections.", "narrative": [], "src": "lyra"}, {"id": "III.P2.C1", "part": "III", "kind": "corollary", "number": 1, "statement": "Hence a fleet of active interfaces complements the stabilizers connected to large synchronous machines.", "proof": "Follows from III.P2.", "parent": ["III.P2"], "source": "complement stabilizers connected to large synchronous machines", "narrative": [], "src": "lyra"}, {"id": "III.P3", "part": "III", "kind": "proposition", "number": 3, "statement": "An active interface is worth more in the second year of its life than in the first.", "proof": "Capability is added by changing the model, without new equipment (I.A1); the model adapts to its site and feeder over time (I.D3); and the software accumulates value around it on the site (III.P1) and across the network (III.P2). Q.E.D.", "parent": ["I.A1", "I.D3", "III.P1", "III.P2"], "source": "The software products are why a Lyra Interface is worth more in the second year of its life than in the first.", "narrative": [], "src": "lyra"}, {"id": "IV.D1", "part": "IV", "kind": "definition", "number": 1, "statement": "By a utility-class interface (Lyra LX), I mean an active interface at 34.5 kV or 66 kV, placed in distribution substations and built on the same emulation engine as the 15 kV C&I product.", "proof": null, "parent": null, "source": "both built on the same emulation engine as the original 15 kV C&I product", "narrative": ["E15", "E16"], "src": "lyra"}, {"id": "IV.A1", "part": "IV", "kind": "axiom", "number": 1, "statement": "Customers given a general tool extend it to uses its maker did not foresee.", "proof": null, "parent": null, "source": "driven by the creativity of customers", "narrative": ["E7"], "src": "lyra"}, {"id": "IV.A2", "part": "IV", "kind": "axiom", "number": 2, "statement": "Utilities adopt what they have watched work in the field.", "proof": "The book records the cost of the alternative: utility validation takes five to ten years (E40:III.A7), and pilot-led sales die by pilot (E40:IV.P8).", "parent": ["E40:III.A7", "E40:IV.P8"], "source": "Once enough field hours had accumulated at C&I scale, that question became a procurement conversation.", "narrative": ["E14", "E22", "E23"], "src": "lyra"}, {"id": "IV.P1", "part": "IV", "kind": "proposition", "number": 1, "statement": "An active interface creates demand for problems that had no viable off-the-shelf solution — about 40% of 2032 unit shipments.", "proof": "The same hardware can be any device (I.P2), including a parallel transformer (I.P4) and a feeder bridge (I.P5); and customers extend a general tool to uses unforeseen (IV.A1). Q.E.D.", "parent": ["I.P2", "I.P4", "I.P5", "IV.A1"], "source": "Roughly 40% of 2032 unit shipments addressed problems that did not have a viable off-the-shelf solution before Lyra existed.", "narrative": ["E7", "E8"], "scholium": "An EPC chief engineer: 'it's like having a USB-C cable for MW-scale power'.", "src": "lyra"}, {"id": "IV.P2", "part": "IV", "kind": "proposition", "number": 2, "statement": "A C&I active interface leads to a utility-class active interface.", "proof": "Each C&I deployment makes its network more stable (II.P4), in plain view of utility engineers; utilities adopt what they have watched work (IV.A2); and the utility product is the same emulation engine at higher voltage (IV.D1). Q.E.D. As the book predicts, disruption reaches the utilities through entrepreneurs, not incumbents (E40:IV.P10).", "parent": ["II.P4", "IV.A2", "IV.D1", "E40:IV.P10"], "source": "Lyra released a 34.5 kV utility-class interface in 2029 and a 66 kV variant in 2031", "narrative": ["E14", "E22", "E23", "E15", "E16", "E21"], "src": "lyra"}, {"id": "IV.P2.C1", "part": "IV", "kind": "corollary", "number": 1, "statement": "Hence utilities become the fastest-growing segment — about 18% of 2032 revenue, from a business line that did not exist three years before.", "proof": "Follows from IV.P2.", "parent": ["IV.P2"], "source": "Roughly 18% of 2032 revenue came from utility customers", "narrative": ["E17"], "src": "lyra"}, {"id": "IV.P3", "part": "IV", "kind": "proposition", "number": 3, "statement": "The same modular design serves AC and DC data centers, with DC loads between 800 V and 1800 V.", "proof": "The hardware is general and becomes what its model makes it (I.P2); the track record watched in the field (IV.A2) carries the design to a new class of customer. Q.E.D. The book foresees why: if transmission is not built, generation is forced to the grid edge (E40:V.P4).", "parent": ["I.P2", "IV.A2", "E40:V.P4"], "source": "Lyra's modular design can also be used for DC loads between 800 V and 1800 V", "narrative": ["E18", "E19"], "src": "lyra"}, {"id": "IV.P4", "part": "IV", "kind": "proposition", "number": 4, "statement": "An interface in the field earns more than its sale: about 1.6 times the lifetime revenue of the hardware alone, through hardware, software and services.", "proof": "The hardware sale is the entry point; the interface then grows in worth (III.P3) through software sold to site operators (III.D1) and utilities (III.D2). Q.E.D. The book names the mechanism: revenue from grid services changes the economics of distributed resources (E40:V.P11).", "parent": ["III.P3", "III.D1", "III.D2", "E40:V.P11"], "source": "a Lyra Interface in the field generates roughly 1.6x the lifetime revenue of the hardware sale alone", "narrative": ["E24"], "src": "lyra"}, {"id": "IV.P5", "part": "IV", "kind": "proposition", "number": 5, "statement": "Lyra is an electrical infrastructure company, not a clean-energy company: it enables clean-energy outcomes without being a generation or storage asset.", "proof": "Its product is an interface (I.D3), which generates and stores nothing; but each one stabilizes its network (II.P4), allowing more solar and storage to connect. Q.E.D. This is the book's thesis: economics and climate aligned, not traded off (E40:II.P13).", "parent": ["I.D3", "II.P4", "E40:II.P13"], "source": "Lyra is an electrical infrastructure company.", "narrative": [], "src": "lyra"}, {"id": "V.D1", "part": "V", "kind": "definition", "number": 1, "statement": "By defensibility, I mean that part of the company's value which a competitor cannot obtain by building the same box.", "proof": null, "parent": null, "source": "not in the box", "narrative": [], "src": "lyra"}, {"id": "V.A1", "part": "V", "kind": "axiom", "number": 1, "statement": "Utilities require their critical-infrastructure suppliers to be publicly reporting, audited entities.", "proof": "The book explains why: utility deployment at scale goes to mature vendors in commission-approved plans (E40:IV.P8.C1).", "parent": ["E40:IV.P8.C1"], "source": "generally require their critical-infrastructure suppliers to be publicly reporting, audited entities", "narrative": ["E25"], "src": "lyra"}, {"id": "V.A2", "part": "V", "kind": "axiom", "number": 2, "statement": "At sufficient revenue scale, public markets price patient, long-duration capital more efficiently than late-stage private rounds.", "proof": null, "parent": null, "source": "public markets price more efficiently at our current revenue scale than late-stage private rounds", "narrative": ["E20"], "src": "lyra"}, {"id": "V.P1", "part": "V", "kind": "proposition", "number": 1, "statement": "Lyra should go public now rather than stay private longer.", "proof": "Utilities are the fastest-growing segment (IV.P2.C1) and require public suppliers (V.A1), so remaining private would limit how fast the LX line can scale. The scale-up of LX and the software needs patient capital (V.A2). Q.E.D.", "parent": ["IV.P2.C1", "V.A1", "V.A2"], "source": "Going public removes a procurement obstacle", "narrative": ["E25", "E26", "E20", "E27", "E1"], "scholium": "A third reason is given: acquisition currency for tuck-ins around grid orchestration and edge analytics.", "src": "lyra"}, {"id": "V.P2", "part": "V", "kind": "proposition", "number": 2, "statement": "Lyra's defensibility lives in the emulation engine, the network data, the software, and the customer-utility relationships these produce — not in the box.", "proof": "The behaviour of an interface, and so what it is, lies in its model (I.D3); its worth grows after the sale through software (III.P3, IV.P4); and the relationships with utilities arise from the field record (IV.P2). None of these is obtained by building the same box (V.D1). Q.E.D. The book's learning curves imply it: the hardware rides Moore's Law (E40:II.P1), and falling prices draw in new entrants (E40:II.P6.C1).", "parent": ["V.D1", "I.D3", "III.P3", "IV.P4", "IV.P2", "E40:II.P1", "E40:II.P6.C1"], "source": "Our defensibility lives in the emulation engine", "narrative": ["E28"], "src": "lyra"}, {"id": "V.P2.C1", "part": "V", "kind": "corollary", "number": 1, "statement": "Hence investment in those layers should outpace investment in the hardware.", "proof": "Follows from V.P2.", "parent": ["V.P2"], "source": "Investment in those layers should outpace investment in the hardware.", "narrative": ["E28"], "src": "lyra"}, {"id": "V.P3", "part": "V", "kind": "proposition", "number": 3, "statement": "Lyra provides the device the problem requires, at scale, before the rest of the industry — and the software that lets a fleet of such devices act as one stabilizing asset.", "proof": "The problem — an IBR-rich grid made unstable by passive interfaces — is now consensus (II.P1, II.P1.C1); the active interface is the device it requires; and Pulse makes the fleet a stabilizing asset (III.P2). Q.E.D. It is the book's prescription (E40:V.P10), brought by an entrepreneur rather than an incumbent (E40:IV.P10).", "parent": ["II.P1", "II.P1.C1", "III.P2", "E40:V.P10", "E40:IV.P10"], "source": "we provide the device the problem requires, at scale, before the rest of the industry", "narrative": ["E29"], "src": "lyra"}, {"id": "V.P4", "part": "V", "kind": "proposition", "number": 4, "statement": "The active grid interface becomes infrastructure that customers and utilities can depend on for generations.", "proof": "Each deployment stabilizes its network (II.P4) and grows in worth over its life (III.P3); utilities have adopted it inside their substations (IV.P2); Lyra supplies it first and at scale (V.P3); and going public makes it a supplier utilities can depend on (V.P1). Q.E.D. And the book judges the grid transformation almost certain (E40:V.P1).", "parent": ["II.P4", "III.P3", "IV.P2", "V.P3", "V.P1", "E40:V.P1"], "source": "this capability becomes infrastructure that customers and utilities can depend on for generations to come", "narrative": ["E1", "E10"], "src": "lyra"}]};
+const NARRATIVE = {"lyra": {"A1": "Lyra Power Technologies", "A2": "Audrey Lee (CEO)", "A3": "C&I customers", "A4": "Utilities", "A5": "California Water Conservation District", "A6": "Data-center operators", "A7": "Public-market investors", "A8": "Lead bookrunners", "A9": "The grid", "E1": "Lyra begins trading on Nasdaq", "E2": "Lyra is founded", "E3": "shares open at $32 ($4.8B valuation)", "E4": "Lyra Interfaces installed at 1,800+ sites", "E5": "electrification drives C&I demand past distribution plans", "E6": "inverter-based resources dominate new interconnections", "E7": "customers extend the Interface to new uses", "E8": "40% of shipments address previously unsolved problems", "E9": "Lyra builds Lyra OS and Lyra Pulse", "E10": "founders bet the grid interface must become active", "E11": "district waits on a transformer amid utility objections", "E12": "Lyra parallels the district's transformer", "E13": "district doubles its pumping capacity", "E14": "utility engineers observe Interfaces behind the meter", "E15": "Lyra releases the 34.5 kV utility product", "E16": "Lyra releases the 66 kV variant", "E17": "utilities reach 18% of revenue", "E18": "Lyra pilots data-center deployments", "E19": "Lyra deploys 130 data-center sites", "E20": "Lyra plans to fund manufacturing, LX and software from proceeds", "E21": "LX deployed in substations across nine states", "E22": "utility engineers ask for the capability in substations", "E23": "requests turn into procurement conversations", "E24": "software and services grow to 31% of revenue", "E25": "utilities require publicly reporting suppliers", "E26": "Lyra decides to go public", "E27": "Lyra seeks acquisition currency for tuck-ins", "E28": "Lyra resolves to out-invest hardware in software and data", "E29": "unstable IBR-rich grid becomes consensus view", "T1": "October 17, 2033", "T2": "2026", "T3": "over the past three years", "T4": "2032", "T5": "four years ago", "T6": "2029", "T7": "2031", "T8": "2028"}, "e40": {"A1": "Authors (Divan & Sharma)", "A2": "Utilities", "A3": "Regulators & standards bodies", "A4": "Governments", "A5": "Renewable developers & IPPs", "A6": "Equipment OEMs", "A7": "Startups & innovators", "A8": "Investors", "A9": "Consumers & prosumers", "A10": "Data centers & tech companies", "A11": "Automakers (Tesla first)", "A12": "Fossil fuel industry", "A13": "The grid", "A14": "Climate change", "E1": "authors call for zero carbon by 2040 and foresee a tipping point", "E2": "IEA and utilities expect slow, policy-driven renewables", "E3": "wind and solar become cheaper than coal and gas", "E4": "utilities commit to 50% by 2030 and 100% by 2050", "E5": "energy system irreversibly electrified", "E6": "EPAct 1992 and FERC orders open generation to IPPs", "E7": "power-electronics costs fall 20×+ and spread to the grid edge", "E8": "German FIT demand lets China scale PV manufacturing", "E9": "cheap renewables break utilities' 20-year resource plans", "E10": "utilities treat renewables and inverters as a nuisance", "E11": "variable renewables strain dispatch and break gas-plant economics", "E12": "shale gas displaces coal in US generation", "E13": "nuclear closures and coal retirements shrink the dispatchable fleet", "E14": "EVs go mainstream and automakers commit to electrification", "E15": "Tesla builds the 100 MW South Australia battery in 16 weeks", "E16": "Northeast blackout exposes poor grid visibility", "E17": "smart-grid grants deploy meters, but distribution stays dark", "E18": "inverter standards (IEEE 1547, 2800) trail technology by 6–10 years", "E19": "extreme-weather mega-outages make resilience central", "E20": "'death by pilot' stalls grid startups and storage", "E21": "Li-ion battery prices fall from $1500 to ~$100/kWh", "E22": "streaming, AI and edge data centers drive new load", "E23": "authors forecast grid-edge stress from EVs, trucks and data centers", "E24": "EV charging overheats distribution transformers", "E25": "coincident EV charging adds up to 1000 GW of peak", "E26": "truck depots need 50–75 MW and new substations", "E27": "rooftop PV and storage boom drives reverse flows on feeders", "E28": "German PV inverters trip and nearly black out the grid", "E29": "inverters erode inertia and fault current; grid forming unsolved", "E30": "IEEE and NASEM panels concede the grid is harder to control", "E31": "self-generation drives grid defection and a utility death spiral", "E32": "authors prescribe modular, interoperable, autonomous grid devices", "E33": "grid edge becomes the highest-stress part of the grid", "E34": "authors forecast utilities' next 20 years", "E35": "Texas winter storm: $9500/MWh and no way to island", "E36": "coal retired; gas bridges utilities to the 2030 target", "E37": "interconnection queues pass 2000 GW and 4+ years", "E38": "transmission grows 0.25% a year, far below need", "E39": "transmission misses the 57% expansion needed", "E40": "BIL, IRA and CHIPS commit >$555B; record private capital", "E41": "utilities restrict PV and bar behind-the-meter grid services", "E42": "125M EVs and 1000 GW of solar on the US grid", "E43": "grid forming at scale still 10+ years away", "E44": "utilities stay incremental and centralized (R&D <0.1% of revenue)", "E45": "data centers and logistics hubs build their own generation", "E46": "800+ GW of generation built at the grid edge", "E47": "authors lay out four grid scenarios for 2040", "E48": "autonomous grid power-electronics devices exist only in labs", "E49": "grid VC boom and bust ($25B → $0.5B)", "E50": "authors warn of a chaotic transition and prescribe augmenting the grid", "E51": "grid fails in extreme-weather corner cases", "E52": "chaotic transition stretches to 50+ years", "E53": "transformers retrofitted with converters and storage for grid forming", "E54": "authors set the FREE North Star and project costs", "E55": "PV under $5/MWh and storage under $80/kWh", "E56": "EVs hold 9000 GWh and 25,000 GW of inverters", "E57": "FREE 2040: clean, resilient grid ecosystem", "E58": "FERC Order 2023 targets the interconnection backlog", "E59": "authors conclude the transition will happen, driven by economics", "T1": "2023 (time of writing)", "T2": "by 2040", "T3": "2000", "T4": "first two decades (2000–2020)", "T5": "2021", "T6": "1990s", "T7": "the 2010s", "T8": "2003–2004", "T9": "2008", "T10": "2017", "T11": "by 2030", "T12": "2022", "T13": "by 2035", "T14": "beyond 2040"}};
+
+const KIND = { definition:"def", axiom:"axiom", proposition:"prop", corollary:"coroll" };
+const PARTS = Object.keys(DATA.metadata.parts);
+
+// ── languages ───────────────────────────────────────────────────────────────
+// metadata.languages = ["en", "es"]: the first is the language of the base fields; the others
+// come from element.i18n[lang].{statement,proof,scholium}, metadata.i18n[lang].{title,…,parts},
+// and flag["note_" + lang]. Missing entries fall back to the base text.
+const LANGS = DATA.metadata.languages || ["en"];
+const UI = {
+  en: { all: "All", def: "Definition", axiom: "Axiom", prop: "Proposition", coroll: "Corollary",
+    defs: "definitions", axioms: "axioms", props: "propositions", colls: "corollaries",
+    layout: "Layout", byPart: "By Part", order: "Demonstration order", fit: "Fit", light: "Light", dark: "Dark",
+    filter: "Filter…", flagged: "Flagged only", demo: "Demonstration", scholium: "Scholium", restsOn: "Rests on",
+    usedBy: "Used by", nothing: "Nothing further is demonstrated from this.", trace: "Trace", ancestry: "Ancestry",
+    conseq: "Consequences", method: "Method", conclusions: "Conclusions — nothing further rests on these",
+    hint: "Select any element to read its statement, its demonstration, the source passage that grounds it, and the narrative events it corresponds to. Double-click to trace everything it rests on.",
+    defsAx: "Definitions &amp; Axioms", propsGrp: "Propositions", noMatch: "No matching elements", inSource: "In the source",
+    elements: "elements", deps: "dependencies", weak: "Weakly supported", contradiction: "Contradiction",
+    inTension: "In tension with", flaggedGrp: "Flagged", narr: "Narrative events (Text2Story)",
+    alsoRests: "Also rests on, in", notShown: "(not shown)", theSource: "the source",
+    legend: "○ Proposition &nbsp;◇ Corollary &nbsp;▢ Definition &nbsp;▭ Axiom",
+    legendFlags: `<span class="flagmark">dashed red ring</span>: weakly supported · <span class="flagmark">solid red ring</span>: part of a contradiction`,
+    help: "Hover: neighbours · Click: select · Double-click: trace ancestry · Drag/scroll: pan/zoom",
+    feed: (n, k, nf) => `${n} element${n !== 1 ? "s" : ""} feed into this ${k.toLowerCase()}, ${nf} of them definitions or axioms.`,
+    follow: (n, k) => `${n} element${n !== 1 ? "s" : ""} follow from this ${k.toLowerCase()}, directly or indirectly.` },
+  es: { all: "Todas", def: "Definición", axiom: "Axioma", prop: "Proposición", coroll: "Corolario",
+    defs: "definiciones", axioms: "axiomas", props: "proposiciones", colls: "corolarios",
+    layout: "Disposición", byPart: "Por Parte", order: "Orden demostrativo", fit: "Ajustar", light: "Claro", dark: "Oscuro",
+    filter: "Filtrar…", flagged: "Solo marcados", demo: "Demostración", scholium: "Escolio", restsOn: "Se apoya en",
+    usedBy: "Se usa en", nothing: "Nada más se demuestra a partir de esto.", trace: "Trazar", ancestry: "Ascendencia",
+    conseq: "Consecuencias", method: "Método", conclusions: "Conclusiones — nada más se apoya en ellas",
+    hint: "Seleccione cualquier elemento para leer su enunciado, su demostración y el pasaje del texto que lo funda. Doble clic para trazar todo aquello en que se apoya.",
+    defsAx: "Definiciones y Axiomas", propsGrp: "Proposiciones", noMatch: "Ningún elemento coincide", inSource: "En la fuente",
+    elements: "elementos", deps: "dependencias", weak: "Débilmente fundada", contradiction: "Contradicción",
+    inTension: "En tensión con", flaggedGrp: "Marcados", narr: "Eventos narrativos (Text2Story)",
+    alsoRests: "También se apoya, en", notShown: "(no se muestra)", theSource: "la fuente",
+    legend: "○ Proposición &nbsp;◇ Corolario &nbsp;▢ Definición &nbsp;▭ Axioma",
+    legendFlags: `<span class="flagmark">anillo rojo punteado</span>: débilmente fundada · <span class="flagmark">anillo rojo continuo</span>: parte de una contradicción`,
+    help: "Pasar el cursor: vecinos · Clic: seleccionar · Doble clic: trazar ascendencia · Arrastrar/rueda: mover/zoom",
+    feed: (n, k, nf) => `${n} elemento${n !== 1 ? "s" : ""} alimentan este elemento (${k.toLowerCase()}), ${nf} de ellos definiciones o axiomas.`,
+    follow: (n, k) => `${n} elemento${n !== 1 ? "s" : ""} se siguen de este elemento (${k.toLowerCase()}), directa o indirectamente.` },
+};
+let LANG = LANGS[0];  // set at start-up from localStorage or metadata.default_language
+const T = k => (UI[LANG] || UI.en)[k] ?? UI.en[k];
+const KL = type => T(type);                                   // kind label
+const tx = (n, f) => (LANG !== LANGS[0] && n.i18n && n.i18n[LANG] && n.i18n[LANG][f] != null) ? n.i18n[LANG][f] : n[f];
+const MD = f => { const i = DATA.metadata.i18n && DATA.metadata.i18n[LANG]; return i && i[f] != null && LANG !== LANGS[0] ? i[f] : DATA.metadata[f]; };
+const PM = P => { const i = DATA.metadata.i18n && DATA.metadata.i18n[LANG];
+  return { ...DATA.metadata.parts[P], ...(LANG !== LANGS[0] && i && i.parts && i.parts[P] || {}) }; };
+const flagNote = f => (LANG !== LANGS[0] && f["note_" + LANG]) || f.note;
+const NS = "http://www.w3.org/2000/svg";
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;" }[c]));
+
+// ── graph from data ─────────────────────────────────────────────────────────
+const nodes = DATA.elements.map(e => ({ ...e, type: KIND[e.kind] }));
+const byId = Object.fromEntries(nodes.map(n => [n.id, n]));
+const edges = [];
+nodes.forEach(n => (n.parent || []).forEach(p => edges.push([p, n.id])));
+const parentsOf = id => byId[id].parent || [];
+const childrenOf = {}; nodes.forEach(n => childrenOf[n.id] = []);
+edges.forEach(([a, b]) => childrenOf[a].push(b));
+const isFoundation = n => n.type === "def" || n.type === "axiom";
+const HAS_FLAGS = nodes.some(n => n.flag);
+// Contradiction pairs (deduplicated), drawn as red dashed lines.
+const tensions = [];
+nodes.forEach(n => n.flag && (n.flag.with || []).forEach(m => {
+  if (byId[m] && !tensions.some(([a, b]) => (a === m && b === n.id))) tensions.push([n.id, m]); }));
+
+function closure(id, next) {
+  const ns = new Set([id]), es = new Set(), q = [id];
+  while (q.length) {
+    const cur = q.shift();
+    for (const m of next(cur)) {
+      es.add(next === parentsOf ? m + ">" + cur : cur + ">" + m);
+      if (!ns.has(m)) { ns.add(m); q.push(m); }
+    }
+  }
+  return { ns, es };
+}
+
+// ── layouts ─────────────────────────────────────────────────────────────────
+// Longest-path depth over the given parent filter; foundations sit at depth 0.
+function depths(useParent) {
+  const d = {};
+  const get = id => {
+    if (d[id] !== undefined) return d[id];
+    const ps = parentsOf(id).filter(p => useParent(p, id));
+    return d[id] = ps.length ? 1 + Math.max(...ps.map(get)) : 0;
+  };
+  nodes.forEach(n => get(n.id));
+  return d;
+}
+// Order each row by the barycentre of its neighbours, a few sweeps.
+function orderRows(rows, X, gap) {
+  const place = r => { const w = (r.length - 1) * gap; r.forEach((id, i) => X[id] = X.base(id) - w / 2 + i * gap); };
+  rows.forEach(place);
+  for (let it = 0; it < 6; it++) rows.forEach(r => {
+    const bc = id => { const nb = parentsOf(id).concat(childrenOf[id]).filter(m => X[m] !== undefined);
+      return nb.length ? nb.reduce((s, m) => s + X[m], 0) / nb.length : X[id]; };
+    r.sort((a, b) => bc(a) - bc(b)); place(r);
+  });
+}
+function layoutByPart() {
+  // Parts as columns, I → V; inside a column, rows by depth over same-part parents only.
+  // Foundations are wrapped into rows of at most WRAP so no column grows too wide.
+  const d = depths((p, id) => byId[p].part === byId[id].part);
+  const pos = {}, GAP = 78, ROW = 92, COLGAP = 110, WRAP = 3;
+  let x0 = 0; const colCentre = {};
+  PARTS.forEach(P => {
+    const ids = nodes.filter(n => n.part === P).map(n => n.id);
+    const found = ids.filter(id => d[id] === 0), rest = ids.filter(id => d[id] > 0);
+    const rows = [];
+    for (let i = 0; i < found.length; i += WRAP) rows.push(found.slice(i, i + WRAP));
+    const maxD = Math.max(0, ...rest.map(id => d[id]));
+    for (let k = 1; k <= maxD; k++) rows.push(rest.filter(id => d[id] === k));
+    const width = (Math.max(...rows.map(r => r.length)) - 1) * GAP;
+    colCentre[P] = x0 + width / 2;
+    const X = { base: () => colCentre[P] };
+    orderRows(rows, X, GAP);
+    rows.forEach((r, k) => r.forEach(id => pos[id] = { x: X[id], y: k * ROW }));
+    x0 += width + COLGAP;
+  });
+  return { pos, bands: PARTS.map(P => ({ P, x: colCentre[P] })) };
+}
+function layoutOrder() {
+  // One global DAG, top to bottom; foundations pulled down to just above their first use.
+  const d = depths(() => true);
+  nodes.filter(n => isFoundation(n) && !parentsOf(n.id).length).forEach(n => {
+    const ch = childrenOf[n.id]; if (ch.length) d[n.id] = Math.min(...ch.map(c => d[c])) - 1;
+  });
+  const maxD = Math.max(...Object.values(d));
+  const rows = Array.from({ length: maxD + 1 }, (_, k) =>
+    nodes.filter(n => d[n.id] === k).sort((a, b) => PARTS.indexOf(a.part) - PARTS.indexOf(b.part)).map(n => n.id));
+  const X = { base: () => 0 }, pos = {};
+  orderRows(rows, X, 84);
+  rows.forEach((r, k) => r.forEach(id => pos[id] = { x: X[id], y: k * 100 }));
+  return { pos, bands: [] };
+}
+const LAYOUTS = { parts: layoutByPart(), order: layoutOrder() };
+
+// ── state ───────────────────────────────────────────────────────────────────
+const S = { layout: "parts", hover: null, sel: null, trace: null, part: "ALL", q: "", flagsOnly: false,
+  tf: { x: 0, y: 0, k: 1 } };
+
+// ── rendering ───────────────────────────────────────────────────────────────
+const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+// A Part may carry its own colour ({light, dark}) in metadata; otherwise the --I…--V tokens.
+const pc = P => { const c = DATA.metadata.parts[P] && DATA.metadata.parts[P].color;
+  return c ? c[document.documentElement.dataset.theme === "light" ? "light" : "dark"] : css("--" + P); };
+const SRC = k => (DATA.metadata.sources || {})[k || "_"] || {};
+const el = (tag, attrs, parent) => { const e = document.createElementNS(NS, tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; };
+
+function buildDefs() {
+  const defs = $("defs"); defs.innerHTML = "";
+  PARTS.concat(["dim"]).forEach(P => {
+    const m = el("marker", { id: "arr-" + P, markerWidth: 7, markerHeight: 7, refX: 6, refY: 3, orient: "auto" }, defs);
+    el("path", { d: "M0,0 L0,6 L7,3z", fill: P === "dim" ? css("--dim") : pc(P), opacity: P === "dim" ? 1 : 0.75 }, m);
+  });
+}
+const R = { def: 20, axiom: 20, prop: 17, coroll: 14 };
+function shape(n, g) {
+  const r = R[n.type];
+  if (n.type === "coroll") return el("polygon", { points: `0,${-r} ${r},0 0,${r} ${-r},0` }, g);
+  if (n.type === "def") return el("rect", { x: -r, y: -r, width: 2 * r, height: 2 * r, rx: 3 }, g);
+  if (n.type === "axiom") return el("rect", { x: -r * 1.45, y: -r * 0.75, width: r * 2.9, height: r * 1.5, rx: 3 }, g);
+  return el("circle", { r }, g);
+}
+const nodeEls = {}, edgeEls = [], tensionEls = [];
+function buildGraph() {
+  const eg = $("edges"), ng = $("nodes");
+  edges.forEach(([a, b]) => edgeEls.push({ a, b, path: el("path", { class: "edge" }, eg) }));
+  tensions.forEach(([a, b]) => tensionEls.push({ a, b, line: el("line", { "stroke-dasharray": "6 4", "stroke-width": 1.6 }, $("tension")) }));
+  nodes.forEach(n => {
+    const g = el("g", { class: "node" }, ng);
+    // Flag halo: dashed for weakly supported, solid for contradiction.
+    const halo = n.flag ? el("circle", { r: (n.type === "axiom" ? R[n.type] * 1.45 : R[n.type] * 1.35) + 6, fill: "none",
+      "stroke-width": n.flag.kind === "contradiction" ? 2.6 : 2, "stroke-dasharray": n.flag.kind === "contradiction" ? "" : "4 3" }, g) : null;
+    const s = shape(n, g);
+    const t = el("text", { "text-anchor": "middle", dy: "0.35em" }, g);
+    // "I.P2.C1" → "I.2c1"; a source prefix becomes a lower-case initial: "E40:III.P5" → "eIII.5".
+    t.textContent = n.id.replace(/^([A-Z])[A-Z0-9]*:/, (m, c) => c.toLowerCase())
+      .replace(/^([a-z]?[IV]+)\.P(\d)/, "$1.$2").replace(/\.C(\d)$/, "c$1");
+    g.addEventListener("pointerenter", ev => { S.hover = n.id; paint(); showTip(n, ev); });
+    g.addEventListener("pointerleave", () => { S.hover = null; paint(); $("tip").style.display = "none"; });
+    g.addEventListener("click", ev => { ev.stopPropagation(); select(n.id); });
+    g.addEventListener("dblclick", ev => { ev.stopPropagation(); traceToggle(n.id, "up"); });
+    nodeEls[n.id] = { g, s, t, halo };
+  });
+}
+function geometry() {
+  const { pos, bands } = LAYOUTS[S.layout];
+  const lg = $("labels"); lg.innerHTML = "";
+  bands.forEach(b => {
+    const m = PM(b.P);
+    const t = el("text", { x: b.x, y: -58, "text-anchor": "middle", "data-part": b.P,
+      style: "font-size:15px;letter-spacing:.14em;text-transform:uppercase" }, lg);
+    t.textContent = m.label;
+    const s = el("text", { x: b.x, y: -40, "text-anchor": "middle", "data-part": b.P,
+      style: "font-size:12px;font-style:italic;opacity:.75" }, lg);
+    s.textContent = m.subtitle;
+  });
+  nodes.forEach(n => nodeEls[n.id].g.setAttribute("transform", `translate(${pos[n.id].x},${pos[n.id].y})`));
+  edgeEls.forEach(e => {
+    const p = pos[e.a], q = pos[e.b];
+    const dx = q.x - p.x, dy = q.y - p.y, len = Math.hypot(dx, dy) || 1;
+    const ra = R[byId[e.a].type] + 2, rb = R[byId[e.b].type] + 4;
+    const x1 = p.x + dx / len * ra, y1 = p.y + dy / len * ra, x2 = q.x - dx / len * rb, y2 = q.y - dy / len * rb;
+    const bend = Math.min(60, len * 0.12);
+    const cx = (x1 + x2) / 2 - dy / len * bend, cy = (y1 + y2) / 2 + dx / len * bend;
+    e.path.setAttribute("d", `M${x1},${y1} Q${cx},${cy} ${x2},${y2}`);
+  });
+  tensionEls.forEach(e => { const p = pos[e.a], q = pos[e.b];
+    Object.entries({ x1: p.x, y1: p.y, x2: q.x, y2: q.y }).forEach(([k, v]) => e.line.setAttribute(k, v)); });
+}
+function visible(n) {
+  if (S.part !== "ALL" && n.part !== S.part) return false;
+  if (S.flagsOnly && !n.flag) return false;
+  if (!S.q) return true;
+  const q = S.q.toLowerCase();
+  return n.id.toLowerCase().includes(q) || tx(n, "statement").toLowerCase().includes(q);
+}
+function paint() {
+  const focus = S.hover || S.sel;
+  let ns = null, es = null;
+  if (S.trace) ({ ns, es } = S.trace);
+  else if (focus) {
+    ns = new Set([focus, ...parentsOf(focus), ...childrenOf[focus]]);
+    es = new Set([...parentsOf(focus).map(p => p + ">" + focus), ...childrenOf[focus].map(c => focus + ">" + c)]);
+  }
+  nodes.forEach(n => {
+    const { g, s, t } = nodeEls[n.id];
+    const on = visible(n) && (!ns || ns.has(n.id));
+    const c = pc(n.part), isF = n.id === focus || (S.trace && n.id === S.trace.root);
+    s.setAttribute("fill", isF ? c : (isFoundation(n) ? css("--nodebox") : css("--node")));
+    s.setAttribute("stroke", c);
+    s.setAttribute("stroke-width", isF ? 2.5 : 1.4);
+    t.setAttribute("fill", isF ? css("--bg") : c);
+    if (nodeEls[n.id].halo) nodeEls[n.id].halo.setAttribute("stroke", css("--flag"));
+    g.style.opacity = on ? 1 : 0.13;
+  });
+  tensionEls.forEach(e => {
+    const vis = visible(byId[e.a]) && visible(byId[e.b]);
+    const hi = focus && (focus === e.a || focus === e.b);
+    e.line.setAttribute("stroke", css("--flag"));
+    e.line.setAttribute("opacity", !vis ? 0.04 : hi || S.flagsOnly ? 0.9 : (ns ? 0.08 : 0.35));
+  });
+  edgeEls.forEach(e => {
+    const key = e.a + ">" + e.b;
+    const vis = visible(byId[e.a]) && visible(byId[e.b]);
+    const hi = es && es.has(key);
+    const P = byId[e.a].part;
+    e.path.setAttribute("stroke", hi ? pc(P) : css(es ? "--dim" : "--t6"));
+    e.path.setAttribute("stroke-width", hi ? 1.8 : 0.9);
+    e.path.setAttribute("opacity", !vis ? 0.05 : hi ? 0.95 : es ? 0.25 : 0.55);
+    e.path.setAttribute("marker-end", `url(#arr-${hi ? P : "dim"})`);
+  });
+  document.querySelectorAll("#labels text").forEach(t => t.setAttribute("fill", pc(t.dataset.part)));
+  document.querySelectorAll(".item").forEach(it => it.classList.toggle("sel", it.dataset.id === S.sel));
+}
+function showTip(n, ev) {
+  const tip = $("tip"), r = $("stage").getBoundingClientRect();
+  tip.innerHTML = `<b style="color:${pc(n.part)}">${n.id}</b> · ${KL(n.type)}` +
+    (n.flag ? ` · <span class="flagmark">${T(n.flag.kind === "contradiction" ? "contradiction" : "weak")}</span>` : "") +
+    `<br>${esc(tx(n, "statement"))}`;
+  tip.style.display = "block";
+  tip.style.left = Math.min(ev.clientX - r.left + 14, r.width - 330) + "px";
+  tip.style.top = (ev.clientY - r.top + 14) + "px";
+}
+
+// ── selection & detail panel ────────────────────────────────────────────────
+function select(id) {
+  S.sel = S.sel === id && !S.trace ? null : id; S.trace = null; paint(); detail();
+}
+function traceToggle(id, dir) {
+  if (S.trace && S.trace.root === id && S.trace.dir === dir) S.trace = null;
+  else { const c = closure(id, dir === "up" ? parentsOf : m => childrenOf[m]); S.trace = { ...c, root: id, dir }; }
+  S.sel = id; paint(); detail();
+}
+const refLink = id => `<span class="ref" data-ref="${id}" style="color:${pc(byId[id].part)}">${id}</span>`;
+const linkify = s => esc(s).replace(/(?<![\w:·])(?:[A-Z][A-Z0-9]*:)?(?:I|II|III|IV|V)\.(?:[DAP]\d+)(?:\.C\d+)?(?![\w·])/g, m => byId[m] ? refLink(m) : m);
+function flagBox(n) {
+  if (!n.flag) return "";
+  const w = (n.flag.with || []).filter(m => byId[m]);
+  return `<div class="flagbox"><b>⚠ ${T(n.flag.kind === "contradiction" ? "contradiction" : "weak")}</b>${esc(flagNote(n.flag))}` +
+    (w.length ? `<div class="with">${T("inTension")}: ${w.map(refLink).join(", ")}</div>` : "") + `</div>`;
+}
+const li = id => `<li>${refLink(id)}${byId[id].flag ? ` <span class="flagmark">⚠</span>` : ""} ${esc(tx(byId[id], "statement"))}</li>`;
+function detail() {
+  const box = $("right");
+  if (!S.sel) {
+    const flagged = nodes.filter(n => n.flag);
+    box.innerHTML = `<div class="kind">${T("method")}</div>
+      <p class="empty">${esc(MD("method"))}</p>
+      <p class="empty">${T("hint")}</p>
+      ${flagged.length ? `<h3 class="flagmark">${T("flaggedGrp")} (${flagged.length})</h3><ul>${flagged.map(n => li(n.id)).join("")}</ul>` : ""}
+      <h3>${T("conclusions")}</h3><ul>${nodes.filter(n => !childrenOf[n.id].length && !isFoundation(n))
+        .map(n => li(n.id)).join("")}</ul>`;
+    return bindRefs(box);
+  }
+  const n = byId[S.sel], P = PM(n.part);
+  const kids = childrenOf[n.id];
+  const NL = NARRATIVE[n.src || "_"] || {};
+  const narr = (n.narrative || []).filter(e => NL[e]);
+  const proof = tx(n, "proof"), schol = tx(n, "scholium");
+  let h = `<div class="kind" style="color:${pc(n.part)}">${P.label} · ${esc(P.subtitle)}</div>
+    <h2 style="color:${pc(n.part)}">${KL(n.type)} ${n.id}</h2>
+    <div class="stmt">${esc(tx(n, "statement"))}</div>` + flagBox(n);
+  if (proof) h += `<h3>${T("demo")}</h3><div class="proof">${linkify(proof)}</div>`;
+  if (schol) h += `<h3>${T("scholium")}</h3><div class="proof">${esc(schol)}</div>`;
+  h += `<h3>${esc(SRC(n.src).label || MD("source_label") || T("inSource"))}${n.ref ? ` · ${esc(n.ref)}` : ""}</h3><blockquote>“${esc(n.source)}”</blockquote>`;
+  if (n.parent && n.parent.length) h += `<h3>${T("restsOn")}</h3><ul>${n.parent.map(li).join("")}</ul>`;
+  if (n.external_parents && n.external_parents.length) h += `<h3>${T("alsoRests")} ${esc(SRC(n.src).title || T("theSource"))} ${T("notShown")}</h3>
+    <ul>${n.external_parents.map(p => `<li><span class="id">${esc(p.id)}</span>${esc(p.statement)}</li>`).join("")}</ul>`;
+  h += `<h3>${T("usedBy")}</h3>` + (kids.length ? `<ul>${kids.map(li).join("")}</ul>`
+       : `<div class="empty">${T("nothing")}</div>`);
+  if (narr.length) h += `<h3>${T("narr")}</h3><div class="chips">${narr.map(e => `<span class="chip">${e} · ${esc(NL[e])}</span>`).join("")}</div>`;
+  h += `<h3>${T("trace")}</h3><div style="display:flex;gap:6px">
+      <button class="btn ${S.trace && S.trace.dir === "up" ? "on" : ""}" id="tUp">${T("ancestry")}</button>
+      <button class="btn ${S.trace && S.trace.dir === "down" ? "on" : ""}" id="tDown">${T("conseq")}</button></div>`;
+  if (S.trace) {
+    const f = [...S.trace.ns].filter(id => id !== n.id);
+    const nf = f.filter(id => isFoundation(byId[id])).length;
+    h += `<div class="trace">${S.trace.dir === "up" ? T("feed")(f.length, KL(n.type), nf) : T("follow")(f.length, KL(n.type))}</div>`;
+  }
+  box.innerHTML = h;
+  $("tUp").onclick = () => traceToggle(n.id, "up");
+  $("tDown").onclick = () => traceToggle(n.id, "down");
+  bindRefs(box);
+}
+function bindRefs(box) {
+  box.querySelectorAll("[data-ref]").forEach(s => s.onclick = () => { focusOn(s.dataset.ref); select(s.dataset.ref); });
+}
+
+// ── contents ────────────────────────────────────────────────────────────────
+function contents() {
+  const box = $("contents"); let h = "";
+  PARTS.forEach(P => {
+    const ns = nodes.filter(n => n.part === P && visible(n));
+    if (!ns.length) return;
+    const meta = PM(P);
+    h += `<div class="ptitle" style="color:${pc(P)}">${meta.label} <span class="psub">${esc(meta.subtitle)}</span></div>`;
+    const f = ns.filter(isFoundation), p = ns.filter(n => !isFoundation(n));
+    const row = n => { const s = tx(n, "statement");
+      return `<div class="item ${n.type === "coroll" ? "c" : ""}" data-id="${n.id}"><span class="id" style="color:${pc(P)}">${n.id}</span><span>${esc(s.length > 90 ? s.slice(0, 88) + "…" : s)}</span>${n.flag ? `<span class="fl" title="${T(n.flag.kind === "contradiction" ? "contradiction" : "weak")}">⚠</span>` : ""}</div>`; };
+    if (f.length) h += `<div class="grp">${T("defsAx")}</div>` + f.map(row).join("");
+    if (p.length) h += `<div class="grp">${T("propsGrp")}</div>` + p.map(row).join("");
+  });
+  box.innerHTML = h || `<div class="empty">${T("noMatch")}</div>`;
+  box.querySelectorAll(".item").forEach(it => it.onclick = () => { focusOn(it.dataset.id); select(it.dataset.id); });
+  paint();
+}
+
+// ── pan / zoom ──────────────────────────────────────────────────────────────
+const applyTf = () => $("vp").setAttribute("transform", `translate(${S.tf.x},${S.tf.y}) scale(${S.tf.k})`);
+function fit() {
+  const { pos } = LAYOUTS[S.layout], r = $("svg").getBoundingClientRect();
+  const xs = Object.values(pos).map(p => p.x), ys = Object.values(pos).map(p => p.y);
+  if (LAYOUTS[S.layout].bands.length) ys.push(-70); // room for the Part labels
+  const w = Math.max(...xs) - Math.min(...xs) + 120, h = Math.max(...ys) - Math.min(...ys) + 120;
+  const k = Math.min(r.width / w, r.height / h, 1.6);
+  S.tf = { k, x: r.width / 2 - k * (Math.min(...xs) + Math.max(...xs)) / 2, y: r.height / 2 - k * (Math.min(...ys) + Math.max(...ys)) / 2 };
+  applyTf();
+}
+function focusOn(id) {
+  const p = LAYOUTS[S.layout].pos[id], r = $("svg").getBoundingClientRect();
+  S.tf.x = r.width / 2 - S.tf.k * p.x; S.tf.y = r.height / 2 - S.tf.k * p.y; applyTf();
+}
+(function panZoom() {
+  const svg = $("svg"); let drag = null, moved = false;
+  svg.addEventListener("pointerdown", e => { if (e.target.closest(".node")) return;
+    drag = { x: e.clientX, y: e.clientY, tx: S.tf.x, ty: S.tf.y }; moved = false; svg.setPointerCapture(e.pointerId); svg.classList.add("dragging"); });
+  svg.addEventListener("pointermove", e => { if (!drag) return;
+    const dx = e.clientX - drag.x, dy = e.clientY - drag.y; if (Math.abs(dx) + Math.abs(dy) > 3) moved = true;
+    S.tf.x = drag.tx + dx; S.tf.y = drag.ty + dy; applyTf(); });
+  svg.addEventListener("pointerup", () => { if (drag && !moved) { S.sel = null; S.trace = null; paint(); detail(); }
+    drag = null; svg.classList.remove("dragging"); });
+  svg.addEventListener("wheel", e => { e.preventDefault();
+    const r = svg.getBoundingClientRect(), mx = e.clientX - r.left, my = e.clientY - r.top;
+    const k = Math.max(0.15, Math.min(4, S.tf.k * Math.exp(-e.deltaY * 0.0015)));
+    S.tf.x = mx - (mx - S.tf.x) * k / S.tf.k; S.tf.y = my - (my - S.tf.y) * k / S.tf.k; S.tf.k = k; applyTf(); }, { passive: false });
+})();
+
+// ── controls ────────────────────────────────────────────────────────────────
+function staticText() {
+  document.documentElement.lang = LANG;
+  $("who").textContent = MD("source");
+  $("title").textContent = MD("title");
+  $("subtitle").textContent = MD("subtitle");
+  document.title = MD("title");
+  $("layoutLbl").textContent = T("layout");
+  document.querySelector('[data-layout="parts"]').textContent = T("byPart");
+  document.querySelector('[data-layout="order"]').textContent = T("order");
+  $("fit").textContent = T("fit");
+  $("theme").textContent = document.documentElement.dataset.theme === "dark" ? T("light") : T("dark");
+  $("flagsOnly").textContent = T("flagged") + ` (${nodes.filter(n => n.flag).length})`;
+  $("filter").placeholder = T("filter");
+  $("partBtns").querySelector('[data-part="ALL"]').textContent = T("all");
+  $("legend").innerHTML = T("legend") + (HAS_FLAGS ? "<br>" + T("legendFlags") : "") + "<br>" + T("help");
+  const cnt = k => nodes.filter(n => n.type === k).length;
+  $("stats").textContent = `${nodes.length} ${T("elements")} · ${edges.length} ${T("deps")} · ` +
+    `${cnt("def")} ${T("defs")}, ${cnt("axiom")} ${T("axioms")}, ${cnt("prop")} ${T("props")}, ${cnt("coroll")} ${T("colls")}`;
+  $("langBtns").querySelectorAll("button").forEach(b => b.classList.toggle("on", b.dataset.lang === LANG));
+}
+$("partBtns").innerHTML = ["ALL", ...PARTS].map(P => `<button class="btn ${P === "ALL" ? "on" : ""}" data-part="${P}"
+  >${P}</button>`).join("");
+const tintPartBtns = () => $("partBtns").querySelectorAll("button[data-part]").forEach(b => {
+  if (b.dataset.part !== "ALL") b.style.color = b.classList.contains("on") ? "" : pc(b.dataset.part); });
+$("partBtns").querySelectorAll("button").forEach(b => b.onclick = () => {
+  S.part = b.dataset.part;
+  $("partBtns").querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b)); tintPartBtns(); contents(); });
+$("filter").oninput = e => { S.q = e.target.value.trim(); contents(); };
+document.querySelectorAll("[data-layout]").forEach(b => b.onclick = () => {
+  S.layout = b.dataset.layout; document.querySelectorAll("[data-layout]").forEach(x => x.classList.toggle("on", x === b));
+  geometry(); fit(); });
+$("fit").onclick = fit;
+if (HAS_FLAGS) {
+  $("flagsOnly").style.display = "";
+  $("flagsOnly").onclick = () => { S.flagsOnly = !S.flagsOnly; $("flagsOnly").classList.toggle("on", S.flagsOnly); contents(); };
+}
+if (LANGS.length > 1) {
+  $("langBtns").style.display = "inline-flex"; $("langBtns").style.gap = "2px";
+  $("langBtns").innerHTML = LANGS.map(l => `<button class="btn" data-lang="${l}">${l.toUpperCase()}</button>`).join("");
+  $("langBtns").querySelectorAll("button").forEach(b => b.onclick = () => setLang(b.dataset.lang));
+}
+function setLang(l) {
+  LANG = LANGS.includes(l) ? l : LANGS[0];
+  try { localStorage.setItem("ethica-lang", LANG); } catch (e) {}
+  staticText(); geometry(); paint(); contents(); detail();
+}
+function setTheme(t) {
+  document.documentElement.dataset.theme = t;
+  try { localStorage.setItem("ethica-theme", t); } catch (e) {}
+  buildDefs(); tintPartBtns(); staticText(); paint(); contents(); detail();
+}
+$("theme").onclick = () => setTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark");
+document.addEventListener("keydown", e => { if (e.key === "Escape") { S.sel = null; S.trace = null; paint(); detail(); } });
+
+let saved = null, savedLang = null;
+try { saved = localStorage.getItem("ethica-theme"); savedLang = localStorage.getItem("ethica-lang"); } catch (e) {}
+document.documentElement.dataset.theme = saved || "light";
+LANG = LANGS.includes(savedLang) ? savedLang : (DATA.metadata.default_language || LANGS[0]);
+buildGraph(); geometry(); setTheme(document.documentElement.dataset.theme); fit();
+window.addEventListener("resize", fit);
+</script>
+</body>
+</html>

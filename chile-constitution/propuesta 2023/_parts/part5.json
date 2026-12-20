@@ -1,0 +1,653 @@
+[
+ {
+  "id": "V.D1",
+  "part": "V",
+  "kind": "definition",
+  "number": 1,
+  "ref": "Art. 114 N° 1",
+  "statement": "By the Armed Forces, I mean the Army, the Navy and the Air Force, and only these, dependent on the ministry in charge of National Defence.",
+  "proof": null,
+  "parent": null,
+  "source": "Las Fuerzas Armadas están constituidas única y exclusivamente por el Ejército, la Armada y la Fuerza Aérea",
+  "narrative": []
+ },
+ {
+  "id": "V.D2",
+  "part": "V",
+  "kind": "definition",
+  "number": 2,
+  "ref": "Art. 117 N° 1",
+  "statement": "By the Forces of Order and Public Security, I mean Carabineros de Chile and the Investigations Police (PDI), and only these, directly dependent on the ministry in charge of Public Security.",
+  "proof": null,
+  "parent": null,
+  "source": "Las Fuerzas de Orden y Seguridad Pública están constituidas única y exclusivamente por Carabineros de Chile y la Policía de Investigaciones de Chile",
+  "narrative": []
+ },
+ {
+  "id": "V.D3",
+  "part": "V",
+  "kind": "definition",
+  "number": 3,
+  "ref": "Art. 131",
+  "statement": "By the regional government, I mean the public-law legal person with its own patrimony, formed by the regional governor and the Regional Council, in which the government and administration of each region reside, and whose object is the region's economic, social and cultural development.",
+  "proof": null,
+  "parent": null,
+  "source": "El gobierno regional es una persona jurídica de derecho público y con patrimonio propio, que tiene por objeto el desarrollo económico, social y cultural de la región",
+  "narrative": []
+ },
+ {
+  "id": "V.D4",
+  "part": "V",
+  "kind": "definition",
+  "number": 4,
+  "ref": "Art. 136",
+  "statement": "By a municipality, or local government, I mean the autonomous public-law corporation, with legal personality and its own patrimony, formed by the mayor and the Municipal Council, whose object is to meet the needs of the local community and secure its participation in the commune's development.",
+  "proof": null,
+  "parent": null,
+  "source": "Las municipalidades son corporaciones autónomas de derecho público, con personalidad jurídica y patrimonio propio",
+  "narrative": []
+ },
+ {
+  "id": "V.D5",
+  "part": "V",
+  "kind": "definition",
+  "number": 5,
+  "ref": "Art. 144 N° 1",
+  "statement": "By the President's representatives in the territory, I mean the natural and immediate representatives of the President of the Republic in each region and province, appointed and removed by the President and acting under the laws and the President's orders and instructions.",
+  "proof": null,
+  "parent": null,
+  "source": "Existirán representantes naturales e inmediatos del Presidente de la República en las diversas regiones y provincias",
+  "narrative": [],
+  "scholium": "The proposal never calls them 'delegados'. The current Constitution names the regional one 'delegado presidencial regional'; the function is the same, the name is gone."
+ },
+ {
+  "id": "V.D6",
+  "part": "V",
+  "kind": "definition",
+  "number": 6,
+  "ref": "Art. 141 N° 1",
+  "statement": "The special territories are Rapa Nui and the Juan Fernández Archipelago.",
+  "proof": null,
+  "parent": null,
+  "source": "Son territorios especiales los correspondientes a Rapa Nui y el Archipiélago Juan Fernández.",
+  "narrative": []
+ },
+ {
+  "id": "V.D7",
+  "part": "V",
+  "kind": "definition",
+  "number": 7,
+  "ref": "Art. 207 N° 3",
+  "statement": "By sustainability, I mean the condition under which economic development yields a sustained and equitable improvement in people's quality of life, founded on appropriate measures of environmental conservation and protection, so as not to compromise the expectations of future generations.",
+  "proof": null,
+  "parent": null,
+  "source": "La sustentabilidad supone que el desarrollo económico requiere el mejoramiento sostenido y equitativo de la calidad de vida de las personas",
+  "narrative": []
+ },
+ {
+  "id": "V.A1",
+  "part": "V",
+  "kind": "axiom",
+  "number": 1,
+  "ref": "Art. 114 N° 3; Art. 117 N° 2",
+  "statement": "The armed bodies, military and police, are professional, hierarchical and disciplined institutions, and by essence obedient and non-deliberative.",
+  "proof": null,
+  "parent": null,
+  "source": "son instituciones profesionales, jerarquizadas, disciplinadas y por esencia obedientes y no deliberantes",
+  "narrative": []
+ },
+ {
+  "id": "V.A2",
+  "part": "V",
+  "kind": "axiom",
+  "number": 2,
+  "ref": "Art. 122 N° 1",
+  "statement": "The State holds the non-delegable monopoly of the use of force.",
+  "proof": null,
+  "parent": null,
+  "source": "El Estado tiene el monopolio indelegable del uso de la fuerza",
+  "narrative": []
+ },
+ {
+  "id": "V.A3",
+  "part": "V",
+  "kind": "axiom",
+  "number": 3,
+  "ref": "Art. 126 N° 1",
+  "statement": "The territory of the Republic is organized into regions, provinces, communes and special territories.",
+  "proof": null,
+  "parent": null,
+  "source": "El territorio de la República se organiza en regiones, provincias, comunas y territorios especiales.",
+  "narrative": []
+ },
+ {
+  "id": "V.A4",
+  "part": "V",
+  "kind": "axiom",
+  "number": 4,
+  "ref": "Art. 127 N° 2",
+  "statement": "The territory of the State is heterogeneous, and its regions and communes differ in their realities.",
+  "proof": null,
+  "parent": null,
+  "source": "El Estado reconoce la heterogeneidad de su territorio y de sus diversas regiones y comunas.",
+  "narrative": []
+ },
+ {
+  "id": "V.A5",
+  "part": "V",
+  "kind": "axiom",
+  "number": 5,
+  "ref": "Art. 206",
+  "statement": "Environmental protection, sustainability and development are oriented to the full exercise of persons' rights and to the care of nature and its biodiversity, with regard to present and future generations.",
+  "proof": null,
+  "parent": null,
+  "source": "La protección del medio ambiente, la sustentabilidad y el desarrollo están orientados al pleno ejercicio de los derechos de las personas",
+  "narrative": []
+ },
+ {
+  "id": "V.P1",
+  "part": "V",
+  "kind": "proposition",
+  "number": 1,
+  "ref": "Art. 114 N° 1",
+  "statement": "The Armed Forces exist for the defence of sovereignty, of the security of the Nation and of territorial integrity; the President conducts national defence and, in war, assumes supreme command of the Armed Forces.",
+  "proof": "The Armed Forces are the State's military bodies (V.D1). Sovereignty resides in the people of a single Nation (I.D5), and the State owes the population its security (I.P19). The force the State keeps under arms exists, then, to defend that sovereignty, that security and the territory over which both are exercised. Since the regime is presidential (I.A5), conducting that defence belongs to the President. Q.E.D.",
+  "parent": [
+   "V.D1",
+   "I.D5",
+   "I.P19",
+   "I.A5"
+  ],
+  "source": "Están destinadas a la defensa de la soberanía, de la seguridad de la Nación y de la integridad territorial",
+  "narrative": [],
+  "scholium": "The current Art. 101 says the Armed Forces 'existen para la defensa de la patria' and are 'esenciales para la seguridad nacional'. The proposal replaces the homeland with three named objects of defence."
+ },
+ {
+  "id": "V.P2",
+  "part": "V",
+  "kind": "proposition",
+  "number": 2,
+  "ref": "Art. 114 N° 2",
+  "statement": "In addition, the Armed Forces collaborate in national emergencies and catastrophes, in guarding the country's borders, and in international peace operations under international law, in conformity with the Constitution and the law.",
+  "proof": "The first end of the Armed Forces is the security of the Nation and its territory (V.P1), and the State's duty is the security of the population as a whole (I.P19). Catastrophes and unguarded borders threaten both, and peace abroad serves the Nation's security. Hence the same force collaborates in these tasks, always within the Constitution and the law. Q.E.D.",
+  "parent": [
+   "V.P1",
+   "I.P19"
+  ],
+  "source": "colaboran en situaciones de emergencia y catástrofes nacionales, en el resguardo de las fronteras del país",
+  "narrative": [],
+  "scholium": "'Colaboran' marks these tasks as subsidiary to defence. The stronger roles sit among the President's powers, not in this chapter. Art. 100 r) and Art. 113 let the President, by a reasoned supreme decree signed by the ministers of Public Security and Defence, put the Armed Forces in charge of protecting critical infrastructure under grave or imminent danger. The measure lasts 90 days, extendable with Congress's agreement, and the same power may be used to guard border zones. None of this requires a state of exception."
+ },
+ {
+  "id": "V.P3",
+  "part": "V",
+  "kind": "proposition",
+  "number": 3,
+  "ref": "Art. 114 N° 4; Art. 117 N° 3",
+  "statement": "Members of the armed bodies may not belong to political parties, unions, or organizations whose principles conflict with their character or functions; nor may they strike, bargain collectively or stand for elected office.",
+  "proof": "An armed body is by essence obedient and non-deliberative (V.A1). Party membership, unions, strikes and candidacies are forms of deliberation and of pressure on the authorities. And no institution may arrogate to itself the exercise of sovereignty (I.P8.C1), which an armed body taking political sides would do with its weapons behind it. Q.E.D.",
+  "parent": [
+   "V.A1",
+   "I.P8.C1"
+  ],
+  "source": "Tampoco podrán declararse en huelga, negociar colectivamente y postular a cargos de elección popular.",
+  "narrative": []
+ },
+ {
+  "id": "V.P4",
+  "part": "V",
+  "kind": "proposition",
+  "number": 4,
+  "ref": "Arts. 116, 120",
+  "statement": "The armed bodies are subordinate to the civil power. The President appoints the commanders-in-chief of the three branches and the General Director of Carabineros from among the five most senior generals, for four non-renewable years, and the Director General of the PDI from among the eight most senior police officers, for six non-renewable years. The President may call any of them to retirement before term by reasoned supreme decree.",
+  "proof": "Both kinds of force depend on a ministry (V.D1, V.D2), and the Government is presidential (I.A5); so their heads answer to the President. They are obedient (V.A1), and obedience is effective only if the superior can both choose the commander and remove him. Seniority lists and fixed, non-renewable terms keep the choice professional. Q.E.D.",
+  "parent": [
+   "V.D1",
+   "V.D2",
+   "V.A1",
+   "I.A5"
+  ],
+  "source": "podrá llamar a retiro a los comandantes en jefe del Ejército, de la Armada y de la Fuerza Aérea",
+  "narrative": [],
+  "scholium": "Three changes against the current Arts. 104–106. Retirement now needs only a reasoned supreme decree, without the prior notice to both chambers. The PDI's head, not named in the current articles, gets a constitutional mode of appointment and a six-year term. And the National Security Council (COSENA) has no counterpart anywhere in the proposal."
+ },
+ {
+  "id": "V.P5",
+  "part": "V",
+  "kind": "proposition",
+  "number": 5,
+  "ref": "Art. 117 N° 1",
+  "statement": "The Forces of Order and Public Security exist to give effect to the law and to guarantee and maintain public order and internal public security; they also collaborate in emergencies and national catastrophes.",
+  "proof": "The State owes the population its security (I.P19), and its organs must guarantee the institutional order (I.P12). The police (V.D2) are the organs through which that duty is discharged daily within the territory: they give effect to the law and keep public order. Q.E.D.",
+  "parent": [
+   "V.D2",
+   "I.P19",
+   "I.P12"
+  ],
+  "source": "Están destinadas a dar eficacia al derecho, garantizar y mantener el orden público y la seguridad pública interior",
+  "narrative": [],
+  "scholium": "Tension: Art. 117 makes the police depend 'directamente' on the Public Security ministry, yet Art. 113 N° 2 places the police deployed to protect critical infrastructure under the command of a general officer of the Armed Forces. Art. 124 adds a local duty: the police must collaborate with municipalities in citizen-security functions at the communal level."
+ },
+ {
+  "id": "V.P6",
+  "part": "V",
+  "kind": "proposition",
+  "number": 6,
+  "ref": "Art. 119",
+  "statement": "Carabineros is a technical and professional police institution of military character that guarantees public order and internal security throughout the territory. The PDI is a professional, technical and scientific police that investigates crime, especially complex, organized and cyber crime, and controls the entry and exit of persons and the stay of foreigners.",
+  "proof": "The police mission is twofold (V.P5): to keep order and to give effect to the law. The first is a matter of presence across the territory, entrusted to Carabineros. The second is a matter of investigation, entrusted to the PDI, which by the same logic of enforcing the law at the threshold of the territory controls who enters and leaves it. Q.E.D.",
+  "parent": [
+   "V.P5"
+  ],
+  "source": "efectuar el control de ingreso y egreso de personas al territorio nacional",
+  "narrative": [],
+  "scholium": "The PDI's migration control is the police counterpart of the Armed Forces' collaboration in guarding the borders: the soldiers watch the line, the police the persons who cross it."
+ },
+ {
+  "id": "V.P7",
+  "part": "V",
+  "kind": "proposition",
+  "number": 7,
+  "ref": "Arts. 122–123",
+  "statement": "The force of which the State holds the monopoly is exercised only through the Armed Forces and the Forces of Order and Public Security, without prejudice to Gendarmería's functions. The law sets the framework for its use and the cases in which its rational use exempts from criminal liability, and no one may hold arms named by a qualified-quorum law without authorization.",
+  "proof": "The State alone may use force (V.A2), and the bodies it has organized for that purpose are the Armed Forces and the police (V.D1, V.D2). No person or group may assume a power not conferred (I.P13), so private arms require authorization. And since force is used only under the law, the law must say how it is used and when its rational use is lawful. Q.E.D.",
+  "parent": [
+   "V.A2",
+   "V.D1",
+   "V.D2",
+   "I.P13"
+  ],
+  "source": "la cual se ejercerá a través de las Fuerzas Armadas y las Fuerzas de Orden y de Seguridad Pública",
+  "narrative": [],
+  "scholium": "Art. 123 is new. Its grounds are 'la protección de las personas y sus bienes, impedir la comisión de un delito o asegurar el cumplimiento de un deber'. The text does not say whether it covers only agents of the State or private persons too: its place in the public-security chapter points to the former, while 'protección de las personas y sus bienes' would also fit self-defence."
+ },
+ {
+  "id": "V.P8",
+  "part": "V",
+  "kind": "proposition",
+  "number": 8,
+  "ref": "Art. 126 N° 2–4",
+  "statement": "The territorial organization aims at the country's harmonious integration, sustainability and development. It follows the principles of territorial solidarity and equity, territorial relevance, preferential location, coordination, fiscal responsibility and sustainability, and the prohibition of tutelage. Regional and local governments have legal personality, their own patrimony and the powers needed for their ends.",
+  "proof": "The territory is divided into levels (V.A3) within a State that is unitary yet decentralized (I.A6), whose regional and communal governments are autonomous in their affairs (I.P14). Autonomy requires each level to have its own personality and means, and forbids tutelage of one level by another. Unity requires solidarity, coordination and national guidance. Q.E.D.",
+  "parent": [
+   "V.A3",
+   "I.A6",
+   "I.P14"
+  ],
+  "source": "observará los principios de solidaridad y equidad territorial, pertinencia territorial, radicación preferente",
+  "narrative": [],
+  "scholium": "Provinces survive only as an administrative division whose authorities perform internal-government functions (Art. 126 N° 4). The political levels are the region and the commune."
+ },
+ {
+  "id": "V.P9",
+  "part": "V",
+  "kind": "proposition",
+  "number": 9,
+  "ref": "Art. 128",
+  "statement": "The law shall prefer to place public functions at the local level over the regional, and at the regional over the national, whenever this makes their exercise more efficient and effective; to that end the State must progressively strengthen regional and local capacities.",
+  "proof": "Preferential location is one of the organizing principles of the territory (V.P8). The State exists to create the conditions for each person's fulfilment (I.P2), and functions placed nearest to persons serve them best when they can be exercised well there. Hence the preference, conditioned on efficiency, and the duty to build the capacity that makes it real. Q.E.D.",
+  "parent": [
+   "V.P8",
+   "I.P2"
+  ],
+  "source": "La ley priorizará que las funciones públicas sean radicadas en el nivel local sobre el regional",
+  "narrative": []
+ },
+ {
+  "id": "V.P10",
+  "part": "V",
+  "kind": "proposition",
+  "number": 10,
+  "ref": "Art. 130",
+  "statement": "The law sets how competences are transferred to regional governments and municipalities, temporarily or definitively. Definitive transfers cannot be revoked, save legal exceptions; regional and local governments may request transfers; and every function not expressly assigned to them belongs to the national level.",
+  "proof": "Functions should move downward where they are better exercised (V.P9), so there must be a procedure of transfer, and stability enough to make building capacity worthwhile; hence definitive transfers are not revocable at will. But the State is unitary (I.A6), so what is not expressly given remains with the centre. Q.E.D.",
+  "parent": [
+   "V.P9",
+   "I.A6"
+  ],
+  "source": "Las competencias transferidas de forma definitiva a un gobierno regional o a una municipalidad no podrán ser revocadas",
+  "narrative": [],
+  "scholium": "Tension: Art. 128 sets a presumption in favour of the lower level, but Art. 130 N° 1 assigns every function not expressly transferred to the national level. The first is a directive to the legislator; the second decides every case the legislator has not yet reached, and decides it for the centre."
+ },
+ {
+  "id": "V.P11",
+  "part": "V",
+  "kind": "proposition",
+  "number": 11,
+  "ref": "Arts. 131, 134, 135",
+  "statement": "The regional government is elected. The regional governor, its executive organ, is chosen by direct universal suffrage, with a run-off if no candidate reaches forty percent of the valid votes, for four years. The Regional Council, its normative, resolutive and oversight organ, is also directly elected for four years and approves the regional budget.",
+  "proof": "The regional government governs the region (V.D3), and sovereignty is exercised through periodic elections (I.P8). So its executive and its council are chosen by the region's voters, and the council, being representative, approves the budget and oversees the governor. Q.E.D.",
+  "parent": [
+   "V.D3",
+   "I.P8"
+  ],
+  "source": "El gobernador regional será elegido por sufragio universal en votación directa.",
+  "narrative": [],
+  "scholium": "The scheme of the current text (forty percent and run-off, elected council) is kept. The novelties are relational: the region's senators report annually to the Council (Art. 135 N° 6), and a Council of Governors meets the President at least twice a year (Art. 129 N° 4)."
+ },
+ {
+  "id": "V.P12",
+  "part": "V",
+  "kind": "proposition",
+  "number": 12,
+  "ref": "Arts. 136, 138–139",
+  "statement": "The local government of each commune is a municipality formed by the mayor, its highest authority, and the Municipal Council, both elected by direct universal suffrage for four years; the council's agreement is always required for the communal development plan, the municipal budget and the commune's investment projects.",
+  "proof": "The municipality governs the commune (V.D4), and sovereignty is exercised through periodic elections (I.P8). So mayor and council are elected, and the acts that most commit the community, its plan, budget and investments, need the representative body's consent. Q.E.D.",
+  "parent": [
+   "V.D4",
+   "I.P8"
+  ],
+  "source": "será necesario dicho acuerdo para la aprobación del plan comunal de desarrollo, del presupuesto municipal y de los proyectos de inversión de la comuna",
+  "narrative": [],
+  "scholium": "Art. 152 N° 1 requires candidates for mayor and councillor to have resided 'en la región' for two years, not in the commune they would govern."
+ },
+ {
+  "id": "V.P13",
+  "part": "V",
+  "kind": "proposition",
+  "number": 13,
+  "ref": "Arts. 149–150",
+  "statement": "The normative power of regional and local governments is always below statute and confined to their territory and competences, and the Constitutional Court resolves competence disputes between national, regional, provincial and communal authorities.",
+  "proof": "Regional and local governments have normative organs (V.P11, V.P12), but the State is unitary (I.A6), so the law is national and their norms must rank below it. Conflicts between levels are disputes over the distribution of competences the supreme norm makes (I.A9), and they belong to the constitutional judge. Q.E.D.",
+  "parent": [
+   "V.P11",
+   "V.P12",
+   "I.A6",
+   "I.A9"
+  ],
+  "source": "La potestad normativa de los gobiernos regionales y locales siempre será de rango infralegal",
+  "narrative": []
+ },
+ {
+  "id": "V.P14",
+  "part": "V",
+  "kind": "proposition",
+  "number": 14,
+  "ref": "Art. 144",
+  "statement": "Beside the elected regional governments, the President is present in each region and province through representatives freely appointed and removed by the President, who coordinate, supervise and oversee the public bodies that depend on, or relate to, the President through a ministry.",
+  "proof": "The State is unitary as well as decentralized (I.A6), and the Government is presidential (I.A5). The national services that remain with the centre need a hand in the territory distinct from the elected regional government, and that hand is the President's representative (V.D5). Q.E.D.",
+  "parent": [
+   "V.D5",
+   "I.A6",
+   "I.A5"
+  ],
+  "source": "que serán designados y removidos por este y ejercerán sus funciones con arreglo a las leyes",
+  "narrative": [],
+  "scholium": "The prohibition of tutelage (Art. 126 N° 2) is respected on paper: the representative oversees national bodies, and the governor the services of the regional government (Art. 134 N° 1). But two authorities with coordinating powers over public services coexist in each region, as under the current text."
+ },
+ {
+  "id": "V.P15",
+  "part": "V",
+  "kind": "proposition",
+  "number": 15,
+  "ref": "Art. 145",
+  "statement": "The State promotes harmonious, equitable and solidary development among regions and communes. It must reduce their economic and social imbalances so that all persons have access to the same level and quality of public services wherever they live. The law provides for interterritorial compensation through basal financing, solidarity based on territorial equity, and compensation for the negative externalities borne by regions and communes that host certain activities.",
+  "proof": "The territory is heterogeneous (V.A4), so equal treatment of unequal places would leave persons unequally served. The State must remove the obstacles to real equality (I.P3), and solidarity and equity are organizing principles of the territory (V.P8). Hence fiscal transfers must compensate between territories. Q.E.D.",
+  "parent": [
+   "V.P8",
+   "V.A4",
+   "I.P3"
+  ],
+  "source": "Existirán mecanismos, instrumentos y fondos que aseguren la compensación económica interterritorial",
+  "narrative": [],
+  "scholium": "The current text names the National Fund for Regional Development and the common municipal fund. The proposal names neither and instead lists three kinds of mechanism. The third, compensation for environmental or social externalities, ties this chapter to Chapter XVI."
+ },
+ {
+  "id": "V.P16",
+  "part": "V",
+  "kind": "proposition",
+  "number": 16,
+  "ref": "Arts. 126 N° 3, 146–147",
+  "statement": "Every creation, extension or transfer of competences to regional and local governments must come with sufficient and timely technical assistance, staff and funding. Transfers of resources follow objective, predefined and reasoned criteria, save special transfers for isolation or emergency, which may never discriminate arbitrarily. The Budget Law must set annual targets so that a significant share of public spending is progressively executed through regional and local governments.",
+  "proof": "A competence transferred (V.P10) without means is a transfer of blame, not of power. Fiscal responsibility (I.P6) forbids both unfunded mandates and discretionary favours. And the compensation the territories are owed (V.P15) must flow by rule, not by grace. Q.E.D.",
+  "parent": [
+   "V.P10",
+   "V.P15",
+   "I.P6"
+  ],
+  "source": "deberá contemplar la asistencia técnica, el personal y financiamiento suficiente y oportuno para su adecuado ejercicio",
+  "narrative": []
+ },
+ {
+  "id": "V.P17",
+  "part": "V",
+  "kind": "proposition",
+  "number": 17,
+  "ref": "Art. 148",
+  "statement": "Regional and local governments may borrow only with authorization by a qualified-quorum law that sets limits and guarantees full service of the debt; they may never borrow during electoral periods, finance current expenditure with loans, or obtain Treasury guarantees.",
+  "proof": "Regional and local governments have their own patrimony and a growing share of spending (V.P16), so they may borrow. But fiscal responsibility (I.P6) requires that debt be authorized and capped, that it not buy votes or pay running costs, and that the Treasury not stand behind it, lest the centre pay for what the region decided. Q.E.D.",
+  "parent": [
+   "V.P16",
+   "I.P6"
+  ],
+  "source": "Contratarse empréstitos durante períodos electorales.",
+  "narrative": []
+ },
+ {
+  "id": "V.P18",
+  "part": "V",
+  "kind": "proposition",
+  "number": 18,
+  "ref": "Arts. 141–143",
+  "statement": "Rapa Nui and the Juan Fernández Archipelago are governed by special statutes, and the rights to reside in, stay in and travel to and from them are exercised as the law determines. A qualified-quorum law may also designate a region, or part of one, as a strategic territory for the country's development, on account of its geopolitical importance, low density, poor connectivity and natural resources, in order to grant economic benefits or tax incentives.",
+  "proof": "Where the heterogeneity of the territory (V.A4) is extreme, general rules fail. The island special territories (V.D6) need statutes of their own, and remote or thinly settled zones need incentives beyond the ordinary compensation mechanisms (V.P15). Q.E.D.",
+  "parent": [
+   "V.D6",
+   "V.A4",
+   "V.P15"
+  ],
+  "source": "Una ley de quorum calificado podrá designar una región o parte de ella como territorio estratégico para el desarrollo del país",
+  "narrative": [],
+  "scholium": "The strategic territories are new. The cost of their indirect benefits must be estimated every year in the Budget Law (Art. 142). In the Chilean Antarctic Territory the State's competences are exercised under the laws and the treaties in force (Art. 143)."
+ },
+ {
+  "id": "V.P19",
+  "part": "V",
+  "kind": "proposition",
+  "number": 19,
+  "ref": "Art. 207 N° 1–2, 4",
+  "statement": "It is the duty of the State and of persons to protect the environment and promote sustainability. Protection comprises conserving the environmental heritage and preserving nature and its biodiversity, and in these tasks the State promotes public-private collaboration.",
+  "proof": "The State already bears the duty to protect the environment (I.P21). Environmental protection serves the rights of persons and the care of nature for present and future generations (V.A5), and sustainability concerns everyone's quality of life (V.D7). So the duty cannot rest on the State alone: it binds persons too, and invites their collaboration. Q.E.D.",
+  "parent": [
+   "V.A5",
+   "V.D7",
+   "I.P21"
+  ],
+  "source": "Es deber del Estado y las personas proteger el medio ambiente y promover la sustentabilidad.",
+  "narrative": [],
+  "scholium": "The current Constitution treats the environment through a right (Art. 19 N° 8) and the State's duty to watch over it. The proposal keeps the right (Art. 16 N° 21), adds a whole chapter, and puts the duty on persons as well (also Art. 37 N° 3)."
+ },
+ {
+  "id": "V.P20",
+  "part": "V",
+  "kind": "proposition",
+  "number": 20,
+  "ref": "Arts. 206, 207 N° 3, 211",
+  "statement": "Environmental protection and development are not opposed: development counts as sustainable only when it raises people's quality of life steadily and equitably, on the basis of environmental conservation and without compromising future generations; and the State fosters the harmonious, solidary and sustainable development of the national territory.",
+  "proof": "By sustainability, economic development must improve quality of life on a foundation of environmental protection (V.D7). Protection, sustainability and development are oriented to one end, the rights of persons present and future (V.A5). Hence they are terms of a single aim, not rivals to be traded off. The territorial organization already pursues sustainability and development together (V.P8), and the same aim extends to the whole territory. Q.E.D.",
+  "parent": [
+   "V.D7",
+   "V.A5",
+   "V.P8"
+  ],
+  "source": "El Estado fomentará el desarrollo armónico, solidario y sustentable del territorio nacional.",
+  "narrative": [],
+  "scholium": "The text pairs 'sustentabilidad y desarrollo' throughout, in the chapter title and in Arts. 206 and 210, and never ranks one above the other. It recognizes no rights of nature: nature appears as an object of care, through persons' rights and duties."
+ },
+ {
+  "id": "V.P21",
+  "part": "V",
+  "kind": "proposition",
+  "number": 21,
+  "ref": "Arts. 210, 212",
+  "statement": "It is the duty of the State to promote an energy matrix compatible with environmental protection, sustainability and development, and to manage waste; and the State shall implement timely, rational and just measures of mitigation of and adaptation to climate change, promoting international cooperation to that end.",
+  "proof": "Energy and waste are where development most directly bears on the environment, and climate change is where present development most compromises future generations. The duty of protection (V.P19), read in the light of the unity of protection and development (V.P20), therefore lands first on these. Q.E.D.",
+  "parent": [
+   "V.P20",
+   "V.P19"
+  ],
+  "source": "El Estado implementará medidas de mitigación y adaptación de manera oportuna, racional y justa, ante los efectos del cambio climático.",
+  "narrative": []
+ },
+ {
+  "id": "V.P22",
+  "part": "V",
+  "kind": "proposition",
+  "number": 22,
+  "ref": "Arts. 208, 213",
+  "statement": "Environmental matters are governed by procedure. The Constitution guarantees access to justice, to information and to citizen participation in environmental matters. The State has technical administrative and judicial environmental institutions, whose actions are objective and timely and whose decisions are reasoned. Environmental assessment is technical and participatory, uses uniform criteria, and ends in timely decisions open to challenge.",
+  "proof": "The duty of protection (V.P19) is discharged mostly by administrative decision. Organs act validly only within their competence and in legal form (I.D6), so environmental decisions must be technical, reasoned and open to review. Sovereignty is exercised also through mechanisms of participation (I.P8), so those affected have a right to know and to take part. Q.E.D.",
+  "parent": [
+   "V.P19",
+   "I.D6",
+   "I.P8"
+  ],
+  "source": "La Constitución garantiza el derecho de acceso a la justicia, a la información y a la participación ciudadana en materias ambientales",
+  "narrative": [],
+  "scholium": "The insistence on 'oportunas' (twice in Art. 213) and on uniform criteria is the procedural side of V.P20: the text protects development from delay as much as the environment from harm."
+ },
+ {
+  "id": "V.P23",
+  "part": "V",
+  "kind": "proposition",
+  "number": 23,
+  "ref": "Art. 214 N° 1",
+  "statement": "A bill to reform the Constitution may be initiated by message of the President of the Republic or by motion of members of Congress, within the signature limit of Art. 76 (ten deputies or five senators).",
+  "proof": "The Republic separates powers under a presidential regime (I.A5), so the two political powers that make law may each propose to change the Constitution. Sovereignty is exercised by the authorities the Constitution establishes as well as by the people (I.P8), and the power to initiate a reform is given to the former. Q.E.D.",
+  "parent": [
+   "I.A5",
+   "I.P8"
+  ],
+  "source": "Los proyectos de reforma de la Constitución podrán ser iniciados por mensaje del Presidente de la República o por moción de cualquiera de los miembros del Congreso Nacional",
+  "narrative": [],
+  "scholium": "Art. 46 N° 1 excludes citizens' initiatives of law 'para reformar la Constitución'. The people cannot propose a reform, though they may be called to decide one (V.P27)."
+ },
+ {
+  "id": "V.P24",
+  "part": "V",
+  "kind": "proposition",
+  "number": 24,
+  "ref": "Art. 214 N° 2–3",
+  "statement": "A constitutional reform bill must be approved in each chamber by three-fifths of the deputies and senators in office; in all else the rules on forming a law apply, but the three-fifths quorum must always be respected.",
+  "proof": "The Constitution is the supreme norm (I.A9), and a norm that could be changed by the majority that makes ordinary statutes would not be supreme in fact. Hence a reform bill, once initiated (V.P23), needs a majority higher than any legal quorum, which the ordinary rules may never lower. Q.E.D.",
+  "parent": [
+   "V.P23",
+   "I.A9"
+  ],
+  "source": "El proyecto de reforma necesitará para ser aprobado en cada Cámara el voto conforme de los tres quintos de los diputados y senadores en ejercicio.",
+  "narrative": [],
+  "scholium": "Against the current text: since Law 21.481 (2022) the current Art. 127 requires four-sevenths. The proposal raises the bar to three-fifths, so it would have been harder to amend than the Constitution it was to replace. Three-fifths is also above the four-sevenths the proposal requires for electoral laws (Art. 79 N° 2), and laws interpreting the Constitution need the reform quorum (Art. 79 N° 1)."
+ },
+ {
+  "id": "V.P25",
+  "part": "V",
+  "kind": "proposition",
+  "number": 25,
+  "ref": "Art. 215 N° 1–2",
+  "statement": "A reform approved by both chambers passes to the President. If the President rejects it in full and both chambers insist on all of it by three-fifths of their members in office, the President must promulgate it unless the President consults the citizens by plebiscite.",
+  "proof": "The law-making rules apply to reform (V.P24), so the approved bill goes to the President, who co-legislates. If the two powers disagree entirely, neither may impose itself on the other, and the dispute returns to the sovereign: the President must either promulgate or appeal to the people (I.P8). Q.E.D.",
+  "parent": [
+   "V.P24",
+   "I.P8"
+  ],
+  "source": "el Presidente de la República deberá promulgar dicho proyecto, a menos que consulte a la ciudadanía mediante plebiscito",
+  "narrative": [],
+  "scholium": "The current Art. 128 requires two-thirds to override a total rejection. The proposal requires only the same three-fifths that approved the bill, so a total veto cannot defeat a reform by itself; its only effect is to let the President take it to the people."
+ },
+ {
+  "id": "V.P26",
+  "part": "V",
+  "kind": "proposition",
+  "number": 26,
+  "ref": "Art. 215 N° 3–5",
+  "statement": "If the President makes partial observations, they are approved by three-fifths of each chamber. Points the chambers do not approve fall, and there is no reform on them, unless both chambers insist on their own text by two-thirds; that part then goes to promulgation, or to a plebiscite if the President so decides. A plebiscite also lies when, short of two-thirds, the chambers formed after the next parliamentary election insist by three-fifths and the President decides not to promulgate.",
+  "proof": "A partial veto is the same disagreement as a total veto (V.P25), confined to some points, and it is settled in the same way: by the President's assent or the people's vote. Where the chambers cannot reach two-thirds, a Congress newly elected by the people may renew the insistence with three-fifths, so the electorate intervenes twice, once in choosing the new chambers and again in the plebiscite. Q.E.D.",
+  "parent": [
+   "V.P25"
+  ],
+  "source": "no habrá reforma constitucional sobre los puntos en discrepancia",
+  "narrative": [],
+  "scholium": "Inconsistency: Congress overrides a total veto with three-fifths (N° 2) but needs two-thirds to insist against partial observations (N° 4). A President opposed to a whole reform is therefore better placed observing every article than rejecting the bill. N° 5 softens this only by deferring the dispute to the next Congress."
+ },
+ {
+  "id": "V.P27",
+  "part": "V",
+  "kind": "proposition",
+  "number": 27,
+  "ref": "Art. 216 N° 1–3",
+  "statement": "The plebiscite must be convened within thirty days of the chambers' insistence, by supreme decree, and held about one hundred and twenty days after the decree's publication, on a Sunday; if the President does not convene it in time, the bill Congress approved is promulgated. Each disputed question is voted separately; the Electoral Court communicates the result and the text approved by the citizens, which must be promulgated within five days.",
+  "proof": "The plebiscite is the people's arbitration of a dispute between the two powers (V.P25, V.P26). Sovereignty exercised by plebiscite (I.P8) must be exercised on definite questions and must bind. Hence the fixed terms, the separate vote on each disputed question, certification by the electoral court, and mandatory promulgation. A President who lets the term lapse is taken to have acquiesced. Q.E.D.",
+  "parent": [
+   "V.P25",
+   "V.P26",
+   "I.P8"
+  ],
+  "source": "Transcurrido este plazo sin que el Presidente de la República convoque a plebiscito, se promulgará el proyecto que hubiere aprobado el Congreso Nacional.",
+  "narrative": []
+ },
+ {
+  "id": "V.P28",
+  "part": "V",
+  "kind": "proposition",
+  "number": 28,
+  "ref": "Art. 216 N° 4",
+  "statement": "Once promulgated, and from the date it comes into force, a reform's provisions form part of the Constitution and are held to be incorporated into it.",
+  "proof": "A reform approved by the qualified majority (V.P24), or by the people in a plebiscite (V.P27), is not a statute beside the Constitution but a change in the supreme norm itself (I.A9). Hence it is incorporated into the text and shares its rank. Q.E.D.",
+  "parent": [
+   "V.P24",
+   "V.P27",
+   "I.A9"
+  ],
+  "source": "sus disposiciones formarán parte de la Constitución y se tendrán por incorporadas a esta",
+  "narrative": []
+ },
+ {
+  "id": "V.P29",
+  "part": "V",
+  "kind": "proposition",
+  "number": 29,
+  "ref": "Disp. transitoria primera",
+  "statement": "The Constitution enters into force on its publication in the Diario Oficial, which must take place within ten days of its promulgation; from that date Supreme Decree No. 100 of 2005, the consolidated text of the current Constitution, with its later reforms and interpretive laws, is repealed, save the rules of the transitional provisions.",
+  "proof": "The Constitution is the supreme norm (I.A9), and there cannot be two supreme norms in force at once. Hence the new text takes effect on a fixed date and, on that same date, repeals the text it replaces, its reforms and the laws interpreting it. Q.E.D.",
+  "parent": [
+   "I.A9"
+  ],
+  "source": "A partir de esta fecha quedará derogado el decreto supremo N° 100, de 2005",
+  "narrative": [],
+  "scholium": "The proposal was rejected in the plebiscite of 17 December 2023, so this clause never took effect."
+ },
+ {
+  "id": "V.P29.C1",
+  "part": "V",
+  "kind": "corollary",
+  "number": 1,
+  "ref": "Disp. transitoria segunda",
+  "statement": "Hence all norms in force on publication remain in force until repealed, modified or replaced, or declared contrary to the Constitution by the Constitutional Court; and existing laws on matters that must now be institutional or special-quorum laws are deemed to meet the new requirements until replaced.",
+  "proof": "It follows from V.P29: the repeal reaches the old Constitution, not the legal order built under it, which would otherwise fall at once with nothing to replace it. Q.E.D.",
+  "parent": [
+   "V.P29"
+  ],
+  "source": "Toda la normativa vigente a la fecha de la publicación de esta Constitución seguirá en vigor mientras no sea derogada, modificada o sustituida",
+  "narrative": []
+ },
+ {
+  "id": "V.P30",
+  "part": "V",
+  "kind": "proposition",
+  "number": 30,
+  "ref": "Art. 214 N° 3; Ch. XVII",
+  "statement": "The proposal governs its own change. It can be changed only by a bill approved by three-fifths of each chamber, with the people as arbiter when the President and Congress disagree, and a reform once incorporated shares the Constitution's rank. It names no other procedure, for total replacement or otherwise, and no unamendable content. And it takes its own place in the same manner, by repealing the text it replaces on the day of its publication.",
+  "proof": "All organs must submit to the Constitution (I.P12), and none may assume a power it does not confer (I.P13); so the power to change the Constitution is only the power the Constitution grants. That power is the three-fifths reform (V.P24), with the plebiscite to settle conflicts between the powers (V.P27), and its product becomes part of the supreme text (V.P28). The proposal itself enters the order by displacing its predecessor at a fixed moment (V.P29), so that at no time are there two Constitutions or none. Q.E.D.",
+  "parent": [
+   "V.P24",
+   "V.P27",
+   "V.P28",
+   "V.P29",
+   "I.P12",
+   "I.P13"
+  ],
+  "source": "En lo no previsto en este capítulo, serán aplicables a la tramitación de los proyectos de reforma constitucional las normas sobre formación de la ley, debiendo respetarse siempre el quorum señalado en el inciso anterior.",
+  "narrative": [],
+  "scholium": "Chapter XVII is headed 'Procedimientos de cambio constitucional', in the plural, yet it contains a single procedure, the reform. The current Chapter XV carries, besides reform, the procedures for drafting a new Constitution (Arts. 130–161). The proposal provides no route for its own replacement and no clause excludes any matter from reform. A replacement could come only as a reform under Art. 214, at three-fifths."
+ }
+]

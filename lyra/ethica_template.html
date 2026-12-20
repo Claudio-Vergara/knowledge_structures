@@ -1,0 +1,578 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lyra Ordine Geometrico</title>
+<style>
+:root, :root[data-theme="dark"] {
+  --bg:#080705; --panel:rgba(8,7,5,0.96); --border:#2a200888; --divider:#1f1a0e;
+  --accent:#D4A85A; --text:#f0e8d8; --gold:#c8a96e; --t2:#9a8a64; --t4:#6a5a3a; --t6:#4a3a20;
+  --node:#100e0a; --nodebox:#181410; --dim:#2a2010; --tint:rgba(200,169,110,0.12);
+  --I:#D4A85A; --II:#5AABCC; --III:#B06AC8; --IV:#CC6A6A; --V:#5CC47A;
+  --flag:#ff4d4d; --flagbg:rgba(255,77,77,0.10);
+}
+:root[data-theme="light"] {
+  --bg:#f6f2ea; --panel:rgba(252,250,245,0.97); --border:#c3b58e99; --divider:#e0d8c4;
+  --accent:#8a5e12; --text:#241c10; --gold:#5a4012; --t2:#43381f; --t4:#665740; --t6:#a08d70;
+  --node:#fdfbf6; --nodebox:#f0e8d6; --dim:#d6cbb0; --tint:rgba(138,94,18,0.10);
+  --I:#9a6a14; --II:#1f7a9c; --III:#8a2fa8; --IV:#b43636; --V:#2a8048;
+  --flag:#d40000; --flagbg:rgba(212,0,0,0.07);
+}
+* { box-sizing:border-box; }
+html, body { margin:0; height:100%; background:var(--bg); color:var(--text);
+  font-family: Georgia, "Times New Roman", serif; overflow:hidden; }
+button, input { font:inherit; }
+#app { display:grid; grid-template-columns: 280px 1fr 380px; grid-template-rows:auto 1fr; height:100vh; }
+header { grid-column:1/-1; padding:12px 18px 10px; border-bottom:1px solid var(--divider);
+  display:flex; align-items:flex-end; gap:18px; flex-wrap:wrap; }
+header .who { font-size:11px; letter-spacing:.18em; text-transform:uppercase; color:var(--t4); }
+header h1 { margin:2px 0 0; font-size:22px; font-weight:normal; color:var(--accent); letter-spacing:.04em; }
+header .sub { font-size:12px; color:var(--t2); font-style:italic; }
+header .tools { margin-left:auto; display:flex; gap:6px; flex-wrap:wrap; align-items:center; }
+.btn { background:transparent; color:var(--t2); border:1px solid var(--border); border-radius:3px;
+  padding:4px 9px; font-size:12px; cursor:pointer; }
+.btn:hover { color:var(--text); background:var(--tint); }
+.btn.on { background:var(--accent); color:var(--bg); border-color:var(--accent); }
+aside { overflow:auto; padding:12px 14px; background:var(--panel); }
+#left { border-right:1px solid var(--divider); }
+#right { border-left:1px solid var(--divider); }
+#filter { width:100%; padding:6px 8px; background:transparent; color:var(--text);
+  border:1px solid var(--border); border-radius:3px; margin-bottom:10px; }
+.parts { display:flex; flex-wrap:wrap; gap:4px; margin-bottom:10px; }
+.parts .btn { padding:3px 7px; }
+.ptitle { margin:14px 0 4px; font-size:12px; letter-spacing:.12em; text-transform:uppercase; }
+.psub { color:var(--t4); font-style:italic; text-transform:none; letter-spacing:0; }
+.grp { font-size:10px; color:var(--t6); letter-spacing:.14em; text-transform:uppercase; margin:6px 0 2px 2px; }
+.item { display:flex; gap:7px; padding:3px 5px; border-radius:3px; cursor:pointer; font-size:12.5px;
+  color:var(--t2); line-height:1.3; }
+.item:hover, .item.sel { background:var(--tint); color:var(--text); }
+.item .id { flex:0 0 58px; font-family: ui-monospace, Consolas, monospace; font-size:11px; padding-top:1px; }
+.item.c { padding-left:16px; }
+#stage { position:relative; overflow:hidden; touch-action:none; }
+svg { width:100%; height:100%; display:block; cursor:grab; user-select:none; }
+svg.dragging { cursor:grabbing; }
+.node { cursor:pointer; }
+.node text { font-family: ui-monospace, Consolas, monospace; font-size:11px; pointer-events:none; }
+.edge { fill:none; }
+#legend { position:absolute; left:12px; bottom:10px; font-size:11px; color:var(--t4); line-height:1.6;
+  background:var(--panel); border:1px solid var(--divider); border-radius:3px; padding:6px 10px; }
+#tip { position:absolute; pointer-events:none; max-width:320px; font-size:12px; line-height:1.4;
+  background:var(--panel); border:1px solid var(--border); border-radius:3px; padding:7px 9px; display:none; }
+#right h2 { margin:0 0 2px; font-weight:normal; font-size:20px; }
+#right .kind { font-size:11px; letter-spacing:.16em; text-transform:uppercase; color:var(--t4); }
+#right .stmt { font-size:15px; line-height:1.55; margin:10px 0 14px; }
+#right h3 { font-size:11px; letter-spacing:.16em; text-transform:uppercase; color:var(--t4);
+  font-weight:normal; margin:16px 0 5px; border-top:1px solid var(--divider); padding-top:10px; }
+#right .proof { font-size:13.5px; line-height:1.6; color:var(--t2); }
+#right blockquote { margin:0; padding:6px 10px; border-left:2px solid var(--accent); font-size:13px;
+  line-height:1.5; font-style:italic; color:var(--gold); background:var(--tint); }
+#right .ref { cursor:pointer; text-decoration:underline dotted; text-underline-offset:2px; }
+#right .ref:hover { color:var(--text); }
+#right ul { margin:0; padding-left:0; list-style:none; }
+#right li { font-size:12.5px; line-height:1.4; margin:3px 0; color:var(--t2); }
+#right li .id { font-family: ui-monospace, Consolas, monospace; font-size:11px; margin-right:6px; }
+#right .empty { color:var(--t4); font-style:italic; font-size:13px; line-height:1.6; }
+#right .trace { font-size:12.5px; color:var(--t2); margin-top:6px; }
+.chips { display:flex; flex-wrap:wrap; gap:4px; }
+.chip { font-size:11.5px; border:1px solid var(--divider); border-radius:10px; padding:2px 8px; color:var(--t2); }
+.stats { font-size:11px; color:var(--t4); margin-top:14px; line-height:1.5; }
+.flagbox { margin:0 0 14px; padding:8px 10px; border:1px solid var(--flag); border-left-width:3px; border-radius:3px;
+  background:var(--flagbg); font-size:13px; line-height:1.5; color:var(--text); }
+.flagbox b { color:var(--flag); font-size:11px; letter-spacing:.14em; text-transform:uppercase; font-weight:normal; display:block; margin-bottom:3px; }
+.flagbox .with { margin-top:5px; font-size:12px; color:var(--t2); }
+.item .fl { color:var(--flag); font-size:10px; margin-left:auto; padding-left:4px; }
+.flagmark { color:var(--flag); }
+.btn.flagbtn.on { background:var(--flag); border-color:var(--flag); color:#fff; }
+@media (max-width: 900px) {
+  #app { grid-template-columns: 1fr; grid-template-rows:auto 55vh auto; height:auto; }
+  html, body { overflow:auto; }
+  #left { display:none; }
+  #right { border-left:none; border-top:1px solid var(--divider); }
+  header { padding:10px 16px; }
+}
+</style>
+</head>
+<body>
+<div id="app">
+  <header>
+    <div>
+      <div class="who" id="who"></div>
+      <h1 id="title"></h1>
+      <div class="sub" id="subtitle"></div>
+    </div>
+    <div class="tools">
+      <span style="font-size:11px;color:var(--t4)" id="layoutLbl">Layout</span>
+      <button class="btn on" data-layout="parts">By Part</button>
+      <button class="btn" data-layout="order">Demonstration order</button>
+      <button class="btn flagbtn" id="flagsOnly" style="display:none">Flagged only</button>
+      <button class="btn" id="fit">Fit</button>
+      <button class="btn" id="theme">Light</button>
+      <span id="langBtns" style="display:none"></span>
+    </div>
+  </header>
+  <aside id="left">
+    <input id="filter" placeholder="Filter…" autocomplete="off">
+    <div class="parts" id="partBtns"></div>
+    <div id="contents"></div>
+    <div class="stats" id="stats"></div>
+  </aside>
+  <div id="stage">
+    <svg id="svg"><defs id="defs"></defs><g id="vp"><g id="labels"></g><g id="edges"></g><g id="tension"></g><g id="nodes"></g></g></svg>
+    <div id="legend"></div>
+    <div id="tip"></div>
+  </div>
+  <aside id="right"></aside>
+</div>
+<script>
+const DATA = /*__ETHICA_DATA__*/;
+const NARRATIVE = /*__NARRATIVE_LABELS__*/;
+
+const KIND = { definition:"def", axiom:"axiom", proposition:"prop", corollary:"coroll" };
+const PARTS = Object.keys(DATA.metadata.parts);
+
+// ── languages ───────────────────────────────────────────────────────────────
+// metadata.languages = ["en", "es"]: the first is the language of the base fields; the others
+// come from element.i18n[lang].{statement,proof,scholium}, metadata.i18n[lang].{title,…,parts},
+// and flag["note_" + lang]. Missing entries fall back to the base text.
+const LANGS = DATA.metadata.languages || ["en"];
+const UI = {
+  en: { all: "All", def: "Definition", axiom: "Axiom", prop: "Proposition", coroll: "Corollary",
+    defs: "definitions", axioms: "axioms", props: "propositions", colls: "corollaries",
+    layout: "Layout", byPart: "By Part", order: "Demonstration order", fit: "Fit", light: "Light", dark: "Dark",
+    filter: "Filter…", flagged: "Flagged only", demo: "Demonstration", scholium: "Scholium", restsOn: "Rests on",
+    usedBy: "Used by", nothing: "Nothing further is demonstrated from this.", trace: "Trace", ancestry: "Ancestry",
+    conseq: "Consequences", method: "Method", conclusions: "Conclusions — nothing further rests on these",
+    hint: "Select any element to read its statement, its demonstration, the source passage that grounds it, and the narrative events it corresponds to. Double-click to trace everything it rests on.",
+    defsAx: "Definitions &amp; Axioms", propsGrp: "Propositions", noMatch: "No matching elements", inSource: "In the source",
+    elements: "elements", deps: "dependencies", weak: "Weakly supported", contradiction: "Contradiction",
+    inTension: "In tension with", flaggedGrp: "Flagged", narr: "Narrative events (Text2Story)",
+    alsoRests: "Also rests on, in", notShown: "(not shown)", theSource: "the source",
+    legend: "○ Proposition &nbsp;◇ Corollary &nbsp;▢ Definition &nbsp;▭ Axiom",
+    legendFlags: `<span class="flagmark">dashed red ring</span>: weakly supported · <span class="flagmark">solid red ring</span>: part of a contradiction`,
+    help: "Hover: neighbours · Click: select · Double-click: trace ancestry · Drag/scroll: pan/zoom",
+    feed: (n, k, nf) => `${n} element${n !== 1 ? "s" : ""} feed into this ${k.toLowerCase()}, ${nf} of them definitions or axioms.`,
+    follow: (n, k) => `${n} element${n !== 1 ? "s" : ""} follow from this ${k.toLowerCase()}, directly or indirectly.` },
+  es: { all: "Todas", def: "Definición", axiom: "Axioma", prop: "Proposición", coroll: "Corolario",
+    defs: "definiciones", axioms: "axiomas", props: "proposiciones", colls: "corolarios",
+    layout: "Disposición", byPart: "Por Parte", order: "Orden demostrativo", fit: "Ajustar", light: "Claro", dark: "Oscuro",
+    filter: "Filtrar…", flagged: "Solo marcados", demo: "Demostración", scholium: "Escolio", restsOn: "Se apoya en",
+    usedBy: "Se usa en", nothing: "Nada más se demuestra a partir de esto.", trace: "Trazar", ancestry: "Ascendencia",
+    conseq: "Consecuencias", method: "Método", conclusions: "Conclusiones — nada más se apoya en ellas",
+    hint: "Seleccione cualquier elemento para leer su enunciado, su demostración y el pasaje del texto que lo funda. Doble clic para trazar todo aquello en que se apoya.",
+    defsAx: "Definiciones y Axiomas", propsGrp: "Proposiciones", noMatch: "Ningún elemento coincide", inSource: "En la fuente",
+    elements: "elementos", deps: "dependencias", weak: "Débilmente fundada", contradiction: "Contradicción",
+    inTension: "En tensión con", flaggedGrp: "Marcados", narr: "Eventos narrativos (Text2Story)",
+    alsoRests: "También se apoya, en", notShown: "(no se muestra)", theSource: "la fuente",
+    legend: "○ Proposición &nbsp;◇ Corolario &nbsp;▢ Definición &nbsp;▭ Axioma",
+    legendFlags: `<span class="flagmark">anillo rojo punteado</span>: débilmente fundada · <span class="flagmark">anillo rojo continuo</span>: parte de una contradicción`,
+    help: "Pasar el cursor: vecinos · Clic: seleccionar · Doble clic: trazar ascendencia · Arrastrar/rueda: mover/zoom",
+    feed: (n, k, nf) => `${n} elemento${n !== 1 ? "s" : ""} alimentan este elemento (${k.toLowerCase()}), ${nf} de ellos definiciones o axiomas.`,
+    follow: (n, k) => `${n} elemento${n !== 1 ? "s" : ""} se siguen de este elemento (${k.toLowerCase()}), directa o indirectamente.` },
+};
+let LANG = LANGS[0];  // set at start-up from localStorage or metadata.default_language
+const T = k => (UI[LANG] || UI.en)[k] ?? UI.en[k];
+const KL = type => T(type);                                   // kind label
+const tx = (n, f) => (LANG !== LANGS[0] && n.i18n && n.i18n[LANG] && n.i18n[LANG][f] != null) ? n.i18n[LANG][f] : n[f];
+const MD = f => { const i = DATA.metadata.i18n && DATA.metadata.i18n[LANG]; return i && i[f] != null && LANG !== LANGS[0] ? i[f] : DATA.metadata[f]; };
+const PM = P => { const i = DATA.metadata.i18n && DATA.metadata.i18n[LANG];
+  return { ...DATA.metadata.parts[P], ...(LANG !== LANGS[0] && i && i.parts && i.parts[P] || {}) }; };
+const flagNote = f => (LANG !== LANGS[0] && f["note_" + LANG]) || f.note;
+const NS = "http://www.w3.org/2000/svg";
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;" }[c]));
+
+// ── graph from data ─────────────────────────────────────────────────────────
+const nodes = DATA.elements.map(e => ({ ...e, type: KIND[e.kind] }));
+const byId = Object.fromEntries(nodes.map(n => [n.id, n]));
+const edges = [];
+nodes.forEach(n => (n.parent || []).forEach(p => edges.push([p, n.id])));
+const parentsOf = id => byId[id].parent || [];
+const childrenOf = {}; nodes.forEach(n => childrenOf[n.id] = []);
+edges.forEach(([a, b]) => childrenOf[a].push(b));
+const isFoundation = n => n.type === "def" || n.type === "axiom";
+const HAS_FLAGS = nodes.some(n => n.flag);
+// Contradiction pairs (deduplicated), drawn as red dashed lines.
+const tensions = [];
+nodes.forEach(n => n.flag && (n.flag.with || []).forEach(m => {
+  if (byId[m] && !tensions.some(([a, b]) => (a === m && b === n.id))) tensions.push([n.id, m]); }));
+
+function closure(id, next) {
+  const ns = new Set([id]), es = new Set(), q = [id];
+  while (q.length) {
+    const cur = q.shift();
+    for (const m of next(cur)) {
+      es.add(next === parentsOf ? m + ">" + cur : cur + ">" + m);
+      if (!ns.has(m)) { ns.add(m); q.push(m); }
+    }
+  }
+  return { ns, es };
+}
+
+// ── layouts ─────────────────────────────────────────────────────────────────
+// Longest-path depth over the given parent filter; foundations sit at depth 0.
+function depths(useParent) {
+  const d = {};
+  const get = id => {
+    if (d[id] !== undefined) return d[id];
+    const ps = parentsOf(id).filter(p => useParent(p, id));
+    return d[id] = ps.length ? 1 + Math.max(...ps.map(get)) : 0;
+  };
+  nodes.forEach(n => get(n.id));
+  return d;
+}
+// Order each row by the barycentre of its neighbours, a few sweeps.
+function orderRows(rows, X, gap) {
+  const place = r => { const w = (r.length - 1) * gap; r.forEach((id, i) => X[id] = X.base(id) - w / 2 + i * gap); };
+  rows.forEach(place);
+  for (let it = 0; it < 6; it++) rows.forEach(r => {
+    const bc = id => { const nb = parentsOf(id).concat(childrenOf[id]).filter(m => X[m] !== undefined);
+      return nb.length ? nb.reduce((s, m) => s + X[m], 0) / nb.length : X[id]; };
+    r.sort((a, b) => bc(a) - bc(b)); place(r);
+  });
+}
+function layoutByPart() {
+  // Parts as columns, I → V; inside a column, rows by depth over same-part parents only.
+  // Foundations are wrapped into rows of at most WRAP so no column grows too wide.
+  const d = depths((p, id) => byId[p].part === byId[id].part);
+  const pos = {}, GAP = 78, ROW = 92, COLGAP = 110, WRAP = 3;
+  let x0 = 0; const colCentre = {};
+  PARTS.forEach(P => {
+    const ids = nodes.filter(n => n.part === P).map(n => n.id);
+    const found = ids.filter(id => d[id] === 0), rest = ids.filter(id => d[id] > 0);
+    const rows = [];
+    for (let i = 0; i < found.length; i += WRAP) rows.push(found.slice(i, i + WRAP));
+    const maxD = Math.max(0, ...rest.map(id => d[id]));
+    for (let k = 1; k <= maxD; k++) rows.push(rest.filter(id => d[id] === k));
+    const width = (Math.max(...rows.map(r => r.length)) - 1) * GAP;
+    colCentre[P] = x0 + width / 2;
+    const X = { base: () => colCentre[P] };
+    orderRows(rows, X, GAP);
+    rows.forEach((r, k) => r.forEach(id => pos[id] = { x: X[id], y: k * ROW }));
+    x0 += width + COLGAP;
+  });
+  return { pos, bands: PARTS.map(P => ({ P, x: colCentre[P] })) };
+}
+function layoutOrder() {
+  // One global DAG, top to bottom; foundations pulled down to just above their first use.
+  const d = depths(() => true);
+  nodes.filter(n => isFoundation(n) && !parentsOf(n.id).length).forEach(n => {
+    const ch = childrenOf[n.id]; if (ch.length) d[n.id] = Math.min(...ch.map(c => d[c])) - 1;
+  });
+  const maxD = Math.max(...Object.values(d));
+  const rows = Array.from({ length: maxD + 1 }, (_, k) =>
+    nodes.filter(n => d[n.id] === k).sort((a, b) => PARTS.indexOf(a.part) - PARTS.indexOf(b.part)).map(n => n.id));
+  const X = { base: () => 0 }, pos = {};
+  orderRows(rows, X, 84);
+  rows.forEach((r, k) => r.forEach(id => pos[id] = { x: X[id], y: k * 100 }));
+  return { pos, bands: [] };
+}
+const LAYOUTS = { parts: layoutByPart(), order: layoutOrder() };
+
+// ── state ───────────────────────────────────────────────────────────────────
+const S = { layout: "parts", hover: null, sel: null, trace: null, part: "ALL", q: "", flagsOnly: false,
+  tf: { x: 0, y: 0, k: 1 } };
+
+// ── rendering ───────────────────────────────────────────────────────────────
+const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+// A Part may carry its own colour ({light, dark}) in metadata; otherwise the --I…--V tokens.
+const pc = P => { const c = DATA.metadata.parts[P] && DATA.metadata.parts[P].color;
+  return c ? c[document.documentElement.dataset.theme === "light" ? "light" : "dark"] : css("--" + P); };
+const SRC = k => (DATA.metadata.sources || {})[k || "_"] || {};
+const el = (tag, attrs, parent) => { const e = document.createElementNS(NS, tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; };
+
+function buildDefs() {
+  const defs = $("defs"); defs.innerHTML = "";
+  PARTS.concat(["dim"]).forEach(P => {
+    const m = el("marker", { id: "arr-" + P, markerWidth: 7, markerHeight: 7, refX: 6, refY: 3, orient: "auto" }, defs);
+    el("path", { d: "M0,0 L0,6 L7,3z", fill: P === "dim" ? css("--dim") : pc(P), opacity: P === "dim" ? 1 : 0.75 }, m);
+  });
+}
+const R = { def: 20, axiom: 20, prop: 17, coroll: 14 };
+function shape(n, g) {
+  const r = R[n.type];
+  if (n.type === "coroll") return el("polygon", { points: `0,${-r} ${r},0 0,${r} ${-r},0` }, g);
+  if (n.type === "def") return el("rect", { x: -r, y: -r, width: 2 * r, height: 2 * r, rx: 3 }, g);
+  if (n.type === "axiom") return el("rect", { x: -r * 1.45, y: -r * 0.75, width: r * 2.9, height: r * 1.5, rx: 3 }, g);
+  return el("circle", { r }, g);
+}
+const nodeEls = {}, edgeEls = [], tensionEls = [];
+function buildGraph() {
+  const eg = $("edges"), ng = $("nodes");
+  edges.forEach(([a, b]) => edgeEls.push({ a, b, path: el("path", { class: "edge" }, eg) }));
+  tensions.forEach(([a, b]) => tensionEls.push({ a, b, line: el("line", { "stroke-dasharray": "6 4", "stroke-width": 1.6 }, $("tension")) }));
+  nodes.forEach(n => {
+    const g = el("g", { class: "node" }, ng);
+    // Flag halo: dashed for weakly supported, solid for contradiction.
+    const halo = n.flag ? el("circle", { r: (n.type === "axiom" ? R[n.type] * 1.45 : R[n.type] * 1.35) + 6, fill: "none",
+      "stroke-width": n.flag.kind === "contradiction" ? 2.6 : 2, "stroke-dasharray": n.flag.kind === "contradiction" ? "" : "4 3" }, g) : null;
+    const s = shape(n, g);
+    const t = el("text", { "text-anchor": "middle", dy: "0.35em" }, g);
+    // "I.P2.C1" → "I.2c1"; a source prefix becomes a lower-case initial: "E40:III.P5" → "eIII.5".
+    t.textContent = n.id.replace(/^([A-Z])[A-Z0-9]*:/, (m, c) => c.toLowerCase())
+      .replace(/^([a-z]?[IV]+)\.P(\d)/, "$1.$2").replace(/\.C(\d)$/, "c$1");
+    g.addEventListener("pointerenter", ev => { S.hover = n.id; paint(); showTip(n, ev); });
+    g.addEventListener("pointerleave", () => { S.hover = null; paint(); $("tip").style.display = "none"; });
+    g.addEventListener("click", ev => { ev.stopPropagation(); select(n.id); });
+    g.addEventListener("dblclick", ev => { ev.stopPropagation(); traceToggle(n.id, "up"); });
+    nodeEls[n.id] = { g, s, t, halo };
+  });
+}
+function geometry() {
+  const { pos, bands } = LAYOUTS[S.layout];
+  const lg = $("labels"); lg.innerHTML = "";
+  bands.forEach(b => {
+    const m = PM(b.P);
+    const t = el("text", { x: b.x, y: -58, "text-anchor": "middle", "data-part": b.P,
+      style: "font-size:15px;letter-spacing:.14em;text-transform:uppercase" }, lg);
+    t.textContent = m.label;
+    const s = el("text", { x: b.x, y: -40, "text-anchor": "middle", "data-part": b.P,
+      style: "font-size:12px;font-style:italic;opacity:.75" }, lg);
+    s.textContent = m.subtitle;
+  });
+  nodes.forEach(n => nodeEls[n.id].g.setAttribute("transform", `translate(${pos[n.id].x},${pos[n.id].y})`));
+  edgeEls.forEach(e => {
+    const p = pos[e.a], q = pos[e.b];
+    const dx = q.x - p.x, dy = q.y - p.y, len = Math.hypot(dx, dy) || 1;
+    const ra = R[byId[e.a].type] + 2, rb = R[byId[e.b].type] + 4;
+    const x1 = p.x + dx / len * ra, y1 = p.y + dy / len * ra, x2 = q.x - dx / len * rb, y2 = q.y - dy / len * rb;
+    const bend = Math.min(60, len * 0.12);
+    const cx = (x1 + x2) / 2 - dy / len * bend, cy = (y1 + y2) / 2 + dx / len * bend;
+    e.path.setAttribute("d", `M${x1},${y1} Q${cx},${cy} ${x2},${y2}`);
+  });
+  tensionEls.forEach(e => { const p = pos[e.a], q = pos[e.b];
+    Object.entries({ x1: p.x, y1: p.y, x2: q.x, y2: q.y }).forEach(([k, v]) => e.line.setAttribute(k, v)); });
+}
+function visible(n) {
+  if (S.part !== "ALL" && n.part !== S.part) return false;
+  if (S.flagsOnly && !n.flag) return false;
+  if (!S.q) return true;
+  const q = S.q.toLowerCase();
+  return n.id.toLowerCase().includes(q) || tx(n, "statement").toLowerCase().includes(q);
+}
+function paint() {
+  const focus = S.hover || S.sel;
+  let ns = null, es = null;
+  if (S.trace) ({ ns, es } = S.trace);
+  else if (focus) {
+    ns = new Set([focus, ...parentsOf(focus), ...childrenOf[focus]]);
+    es = new Set([...parentsOf(focus).map(p => p + ">" + focus), ...childrenOf[focus].map(c => focus + ">" + c)]);
+  }
+  nodes.forEach(n => {
+    const { g, s, t } = nodeEls[n.id];
+    const on = visible(n) && (!ns || ns.has(n.id));
+    const c = pc(n.part), isF = n.id === focus || (S.trace && n.id === S.trace.root);
+    s.setAttribute("fill", isF ? c : (isFoundation(n) ? css("--nodebox") : css("--node")));
+    s.setAttribute("stroke", c);
+    s.setAttribute("stroke-width", isF ? 2.5 : 1.4);
+    t.setAttribute("fill", isF ? css("--bg") : c);
+    if (nodeEls[n.id].halo) nodeEls[n.id].halo.setAttribute("stroke", css("--flag"));
+    g.style.opacity = on ? 1 : 0.13;
+  });
+  tensionEls.forEach(e => {
+    const vis = visible(byId[e.a]) && visible(byId[e.b]);
+    const hi = focus && (focus === e.a || focus === e.b);
+    e.line.setAttribute("stroke", css("--flag"));
+    e.line.setAttribute("opacity", !vis ? 0.04 : hi || S.flagsOnly ? 0.9 : (ns ? 0.08 : 0.35));
+  });
+  edgeEls.forEach(e => {
+    const key = e.a + ">" + e.b;
+    const vis = visible(byId[e.a]) && visible(byId[e.b]);
+    const hi = es && es.has(key);
+    const P = byId[e.a].part;
+    e.path.setAttribute("stroke", hi ? pc(P) : css(es ? "--dim" : "--t6"));
+    e.path.setAttribute("stroke-width", hi ? 1.8 : 0.9);
+    e.path.setAttribute("opacity", !vis ? 0.05 : hi ? 0.95 : es ? 0.25 : 0.55);
+    e.path.setAttribute("marker-end", `url(#arr-${hi ? P : "dim"})`);
+  });
+  document.querySelectorAll("#labels text").forEach(t => t.setAttribute("fill", pc(t.dataset.part)));
+  document.querySelectorAll(".item").forEach(it => it.classList.toggle("sel", it.dataset.id === S.sel));
+}
+function showTip(n, ev) {
+  const tip = $("tip"), r = $("stage").getBoundingClientRect();
+  tip.innerHTML = `<b style="color:${pc(n.part)}">${n.id}</b> · ${KL(n.type)}` +
+    (n.flag ? ` · <span class="flagmark">${T(n.flag.kind === "contradiction" ? "contradiction" : "weak")}</span>` : "") +
+    `<br>${esc(tx(n, "statement"))}`;
+  tip.style.display = "block";
+  tip.style.left = Math.min(ev.clientX - r.left + 14, r.width - 330) + "px";
+  tip.style.top = (ev.clientY - r.top + 14) + "px";
+}
+
+// ── selection & detail panel ────────────────────────────────────────────────
+function select(id) {
+  S.sel = S.sel === id && !S.trace ? null : id; S.trace = null; paint(); detail();
+}
+function traceToggle(id, dir) {
+  if (S.trace && S.trace.root === id && S.trace.dir === dir) S.trace = null;
+  else { const c = closure(id, dir === "up" ? parentsOf : m => childrenOf[m]); S.trace = { ...c, root: id, dir }; }
+  S.sel = id; paint(); detail();
+}
+const refLink = id => `<span class="ref" data-ref="${id}" style="color:${pc(byId[id].part)}">${id}</span>`;
+const linkify = s => esc(s).replace(/(?<![\w:·])(?:[A-Z][A-Z0-9]*:)?(?:I|II|III|IV|V)\.(?:[DAP]\d+)(?:\.C\d+)?(?![\w·])/g, m => byId[m] ? refLink(m) : m);
+function flagBox(n) {
+  if (!n.flag) return "";
+  const w = (n.flag.with || []).filter(m => byId[m]);
+  return `<div class="flagbox"><b>⚠ ${T(n.flag.kind === "contradiction" ? "contradiction" : "weak")}</b>${esc(flagNote(n.flag))}` +
+    (w.length ? `<div class="with">${T("inTension")}: ${w.map(refLink).join(", ")}</div>` : "") + `</div>`;
+}
+const li = id => `<li>${refLink(id)}${byId[id].flag ? ` <span class="flagmark">⚠</span>` : ""} ${esc(tx(byId[id], "statement"))}</li>`;
+function detail() {
+  const box = $("right");
+  if (!S.sel) {
+    const flagged = nodes.filter(n => n.flag);
+    box.innerHTML = `<div class="kind">${T("method")}</div>
+      <p class="empty">${esc(MD("method"))}</p>
+      <p class="empty">${T("hint")}</p>
+      ${flagged.length ? `<h3 class="flagmark">${T("flaggedGrp")} (${flagged.length})</h3><ul>${flagged.map(n => li(n.id)).join("")}</ul>` : ""}
+      <h3>${T("conclusions")}</h3><ul>${nodes.filter(n => !childrenOf[n.id].length && !isFoundation(n))
+        .map(n => li(n.id)).join("")}</ul>`;
+    return bindRefs(box);
+  }
+  const n = byId[S.sel], P = PM(n.part);
+  const kids = childrenOf[n.id];
+  const NL = NARRATIVE[n.src || "_"] || {};
+  const narr = (n.narrative || []).filter(e => NL[e]);
+  const proof = tx(n, "proof"), schol = tx(n, "scholium");
+  let h = `<div class="kind" style="color:${pc(n.part)}">${P.label} · ${esc(P.subtitle)}</div>
+    <h2 style="color:${pc(n.part)}">${KL(n.type)} ${n.id}</h2>
+    <div class="stmt">${esc(tx(n, "statement"))}</div>` + flagBox(n);
+  if (proof) h += `<h3>${T("demo")}</h3><div class="proof">${linkify(proof)}</div>`;
+  if (schol) h += `<h3>${T("scholium")}</h3><div class="proof">${esc(schol)}</div>`;
+  h += `<h3>${esc(SRC(n.src).label || MD("source_label") || T("inSource"))}${n.ref ? ` · ${esc(n.ref)}` : ""}</h3><blockquote>“${esc(n.source)}”</blockquote>`;
+  if (n.parent && n.parent.length) h += `<h3>${T("restsOn")}</h3><ul>${n.parent.map(li).join("")}</ul>`;
+  if (n.external_parents && n.external_parents.length) h += `<h3>${T("alsoRests")} ${esc(SRC(n.src).title || T("theSource"))} ${T("notShown")}</h3>
+    <ul>${n.external_parents.map(p => `<li><span class="id">${esc(p.id)}</span>${esc(p.statement)}</li>`).join("")}</ul>`;
+  h += `<h3>${T("usedBy")}</h3>` + (kids.length ? `<ul>${kids.map(li).join("")}</ul>`
+       : `<div class="empty">${T("nothing")}</div>`);
+  if (narr.length) h += `<h3>${T("narr")}</h3><div class="chips">${narr.map(e => `<span class="chip">${e} · ${esc(NL[e])}</span>`).join("")}</div>`;
+  h += `<h3>${T("trace")}</h3><div style="display:flex;gap:6px">
+      <button class="btn ${S.trace && S.trace.dir === "up" ? "on" : ""}" id="tUp">${T("ancestry")}</button>
+      <button class="btn ${S.trace && S.trace.dir === "down" ? "on" : ""}" id="tDown">${T("conseq")}</button></div>`;
+  if (S.trace) {
+    const f = [...S.trace.ns].filter(id => id !== n.id);
+    const nf = f.filter(id => isFoundation(byId[id])).length;
+    h += `<div class="trace">${S.trace.dir === "up" ? T("feed")(f.length, KL(n.type), nf) : T("follow")(f.length, KL(n.type))}</div>`;
+  }
+  box.innerHTML = h;
+  $("tUp").onclick = () => traceToggle(n.id, "up");
+  $("tDown").onclick = () => traceToggle(n.id, "down");
+  bindRefs(box);
+}
+function bindRefs(box) {
+  box.querySelectorAll("[data-ref]").forEach(s => s.onclick = () => { focusOn(s.dataset.ref); select(s.dataset.ref); });
+}
+
+// ── contents ────────────────────────────────────────────────────────────────
+function contents() {
+  const box = $("contents"); let h = "";
+  PARTS.forEach(P => {
+    const ns = nodes.filter(n => n.part === P && visible(n));
+    if (!ns.length) return;
+    const meta = PM(P);
+    h += `<div class="ptitle" style="color:${pc(P)}">${meta.label} <span class="psub">${esc(meta.subtitle)}</span></div>`;
+    const f = ns.filter(isFoundation), p = ns.filter(n => !isFoundation(n));
+    const row = n => { const s = tx(n, "statement");
+      return `<div class="item ${n.type === "coroll" ? "c" : ""}" data-id="${n.id}"><span class="id" style="color:${pc(P)}">${n.id}</span><span>${esc(s.length > 90 ? s.slice(0, 88) + "…" : s)}</span>${n.flag ? `<span class="fl" title="${T(n.flag.kind === "contradiction" ? "contradiction" : "weak")}">⚠</span>` : ""}</div>`; };
+    if (f.length) h += `<div class="grp">${T("defsAx")}</div>` + f.map(row).join("");
+    if (p.length) h += `<div class="grp">${T("propsGrp")}</div>` + p.map(row).join("");
+  });
+  box.innerHTML = h || `<div class="empty">${T("noMatch")}</div>`;
+  box.querySelectorAll(".item").forEach(it => it.onclick = () => { focusOn(it.dataset.id); select(it.dataset.id); });
+  paint();
+}
+
+// ── pan / zoom ──────────────────────────────────────────────────────────────
+const applyTf = () => $("vp").setAttribute("transform", `translate(${S.tf.x},${S.tf.y}) scale(${S.tf.k})`);
+function fit() {
+  const { pos } = LAYOUTS[S.layout], r = $("svg").getBoundingClientRect();
+  const xs = Object.values(pos).map(p => p.x), ys = Object.values(pos).map(p => p.y);
+  if (LAYOUTS[S.layout].bands.length) ys.push(-70); // room for the Part labels
+  const w = Math.max(...xs) - Math.min(...xs) + 120, h = Math.max(...ys) - Math.min(...ys) + 120;
+  const k = Math.min(r.width / w, r.height / h, 1.6);
+  S.tf = { k, x: r.width / 2 - k * (Math.min(...xs) + Math.max(...xs)) / 2, y: r.height / 2 - k * (Math.min(...ys) + Math.max(...ys)) / 2 };
+  applyTf();
+}
+function focusOn(id) {
+  const p = LAYOUTS[S.layout].pos[id], r = $("svg").getBoundingClientRect();
+  S.tf.x = r.width / 2 - S.tf.k * p.x; S.tf.y = r.height / 2 - S.tf.k * p.y; applyTf();
+}
+(function panZoom() {
+  const svg = $("svg"); let drag = null, moved = false;
+  svg.addEventListener("pointerdown", e => { if (e.target.closest(".node")) return;
+    drag = { x: e.clientX, y: e.clientY, tx: S.tf.x, ty: S.tf.y }; moved = false; svg.setPointerCapture(e.pointerId); svg.classList.add("dragging"); });
+  svg.addEventListener("pointermove", e => { if (!drag) return;
+    const dx = e.clientX - drag.x, dy = e.clientY - drag.y; if (Math.abs(dx) + Math.abs(dy) > 3) moved = true;
+    S.tf.x = drag.tx + dx; S.tf.y = drag.ty + dy; applyTf(); });
+  svg.addEventListener("pointerup", () => { if (drag && !moved) { S.sel = null; S.trace = null; paint(); detail(); }
+    drag = null; svg.classList.remove("dragging"); });
+  svg.addEventListener("wheel", e => { e.preventDefault();
+    const r = svg.getBoundingClientRect(), mx = e.clientX - r.left, my = e.clientY - r.top;
+    const k = Math.max(0.15, Math.min(4, S.tf.k * Math.exp(-e.deltaY * 0.0015)));
+    S.tf.x = mx - (mx - S.tf.x) * k / S.tf.k; S.tf.y = my - (my - S.tf.y) * k / S.tf.k; S.tf.k = k; applyTf(); }, { passive: false });
+})();
+
+// ── controls ────────────────────────────────────────────────────────────────
+function staticText() {
+  document.documentElement.lang = LANG;
+  $("who").textContent = MD("source");
+  $("title").textContent = MD("title");
+  $("subtitle").textContent = MD("subtitle");
+  document.title = MD("title");
+  $("layoutLbl").textContent = T("layout");
+  document.querySelector('[data-layout="parts"]').textContent = T("byPart");
+  document.querySelector('[data-layout="order"]').textContent = T("order");
+  $("fit").textContent = T("fit");
+  $("theme").textContent = document.documentElement.dataset.theme === "dark" ? T("light") : T("dark");
+  $("flagsOnly").textContent = T("flagged") + ` (${nodes.filter(n => n.flag).length})`;
+  $("filter").placeholder = T("filter");
+  $("partBtns").querySelector('[data-part="ALL"]').textContent = T("all");
+  $("legend").innerHTML = T("legend") + (HAS_FLAGS ? "<br>" + T("legendFlags") : "") + "<br>" + T("help");
+  const cnt = k => nodes.filter(n => n.type === k).length;
+  $("stats").textContent = `${nodes.length} ${T("elements")} · ${edges.length} ${T("deps")} · ` +
+    `${cnt("def")} ${T("defs")}, ${cnt("axiom")} ${T("axioms")}, ${cnt("prop")} ${T("props")}, ${cnt("coroll")} ${T("colls")}`;
+  $("langBtns").querySelectorAll("button").forEach(b => b.classList.toggle("on", b.dataset.lang === LANG));
+}
+$("partBtns").innerHTML = ["ALL", ...PARTS].map(P => `<button class="btn ${P === "ALL" ? "on" : ""}" data-part="${P}"
+  >${P}</button>`).join("");
+const tintPartBtns = () => $("partBtns").querySelectorAll("button[data-part]").forEach(b => {
+  if (b.dataset.part !== "ALL") b.style.color = b.classList.contains("on") ? "" : pc(b.dataset.part); });
+$("partBtns").querySelectorAll("button").forEach(b => b.onclick = () => {
+  S.part = b.dataset.part;
+  $("partBtns").querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b)); tintPartBtns(); contents(); });
+$("filter").oninput = e => { S.q = e.target.value.trim(); contents(); };
+document.querySelectorAll("[data-layout]").forEach(b => b.onclick = () => {
+  S.layout = b.dataset.layout; document.querySelectorAll("[data-layout]").forEach(x => x.classList.toggle("on", x === b));
+  geometry(); fit(); });
+$("fit").onclick = fit;
+if (HAS_FLAGS) {
+  $("flagsOnly").style.display = "";
+  $("flagsOnly").onclick = () => { S.flagsOnly = !S.flagsOnly; $("flagsOnly").classList.toggle("on", S.flagsOnly); contents(); };
+}
+if (LANGS.length > 1) {
+  $("langBtns").style.display = "inline-flex"; $("langBtns").style.gap = "2px";
+  $("langBtns").innerHTML = LANGS.map(l => `<button class="btn" data-lang="${l}">${l.toUpperCase()}</button>`).join("");
+  $("langBtns").querySelectorAll("button").forEach(b => b.onclick = () => setLang(b.dataset.lang));
+}
+function setLang(l) {
+  LANG = LANGS.includes(l) ? l : LANGS[0];
+  try { localStorage.setItem("ethica-lang", LANG); } catch (e) {}
+  staticText(); geometry(); paint(); contents(); detail();
+}
+function setTheme(t) {
+  document.documentElement.dataset.theme = t;
+  try { localStorage.setItem("ethica-theme", t); } catch (e) {}
+  buildDefs(); tintPartBtns(); staticText(); paint(); contents(); detail();
+}
+$("theme").onclick = () => setTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark");
+document.addEventListener("keydown", e => { if (e.key === "Escape") { S.sel = null; S.trace = null; paint(); detail(); } });
+
+let saved = null, savedLang = null;
+try { saved = localStorage.getItem("ethica-theme"); savedLang = localStorage.getItem("ethica-lang"); } catch (e) {}
+document.documentElement.dataset.theme = saved || "light";
+LANG = LANGS.includes(savedLang) ? savedLang : (DATA.metadata.default_language || LANGS[0]);
+buildGraph(); geometry(); setTheme(document.documentElement.dataset.theme); fit();
+window.addEventListener("resize", fit);
+</script>
+</body>
+</html>

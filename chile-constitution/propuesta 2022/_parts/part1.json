@@ -1,0 +1,682 @@
+[
+ {
+  "id": "I.D1",
+  "part": "I",
+  "kind": "definition",
+  "number": 1,
+  "ref": "Art. 1 N° 1",
+  "statement": "By a social and democratic State under the rule of law, I mean a State subject to law, whose power comes from the people, and which is bound not only to respect rights but to secure the material conditions for their equal enjoyment.",
+  "proof": null,
+  "parent": null,
+  "source": "Chile es un Estado social y democrático de derecho.",
+  "narrative": []
+ },
+ {
+  "id": "I.D2",
+  "part": "I",
+  "kind": "definition",
+  "number": 2,
+  "ref": "Art. 5 N° 1",
+  "statement": "By a plurinational State, I mean one that recognizes the coexistence of diverse peoples and nations within the unity of the State.",
+  "proof": null,
+  "parent": null,
+  "source": "Chile reconoce la coexistencia de diversos pueblos y naciones en el marco de la unidad del Estado.",
+  "narrative": []
+ },
+ {
+  "id": "I.D3",
+  "part": "I",
+  "kind": "definition",
+  "number": 3,
+  "ref": "Art. 11",
+  "statement": "By interculturality, I mean the horizontal and transversal dialogue among the diverse worldviews of the peoples and nations that live together in the country, with reciprocal dignity and respect.",
+  "proof": null,
+  "parent": null,
+  "source": "diálogo intercultural, horizontal y transversal entre las diversas cosmovisiones de los pueblos y naciones que conviven en el país",
+  "narrative": []
+ },
+ {
+  "id": "I.D4",
+  "part": "I",
+  "kind": "definition",
+  "number": 4,
+  "ref": "Art. 7",
+  "statement": "By a regional State, I mean one made up of autonomous territorial entities and special territories, within a framework of equity and solidarity.",
+  "proof": null,
+  "parent": null,
+  "source": "Chile está conformado por entidades territoriales autónomas y territorios especiales, en un marco de equidad y solidaridad",
+  "narrative": []
+ },
+ {
+  "id": "I.D5",
+  "part": "I",
+  "kind": "definition",
+  "number": 5,
+  "ref": "Art. 8",
+  "statement": "By good living (buen vivir), I mean a relation of harmonious balance among persons, nature and the organization of society; an ecological State is one that recognizes and promotes it.",
+  "proof": null,
+  "parent": null,
+  "source": "el buen vivir como una relación de equilibrio armónico entre las personas, la naturaleza y la organización de la sociedad",
+  "narrative": []
+ },
+ {
+  "id": "I.D6",
+  "part": "I",
+  "kind": "definition",
+  "number": 6,
+  "ref": "Art. 2 N° 1",
+  "statement": "By sovereignty, I mean the supreme power of the polity, which resides in the people of Chile, a people made up of diverse nations.",
+  "proof": null,
+  "parent": null,
+  "source": "La soberanía reside en el pueblo de Chile, conformado por diversas naciones.",
+  "narrative": []
+ },
+ {
+  "id": "I.D7",
+  "part": "I",
+  "kind": "definition",
+  "number": 7,
+  "ref": "Art. 1 N° 3; Art. 2 N° 1",
+  "statement": "By human rights, I mean the rights, individual and collective, that are an attribute deriving from human dignity.",
+  "proof": null,
+  "parent": null,
+  "source": "los derechos humanos en cuanto atributo que deriva de la dignidad humana",
+  "narrative": []
+ },
+ {
+  "id": "I.D8",
+  "part": "I",
+  "kind": "definition",
+  "number": 8,
+  "ref": "Art. 6 N° 1",
+  "statement": "By parity democracy, I mean a democracy in which women, men, and sexual and gender diversities and dissidences take part in conditions of substantive equality, their effective representation being a principle and a minimum condition of democracy and citizenship.",
+  "proof": null,
+  "parent": null,
+  "source": "reconociendo que su representación efectiva es un principio y condición mínima para el ejercicio pleno y sustantivo de la democracia",
+  "narrative": []
+ },
+ {
+  "id": "I.D9",
+  "part": "I",
+  "kind": "definition",
+  "number": 9,
+  "ref": "Art. 9",
+  "statement": "By a lay State, I mean one in which no religion or belief is official.",
+  "proof": null,
+  "parent": null,
+  "source": "Ninguna religión ni creencia es la oficial",
+  "narrative": []
+ },
+ {
+  "id": "I.D10",
+  "part": "I",
+  "kind": "definition",
+  "number": 10,
+  "ref": "Art. 10",
+  "statement": "By families, I mean families in their diverse forms, expressions and ways of life, not restricted to bonds of filiation or blood.",
+  "proof": null,
+  "parent": null,
+  "source": "a las familias en sus diversas formas, expresiones y modos de vida, sin restringirlas a vínculos exclusivamente filiativos o consanguíneos",
+  "narrative": []
+ },
+ {
+  "id": "I.D11",
+  "part": "I",
+  "kind": "definition",
+  "number": 11,
+  "ref": "Art. 16 N° 2",
+  "statement": "An organ of the State acts regularly when its holders have been regularly invested and it acts within the limits and competences that the Constitution and the norms issued under it establish.",
+  "proof": null,
+  "parent": null,
+  "source": "Los órganos del Estado y sus titulares e integrantes actúan previa investidura regular",
+  "narrative": []
+ },
+ {
+  "id": "I.A1",
+  "part": "I",
+  "kind": "axiom",
+  "number": 1,
+  "ref": "Preamble",
+  "statement": "The people of Chile, made up of diverse nations, freely give themselves this Constitution, agreed in a participatory, parity and democratic process.",
+  "proof": null,
+  "parent": null,
+  "source": "nos otorgamos libremente esta Constitución, acordada en un proceso participativo, paritario y democrático",
+  "narrative": []
+ },
+ {
+  "id": "I.A2",
+  "part": "I",
+  "kind": "axiom",
+  "number": 2,
+  "ref": "Art. 4",
+  "statement": "Persons are born and remain free, interdependent and equal in dignity and rights.",
+  "proof": null,
+  "parent": null,
+  "source": "Las personas nacen y permanecen libres, interdependientes e iguales en dignidad y derechos.",
+  "narrative": []
+ },
+ {
+  "id": "I.A3",
+  "part": "I",
+  "kind": "axiom",
+  "number": 3,
+  "ref": "Art. 1 N° 2",
+  "statement": "Dignity, freedom, the substantive equality of human beings and their indissoluble relation with nature are intrinsic and inalienable values.",
+  "proof": null,
+  "parent": null,
+  "source": "Reconoce como valores intrínsecos e irrenunciables la dignidad, la libertad, la igualdad sustantiva de los seres humanos y su relación indisoluble con la naturaleza.",
+  "narrative": []
+ },
+ {
+  "id": "I.A4",
+  "part": "I",
+  "kind": "axiom",
+  "number": 4,
+  "ref": "Art. 8",
+  "statement": "Persons and peoples are interdependent with nature and form with it an inseparable whole.",
+  "proof": null,
+  "parent": null,
+  "source": "Las personas y los pueblos son interdependientes con la naturaleza y forman con ella un conjunto inseparable.",
+  "narrative": []
+ },
+ {
+  "id": "I.A5",
+  "part": "I",
+  "kind": "axiom",
+  "number": 5,
+  "ref": "Art. 3",
+  "statement": "Chile, in its geographic, natural, historical and cultural diversity, forms a single and indivisible territory.",
+  "proof": null,
+  "parent": null,
+  "source": "forma un territorio único e indivisible",
+  "narrative": []
+ },
+ {
+  "id": "I.A6",
+  "part": "I",
+  "kind": "axiom",
+  "number": 6,
+  "ref": "Art. 1 N° 2",
+  "statement": "Chile is constituted as a solidary republic.",
+  "proof": null,
+  "parent": null,
+  "source": "Se constituye como una república solidaria.",
+  "narrative": []
+ },
+ {
+  "id": "I.A7",
+  "part": "I",
+  "kind": "axiom",
+  "number": 7,
+  "ref": "Art. 5 N° 2",
+  "statement": "There are indigenous peoples and nations that preexist the State: the Mapuche, Aymara, Rapanui, Lickanantay, Quechua, Colla, Diaguita, Chango, Kawésqar, Yagán, Selk'nam, and others the law may recognize.",
+  "proof": null,
+  "parent": null,
+  "source": "Son pueblos y naciones indígenas preexistentes los Mapuche, Aymara, Rapanui, Lickanantay, Quechua, Colla, Diaguita, Chango, Kawésqar, Yagán",
+  "narrative": []
+ },
+ {
+  "id": "I.A8",
+  "part": "I",
+  "kind": "axiom",
+  "number": 8,
+  "ref": "Art. 1 N° 2",
+  "statement": "The democracy of Chile is inclusive and parity-based.",
+  "proof": null,
+  "parent": null,
+  "source": "Su democracia es inclusiva y paritaria.",
+  "narrative": []
+ },
+ {
+  "id": "I.P1",
+  "part": "I",
+  "kind": "proposition",
+  "number": 1,
+  "ref": "Art. 1 N° 3",
+  "statement": "The protection and guarantee of individual and collective human rights are the foundation of the State.",
+  "proof": "Human rights are an attribute deriving from dignity (I.D7), and dignity is an intrinsic and inalienable value (I.A3). A State under the rule of law that is also social (I.D1) has no title to its power except the protection of what is owed to that dignity. Hence their protection and guarantee is the State's foundation. Q.E.D.",
+  "parent": [
+   "I.D1",
+   "I.D7",
+   "I.A3"
+  ],
+  "source": "La protección y garantía de los derechos humanos individuales y colectivos son el fundamento del Estado",
+  "narrative": [],
+  "scholium": "The current Constitution founds the State on the service of the human person and the common good (Art. 1). The proposal puts human rights, individual and collective, in that place, and the notion of the common good does not appear in Chapter I."
+ },
+ {
+  "id": "I.P2",
+  "part": "I",
+  "kind": "proposition",
+  "number": 2,
+  "ref": "Art. 1 N° 3",
+  "statement": "It is the duty of the State to generate the necessary conditions and to provide goods and services to secure the equal enjoyment of rights and the integration of persons into political, economic, social and cultural life.",
+  "proof": "The State is founded on the guarantee of rights (I.P1), and a social State must secure the conditions of their enjoyment, not only abstain from violating them (I.D1). Persons are equal in rights (I.A2), so that enjoyment must be equal; and the republic is solidary (I.A6), so the means must be provided in common. Q.E.D.",
+  "parent": [
+   "I.D1",
+   "I.A2",
+   "I.A6",
+   "I.P1"
+  ],
+  "source": "Es deber del Estado generar las condiciones necesarias y proveer los bienes y servicios",
+  "narrative": [],
+  "scholium": "This is the operative sense of 'substantive equality' (Art. 1 N° 2): equality measured by the effective enjoyment of rights, which the State must bring about through conditions, goods and services. The current Constitution states no comparable duty of provision; its Art. 1 speaks of the conditions for each person's fulfilment, with respect for intermediate groups."
+ },
+ {
+  "id": "I.P3",
+  "part": "I",
+  "kind": "proposition",
+  "number": 3,
+  "ref": "Art. 2 N° 1",
+  "statement": "Sovereignty is exercised democratically, both directly and through representation.",
+  "proof": "Sovereignty resides in the people (I.D6), the same people who gave themselves the Constitution in a participatory process (I.A1). In a democratic State (I.D1) the people's power is exercised by the people, sometimes by its own act and sometimes through those it elects. Q.E.D.",
+  "parent": [
+   "I.D1",
+   "I.D6",
+   "I.A1"
+  ],
+  "source": "Se ejerce democráticamente, de manera directa y representativa",
+  "narrative": [],
+  "scholium": "Against the current Art. 5, sovereignty moves from 'la Nación' to 'el pueblo de Chile, conformado por diversas naciones', and direct exercise is named on a par with representation instead of being confined to plebiscites and periodic elections."
+ },
+ {
+  "id": "I.P3.C1",
+  "part": "I",
+  "kind": "corollary",
+  "number": 1,
+  "ref": "Art. 2 N° 2",
+  "statement": "Hence no individual and no sector of the people may arrogate to itself the exercise of sovereignty.",
+  "proof": "Follows from I.P3: sovereignty is exercised only in the democratic forms named there.",
+  "parent": [
+   "I.P3"
+  ],
+  "source": "Ningún individuo ni sector del pueblo puede atribuirse su ejercicio.",
+  "narrative": []
+ },
+ {
+  "id": "I.P4",
+  "part": "I",
+  "kind": "proposition",
+  "number": 4,
+  "ref": "Art. 2 N° 1",
+  "statement": "The exercise of sovereignty is limited by human rights.",
+  "proof": "Human rights derive from human dignity (I.D7), an intrinsic and inalienable value (I.A3), not from any decision of the sovereign. So even the supreme power (I.D6) cannot dispose of them: they bound it. Q.E.D.",
+  "parent": [
+   "I.D6",
+   "I.D7",
+   "I.A3"
+  ],
+  "source": "reconociendo como límite los derechos humanos",
+  "narrative": []
+ },
+ {
+  "id": "I.P5",
+  "part": "I",
+  "kind": "proposition",
+  "number": 5,
+  "ref": "Art. 5 N° 3",
+  "statement": "The State must respect, promote, protect and guarantee the self-determination of the indigenous peoples and nations and the collective and individual rights they hold.",
+  "proof": "The indigenous peoples and nations preexist the State (I.A7), and the State recognizes them as peoples and nations within itself (I.D2). The State is founded on the guarantee of individual and collective rights (I.P1). Hence it must guarantee the rights these peoples hold as peoples, the first being to determine themselves. Q.E.D.",
+  "parent": [
+   "I.D2",
+   "I.A7",
+   "I.P1"
+  ],
+  "source": "Es deber del Estado respetar, promover, proteger y garantizar el ejercicio de la libre determinación",
+  "narrative": []
+ },
+ {
+  "id": "I.P5.C1",
+  "part": "I",
+  "kind": "corollary",
+  "number": 1,
+  "ref": "Arts. 3, 5 N° 1",
+  "statement": "Hence the self-determination of the peoples is exercised within the unity of the State and does not divide its territory.",
+  "proof": "Follows from I.P5, read with I.D2 (the peoples coexist within the unity of the State) and I.A5 (the territory is single and indivisible).",
+  "parent": [
+   "I.P5",
+   "I.D2",
+   "I.A5"
+  ],
+  "source": "en el marco de la unidad del Estado",
+  "narrative": [],
+  "scholium": "Art. 5 N° 3 does not define 'libre determinación', a term that in international law includes freely determining political status. But the text bounds it: Art. 5 N° 1 recognizes the coexistence of the peoples 'en el marco de la unidad del Estado', Art. 3 makes the territory single and indivisible, and Art. 187 N° 4 provides that no exercise of autonomy, the indigenous territorial autonomies included, may threaten 'el carácter único e indivisible del Estado de Chile' or permit territorial secession. Self-determination is thus channelled into autonomy and participation within the State, not into separate statehood."
+ },
+ {
+  "id": "I.P6",
+  "part": "I",
+  "kind": "proposition",
+  "number": 6,
+  "ref": "Art. 5 N° 3",
+  "statement": "The State must secure the effective participation of the indigenous peoples and nations in the exercise and distribution of power, including political representation in popularly elected organs at communal, regional and national level and in the structure of the State.",
+  "proof": "The sovereign people is made up of diverse nations (I.D6), and sovereignty is exercised democratically, partly through representation (I.P3). If some of those nations were absent from the organs that represent the people, the people would not be represented as it is. Their rights as peoples (I.P5) therefore include a share in power. Q.E.D.",
+  "parent": [
+   "I.D6",
+   "I.P3",
+   "I.P5"
+  ],
+  "source": "su efectiva participación en el ejercicio y distribución del poder, incorporando su representación política en órganos de elección popular a nivel comunal, regional y nacional",
+  "narrative": []
+ },
+ {
+  "id": "I.P7",
+  "part": "I",
+  "kind": "proposition",
+  "number": 7,
+  "ref": "Art. 6 N° 2",
+  "statement": "All collegiate organs of the State, the autonomous constitutional organs, the senior and directive bodies of the Administration, and the boards of public and semi-public companies must have a parity composition in which at least fifty per cent of the members are women.",
+  "proof": "Democracy is parity-based (I.A8), and parity democracy makes effective representation a minimum condition of democracy (I.D8). Equality that is substantive, not merely formal (I.A3), is measured in who actually sits in the organs of power. Hence parity is imposed on their composition. Q.E.D.",
+  "parent": [
+   "I.D8",
+   "I.A3",
+   "I.A8"
+  ],
+  "source": "deberán tener una composición paritaria que asegure que, al menos, el cincuenta por ciento de sus integrantes sean mujeres",
+  "narrative": [],
+  "scholium": "The rule is a floor, not a symmetric band: 'al menos' fifty per cent must be women, so a body may be composed wholly of women but not of more than half men. The current Constitution has no parity rule for State organs."
+ },
+ {
+  "id": "I.P8",
+  "part": "I",
+  "kind": "proposition",
+  "number": 8,
+  "ref": "Art. 6 Nos. 3–4",
+  "statement": "The State promotes parity in its other institutions and in all public and private spaces, adopts measures for the representation of persons of diverse gender, and its powers and organs must incorporate the gender approach transversally into their institutional design, fiscal and budgetary policy and functions.",
+  "proof": "Parity democracy asks for substantive equality in every sphere of participation (I.D8), and the organs of the State already bound to parity composition (I.P7) cannot achieve gender equality if the laws, budgets and services they administer ignore it. Hence parity is promoted beyond them, and gender equality becomes a transversal criterion of their action. Q.E.D.",
+  "parent": [
+   "I.D8",
+   "I.P7"
+  ],
+  "source": "Deberán incorporar transversalmente el enfoque de género en su diseño institucional, de política fiscal y presupuestaria y en el ejercicio de sus funciones.",
+  "narrative": []
+ },
+ {
+  "id": "I.P9",
+  "part": "I",
+  "kind": "proposition",
+  "number": 9,
+  "ref": "Art. 7",
+  "statement": "The autonomy of the territorial entities preserves the unity and integrity of the State.",
+  "proof": "The State is made up of autonomous territorial entities (I.D4), but its territory is single and indivisible (I.A5). Autonomy is therefore of entities within one State, never a partition of sovereignty. Q.E.D.",
+  "parent": [
+   "I.D4",
+   "I.A5"
+  ],
+  "source": "preservando la unidad e integridad del Estado",
+  "narrative": [],
+  "scholium": "The proposal drops the current Art. 3 'El Estado de Chile es unitario'. Unity survives as 'unidad del Estado' (Arts. 5, 7) and as an indivisible territory (Art. 3), while the State is now called 'regional' (Art. 1)."
+ },
+ {
+  "id": "I.P10",
+  "part": "I",
+  "kind": "proposition",
+  "number": 10,
+  "ref": "Art. 7",
+  "statement": "The State promotes cooperation, harmonious integration and adequate and just development among the territorial entities.",
+  "proof": "Territorial entities are autonomous within one State (I.P9), on a footing of equity and solidarity (I.D4), in a republic that is solidary (I.A6). Autonomy without cooperation would let unequal territories drift apart; hence the State must bind them by cooperation and just development. Q.E.D.",
+  "parent": [
+   "I.D4",
+   "I.A6",
+   "I.P9"
+  ],
+  "source": "El Estado promoverá la cooperación, la integración armónica y el desarrollo adecuado y justo entre las diversas entidades territoriales.",
+  "narrative": []
+ },
+ {
+  "id": "I.P11",
+  "part": "I",
+  "kind": "proposition",
+  "number": 11,
+  "ref": "Art. 8",
+  "statement": "The State recognizes and promotes good living, and its action must keep the balance among persons, nature and society.",
+  "proof": "Persons and peoples form an inseparable whole with nature (I.A4), and that relation is an inalienable value (I.A3). A State that served persons while degrading nature would undermine the whole it serves; hence it must promote the balance that good living names (I.D5). Q.E.D.",
+  "parent": [
+   "I.D5",
+   "I.A3",
+   "I.A4"
+  ],
+  "source": "El Estado reconoce y promueve el buen vivir",
+  "narrative": [],
+  "scholium": "Nature enters the foundations three times: as a value (Art. 1 N° 2), as an inseparable whole with persons (Art. 8), and in the 'ecológico' character of the State (Art. 1 N° 1). The current Constitution has nothing comparable in Chapter I."
+ },
+ {
+  "id": "I.P12",
+  "part": "I",
+  "kind": "proposition",
+  "number": 12,
+  "ref": "Art. 9",
+  "statement": "The State is lay: it respects and guarantees freedom of religion and of spiritual beliefs, and their recognition and free exercise have no limits but those the Constitution and the law set.",
+  "proof": "Persons are free and equal in rights (I.A2). A State that made one religion official would rank believers unequally; hence no belief is official (I.D9), and each one's freedom is guaranteed. Q.E.D.",
+  "parent": [
+   "I.D9",
+   "I.A2"
+  ],
+  "source": "En Chile se respeta y garantiza la libertad de religión y de creencias espirituales.",
+  "narrative": [],
+  "scholium": "The current Constitution does not declare the State lay; it guarantees freedom of conscience and worship (Art. 19 N° 6). The 2022 text adds 'espirituales' beliefs, apt for indigenous cosmovisions."
+ },
+ {
+  "id": "I.P13",
+  "part": "I",
+  "kind": "proposition",
+  "number": 13,
+  "ref": "Art. 10",
+  "statement": "The State recognizes and protects families in their diverse forms and guarantees them a dignified life.",
+  "proof": "Families are understood in their diverse forms (I.D10). Dignity is an inalienable value (I.A3), and the State must provide the conditions for the equal enjoyment of rights (I.P2). Hence it protects every family form, not one, and secures them a dignified life. Q.E.D.",
+  "parent": [
+   "I.D10",
+   "I.A3",
+   "I.P2"
+  ],
+  "source": "y les garantiza una vida digna",
+  "narrative": [],
+  "scholium": "The current Art. 1 calls 'la familia', in the singular, 'el núcleo fundamental de la sociedad'. The proposal uses the plural and expressly detaches the family from filiation and blood."
+ },
+ {
+  "id": "I.P14",
+  "part": "I",
+  "kind": "proposition",
+  "number": 14,
+  "ref": "Art. 11",
+  "statement": "The exercise of public functions must guarantee institutional mechanisms and public policies that favour the recognition of ethnic and cultural diversity and overcome existing asymmetries in access to, distribution and exercise of power.",
+  "proof": "A plurinational State houses diverse peoples and nations (I.D2), whose relations must be a dialogue among equals (I.D3). Where power is in fact unequally held, substantive equality (I.A3) requires the State to correct the asymmetry, not merely to tolerate diversity. Q.E.D.",
+  "parent": [
+   "I.D2",
+   "I.D3",
+   "I.A3"
+  ],
+  "source": "superando las asimetrías existentes en el acceso, la distribución y el ejercicio del poder",
+  "narrative": []
+ },
+ {
+  "id": "I.P15",
+  "part": "I",
+  "kind": "proposition",
+  "number": 15,
+  "ref": "Art. 12",
+  "statement": "The State is plurilingual: Spanish is its official language, indigenous languages are official in their territories and in areas of high population density of each people, and Chilean sign language is the natural and official language of deaf persons.",
+  "proof": "The peoples and nations coexist within the State (I.D2) in a dialogue of reciprocal dignity (I.D3), which cannot take place if only one language is official. Deaf persons are equal in dignity and rights (I.A2), which they cannot exercise in a language they cannot use. Hence the State recognizes more than one official language. Q.E.D.",
+  "parent": [
+   "I.A2",
+   "I.D2",
+   "I.D3"
+  ],
+  "source": "Los idiomas indígenas son oficiales en sus territorios",
+  "narrative": []
+ },
+ {
+  "id": "I.P16",
+  "part": "I",
+  "kind": "proposition",
+  "number": 16,
+  "ref": "Art. 13",
+  "statement": "The flag, the coat of arms and the national anthem are the national emblems, and the State also recognizes the symbols and emblems of the indigenous peoples and nations.",
+  "proof": "The State is one (I.D2), so it has common emblems; but it contains peoples that preexist it (I.A7), whose own symbols it recognizes alongside them. Q.E.D.",
+  "parent": [
+   "I.D2",
+   "I.A7"
+  ],
+  "source": "El Estado reconoce los símbolos y emblemas de los pueblos y naciones indígenas.",
+  "narrative": []
+ },
+ {
+  "id": "I.P17",
+  "part": "I",
+  "kind": "proposition",
+  "number": 17,
+  "ref": "Art. 14 N° 1",
+  "statement": "Chile's international relations are an expression of its sovereignty and are founded on respect for international law and on the self-determination of peoples, non-intervention, multilateralism, solidarity, cooperation, political autonomy and the legal equality of States.",
+  "proof": "Foreign relations are an exercise of sovereignty (I.D6), and sovereignty is limited by human rights (I.P4), which are largely secured by international law. Hence those relations are bound by international law and by the principles that make sovereign States equal. Q.E.D.",
+  "parent": [
+   "I.D6",
+   "I.P4"
+  ],
+  "source": "Las relaciones internacionales de Chile, como expresión de su soberanía, se fundan en el respeto al derecho internacional",
+  "narrative": []
+ },
+ {
+  "id": "I.P18",
+  "part": "I",
+  "kind": "proposition",
+  "number": 18,
+  "ref": "Art. 14 Nos. 2–3",
+  "statement": "Chile commits itself to democracy, human rights, gender equality, social justice, respect for nature, peace and the rights of indigenous and tribal peoples, and treats Latin America and the Caribbean as a priority zone of peace and integration.",
+  "proof": "Foreign policy expresses the same sovereignty (I.P17) whose foundation is human rights (I.P1) and whose action must keep the balance with nature (I.P11). The commitments abroad repeat the foundations at home. Q.E.D.",
+  "parent": [
+   "I.P1",
+   "I.P11",
+   "I.P17"
+  ],
+  "source": "Chile declara a América Latina y el Caribe como zona prioritaria en sus relaciones internacionales.",
+  "narrative": []
+ },
+ {
+  "id": "I.P19",
+  "part": "I",
+  "kind": "proposition",
+  "number": 19,
+  "ref": "Art. 15 N° 1",
+  "statement": "The rights and obligations in ratified human rights treaties in force in Chile, the general principles of international human rights law and customary international law on the matter form an integral part of the Constitution and have constitutional rank.",
+  "proof": "Human rights derive from dignity (I.D7), not from the Chilean legislator; they are the State's foundation (I.P1) and the limit of sovereignty (I.P4). Their content as recognized in international law therefore cannot sit below the Constitution that rests on them. Q.E.D.",
+  "parent": [
+   "I.D7",
+   "I.P1",
+   "I.P4"
+  ],
+  "source": "forman parte integral de esta Constitución y gozan de rango constitucional",
+  "narrative": [],
+  "scholium": "The current Art. 5 says only that the organs of the State must respect and promote the rights guaranteed by ratified treaties in force, and leaves their rank open. The proposal gives them express constitutional rank and extends it to general principles and custom, which need no ratification."
+ },
+ {
+  "id": "I.P20",
+  "part": "I",
+  "kind": "proposition",
+  "number": 20,
+  "ref": "Art. 15 N° 2",
+  "statement": "The State must prevent, investigate, punish and fully repair violations of human rights.",
+  "proof": "If human rights are the foundation of the State (I.P1) and have constitutional rank (I.P19), their violation is a breach of the constitutional order itself, which the State must prevent and, when it occurs, investigate, punish and repair. Q.E.D.",
+  "parent": [
+   "I.P1",
+   "I.P19"
+  ],
+  "source": "El Estado debe prevenir, investigar, sancionar y reparar integralmente las violaciones a los derechos humanos.",
+  "narrative": []
+ },
+ {
+  "id": "I.P21",
+  "part": "I",
+  "kind": "proposition",
+  "number": 21,
+  "ref": "Art. 16 N° 1",
+  "statement": "The State is founded on the principle of constitutional supremacy and on respect for human rights.",
+  "proof": "The Constitution is the act by which the sovereign people gave itself its order (I.A1, I.D6), so no power it institutes can stand above it. Human rights are the State's foundation (I.P1). Hence these two together found the State. Q.E.D.",
+  "parent": [
+   "I.A1",
+   "I.D6",
+   "I.P1"
+  ],
+  "source": "El Estado se funda en el principio de supremacía constitucional y en el respeto a los derechos humanos.",
+  "narrative": []
+ },
+ {
+  "id": "I.P21.C1",
+  "part": "I",
+  "kind": "corollary",
+  "number": 1,
+  "ref": "Art. 16 N° 1",
+  "statement": "Hence the precepts of the Constitution bind every person, group, authority or institution.",
+  "proof": "Follows from I.P21: a supreme norm binds all, rulers and ruled alike.",
+  "parent": [
+   "I.P21"
+  ],
+  "source": "Los preceptos de esta Constitución obligan a toda persona, grupo, autoridad o institución.",
+  "narrative": []
+ },
+ {
+  "id": "I.P22",
+  "part": "I",
+  "kind": "proposition",
+  "number": 22,
+  "ref": "Art. 16 N° 2",
+  "statement": "The organs of the State and their holders submit their action to the Constitution and to the norms issued in accordance with it, within the limits and competences these establish.",
+  "proof": "The Constitution is supreme (I.P21), and an organ acts regularly only within the competences it and its norms confer (I.D11). Hence every organ's action is subject to them. Q.E.D.",
+  "parent": [
+   "I.D11",
+   "I.P21"
+  ],
+  "source": "someten su actuar a la Constitución y a las normas dictadas conforme a esta",
+  "narrative": []
+ },
+ {
+  "id": "I.P23",
+  "part": "I",
+  "kind": "proposition",
+  "number": 23,
+  "ref": "Art. 16 N° 3",
+  "statement": "No magistracy, person or group, civil or military, may assume any authority, competence or rights other than those expressly conferred by the Constitution and the laws, not even on the pretext of extraordinary circumstances.",
+  "proof": "Organs act only within conferred competences (I.P22), and no individual or sector may arrogate the exercise of sovereignty (I.P3.C1). An emergency confers no title the Constitution has not given. Q.E.D.",
+  "parent": [
+   "I.P3.C1",
+   "I.P22"
+  ],
+  "source": "ni aun a pretexto de circunstancias extraordinarias",
+  "narrative": [],
+  "scholium": "The words 'civiles o militares' and 'competencia' are new against the current Art. 7; the express mention of the military is pointed in the light of Chilean history."
+ },
+ {
+  "id": "I.P24",
+  "part": "I",
+  "kind": "proposition",
+  "number": 24,
+  "ref": "Art. 16 N° 4",
+  "statement": "Every act in contravention of these rules is null and gives rise to the responsibilities and sanctions the law sets; the action of nullity is exercised within the time limits and conditions the Constitution and the law establish.",
+  "proof": "An act outside conferred competence (I.P23) is not a regular act of the State (I.D11); it cannot bind as one, and whoever performs it answers for it. Q.E.D.",
+  "parent": [
+   "I.D11",
+   "I.P23"
+  ],
+  "source": "Todo acto en contravención a este artículo es nulo y originará las responsabilidades y sanciones que la ley señale.",
+  "narrative": [],
+  "scholium": "The last sentence is new against the current Art. 7, which declares nullity without referring to any action or time limit. Subjecting the 'acción de nulidad' to 'plazos y condiciones' allows the law to make it lapse."
+ },
+ {
+  "id": "I.P25",
+  "part": "I",
+  "kind": "proposition",
+  "number": 25,
+  "ref": "Art. 1 N° 3",
+  "statement": "Human rights orient all the activity of the State: every public power comes from a plurinational people, is limited by human rights, is shared with the peoples and between women and men, is distributed among autonomous territories, must keep the balance with nature, and is null beyond its conferred competence.",
+  "proof": "Human rights found the State (I.P1) and limit sovereignty (I.P4). The same people that holds sovereignty must find its nations in the organs of power (I.P6) and its women in at least half their seats (I.P7). Power is spread among autonomous entities that remain one State (I.P9), must keep the balance with nature (I.P11), and any act beyond competence is void (I.P24). Each of these is a way the foundation reaches the action of the State. Q.E.D.",
+  "parent": [
+   "I.P1",
+   "I.P4",
+   "I.P6",
+   "I.P7",
+   "I.P9",
+   "I.P11",
+   "I.P24"
+  ],
+  "source": "orientan toda su actividad",
+  "narrative": []
+ }
+]

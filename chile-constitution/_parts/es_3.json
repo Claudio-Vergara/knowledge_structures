@@ -1,0 +1,190 @@
+{
+ "III.D1": {
+  "statement": "Por Presidente de la República entiendo al Jefe del Estado, a quien corresponden el Gobierno y la administración del Estado.",
+  "proof": null
+ },
+ "III.D2": {
+  "statement": "Por Ministros de Estado entiendo a los colaboradores directos e inmediatos del Presidente de la República en el gobierno y administración del Estado.",
+  "proof": null
+ },
+ "III.D3": {
+  "statement": "Por Congreso Nacional entiendo el órgano legislativo que se compone de dos ramas: la Cámara de Diputados y el Senado.",
+  "proof": null
+ },
+ "III.D4": {
+  "statement": "Por dominio de la ley entiendo la enumeración cerrada de las materias que sólo pueden ser reguladas por ley, que concluye con toda otra norma de carácter general y obligatorio que estatuya las bases esenciales de un ordenamiento jurídico.",
+  "proof": null
+ },
+ "III.D5": {
+  "statement": "Por clases de quórum de las leyes entiendo los grados de mayoría que la Constitución exige: las cuatro séptimas partes de los diputados y senadores en ejercicio para las normas legales que interpreten preceptos constitucionales, la mayoría absoluta de los diputados y senadores en ejercicio para las leyes orgánicas constitucionales y las de quórum calificado, y la mayoría de los miembros presentes de cada Cámara para las demás normas legales.",
+  "proof": null,
+  "scholium": "Las leyes orgánicas constitucionales requerían las cuatro séptimas partes hasta que la ley N° 21.535 (D.O. 27.01.2023) las rebajó a la mayoría absoluta, igual que las leyes de quórum calificado. Sólo las leyes interpretativas siguen exigiendo las cuatro séptimas partes."
+ },
+ "III.D6": {
+  "statement": "Por estados de excepción constitucional entiendo las situaciones de guerra externa o interna, conmoción interior, emergencia y calamidad pública en que puede ser afectado el ejercicio de los derechos, cuando afecten gravemente el normal desenvolvimiento de las instituciones del Estado.",
+  "proof": null
+ },
+ "III.D7": {
+  "statement": "Por decreto con fuerza de ley entiendo la disposición que dicta el Presidente de la República sobre materias que correspondan al dominio de la ley, previa autorización del Congreso Nacional por un plazo no superior a un año.",
+  "proof": null
+ },
+ "III.A1": {
+  "statement": "Ambas ramas del Congreso Nacional concurren a la formación de las leyes.",
+  "proof": null
+ },
+ "III.P1": {
+  "statement": "El Presidente será elegido en votación directa y por mayoría absoluta de los sufragios válidamente emitidos; si ningún candidato la obtiene, se procederá a una segunda votación entre los dos candidatos que hayan obtenido las más altas mayorías.",
+  "proof": "Al Presidente corresponde el Gobierno del Estado (III.D1), y la soberanía se ejerce por medio de elecciones periódicas (I.P4) en que el sufragio es igualitario (I.P13). Un cargo que habla por la Nación entera debe descansar en más de la mitad de ella; de ahí la mayoría absoluta y, a falta de ella, la segunda votación. Q.E.D."
+ },
+ "III.P2": {
+  "statement": "El Presidente de la República durará en el ejercicio de sus funciones por el término de cuatro años y no podrá ser reelegido para el período siguiente.",
+  "proof": "En una república democrática (I.A4) el poder es temporal. Como la presidencia concentra el gobierno y la administración (III.D1), la Constitución previene su perpetuación prohibiendo la reelección inmediata. Q.E.D.",
+  "scholium": "El período era de ocho años en el texto original de 1980, de seis desde 1994, y de cuatro, sin reelección inmediata, desde la reforma de 2005."
+ },
+ "III.P3": {
+  "statement": "La autoridad del Presidente se extiende a todo cuanto tiene por objeto la conservación del orden público en el interior y la seguridad externa de la República, de acuerdo con la Constitución y las leyes.",
+  "proof": "Es deber del Estado resguardar la seguridad nacional y dar protección a la población (I.P3). El Gobierno del Estado corresponde al Presidente (III.D1), de modo que ese deber recae en él, pero siempre con sujeción a la Constitución (I.P6). Q.E.D."
+ },
+ "III.P4": {
+  "statement": "Corresponde al Presidente ejercer la potestad reglamentaria en todas aquellas materias que no sean propias del dominio legal, sin perjuicio de la facultad de dictar los demás reglamentos, decretos e instrucciones que crea convenientes para la ejecución de las leyes.",
+  "proof": "La ley alcanza sólo a las materias enumeradas (III.D4). Lo que queda fuera de esa enumeración también requiere normas, y el órgano a quien corresponden el gobierno y la administración del Estado (III.D1) es el llamado a dictarlas. Q.E.D.",
+  "scholium": "Esta potestad reglamentaria «autónoma», unida a la enumeración cerrada del art. 63, es la inversión que la Constitución de 1980 hace del modelo clásico: la ley es la excepción y el decreto la regla residual."
+ },
+ "III.P5": {
+  "statement": "Corresponde al Presidente nombrar y remover a su voluntad a los ministros de Estado, subsecretarios y delegados presidenciales, quienes se mantendrán en sus puestos mientras cuenten con su confianza.",
+  "proof": "Los Ministros son los colaboradores directos del Presidente (III.D2) en el gobierno que a éste corresponde (III.D1). Un colaborador impuesto desde fuera dividiría ese gobierno. De ahí que su permanencia dependa sólo de la confianza del Presidente. Q.E.D."
+ },
+ "III.P6": {
+  "statement": "Los reglamentos y decretos del Presidente de la República deberán firmarse por el Ministro respectivo y no serán obedecidos sin este esencial requisito.",
+  "proof": "Los órganos actúan válidamente sólo en la forma que prescriba la ley (I.D4). El Ministro colabora en todo acto de gobierno (III.D2), y la firma ministerial es la forma prescrita de esa colaboración. Q.E.D."
+ },
+ "III.P6.C1": {
+  "statement": "De ahí que los Ministros sean responsables individualmente de los actos que firmaren y solidariamente de los que suscribieren o acordaren con los otros Ministros.",
+  "proof": "Se sigue de III.P6: quien debe firmar para que un acto obligue, responde de él."
+ },
+ "III.P7": {
+  "statement": "Corresponde al Presidente conducir las relaciones políticas con las potencias extranjeras y organismos internacionales, y llevar a cabo las negociaciones; concluir, firmar y ratificar los tratados que estime convenientes para los intereses del país, los que deberán ser sometidos a la aprobación del Congreso.",
+  "proof": "Como Jefe del Estado (III.D1), el Presidente representa a la República en el exterior, y su autoridad comprende la seguridad externa de ésta (III.P3). De ahí que las relaciones exteriores sean una atribución presidencial. Q.E.D."
+ },
+ "III.P8": {
+  "statement": "Corresponde al Congreso aprobar o desechar los tratados internacionales que le presentare el Presidente de la República antes de su ratificación, con los quórum que corresponda según su materia y sometiéndolos, en lo pertinente, a los trámites de una ley.",
+  "proof": "Un tratado obliga a la República y, por el art. 5, puede limitar el ejercicio mismo de la soberanía (I.P5). No puede, por tanto, ser acto del Presidente solo (III.P7): debe ser aprobado por el Congreso con el quórum que requeriría la ley correspondiente (III.D5). Q.E.D."
+ },
+ "III.P9": {
+  "statement": "Una ley orgánica constitucional determinará la organización básica de la Administración Pública y garantizará la carrera funcionaria, y cualquier persona que sea lesionada en sus derechos por la Administración del Estado podrá reclamar ante los tribunales que determine la ley.",
+  "proof": "La Administración corresponde al Presidente (III.D1), pero sirve al derecho de las personas a participar con igualdad de oportunidades en la vida nacional (I.P3), y de ahí la igualdad de oportunidades de ingreso a ella. Y como sólo puede actuar dentro de su competencia (I.P7), quien sea lesionado por ella debe tener un juez que así lo declare. Q.E.D."
+ },
+ "III.P10": {
+  "statement": "El ejercicio de los derechos y garantías que la Constitución asegura a todas las personas sólo puede ser afectado bajo las situaciones de excepción que ella enumera.",
+  "proof": "Los derechos esenciales limitan el ejercicio de la soberanía (I.P5), y ninguna autoridad puede atribuirse, ni aun a pretexto de circunstancias extraordinarias, otra autoridad o derechos que los que expresamente se le hayan conferido (I.P7). De ahí que la única forma lícita de afectar los derechos sean las situaciones de excepción que la propia Constitución señala (III.D6). Lo que puede ser afectado es el catálogo de garantías (II.D1), y nada más. Q.E.D."
+ },
+ "III.P11": {
+  "statement": "El estado de asamblea, en caso de guerra exterior, y el estado de sitio, en caso de guerra interna o grave conmoción interior, lo declarará el Presidente de la República con acuerdo del Congreso Nacional, el cual deberá pronunciarse dentro de cinco días aceptando o rechazando la proposición, sin introducirle modificaciones; si no se pronunciare, se entenderá que la aprueba.",
+  "proof": "Al Presidente corresponde la conservación del orden público y la seguridad externa (III.P3); por eso es él quien declara. Pero estos estados permiten las más graves restricciones de los derechos (III.P10), y por eso deben concurrir los representantes de la Nación (III.D3). Q.E.D."
+ },
+ "III.P12": {
+  "statement": "El estado de catástrofe, en caso de calamidad pública, y el estado de emergencia, en caso de grave alteración del orden público, los declarará el Presidente de la República por sí solo y por plazos limitados; su extensión más allá de esos plazos requiere el acuerdo del Congreso Nacional.",
+  "proof": "Estos estados permiten sólo restricciones más leves (III.P10) y deben atender los hechos de inmediato, lo que es tarea del Presidente (III.P3). Su brevedad, y la intervención del Congreso en su prórroga, los mantienen excepcionales. Q.E.D."
+ },
+ "III.P13": {
+  "statement": "Las medidas que se adopten durante los estados de excepción se limitan a lo estrictamente necesario para el pronto restablecimiento de la normalidad constitucional, no pueden afectar las competencias de los órganos constitucionales y no podrán, bajo ninguna circunstancia, prolongarse más allá de la vigencia de los mismos.",
+  "proof": "Un estado de excepción se permite sólo para proteger la institucionalidad (III.P10), que todo órgano debe garantizar (I.P6). Una medida que sobreviviera a la excepción, o que desplazara a un órgano, destruiría lo que está llamada a restablecer. Q.E.D."
+ },
+ "III.P14": {
+  "statement": "Los tribunales de justicia no podrán calificar los fundamentos ni las circunstancias de hecho invocados para decretar los estados de excepción, pero respecto de las medidas particulares que afecten derechos constitucionales siempre existirá la garantía de recurrir ante las autoridades judiciales, y las requisiciones darán lugar a indemnizaciones.",
+  "proof": "La declaración es un juicio político del Presidente y del Congreso, pero cada medida está circunscrita a lo estrictamente necesario (III.P13) y debe respetar los derechos esenciales que limitan todo poder (I.P5). De ahí que el juez revise la medida y no la declaración. El recurso que queda abierto es principalmente el recurso de protección (II.P30). Q.E.D."
+ },
+ "III.P15": {
+  "statement": "El Presidente puede disponer, mediante decreto supremo fundado, que las Fuerzas Armadas se hagan cargo de la protección de la infraestructura crítica del país por un plazo máximo de noventa días, prorrogable con acuerdo del Congreso Nacional, sin que ello implique la suspensión, restricción o limitación de los derechos y garantías consagrados en la Constitución.",
+  "proof": "La protección de las instalaciones de energía, agua, transporte y salud sirve al orden público (III.P3). Pero los derechos sólo pueden ser restringidos en las situaciones de excepción enumeradas (III.P10), y ésta no es una de ellas. De ahí que la atribución se otorgue a condición de no restringir derecho alguno. Q.E.D.",
+  "scholium": "Es una incorporación reciente (2023). Crea un empleo de las Fuerzas Armadas en el orden interior fuera de los estados de excepción, y por eso el texto insiste tanto en que los derechos quedan intactos."
+ },
+ "III.P16": {
+  "statement": "La Cámara de Diputados está integrada por miembros elegidos en votación directa por distritos electorales y se renovará en su totalidad cada cuatro años.",
+  "proof": "El Congreso es una de las autoridades por medio de las cuales se ejerce la soberanía (III.D3, I.P4). El sufragio igualitario (I.P13), mediante una renovación periódica y total, mantiene a la Cámara como la rama más cercana al pueblo. Q.E.D."
+ },
+ "III.P17": {
+  "statement": "El Senado se compone de miembros elegidos en votación directa por circunscripciones senatoriales, en consideración a las regiones del país, cada una de las cuales constituirá, a lo menos, una circunscripción; los senadores duran ocho años y se renuevan alternadamente cada cuatro años.",
+  "proof": "El Congreso ejerce la soberanía por el pueblo (III.D3, I.P4); el Senado añade la dimensión territorial que la Constitución promueve mediante la regionalización (I.P11), y la renovación alternada le da continuidad. Q.E.D.",
+  "scholium": "El texto original incluía senadores designados y vitalicios (ex Presidentes, ex Comandantes en Jefe y otros); la reforma de 2005 (ley N° 20.050) los suprimió, y el Senado pasó a ser íntegramente electivo."
+ },
+ "III.P18": {
+  "statement": "Es atribución exclusiva de la Cámara de Diputados fiscalizar los actos del Gobierno, mediante acuerdos u observaciones, solicitudes de antecedentes, la citación de Ministros de Estado y comisiones especiales investigadoras.",
+  "proof": "El Gobierno es del Presidente, y sus Ministros son de su exclusiva confianza (III.P5); algún órgano del pueblo debe, pues, vigilarlo, y la publicidad (I.P8) da a esa vigilancia su materia. La Constitución la asigna a la rama más cercana a los electores (III.D3). Q.E.D."
+ },
+ "III.P18.C1": {
+  "statement": "De ahí que en ningún caso los acuerdos, observaciones o solicitudes de antecedentes de la Cámara afecten la responsabilidad política de los Ministros de Estado.",
+  "proof": "Se sigue de III.P18, pues la fiscalización informa, pero la permanencia de los Ministros sigue dependiendo del Presidente."
+ },
+ "III.P18.C2": {
+  "statement": "De ahí que el Senado, sus comisiones y sus demás órganos no puedan fiscalizar los actos del Gobierno ni adoptar acuerdos que impliquen fiscalización.",
+  "proof": "Se sigue de III.P18: una atribución exclusiva de la Cámara le está negada al Senado."
+ },
+ "III.P19": {
+  "statement": "Corresponde a la Cámara de Diputados declarar si han o no lugar las acusaciones que no menos de diez ni más de veinte de sus miembros formulen en contra del Presidente de la República, los Ministros de Estado, los magistrados de los tribunales superiores de justicia, el Contralor General de la República, los generales o almirantes y los delegados presidenciales.",
+  "proof": "Todo órgano debe someter su acción a la Constitución (I.P6), y los actos que exceden la competencia son nulos y originan responsabilidades (I.P7). Para las más altas autoridades esa responsabilidad requiere un foro político: la Cámara (III.D3) acusa. Q.E.D."
+ },
+ "III.P20": {
+  "statement": "El Senado conoce de la acusación, resolverá como jurado y se limitará a declarar si el acusado es o no culpable; tratándose del Presidente de la República se requieren los dos tercios de los senadores en ejercicio. Por la declaración de culpabilidad queda el acusado destituido de su cargo y no podrá desempeñar ninguna función pública por el término de cinco años.",
+  "proof": "La Cámara acusa (III.P19); como ambas ramas concurren a la obra legislativa (III.A1), la otra rama juzga, de modo que ninguna Cámara sea a la vez acusadora y juez. Q.E.D."
+ },
+ "III.P21": {
+  "statement": "No pueden ser candidatos a diputados ni a senadores los Ministros de Estado, los magistrados, el Contralor General de la República, los miembros del Consejo del Banco Central, los fiscales del Ministerio Público ni los oficiales de las Fuerzas Armadas, y los cargos de diputados y senadores son incompatibles con todo empleo o comisión retribuidos con fondos del Fisco.",
+  "proof": "La probidad (I.D5) exige que la función pública no sirva a intereses particulares ni a otros intereses públicos. Un legislador (III.D3) que ocupara un cargo en los organismos que el Congreso controla sería juez de su propia causa. Q.E.D."
+ },
+ "III.P22": {
+  "statement": "Cesará en el cargo el diputado o senador que celebrare o caucionare contratos con el Estado, el que propicie el cambio del orden jurídico institucional por medios distintos de los que establece esta Constitución, o el que incurra en infracción grave a las normas sobre gasto electoral.",
+  "proof": "Las incompatibilidades (III.P21) serían vanas sin una sanción. El legislador debe garantizar el orden institucional (I.P6), no obrar contra él, y debe su cargo a un sistema electoral cuyo gasto está controlado (I.P16). Es la contrapartida parlamentaria de la sanción a los partidos y movimientos antidemocráticos (II.P16). Q.E.D."
+ },
+ "III.P23": {
+  "statement": "Sólo son materias de ley las que la Constitución enumera.",
+  "proof": "La ley es obra de ambas ramas en conjunto (III.A1), y el Congreso, como todo órgano, no tiene otras atribuciones que las que expresamente se le hayan conferido (I.P7). El dominio de la ley (III.D4) es, por tanto, una enumeración cerrada. Q.E.D."
+ },
+ "III.P24": {
+  "statement": "Las normas legales que interpreten preceptos constitucionales necesitarán las cuatro séptimas partes de los diputados y senadores en ejercicio; las leyes orgánicas constitucionales y las de quórum calificado, la mayoría absoluta de los diputados y senadores en ejercicio; las demás normas legales, la mayoría de los miembros presentes de cada Cámara.",
+  "proof": "Dentro del dominio de la ley (III.P23) las materias difieren en peso; las clases de quórum (III.D5) gradúan la mayoría exigida según la cercanía de cada materia a la Constitución. Q.E.D.",
+  "scholium": "Las leyes de supramayoría fueron largamente criticadas como «cerrojos» que permitían a una minoría vetar el cambio; su rebaja en 2023 (ley N° 21.535) forma parte del mismo debate que condujo a los procesos constituyentes del art. 142 y siguientes."
+ },
+ "III.P25": {
+  "statement": "El Congreso Nacional puede autorizar al Presidente de la República para dictar disposiciones con fuerza de ley durante un plazo no superior a un año, pero esta autorización no podrá extenderse a la nacionalidad, la ciudadanía, las elecciones ni al plebiscito, como tampoco a materias comprendidas en las garantías constitucionales o que deban ser objeto de leyes orgánicas constitucionales o de quórum calificado; y la Contraloría General de la República debe rechazar, en la toma de razón, los decretos con fuerza de ley que excedan o contravengan la autorización.",
+  "proof": "El decreto con fuerza de ley permite al Ejecutivo legislar dentro del dominio de la ley (III.D7, III.P23). Las materias para las cuales la Constitución exige mayorías especiales (III.P24), y los fundamentos de la comunidad política, no pueden delegarse, pues de lo contrario se eludiría el quórum. Q.E.D."
+ },
+ "III.P26": {
+  "statement": "Las leyes pueden tener origen en la Cámara de Diputados o en el Senado, por mensaje que dirija el Presidente de la República o por moción de cualquiera de sus miembros; las leyes sobre tributos y sobre los presupuestos de la administración pública sólo pueden tener origen en la Cámara de Diputados, y las leyes sobre amnistía sólo en el Senado.",
+  "proof": "Ambas ramas concurren a la formación de las leyes (III.A1), y el Presidente, a quien corresponde el gobierno (III.D1), debe poder proponer las leyes que el gobierno requiere. Q.E.D."
+ },
+ "III.P27": {
+  "statement": "Corresponde al Presidente de la República la iniciativa exclusiva de los proyectos de ley relativos a la administración financiera o presupuestaria del Estado, a los tributos, a la creación de servicios públicos o empleos rentados, a los empréstitos, a las remuneraciones y pensiones, a la negociación colectiva y a la seguridad social; el Congreso Nacional sólo podrá aceptar, disminuir o rechazar lo que proponga el Presidente.",
+  "proof": "Los proyectos pueden provenir de cualquiera de los dos poderes (III.P26), pero la administración del Estado y de sus finanzas corresponde al Presidente (III.D1). Iniciativas de gasto del Congreso harían responder al Ejecutivo por desembolsos que no eligió. Como los tributos sólo pueden imponerse por ley y deben repartirse con igualdad (II.P21), su iniciativa se reserva al órgano que responde por el presupuesto entero. Q.E.D.",
+  "scholium": "El monopolio de la iniciativa en materia financiera es uno de los rasgos más marcados del presidencialismo chileno, y la razón de que los parlamentarios presenten «proyectos de acuerdo» para pedir al Presidente que patrocine un proyecto de ley."
+ },
+ "III.P28": {
+  "statement": "El proyecto de Ley de Presupuestos deberá ser presentado por el Presidente de la República a lo menos con tres meses de anterioridad a la fecha en que debe empezar a regir; si el Congreso no lo despachare dentro de los sesenta días, regirá el proyecto presentado por el Presidente. El Congreso no podrá alterar el cálculo de ingresos y sólo podrá reducir los gastos que no estén establecidos por ley permanente.",
+  "proof": "El presupuesto es el paradigma de la administración financiera, iniciativa exclusiva del Presidente que el Congreso sólo puede disminuir (III.P27). La regla de los sesenta días asegura que el Estado nunca quede sin presupuesto. Q.E.D."
+ },
+ "III.P28.C1": {
+  "statement": "Por tanto, no podrá el Congreso aprobar ningún nuevo gasto con cargo a los fondos de la Nación sin que se indiquen, al mismo tiempo, las fuentes de recursos necesarios para atender dicho gasto.",
+  "proof": "Se sigue de III.P28: puesto que el Congreso no puede aumentar el cálculo de ingresos, todo nuevo gasto debe traer su propio financiamiento."
+ },
+ "III.P29": {
+  "statement": "No se admitirán las adiciones o correcciones que no tengan relación directa con las ideas matrices o fundamentales del proyecto; las divergencias entre las Cámaras se someten a una comisión mixta, y el Presidente de la República puede entonces solicitar a la Cámara de origen que insista por los dos tercios.",
+  "proof": "Un proyecto ingresa por mensaje o moción con un objeto definido (III.P26), y ambas ramas deben convenir en un mismo texto (III.A1). Las indicaciones ajenas a sus ideas matrices eludirían las reglas de iniciativa, y una divergencia no resuelta requiere una regla que le ponga término. Q.E.D."
+ },
+ "III.P30": {
+  "statement": "El Presidente de la República podrá hacer presente la urgencia en el despacho de un proyecto, en uno o en todos sus trámites, y en tal caso la Cámara respectiva deberá pronunciarse dentro del plazo máximo de treinta días.",
+  "proof": "El Presidente propone las leyes que el gobierno requiere (III.P26) y responde por el gobierno (III.D1). De ahí que pueda también fijar el ritmo con que el Congreso las despacha. Q.E.D."
+ },
+ "III.P31": {
+  "statement": "Si el Presidente de la República desaprueba un proyecto, lo devolverá con las observaciones convenientes dentro de treinta días; las Cámaras pueden insistir por los dos tercios de sus miembros presentes. Si el Presidente no devolviere el proyecto dentro de treinta días, se entenderá que lo aprueba.",
+  "proof": "Un proyecto aprobado por ambas Cámaras (III.P29) requiere aún la sanción del Presidente, quien debe ejecutarlo (III.D1). El veto le permite objetar; la insistencia por los dos tercios y la aprobación tácita impiden que la objeción se convierta en un obstáculo permanente. Q.E.D."
+ },
+ "III.P32": {
+  "statement": "El Presidente es colegislador: concurre a la formación de las leyes, las sanciona y promulga, tiene la iniciativa exclusiva en materia financiera, fija la agenda legislativa mediante las urgencias y puede vetar, mientras gobierna por sí solo dondequiera que no alcance la ley.",
+  "proof": "El Presidente rige residualmente por decreto fuera del dominio legal (III.P4), tiene por sí solo la iniciativa de toda ley que grave o gaste (III.P27), califica qué proyectos son urgentes (III.P30), y en el veto sólo puede ser vencido por los dos tercios (III.P31). De ahí que, en la formación de la ley, el Presidente no sea un mero ejecutor sino el colegislador dominante. Q.E.D.",
+  "scholium": "Es el «presidencialismo reforzado» que los comentaristas atribuyen a la Constitución de 1980, que la reforma de 2005 moderó pero no desmanteló."
+ },
+ "III.P33": {
+  "statement": "El Gobierno responde ante el Congreso por la fiscalización, la interpelación y la acusación constitucional, nunca por un voto de confianza: los Ministros de Estado pueden ser citados y, por actos contrarios a la Constitución, destituidos mediante acusación constitucional, pero su permanencia política depende sólo del Presidente.",
+  "proof": "Los Ministros son de la confianza del Presidente (III.P5). La Cámara puede citarlos, pero su fiscalización no afecta la responsabilidad política (III.P18.C1). Sólo la acusación (III.P19), juzgada por el Senado (III.P20), los remueve, y sólo por faltas jurídicas, no políticas. Q.E.D."
+ }
+}

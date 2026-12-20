@@ -1,0 +1,22 @@
+[
+ {
+  "id": "V.P31",
+  "part": "V",
+  "kind": "proposition",
+  "number": 31,
+  "ref": "Art. 6 N° 1",
+  "statement": "The institutional order of the proposal guarantees itself: rights are protected in their essence, the Government answers to Congress, constitutional disputes end in a Court whose rulings admit no appeal, the armed bodies obey the civil power, and the Constitution can be changed only by its own procedure.",
+  "proof": "Every organ must guarantee the institutional order (I.P12). No right may be affected in its essence (II.P32). The Government answers to Congress by oversight and accusation (III.P43). The Constitutional Court's rulings are final (IV.P14). The armed bodies are subordinate to the civil power (V.P4). And the proposal governs its own change (V.P30). Each power is checked by another, and the last check is the Constitution itself. Q.E.D.",
+  "parent": [
+   "I.P12",
+   "II.P32",
+   "III.P43",
+   "IV.P14",
+   "V.P4",
+   "V.P30"
+  ],
+  "source": "garantizar el orden institucional de la República",
+  "narrative": [],
+  "scholium": "The counterpart of V.P29 in the current Constitution's system, built from the same six kinds of premise, so that the two systems can be compared."
+ }
+]

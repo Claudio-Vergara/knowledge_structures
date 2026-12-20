@@ -1,0 +1,197 @@
+{
+ "V.D1": {
+  "statement": "Por Fuerzas Armadas entiendo el Ejército, la Armada y la Fuerza Aérea, única y exclusivamente, que dependen del ministerio a cargo de la Defensa Nacional.",
+  "proof": null
+ },
+ "V.D2": {
+  "statement": "Por Fuerzas de Orden y Seguridad Pública entiendo Carabineros de Chile y la Policía de Investigaciones de Chile, única y exclusivamente, que dependen directamente del ministerio a cargo de la Seguridad Pública.",
+  "proof": null
+ },
+ "V.D3": {
+  "statement": "Por gobierno regional entiendo la persona jurídica de derecho público y con patrimonio propio, constituida por el gobernador o gobernadora regional y el Consejo Regional, en la que reside el gobierno y la administración de cada región, y que tiene por objeto el desarrollo económico, social y cultural de la región.",
+  "proof": null
+ },
+ "V.D4": {
+  "statement": "Por municipalidad o gobierno local entiendo la corporación autónoma de derecho público, con personalidad jurídica y patrimonio propio, constituida por el alcalde o alcaldesa y el Concejo Municipal, que tiene por objeto satisfacer las necesidades de la comunidad local y asegurar su participación en el desarrollo de la comuna.",
+  "proof": null
+ },
+ "V.D5": {
+  "statement": "Por representantes del Presidente en el territorio entiendo los representantes naturales e inmediatos del Presidente de la República en las diversas regiones y provincias, designados y removidos por este, que ejercen sus funciones con arreglo a las leyes y a sus órdenes e instrucciones.",
+  "proof": null,
+  "scholium": "La propuesta nunca los llama «delegados». La Constitución vigente nombra al regional «delegado presidencial regional»; la función es la misma, el nombre desaparece."
+ },
+ "V.D6": {
+  "statement": "Por territorios especiales entiendo los correspondientes a Rapa Nui y el Archipiélago Juan Fernández.",
+  "proof": null
+ },
+ "V.D7": {
+  "statement": "Por sustentabilidad entiendo la condición en que el desarrollo económico supone el mejoramiento sostenido y equitativo de la calidad de vida de las personas, fundado en medidas apropiadas de conservación y protección del medio ambiente, de manera de no comprometer las expectativas de las generaciones futuras.",
+  "proof": null
+ },
+ "V.A1": {
+  "statement": "Los cuerpos armados, militares y policiales, son instituciones profesionales, jerarquizadas, disciplinadas y por esencia obedientes y no deliberantes.",
+  "proof": null
+ },
+ "V.A2": {
+  "statement": "El Estado tiene el monopolio indelegable del uso de la fuerza.",
+  "proof": null
+ },
+ "V.A3": {
+  "statement": "El territorio de la República se organiza en regiones, provincias, comunas y territorios especiales.",
+  "proof": null
+ },
+ "V.A4": {
+  "statement": "El Estado reconoce la heterogeneidad de su territorio y de sus diversas regiones y comunas.",
+  "proof": null
+ },
+ "V.A5": {
+  "statement": "La protección del medio ambiente, la sustentabilidad y el desarrollo están orientados al pleno ejercicio de los derechos de las personas y al cuidado de la naturaleza y su biodiversidad, considerando a las actuales y futuras generaciones.",
+  "proof": null
+ },
+ "V.P1": {
+  "statement": "Las Fuerzas Armadas están destinadas a la defensa de la soberanía, de la seguridad de la Nación y de la integridad territorial; el Presidente de la República conduce la defensa nacional y asume, en caso de guerra, la jefatura suprema de las Fuerzas Armadas.",
+  "proof": "Las Fuerzas Armadas son los cuerpos militares del Estado (V.D1). La soberanía reside en el pueblo de una Nación única (I.D5), y el Estado debe resguardar la seguridad de la población (I.P19). La fuerza que el Estado mantiene en armas existe, pues, para defender esa soberanía, esa seguridad y el territorio en que ambas se ejercen. Siendo presidencial el régimen (I.A5), conducir esa defensa corresponde al Presidente. Q.E.D.",
+  "scholium": "El art. 101 vigente dice que las Fuerzas Armadas «existen para la defensa de la patria» y son «esenciales para la seguridad nacional». La propuesta reemplaza la patria por tres objetos de defensa nombrados."
+ },
+ "V.P2": {
+  "statement": "Además, las Fuerzas Armadas colaboran en situaciones de emergencia y catástrofes nacionales, en el resguardo de las fronteras del país y en la cooperación internacional en operaciones de paz según el derecho internacional, en conformidad con la Constitución y la ley.",
+  "proof": "El primer fin de las Fuerzas Armadas es la seguridad de la Nación y de su territorio (V.P1), y el deber del Estado es la seguridad de la población entera (I.P19). Las catástrofes y las fronteras sin resguardo amenazan a ambas, y la paz en el exterior sirve a la seguridad de la Nación. Luego la misma fuerza colabora en esas tareas, siempre dentro de la Constitución y la ley. Q.E.D.",
+  "scholium": "«Colaboran» marca estas tareas como subsidiarias de la defensa. Los roles más fuertes están entre las atribuciones del Presidente, no en este capítulo: el art. 100 r) y el art. 113 permiten al Presidente, por decreto supremo fundado suscrito por los ministros de Seguridad Pública y de Defensa, encargar a las Fuerzas Armadas la protección de la infraestructura crítica ante peligro grave o inminente. La medida dura noventa días, prorrogables con acuerdo del Congreso, y la misma atribución sirve para el resguardo de zonas fronterizas. Nada de ello requiere un estado de excepción."
+ },
+ "V.P3": {
+  "statement": "El personal de los cuerpos armados no podrá pertenecer a partidos políticos, a organismos sindicales ni a organizaciones cuyos principios u objetivos sean incompatibles con su carácter o funciones; tampoco podrá declararse en huelga, negociar colectivamente ni postular a cargos de elección popular.",
+  "proof": "Un cuerpo armado es por esencia obediente y no deliberante (V.A1). La militancia, el sindicato, la huelga y la candidatura son formas de deliberación y de presión sobre la autoridad. Y ninguna institución puede atribuirse el ejercicio de la soberanía (I.P8.C1), cosa que haría un cuerpo armado que tomara partido con sus armas detrás. Q.E.D."
+ },
+ "V.P4": {
+  "statement": "Los cuerpos armados están subordinados al poder civil. El Presidente nombra a los comandantes en jefe de las tres ramas y al General Director de Carabineros entre los cinco oficiales generales de mayor antigüedad, por cuatro años sin nuevo período, y al Director General de la PDI entre los ocho oficiales policiales de mayor antigüedad, por seis años sin nuevo período. Mediante decreto supremo fundado puede llamar a cualquiera de ellos a retiro antes de completar su período.",
+  "proof": "Ambas clases de fuerza dependen de un ministerio (V.D1, V.D2), y el gobierno es presidencial (I.A5); luego sus jefes responden ante el Presidente. Son obedientes (V.A1), y la obediencia solo es efectiva si el superior puede elegir al mando y removerlo. La antigüedad y los períodos fijos e irrenovables mantienen profesional la elección. Q.E.D.",
+  "scholium": "Tres cambios frente a los arts. 104–106 vigentes. El llamado a retiro exige ahora solo un decreto supremo fundado, sin informar previamente a ambas Cámaras. El jefe de la PDI, que los artículos vigentes no nombran, recibe un modo constitucional de designación y un período de seis años. Y el Consejo de Seguridad Nacional (COSENA) no tiene equivalente en ninguna parte de la propuesta."
+ },
+ "V.P5": {
+  "statement": "Las Fuerzas de Orden y Seguridad Pública están destinadas a dar eficacia al derecho, garantizar y mantener el orden público y la seguridad pública interior, y colaboran en situaciones de emergencia y en catástrofes nacionales.",
+  "proof": "El Estado debe resguardar la seguridad de la población (I.P19), y sus órganos deben garantizar el orden institucional (I.P12). Las policías (V.D2) son los órganos por los que ese deber se cumple a diario dentro del territorio: dan eficacia al derecho y mantienen el orden público. Q.E.D.",
+  "scholium": "Tensión: el art. 117 hace depender a las policías «directamente» del ministerio de Seguridad Pública, pero el art. 113 N° 2 pone a las fuerzas policiales dispuestas para proteger la infraestructura crítica bajo el mando de un oficial general de las Fuerzas Armadas. El art. 124 añade un deber local: colaborar con las municipalidades en funciones de seguridad ciudadana a nivel comunal."
+ },
+ "V.P6": {
+  "statement": "Carabineros de Chile es una institución policial técnica y profesional, de carácter militar, que garantiza el orden público y la seguridad pública interior en todo el territorio. La Policía de Investigaciones es una institución policial profesional, técnica y científica, que investiga los delitos, especialmente los complejos, el crimen organizado y los delitos informáticos, y controla el ingreso y egreso de personas y la permanencia de extranjeros.",
+  "proof": "La misión policial es doble (V.P5): mantener el orden y dar eficacia al derecho. Lo primero es cuestión de presencia en todo el territorio, y se encarga a Carabineros. Lo segundo es cuestión de investigación, y se encarga a la PDI, que por la misma lógica de hacer cumplir el derecho en el umbral del territorio controla quién entra y quién sale. Q.E.D.",
+  "scholium": "El control migratorio de la PDI es la contraparte policial de la colaboración de las Fuerzas Armadas en el resguardo de las fronteras: los soldados vigilan la línea; la policía, a las personas que la cruzan."
+ },
+ "V.P7": {
+  "statement": "La fuerza cuyo monopolio tiene el Estado se ejerce solo a través de las Fuerzas Armadas y las Fuerzas de Orden y Seguridad Pública, sin perjuicio de las funciones de Gendarmería. La ley fija el marco para su uso y las circunstancias en que su uso racional exime de responsabilidad penal, y nadie puede poseer armas señaladas por ley de quorum calificado sin autorización.",
+  "proof": "Solo el Estado puede usar la fuerza (V.A2), y los cuerpos que ha organizado para ello son las Fuerzas Armadas y las policías (V.D1, V.D2). Ninguna persona o grupo puede asumir una potestad que no se le ha conferido (I.P13); luego las armas privadas requieren autorización. Y como la fuerza solo se usa conforme a la ley, la ley debe decir cómo se usa y cuándo su uso racional es lícito. Q.E.D.",
+  "scholium": "El art. 123 es nuevo. Sus criterios son «la protección de las personas y sus bienes, impedir la comisión de un delito o asegurar el cumplimiento de un deber». El texto no dice si alcanza solo a los agentes del Estado o también a los particulares: su ubicación en el capítulo de seguridad pública apunta a lo primero, pero «la protección de las personas y sus bienes» calzaría también con la legítima defensa."
+ },
+ "V.P8": {
+  "statement": "La organización territorial tiene como objetivo la integración armónica, la sustentabilidad y el desarrollo del país, y observa los principios de solidaridad y equidad territorial, pertinencia territorial, radicación preferente, coordinación, responsabilidad y sostenibilidad fiscal y prohibición de tutela. Los gobiernos regionales y locales gozan de personalidad jurídica, patrimonio propio y las atribuciones necesarias para cumplir sus fines.",
+  "proof": "El territorio se divide en niveles (V.A3) dentro de un Estado unitario y a la vez descentralizado (I.A6), cuyos gobiernos regionales y comunales son autónomos en sus asuntos (I.P14). La autonomía exige que cada nivel tenga personalidad y medios propios, y prohíbe la tutela de un nivel sobre otro. La unidad exige solidaridad, coordinación y orientaciones nacionales. Q.E.D.",
+  "scholium": "Las provincias subsisten solo como división administrativa, cuyas autoridades realizan funciones administrativas de gobierno interior (art. 126 N° 4). Los niveles políticos son la región y la comuna."
+ },
+ "V.P9": {
+  "statement": "La ley priorizará que las funciones públicas sean radicadas en el nivel local sobre el regional, y en este sobre el nacional, siempre que ello implique un ejercicio más eficiente y eficaz; para ello el Estado deberá fortalecer progresivamente las capacidades de los gobiernos regionales y locales.",
+  "proof": "La radicación preferente es uno de los principios de la organización territorial (V.P8). El Estado existe para crear las condiciones de la realización de cada persona (I.P2), y las funciones radicadas más cerca de las personas las sirven mejor cuando allí pueden ejercerse bien. De ahí la preferencia, condicionada a la eficiencia, y el deber de construir la capacidad que la hace real. Q.E.D."
+ },
+ "V.P10": {
+  "statement": "La ley institucional establece la forma en que se transfieren las competencias a los gobiernos regionales y municipalidades, de forma temporal o definitiva. Las transferidas en forma definitiva no podrán ser revocadas, salvo las excepciones legales; los gobiernos regionales y locales pueden solicitar transferencias; y son de competencia del nivel nacional todas las funciones que no les estén entregadas de manera expresa.",
+  "proof": "Las funciones deben descender allí donde se ejercen mejor (V.P9); luego ha de haber un procedimiento de transferencia, y estabilidad suficiente para que valga la pena construir capacidades: de ahí que la transferencia definitiva no sea revocable a voluntad. Pero el Estado es unitario (I.A6), de modo que lo no entregado expresamente queda en el centro. Q.E.D.",
+  "scholium": "Tensión: el art. 128 establece una preferencia a favor del nivel inferior, pero el art. 130 N° 1 asigna al nivel nacional toda función no transferida expresamente. Lo primero es una directiva al legislador; lo segundo decide cada caso al que el legislador aún no ha llegado, y lo decide a favor del centro."
+ },
+ "V.P11": {
+  "statement": "El gobierno regional es electo. El gobernador regional, su órgano ejecutivo, es elegido por sufragio universal en votación directa, con segunda votación si nadie alcanza el cuarenta por ciento de los votos válidamente emitidos, por cuatro años. El Consejo Regional, órgano normativo, resolutivo y fiscalizador, también es elegido en votación directa por cuatro años y aprueba el presupuesto de la región.",
+  "proof": "El gobierno regional gobierna la región (V.D3), y la soberanía se ejerce mediante elecciones periódicas (I.P8). Luego su ejecutivo y su consejo son elegidos por los electores de la región, y el consejo, por ser representativo, aprueba el presupuesto y fiscaliza al gobernador. Q.E.D.",
+  "scholium": "Se conserva el esquema vigente (cuarenta por ciento y segunda vuelta, consejo electo). Las novedades son de relación: los senadores de la región informan anualmente al Consejo (art. 135 N° 6), y un Consejo de Gobernadores se reúne con el Presidente al menos dos veces al año (art. 129 N° 4)."
+ },
+ "V.P12": {
+  "statement": "El gobierno local de cada comuna reside en una municipalidad constituida por el alcalde o alcaldesa, su máxima autoridad, y el Concejo Municipal, ambos elegidos por sufragio universal en votación directa por cuatro años; el acuerdo del concejo es siempre necesario para aprobar el plan comunal de desarrollo, el presupuesto municipal y los proyectos de inversión de la comuna.",
+  "proof": "La municipalidad gobierna la comuna (V.D4), y la soberanía se ejerce mediante elecciones periódicas (I.P8). Luego alcalde y concejo son electos, y los actos que más comprometen a la comunidad, su plan, su presupuesto y sus inversiones, requieren el acuerdo del órgano representativo. Q.E.D.",
+  "scholium": "El art. 152 N° 1 exige a los candidatos a alcalde y concejal haber residido «en la región» los dos últimos años, no en la comuna que gobernarían."
+ },
+ "V.P13": {
+  "statement": "La potestad normativa de los gobiernos regionales y locales siempre será de rango infralegal y se aplicará en su territorio, dentro de sus competencias; y el Tribunal Constitucional resuelve las contiendas de competencia entre las autoridades nacionales, regionales, provinciales y comunales.",
+  "proof": "Los gobiernos regionales y locales tienen órganos normativos (V.P11, V.P12), pero el Estado es unitario (I.A6), de modo que la ley es nacional y sus normas deben quedar bajo ella. Los conflictos entre niveles son disputas sobre el reparto de competencias que hace la norma suprema (I.A9), y corresponden al juez constitucional. Q.E.D."
+ },
+ "V.P14": {
+  "statement": "Junto a los gobiernos regionales electos, el Presidente está presente en cada región y provincia mediante representantes que designa y remueve libremente, y que ejercen la coordinación, supervigilancia y fiscalización de los organismos públicos que dependen o se relacionan con el Presidente a través de un ministerio.",
+  "proof": "El Estado es unitario además de descentralizado (I.A6), y el gobierno es presidencial (I.A5). Los servicios nacionales que permanecen en el centro necesitan en el territorio una mano distinta del gobierno regional electo, y esa mano es el representante del Presidente (V.D5). Q.E.D.",
+  "scholium": "La prohibición de tutela (art. 126 N° 2) se respeta en el papel: el representante fiscaliza los organismos nacionales, y el gobernador los servicios del gobierno regional (art. 134 N° 1). Pero en cada región coexisten dos autoridades con facultades de coordinación sobre servicios públicos, como bajo el texto vigente."
+ },
+ "V.P15": {
+  "statement": "El Estado promueve el desarrollo armónico, equitativo y solidario entre las regiones y comunas, y debe disminuir sus desequilibrios económicos y sociales, de modo que todas las personas accedan a igual nivel y calidad de servicios públicos sin distinción del lugar en que habiten. La ley contempla mecanismos de compensación interterritorial: financiamiento basal, solidaridad basada en la equidad territorial y compensación por externalidades negativas a las regiones y comunas que soportan ciertas actividades.",
+  "proof": "El territorio es heterogéneo (V.A4), de modo que tratar igual a lugares desiguales dejaría a las personas desigualmente servidas. El Estado debe remover los obstáculos a la igualdad real (I.P3), y la solidaridad y la equidad son principios de la organización territorial (V.P8). Luego las transferencias fiscales deben compensar entre territorios. Q.E.D.",
+  "scholium": "El texto vigente nombra el Fondo Nacional de Desarrollo Regional y el fondo común municipal. La propuesta no nombra a ninguno y enumera en cambio tres clases de mecanismo. La tercera, la compensación por externalidades ambientales o sociales, une este capítulo con el Capítulo XVI."
+ },
+ "V.P16": {
+  "statement": "Toda creación, ampliación o traspaso de competencias a gobiernos regionales y locales deberá contemplar asistencia técnica, personal y financiamiento suficiente y oportuno. Las transferencias de recursos se harán sobre criterios objetivos, predefinidos y fundados, salvo transferencias especiales por aislamiento o emergencia, que nunca podrán discriminar arbitrariamente. La Ley de Presupuestos fijará metas anuales para que, progresivamente, una parte significativa del gasto público se ejecute a través de los gobiernos regionales y locales.",
+  "proof": "Una competencia transferida (V.P10) sin medios es un traspaso de culpas, no de poder. La responsabilidad fiscal (I.P6) prohíbe tanto los mandatos sin financiamiento como los favores discrecionales. Y la compensación que se debe a los territorios (V.P15) ha de fluir por regla, no por gracia. Q.E.D."
+ },
+ "V.P17": {
+  "statement": "Los gobiernos regionales y locales solo pueden contratar empréstitos autorizados por ley de quorum calificado que fije límites y garantice el servicio íntegro de la deuda; en ningún caso durante períodos electorales, para financiar gastos corrientes ni con garantías del Fisco.",
+  "proof": "Los gobiernos regionales y locales tienen patrimonio propio y una parte creciente del gasto (V.P16); luego pueden endeudarse. Pero la responsabilidad fiscal (I.P6) exige que la deuda esté autorizada y acotada, que no compre votos ni pague gastos de funcionamiento, y que el Fisco no la respalde, para que el centro no pague lo que decidió la región. Q.E.D."
+ },
+ "V.P18": {
+  "statement": "Rapa Nui y el Archipiélago Juan Fernández se rigen por estatutos especiales, y los derechos a residir, permanecer y trasladarse hacia y desde ellos se ejercen en la forma que determine la ley. Una ley de quorum calificado puede además designar una región o parte de ella como territorio estratégico para el desarrollo del país, en consideración a su importancia geopolítica, baja densidad poblacional, escasa conectividad y recursos naturales, para autorizar beneficios económicos o incentivos tributarios.",
+  "proof": "Donde la heterogeneidad del territorio (V.A4) es extrema, las reglas generales fallan. Los territorios especiales insulares (V.D6) necesitan estatutos propios, y las zonas remotas o despobladas necesitan incentivos más allá de los mecanismos ordinarios de compensación (V.P15). Q.E.D.",
+  "scholium": "Los territorios estratégicos son nuevos. El costo de sus beneficios indirectos debe estimarse cada año en la Ley de Presupuestos (art. 142). En el Territorio Chileno Antártico las competencias del Estado se ejercen conforme a las leyes y a los tratados vigentes (art. 143)."
+ },
+ "V.P19": {
+  "statement": "Es deber del Estado y las personas proteger el medio ambiente y promover la sustentabilidad. La protección comprende la conservación del patrimonio ambiental y la preservación de la naturaleza y su biodiversidad, y en estas tareas el Estado promoverá la colaboración público-privada.",
+  "proof": "El Estado ya tiene el deber de proteger el medio ambiente (I.P21). La protección ambiental sirve a los derechos de las personas y al cuidado de la naturaleza para las generaciones actuales y futuras (V.A5), y la sustentabilidad atañe a la calidad de vida de todos (V.D7). Luego el deber no puede recaer solo en el Estado: obliga también a las personas e invita a su colaboración. Q.E.D.",
+  "scholium": "La Constitución vigente trata el medio ambiente mediante un derecho (art. 19 N° 8) y el deber del Estado de velar por él. La propuesta conserva el derecho (art. 16 N° 21), agrega un capítulo entero y pone el deber también en las personas (además, art. 37 N° 3)."
+ },
+ "V.P20": {
+  "statement": "La protección del medio ambiente y el desarrollo no se oponen: el desarrollo es sustentable solo si mejora de modo sostenido y equitativo la calidad de vida de las personas, fundado en la conservación ambiental y sin comprometer a las generaciones futuras; y el Estado fomentará el desarrollo armónico, solidario y sustentable del territorio nacional.",
+  "proof": "Por la sustentabilidad, el desarrollo económico debe mejorar la calidad de vida sobre la base de la protección ambiental (V.D7). Protección, sustentabilidad y desarrollo se orientan a un mismo fin, los derechos de las personas actuales y futuras (V.A5). Luego son términos de un solo propósito, no rivales que se transan. La organización territorial ya persigue juntos la sustentabilidad y el desarrollo (V.P8), y el mismo propósito se extiende a todo el territorio. Q.E.D.",
+  "scholium": "El texto une «sustentabilidad y desarrollo» en todas partes, en el título del capítulo y en los arts. 206 y 210, y nunca pone una sobre el otro. No reconoce derechos de la naturaleza: la naturaleza aparece como objeto de cuidado, a través de los derechos y deberes de las personas."
+ },
+ "V.P21": {
+  "statement": "Es deber del Estado la promoción de una matriz energética compatible con la protección del medio ambiente, la sustentabilidad y el desarrollo, así como la gestión de los residuos; y el Estado implementará medidas de mitigación y adaptación de manera oportuna, racional y justa ante los efectos del cambio climático, promoviendo la cooperación internacional.",
+  "proof": "La energía y los residuos son donde el desarrollo toca más directamente el medio ambiente, y el cambio climático es donde el desarrollo presente más compromete a las generaciones futuras. El deber de protección (V.P19), leído a la luz de la unidad entre protección y desarrollo (V.P20), recae por eso primero en ellos. Q.E.D."
+ },
+ "V.P22": {
+  "statement": "Las materias ambientales se rigen por procedimiento. La Constitución garantiza el derecho de acceso a la justicia, a la información y a la participación ciudadana en materias ambientales. El Estado cuenta con instituciones administrativas y jurisdiccionales ambientales de carácter técnico, cuyas actuaciones son objetivas y oportunas y cuyas decisiones son fundadas. Los procedimientos de evaluación ambiental son técnicos y participativos, emplean criterios uniformes y concluyen en decisiones oportunas e impugnables.",
+  "proof": "El deber de protección (V.P19) se cumple sobre todo mediante decisiones administrativas. Los órganos actúan válidamente solo dentro de su competencia y en la forma legal (I.D6); luego las decisiones ambientales deben ser técnicas, fundadas e impugnables. La soberanía se ejerce también mediante mecanismos de participación (I.P8); luego los afectados tienen derecho a saber y a participar. Q.E.D.",
+  "scholium": "La insistencia en lo «oportuno» (dos veces en el art. 213) y en los criterios uniformes es el lado procedimental de V.P20: el texto protege al desarrollo de la demora tanto como al medio ambiente del daño."
+ },
+ "V.P23": {
+  "statement": "Los proyectos de reforma de la Constitución podrán ser iniciados por mensaje del Presidente de la República o por moción de cualquiera de los miembros del Congreso Nacional, con el límite máximo de firmas del art. 76 (diez diputados o cinco senadores).",
+  "proof": "La República separa los poderes bajo un régimen presidencial (I.A5); luego los dos poderes políticos que hacen la ley pueden proponer cambiar la Constitución. La soberanía se ejerce por las autoridades que la Constitución establece además de por el pueblo (I.P8), y la iniciativa de reforma se entrega a las primeras. Q.E.D.",
+  "scholium": "El art. 46 N° 1 excluye las iniciativas ciudadanas de ley «para reformar la Constitución». El pueblo no puede proponer una reforma, aunque puede ser llamado a decidirla (V.P27)."
+ },
+ "V.P24": {
+  "statement": "El proyecto de reforma necesitará para ser aprobado en cada Cámara el voto conforme de los tres quintos de los diputados y senadores en ejercicio; en lo demás se aplican las normas sobre formación de la ley, debiendo respetarse siempre ese quorum.",
+  "proof": "La Constitución es la norma suprema (I.A9), y una norma que pudiera cambiarse por la mayoría que hace las leyes comunes no sería suprema de hecho. Luego el proyecto de reforma, una vez iniciado (V.P23), requiere una mayoría superior a cualquier quorum legal, que las reglas ordinarias nunca pueden rebajar. Q.E.D.",
+  "scholium": "Frente al texto vigente: desde la Ley 21.481 (2022), el art. 127 vigente exige cuatro séptimos. La propuesta sube la vara a tres quintos, de modo que habría sido más difícil de reformar que la Constitución que reemplazaba. Tres quintos supera también los cuatro séptimos que la propuesta exige para las leyes electorales (art. 79 N° 2), y las leyes interpretativas de la Constitución requieren el quorum de reforma (art. 79 N° 1)."
+ },
+ "V.P25": {
+  "statement": "El proyecto que aprueben ambas Cámaras pasa al Presidente. Si este lo rechaza totalmente y ambas Cámaras insisten en su totalidad por las tres quintas partes de sus miembros en ejercicio, el Presidente deberá promulgarlo, a menos que consulte a la ciudadanía mediante plebiscito.",
+  "proof": "Las normas de formación de la ley se aplican a la reforma (V.P24); luego el proyecto aprobado pasa al Presidente, que es colegislador. Si los dos poderes discrepan por completo, ninguno puede imponerse al otro, y la disputa vuelve al soberano: el Presidente debe promulgar o apelar al pueblo (I.P8). Q.E.D.",
+  "scholium": "El art. 128 vigente exige dos tercios para insistir frente a un rechazo total. La propuesta exige solo los mismos tres quintos que aprobaron el proyecto, de modo que el veto total no puede por sí solo derrotar una reforma: su único efecto es permitir al Presidente llevarla al pueblo."
+ },
+ "V.P26": {
+  "statement": "Si el Presidente observa parcialmente un proyecto, las observaciones se entienden aprobadas con el voto de los tres quintos de cada Cámara. Si no se aprueban, no habrá reforma sobre los puntos en discrepancia, a menos que ambas Cámaras insistan por dos tercios en su texto; esa parte va entonces a promulgación, o a plebiscito si el Presidente así lo decide. También procede el plebiscito cuando, sin alcanzarse los dos tercios, las Cámaras que se conformen tras la siguiente elección parlamentaria insisten con tres quintos y el Presidente decide no promulgar.",
+  "proof": "El veto parcial es el mismo desacuerdo que el veto total (V.P25), circunscrito a algunos puntos, y se resuelve del mismo modo: por el asentimiento del Presidente o por el voto del pueblo. Si las Cámaras no alcanzan los dos tercios, un Congreso recién elegido por el pueblo puede renovar la insistencia con tres quintos, de modo que el electorado interviene dos veces: al elegir las nuevas Cámaras y en el plebiscito. Q.E.D.",
+  "scholium": "Inconsistencia: el Congreso supera un veto total con tres quintos (N° 2), pero necesita dos tercios para insistir frente a observaciones parciales (N° 4). Un Presidente contrario a toda una reforma queda mejor situado observando cada artículo que rechazando el proyecto. El N° 5 lo atenúa solo difiriendo la disputa al Congreso siguiente."
+ },
+ "V.P27": {
+  "statement": "La convocatoria a plebiscito debe efectuarse dentro de los treinta días siguientes a la insistencia de las Cámaras, por decreto supremo, y la votación se celebra ciento veinte días después de su publicación, en domingo; si el Presidente no convoca en plazo, se promulga el proyecto que aprobó el Congreso. Cada cuestión en desacuerdo se vota separadamente; el Tribunal Calificador de Elecciones comunica el resultado y el texto aprobado por la ciudadanía, que debe promulgarse dentro de cinco días.",
+  "proof": "El plebiscito es el arbitraje del pueblo en una disputa entre los dos poderes (V.P25, V.P26). La soberanía ejercida por plebiscito (I.P8) debe recaer sobre cuestiones precisas y debe obligar. De ahí los plazos fijos, la votación separada de cada cuestión, la certificación del tribunal electoral y la promulgación obligatoria. El Presidente que deja correr el plazo se tiene por conforme. Q.E.D."
+ },
+ "V.P28": {
+  "statement": "Una vez promulgado el proyecto y desde la fecha de su vigencia, sus disposiciones formarán parte de la Constitución y se tendrán por incorporadas a esta.",
+  "proof": "La reforma aprobada por la mayoría calificada (V.P24), o por el pueblo en plebiscito (V.P27), no es una ley junto a la Constitución sino un cambio en la norma suprema misma (I.A9). Luego se incorpora al texto y comparte su rango. Q.E.D."
+ },
+ "V.P29": {
+  "statement": "La Constitución entra en vigencia desde su publicación en el Diario Oficial, que debe efectuarse dentro de los diez días siguientes a su promulgación; desde esa fecha queda derogado el decreto supremo N° 100, de 2005, que fija el texto refundido de la Constitución vigente, con sus reformas posteriores y sus leyes interpretativas, sin perjuicio de las disposiciones transitorias.",
+  "proof": "La Constitución es la norma suprema (I.A9), y no pueden regir a la vez dos normas supremas. Luego el nuevo texto entra en vigor en una fecha fija y, en esa misma fecha, deroga el texto que reemplaza, sus reformas y las leyes que lo interpretan. Q.E.D.",
+  "scholium": "La propuesta fue rechazada en el plebiscito del 17 de diciembre de 2023, de modo que esta cláusula nunca produjo efecto."
+ },
+ "V.P29.C1": {
+  "statement": "De ahí que toda la normativa vigente a la fecha de la publicación siga en vigor mientras no sea derogada, modificada o sustituida, o declarada contraria a la Constitución por el Tribunal Constitucional; y que las leyes vigentes sobre materias que ahora deben ser objeto de leyes institucionales o de quorum especial se entiendan cumplir esos requisitos mientras no se dicten los cuerpos legales correspondientes.",
+  "proof": "Se sigue de V.P29: la derogación alcanza a la Constitución anterior, no al orden jurídico construido bajo ella, que de otro modo caería de golpe sin nada que lo reemplazara. Q.E.D."
+ },
+ "V.P30": {
+  "statement": "La propuesta gobierna su propio cambio. Solo puede cambiarse por un proyecto aprobado por tres quintos de cada Cámara, con el pueblo como árbitro cuando el Presidente y el Congreso discrepan, y la reforma, una vez incorporada, comparte el rango de la Constitución. No nombra ningún otro procedimiento, de reemplazo total ni de otra clase, ni contenido alguno irreformable. Y ocupa su propio lugar del mismo modo, derogando el texto que reemplaza el día de su publicación.",
+  "proof": "Todos los órganos deben someter su acción a la Constitución (I.P12), y ninguno puede asumir una potestad que ella no confiere (I.P13); luego el poder de cambiar la Constitución es solo el poder que ella otorga. Ese poder es la reforma por tres quintos (V.P24), con el plebiscito para zanjar los conflictos entre los poderes (V.P27), y su producto pasa a formar parte del texto supremo (V.P28). La propuesta misma entra al orden desplazando a su predecesora en un momento fijo (V.P29), de modo que en ningún instante hay dos Constituciones ni ninguna. Q.E.D.",
+  "scholium": "El Capítulo XVII se titula «Procedimientos de cambio constitucional», en plural, pero contiene un solo procedimiento, la reforma. El Capítulo XV vigente contiene, además de la reforma, los procedimientos para elaborar una nueva Constitución (arts. 130–161). La propuesta no prevé vía alguna para su propio reemplazo, y ninguna cláusula excluye materia alguna de la reforma. Un reemplazo solo podría venir como reforma conforme al art. 214, por tres quintos."
+ }
+}

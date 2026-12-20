@@ -1,0 +1,882 @@
+[
+ {
+  "id": "IV.D1",
+  "part": "IV",
+  "kind": "definition",
+  "number": 1,
+  "ref": "Art. 147°",
+  "statement": "By price-regulated supplies, I mean those the statute subjects to price fixing: supplies to final users of connected power up to 5,000 kW located in distribution concession zones or connected to a distributor's facilities; supplies of the same size made from a company's generation or transport facilities in the national and medium systems; supplies to electric companies without their own generation, in the proportion in which they in turn make price-fixed supplies; and services other than supply that the Competition Tribunal expressly qualifies as subject to price fixing.",
+  "proof": null,
+  "parent": null,
+  "source": "Están sujetos a fijación de precios los suministros de energía eléctrica y los servicios que a continuación se indican:",
+  "narrative": [],
+  "scholium": "'Final user' and 'connected power' are Art. 225 terms (Part I). Only one connection (empalme) per final user counts when its interior installations are interconnected, so the 5,000 kW limit cannot be dodged by splitting the supply. Art. 148 lets generators offer regulated users temporary consumption reductions or increases, on transparent, non-discriminatory terms, accepted tacitly by the change in consumption and never penalizing the consumer."
+ },
+ {
+  "id": "IV.D2",
+  "part": "IV",
+  "kind": "definition",
+  "number": 2,
+  "ref": "Art. 155°",
+  "statement": "By node prices, I mean the prices fixed at generation-transport level for every substation from which supply is made; they have two components, the price of energy and the price of peak power.",
+  "proof": null,
+  "parent": null,
+  "source": "Los precios de nudo tendrán dos componentes: precio de la energía y precio de la potencia de punta;",
+  "narrative": []
+ },
+ {
+  "id": "IV.D3",
+  "part": "IV",
+  "kind": "definition",
+  "number": 3,
+  "ref": "Art. 155° No. 2",
+  "statement": "By distribution prices, I mean prices built on the sum of the node price at the point of connection with the distribution facilities, a value added for distribution costs (the VAD), and the transmission and public-service charges of Arts. 115, 116 and 212-13.",
+  "proof": null,
+  "parent": null,
+  "source": "la suma del precio de nudo, establecido en el punto de conexión con las instalaciones de distribución, y de un valor agregado",
+  "narrative": [],
+  "scholium": "Supplies Nos. 1 and 2 of Art. 147 pay distribution prices. Supplies No. 3 (to distributors without generation) pay node prices plus transmission charges, or distribution prices if they are made from the seller's distribution facilities."
+ },
+ {
+  "id": "IV.D4",
+  "part": "IV",
+  "kind": "definition",
+  "number": 4,
+  "ref": "Art. 193°",
+  "statement": "By the new replacement value (VNR) of a distribution concessionaire's facilities, I mean the cost of renewing all the works, facilities and physical goods used to give the distribution service, inside or outside the concession zone, including interest during construction, rights, servitude costs, intangibles and working capital. The rights may not include those the State granted free of charge, nor payments for concessions won by tender; and the rights granted free of charge do not include the rural-electrification installations built by distributors and financed through the Fondo Nacional de Desarrollo Regional (FNDR).",
+  "proof": null,
+  "parent": null,
+  "source": "el costo de renovar todas las obras, instalaciones y bienes físicos destinados a dar el servicio de distribución",
+  "narrative": [],
+  "scholium": "The last sentence, on FNDR-financed rural electrification, was added by Law 21.647 (Art. 88 N° 1, D.O. 23.12.2023, per the margin notes); its Art. 30° transitorio applies it to the 2024–2028 process (V.P33)."
+ },
+ {
+  "id": "IV.D5",
+  "part": "IV",
+  "kind": "definition",
+  "number": 5,
+  "ref": "Art. 193°",
+  "statement": "By the economic rate of return, I mean the discount rate that equalizes, for all distribution concessionaires taken together, their after-tax annual margins over thirty years with the VNR of their distribution facilities, including those contributed by third parties.",
+  "proof": null,
+  "parent": null,
+  "source": "se entiende por tasa de rentabilidad económica la tasa de actualización que iguala, para el conjunto de todas las concesionarias de distribución",
+  "narrative": []
+ },
+ {
+  "id": "IV.D6",
+  "part": "IV",
+  "kind": "definition",
+  "number": 6,
+  "ref": "Art. 162° No. 2",
+  "statement": "By the rationing cost, I mean the average cost per kilowatt-hour that users incur when they lack energy and must generate it with emergency generators, if that suits them; it is computed as a single value representative of the most frequent deficits.",
+  "proof": null,
+  "parent": null,
+  "source": "por costo de racionamiento se entiende el costo por kilowatthora incurrido, en",
+  "narrative": []
+ },
+ {
+  "id": "IV.D7",
+  "part": "IV",
+  "kind": "definition",
+  "number": 7,
+  "ref": "Art. 156°",
+  "statement": "By long-term node prices, I mean the energy and power prices obtained in the supply tenders of Art. 131 and following, which, with their indexation formulas, are included in the next decree under Art. 171 after each tender ends.",
+  "proof": null,
+  "parent": null,
+  "source": "indexación, se incluirán en el decreto contemplado en el artículo 171º que se dicte con posterioridad al término de la licitación respectiva.",
+  "narrative": []
+ },
+ {
+  "id": "IV.D8",
+  "part": "IV",
+  "kind": "definition",
+  "number": 8,
+  "ref": "Art. 207-1",
+  "statement": "By an electrodependent person, I mean one who, to treat their illness, is in home hospitalization and must stay physically connected, continuously or temporarily, to a medical device that needs electricity, without which they would be at risk of death or of severe functional sequel.",
+  "proof": null,
+  "parent": null,
+  "source": "aquellas que para el tratamiento de la patología que padecen se encuentran en condición de hospitalización domiciliaria y necesitan permanecer conectadas físicamente",
+  "narrative": []
+ },
+ {
+  "id": "IV.A1",
+  "part": "IV",
+  "kind": "axiom",
+  "number": 1,
+  "ref": "Art. 149°",
+  "statement": "Electricity supplies not listed in Art. 147 are subject to none of the regulations of the Title on tariffs.",
+  "proof": null,
+  "parent": null,
+  "source": "Los suministros de energía eléctrica no indicados en el artículo 147° no estarán afectos a ninguna de las regulaciones que se establecen en este Título.",
+  "narrative": []
+ },
+ {
+  "id": "IV.A2",
+  "part": "IV",
+  "kind": "axiom",
+  "number": 2,
+  "ref": "Art. 149°",
+  "statement": "Energy transfers between companies with generation, storage or other injecting facilities operated in synchronism, which result from the coordinated operation, are valued at the system's instantaneous marginal costs, computed by the Coordinator; power transfers are valued at the node price of power.",
+  "proof": null,
+  "parent": null,
+  "source": "valorizadas de acuerdo a los costos marginales instantáneos del sistema eléctrico.",
+  "narrative": []
+ },
+ {
+  "id": "IV.A3",
+  "part": "IV",
+  "kind": "axiom",
+  "number": 3,
+  "ref": "Art. 151°",
+  "statement": "The maximum prices of the Title are calculated by the National Energy Commission under the statutory procedures and fixed by decree of the Ministry of Energy issued 'by order of the President of the Republic'.",
+  "proof": null,
+  "parent": null,
+  "source": "del Ministerio de Energía, expedido bajo la fórmula \"por orden del Presidente de la República\".",
+  "narrative": []
+ },
+ {
+  "id": "IV.A4",
+  "part": "IV",
+  "kind": "axiom",
+  "number": 4,
+  "ref": "Art. 152°",
+  "statement": "Generation and transport companies that make price-fixed sales are always entitled to a fixed tariff at least equal to the one that results from the procedures of Art. 155 and following.",
+  "proof": null,
+  "parent": null,
+  "source": "tendrán siempre derecho a que la tarifa fijada por el Ministerio de Energía sea como mínimo la que se establece",
+  "narrative": []
+ },
+ {
+  "id": "IV.A5",
+  "part": "IV",
+  "kind": "axiom",
+  "number": 5,
+  "ref": "Art. 181°",
+  "statement": "Distribution prices combine the node prices, the transmission and public-service charges and the VAD so that the resulting price corresponds to the cost of the resources of production, transport and distribution that the user employs.",
+  "proof": null,
+  "parent": null,
+  "source": "el precio resultante de suministro corresponda al costo de la utilización por parte del usuario de los recursos",
+  "narrative": []
+ },
+ {
+  "id": "IV.A6",
+  "part": "IV",
+  "kind": "axiom",
+  "number": 6,
+  "ref": "Art. 159°",
+  "statement": "In the national system, node prices must reflect a time-average of the marginal costs of supply at generation-transport level for permanent users of very low risk, and so they fluctuate with hydrology, demand and fuel prices.",
+  "proof": null,
+  "parent": null,
+  "source": "deberán reflejar un promedio en el tiempo de los costos marginales de suministro a nivel de generación-transporte",
+  "narrative": []
+ },
+ {
+  "id": "IV.A7",
+  "part": "IV",
+  "kind": "axiom",
+  "number": 7,
+  "ref": "Art. 183°",
+  "statement": "The distribution cost study rests on an assumption of efficiency in the investment policy and management of a distribution company operating in the country (the model company), which takes into account the real constraints of the reference company: customer location and demand, technical standards, street layout, the pace of new technologies, regulatory changes, vegetation, and its approved investment plans in operation.",
+  "proof": null,
+  "parent": null,
+  "source": "se basará en un supuesto de eficiencia en la política de inversiones y en la gestión de una empresa distribuidora",
+  "narrative": []
+ },
+ {
+  "id": "IV.P1",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 1,
+  "ref": "Art. 147°",
+  "statement": "Supplies Nos. 1 and 2 may nevertheless be contracted at free prices when service lasts less than twelve months, special service quality is involved, the load moment exceeds 20 MW-km, or the final user's connected power exceeds 500 kW; in the last case the user chooses between regulated and free prices, staying at least four years in each regime and giving twelve months' notice of a change.",
+  "proof": "Regulation reaches only the supplies listed (IV.D1), and what lies outside them is free (IV.A1). Price fixing limits the freedom to carry on an economic activity, which the Constitution admits only through the laws that regulate it (CPR:II.P22), and a limit is justified only as far as its reason reaches: a customer that is large, short-term or needs special quality can bargain, so the statute returns it to the market. Q.E.D.",
+  "parent": [
+   "IV.D1",
+   "IV.A1",
+   "CPR:II.P22"
+  ],
+  "source": "el usuario final tendrá derecho a optar por un régimen de tarifa regulada o de precio libre",
+  "narrative": []
+ },
+ {
+  "id": "IV.P1.C1",
+  "part": "IV",
+  "kind": "corollary",
+  "number": 1,
+  "ref": "Art. 147° d)",
+  "statement": "Hence the Ministry of Energy may lower the 500 kW threshold, after a report of the Competition Tribunal, widening the set of users who may choose free prices.",
+  "proof": "The 500 kW limit is the line at which IV.P1 presumes bargaining power; the statute lets the Ministry move that line downward on the Tribunal's advice. Q.E.D.",
+  "parent": [
+   "IV.P1"
+  ],
+  "source": "El Ministerio de Energía podrá rebajar el límite de",
+  "narrative": [],
+  "scholium": "BCN's editorial note to the article records that Exempt Resolution 58 (Energía), published on 09.12.2024, lowered the limit to 300 kW per connection. The figure comes from that note, not from the statute."
+ },
+ {
+  "id": "IV.P2",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 2,
+  "ref": "Arts. 147° No. 4, 184°",
+  "statement": "Services that do not consist in supplying energy are price-regulated only when the Competition Tribunal, at the request of the Superintendency or of any interested party, expressly qualifies them so because market conditions cannot guarantee free pricing; their prices are then set on cost studies and efficiency criteria, outside the VAD, and the Ministry formalizes by decree their disqualification whenever the Tribunal so determines.",
+  "proof": "Such services fall under regulation only by the Tribunal's qualification (IV.D1). Price regulation is a limit on economic freedom admissible only under law (CPR:II.P22), so the statute names both the criterion (insufficient competition) and the organ that applies it, a court established by law (CPR:IV.A1). Once qualified, they are priced on the same efficiency assumption as distribution (IV.A7). Q.E.D.",
+  "parent": [
+   "IV.D1",
+   "IV.A7",
+   "CPR:II.P22",
+   "CPR:IV.A1"
+  ],
+  "source": "en consideración a que las condiciones existentes en el mercado no son suficientes para garantizar un régimen de libertad tarifaria.",
+  "narrative": [],
+  "scholium": "The services include connections, meter rental, disconnection and reconnection; Art. 184 lets the distribution tariff process fold some of them into the VAD. Disputes over their prices may go to the Panel of Experts."
+ },
+ {
+  "id": "IV.P3",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 3,
+  "ref": "Art. 149°",
+  "statement": "Every owner of generation or storage synchronized to the system has the right to sell the energy it injects at the instantaneous marginal cost and its surplus power at the node price of power, and must take part in the transfers among generators.",
+  "proof": "Transfers are valued at marginal cost (IV.A2); giving every synchronized owner the right to sell at that value opens the wholesale market to all who may carry on the activity under the laws that regulate it (CPR:II.P22). Q.E.D.",
+  "parent": [
+   "IV.A2",
+   "CPR:II.P22"
+  ],
+  "source": "sistema eléctrico tendrá derecho a vender la energía que",
+  "narrative": [],
+  "scholium": "The same article obliges distributors, and any company whose distribution lines use public-use goods, to allow the connection of generation or storage of up to 9,000 kW; the additional works are paid by their owners (net of the savings they cause elsewhere in the network) and kept out of the distributor's VNR. That duty limits the network owner's property; Part III, which deals with access, is the place to weigh it."
+ },
+ {
+  "id": "IV.P4",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 4,
+  "ref": "Art. 149 bis",
+  "statement": "Price-regulated final users with their own non-conventional renewable generation, storage (an electric vehicle's included) or efficient cogeneration, individually or jointly, have the right to inject their energy into the distribution network; the injections are valued at the price the distributor passes through to regulated customers, plus the losses they avoid, and discounted from the user's bills, remnants being carried forward indexed to the CPI; the works needed are paid by the owner and may not cost the other customers anything.",
+  "proof": "Only price-regulated users (IV.D1) receive this right. Encouraging their own renewable generation serves the right to an environment free of contamination (CPR:II.P9). Valuing injections at the very price the user pays keeps the price tied to the cost of the resources used (IV.A5), and loading the connection works on the owner, not on other customers, keeps out an arbitrary difference between them (CPR:II.P3). Q.E.D.",
+  "parent": [
+   "IV.D1",
+   "IV.A5",
+   "CPR:II.P9",
+   "CPR:II.P3"
+  ],
+  "source": "tendrán derecho a inyectar la energía que de esta forma generen o almacenen a la red de distribución a través de los respectivos empalmes.",
+  "narrative": [],
+  "scholium": "Installed capacity is capped at 300 kW per property. The distributor may not impose conditions beyond the regulation, and the Superintendency resolves disputes. Art. 149 quáter lets the certified injections count towards the renewables quota of Art. 150 bis. 'Non-conventional renewable', 'storage system' and 'efficient cogeneration' are Art. 225 terms (Part I)."
+ },
+ {
+  "id": "IV.P5",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 5,
+  "ref": "Art. 149 ter",
+  "statement": "Injection remnants that could not be discounted within the contractual period may, at the customer's choice, be applied to the bills of other properties of the same customer on the same distributor, or (for small residential customers, non-profits and properly sized equipment) be paid in money; remnants still neither discounted nor paid five years after the calendar year in which they arose are reported and used in the commune where the equipment is located, to determine the discounts and charges of Art. 157.",
+  "proof": "A remnant is a credit valued under IV.P4, and so an incorporeal good of the customer (CPR:II.D4). Only a law may regulate how property is acquired, used and disposed of, and no one may be deprived of it except by expropriation (CPR:II.P25). The statute first exhausts the ways of honouring the credit (offset elsewhere, payment) and only then redirects it, which is the ground for reading the redirection as a rule on a dormant credit rather than a taking. Q.E.D.",
+  "parent": [
+   "IV.P4",
+   "CPR:II.D4",
+   "CPR:II.P25"
+  ],
+  "source": "Estos remanentes serán utilizados en la comuna donde se emplaza el equipamiento de generación o sistema de almacenamiento",
+  "narrative": [],
+  "scholium": "In the medium systems the five-year remnants go into the tariffs passed through to final customers instead."
+ },
+ {
+  "id": "IV.P6",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 6,
+  "ref": "Art. 149 quinquies",
+  "statement": "Payments, compensations or income that final users receive under net billing are not income for any legal purpose, and the operations are not subject to VAT, except for first-category taxpayers bound to declare actual income on full accounts (other than those under Arts. 14 bis and 14 ter of the Income Tax Law).",
+  "proof": "Net billing (IV.P4) produces payments that the general tax laws would reach. Taxes are distributed as the law sets (CPR:II.P21), and exemptions belong to the President's exclusive initiative (CPR:III.P27), while a bill on taxes may originate only in the Chamber of Deputies (Art. 65 inc. 1); the statute grants this one, and its exception for full-accounting taxpayers keeps the benefit with households and small firms. Q.E.D.",
+  "parent": [
+   "IV.P4",
+   "CPR:II.P21",
+   "CPR:III.P27"
+  ],
+  "source": "no constituirán renta para todos los efectos legales",
+  "narrative": [],
+  "scholium": "The Internal Revenue Service sets by resolution how distributors issue the invoices for exempt injections."
+ },
+ {
+  "id": "IV.P7",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 7,
+  "ref": "Art. 150° bis",
+  "statement": "Every company that withdraws energy from the national system to sell it to distributors or final customers, regulated or not, must prove to the Coordinator that energy equal to 20% of its withdrawals in each calendar year was injected by non-conventional renewable generation, its own or contracted; surpluses may be transferred to other companies, last year's unused injections may be counted, and hydro plants of up to 40 MW count with a reducing factor.",
+  "proof": "The law may restrict other rights to protect the environment (CPR:II.P9), and economic activity is carried on respecting the laws that regulate it (CPR:II.P22). The quota is a burden on a whole activity, set by law and applied uniformly to every withdrawing company, which is the form the Constitution requires of special burdens on a sector (CPR:II.P23). Q.E.D.",
+  "parent": [
+   "CPR:II.P9",
+   "CPR:II.P22",
+   "CPR:II.P23"
+  ],
+  "source": "cantidad de energía equivalente al 20% de sus retiros en cada año calendario haya sido inyectada a dicho sistema,",
+  "narrative": [],
+  "scholium": "Up to 50% of a year's obligation may be postponed one year by notice to the Superintendency. The Coordinator keeps a single public register of obligations, injections, transfers and certificates."
+ },
+ {
+  "id": "IV.P8",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 8,
+  "ref": "Art. 150° bis",
+  "statement": "A company that has not proved compliance by 1 March of the following year pays a charge of 0.4 UTM per MWh of deficit (0.6 UTM if it fails again within three years); the Coordinator computes the charges and distributes them to the final customers and distributors' customers whose suppliers complied, pro rata of their energy, and the Panel of Experts hears disputes over the calculation.",
+  "proof": "The charge follows the breach of the quota (IV.P7). If it is a public burden, it must be equally distributed and may not be earmarked (CPR:II.P21); if it is a sanction, it must come out of a rational and just procedure (CPR:II.P4). The statute fixes its amount by law and pays it to the customers of complying suppliers, which reads as compensation inside the regulated market. Q.E.D.",
+  "parent": [
+   "IV.P7",
+   "CPR:II.P21",
+   "CPR:II.P4"
+  ],
+  "source": "cuyo monto será de 0,4 UTM por cada megawatt/hora de",
+  "narrative": []
+ },
+ {
+  "id": "IV.P9",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 9,
+  "ref": "Art. 150 ter",
+  "statement": "To cover part of the quota, the Ministry of Energy must hold yearly public tenders for blocks of renewable energy, awarded to the lowest prices under a ceiling equal to the long-run development cost of efficient expansion (plus up to 10%), for ten years; the Coordinator settles monthly the difference between the average marginal cost at the injection point and the awarded price, which the withdrawing companies receive or pay pro rata of their withdrawals, up to 0.4 UTM per MWh.",
+  "proof": "The tenders exist to meet the quota (IV.P7). Settling against the marginal cost (IV.A2) means that, within the cap, the awarded generator gets its offered price while the withdrawing companies absorb the difference pro rata; that is a burden on a sector, set by law and spread uniformly (CPR:II.P23). Q.E.D.",
+  "parent": [
+   "IV.P7",
+   "IV.A2",
+   "CPR:II.P23"
+  ],
+  "source": "el Ministerio de Energía deberá efectuar licitaciones públicas anuales, para la provisión de bloques anuales de energía",
+  "narrative": [],
+  "scholium": "Bidders must show environmental approval, 20% committed capital, rights over the land, and post guarantees; projects not yet interconnected may bid. Tendered energy is allocated monthly to all withdrawing companies pro rata for the quota."
+ },
+ {
+  "id": "IV.P10",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 10,
+  "ref": "Art. 151°",
+  "statement": "If residential tariffs rise by 5% or more in real terms within six months or less, the President may, by a founded supreme decree through the Ministry of Energy also signed by the Minister of Finance, establish a transitory subsidy for low-income residential users who are up to date with their bills; the decree sets its monthly amount, duration, beneficiaries and procedure; distributors discount it in the bill, showing it separately, and the Treasury reimburses them on a Superintendency resolution.",
+  "proof": "Tariffs are fixed by decree (IV.A3), and a sharp rise falls hardest on the households least able to pay. A benefit to a sector may be granted only by law (CPR:II.P23), and the matters of law are those the Constitution lists (CPR:III.P23); the statute makes the authorization and its trigger, and leaves the rest to the decree. Q.E.D.",
+  "parent": [
+   "IV.A3",
+   "CPR:II.P23",
+   "CPR:III.P23"
+  ],
+  "source": "cuyo monto mensual, duración, beneficiarios, procedimiento de concesión y pago y demás normas necesarias, serán determinados en el referido decreto supremo.",
+  "narrative": []
+ },
+ {
+  "id": "IV.P11",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 11,
+  "ref": "Arts. 151°, 158°, 171°, 178°, 190°",
+  "statement": "Every tariff of the Title (short-term node prices, the average prices passed through by distributors, distribution formulas, medium-system and isolated-system tariffs) is fixed by a decree of the Minister of Energy 'by order of the President', within a short period after the Commission's technical report, under a procedure the statute lays down in detail.",
+  "proof": "Prices are fixed by decree (IV.A3). The President may issue the regulations needed to execute the laws (CPR:III.P4), and decrees must be signed by the respective Minister (CPR:III.P6), which the formula 'by order of the President' satisfies with the Minister's sole signature. Because a price fixed by authority limits the activity of private companies (CPR:II.P22), the statute itself lays down the method and the decree only applies it, so the matters reserved to law (Art. 63) stay in the statute. Q.E.D.",
+  "parent": [
+   "IV.A3",
+   "CPR:III.P4",
+   "CPR:III.P6",
+   "CPR:II.P22"
+  ],
+  "source": "dentro de los diez días de recibido el informe técnico a que hace referencia el artículo 169°, fijará los precios de nudo de corto plazo",
+  "narrative": []
+ },
+ {
+  "id": "IV.P12",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 12,
+  "ref": "Art. 152°",
+  "statement": "Distribution concessionaires of the national and medium systems are always entitled to obtain with the fixed tariff a minimum economic return, for the set of all of them, equal to the VAD discount rate less five points, computed under Art. 193 and with a VNR that excludes third-party contributions.",
+  "proof": "The generators' floor (IV.A4) has a counterpart in distribution: a minimum return measured by the economic rate of return (IV.D5). A fixed price that left nothing over cost would empty the use and enjoyment of the invested property (CPR:II.P25), and a law that limits a guarantee may not affect it in its essence (CPR:II.P29). The floor is the statute's guard against that. Q.E.D.",
+  "parent": [
+   "IV.A4",
+   "IV.D5",
+   "CPR:II.P25",
+   "CPR:II.P29"
+  ],
+  "source": "con la tarifa fijada, una rentabilidad económica mínima,",
+  "narrative": [],
+  "scholium": "Compare the medium systems, where the tariff level must cover the whole long-run cost at 10% (IV.P25), and the distribution profitability band of +2/−3 points (IV.P33)."
+ },
+ {
+  "id": "IV.P13",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 13,
+  "ref": "Art. 153°",
+  "statement": "Companies that consider that the tariffs fixed by the authority harm their legitimate rights or interests may go to the ordinary courts and claim the corresponding compensation, under the general rules.",
+  "proof": "Tariffs are acts of the Administration (IV.A3); any person injured in their rights by the Administration may claim before the courts (CPR:III.P9), and the harm here falls on the company's property (CPR:II.P25). Q.E.D.",
+  "parent": [
+   "IV.A3",
+   "CPR:III.P9",
+   "CPR:II.P25"
+  ],
+  "source": "la autoridad causan perjuicio a sus legítimos derechos o intereses, podrán recurrir ante la justicia ordinaria, reclamando la indemnización correspondiente.",
+  "narrative": [],
+  "scholium": "The article grants damages, not annulment of the decree; the recurso de protección (Art. 20) remains available."
+ },
+ {
+  "id": "IV.P14",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 14,
+  "ref": "Arts. 162°, 165°",
+  "statement": "Short-term node prices are computed every six months: on a ten-year demand forecast, the generation and transmission works programme that minimizes total discounted supply cost is set; with it, the operation that minimizes discounted operation and rationing cost gives the marginal costs of energy over 24 to 48 months, averaged into basic energy prices for each bus; the basic price of peak power is the annual marginal cost of adding the cheapest peaking units, increased by the theoretical reserve margin, and penalty factors carry it to each bus; the discount rate is 10% real per year.",
+  "proof": "Node prices must reflect the time-average of marginal costs (IV.A6) in their two components (IV.D2). The operation model needs a price for energy not served, which is the rationing cost (IV.D6). Q.E.D.",
+  "parent": [
+   "IV.A6",
+   "IV.D2",
+   "IV.D6"
+  ],
+  "source": "se determina la operación del sistema eléctrico que minimiza la suma del costo actualizado de operación y de racionamiento, durante el período de estudio.",
+  "narrative": [],
+  "scholium": "Summarized machinery. The Commission's report must explain the forecast, the works programme, fuel and rationing costs, the rate and the indexation formula (Art. 165); companies observe it (Art. 166); the Minister fixes the prices within ten days (Art. 171). 'Marginal cost of supply', 'peak power' and 'theoretical reserve margin' are Art. 225 terms (Part I). Art. 170 adds to node prices a share of the extra costs of security-of-supply plans the Ministry requires of the Coordinator by exempt resolution, avoiding double payment."
+ },
+ {
+  "id": "IV.P15",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 15,
+  "ref": "Arts. 166°–168°",
+  "statement": "The final node prices must make the Theoretical Average Price (the supplies to free customers and distributors valued at node prices) fall within a band around the Market Average Price actually billed to them; the band is 5%, two-fifths of the gap less 2%, or 30%, depending on how far the Basic Average Price lies from the market one; otherwise the energy component of every node price is scaled by a single coefficient to the nearest limit.",
+  "proof": "The computed prices (IV.P14) are a model; the prices freely agreed outside regulation (IV.A1) are a market fact. Tying the first to a band around the second keeps regulated customers within reach of what free customers pay. Q.E.D.",
+  "parent": [
+   "IV.P14",
+   "IV.A1"
+  ],
+  "source": "deberán ser tales que el Precio Medio Teórico se encuentre dentro de la Banda de Precios de Mercado",
+  "narrative": []
+ },
+ {
+  "id": "IV.P16",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 16,
+  "ref": "Arts. 157°, 158°, 161°",
+  "statement": "Distribution concessionaires must pass through to their regulated customers the energy-weighted average of the prices of their supply contracts (or of the medium-system decree), fixed every six months by decree on the Commission's report, with contract prices indexed by their formulas; distributors pay their suppliers the contract prices in the decree in force.",
+  "proof": "Long-term node prices come out of the tenders (IV.D7); passing their average through unchanged makes the regulated customer pay the cost of the energy actually bought for it (IV.A5). Q.E.D.",
+  "parent": [
+   "IV.D7",
+   "IV.A5"
+  ],
+  "source": "deberán traspasar a sus clientes finales sometidos a regulación de precios, los precios de",
+  "narrative": [],
+  "scholium": "The supply tenders of Art. 131 and following lie outside this Part (wished link). Contract prices take effect from the start of supply but apply once the six-monthly decree is issued, and differences are settled in the next semester with interest (Art. 158). A long-term node price that varies by more than 10% between fixings is readjusted at once (Art. 161)."
+ },
+ {
+  "id": "IV.P17",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 17,
+  "ref": "Art. 157°",
+  "statement": "If a concessionaire's average energy price for its whole zone exceeds by more than 5% the weighted average of all concessionaires of the national and medium systems, its price is cut to remove the excess, which the other concessionaires of the national system absorb pro rata of their regulated energy; the settlements between them, computed by the Coordinator, do not affect each one's duty to pay its supplier in full.",
+  "proof": "Pass-through (IV.P16) would leave the customers of a zone with expensive contracts paying much more for the same good. A benefit to a zone may be set only by law and without arbitrary discrimination (CPR:II.P23), and the organs of the State must promote equitable and solidary development among regions and communes (CPR:I.P11); the statute does it by law and by a uniform rule. Q.E.D.",
+  "parent": [
+   "IV.P16",
+   "CPR:II.P23",
+   "CPR:I.P11"
+  ],
+  "source": "deberá ajustarse de modo de suprimir dicho exceso, el que será absorbido en los precios promedio de los demás concesionarios",
+  "narrative": [],
+  "scholium": "The comparison includes the medium systems, but the excess is absorbed only by the concessionaires of the national system: a mismatch in the text."
+ },
+ {
+  "id": "IV.P18",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 18,
+  "ref": "Art. 157°",
+  "statement": "In communes intensive in generation (by their Intensity Factor), regulated supplies receive a discount on the energy component of the node price, and an additional one where the plants located there generate more than 5% of the national system's energy; the discounts are absorbed by the regulated supplies of non-intensive communes through a charge on the same component.",
+  "proof": "The discount is applied on top of the pass-through (IV.P16) as a benefit to the zones that host the plants; only the law may grant it, and without arbitrary discrimination (CPR:II.P23), and no law may draw arbitrary differences (CPR:II.P3). Its cost falls on other regulated customers, not on the plants' owners nor on free customers, which is measured against the equal distribution of public burdens (Art. 19 No. 20). Q.E.D.",
+  "parent": [
+   "IV.P16",
+   "CPR:II.P23",
+   "CPR:II.P3"
+  ],
+  "source": "Los descuentos señalados serán absorbidos por los suministros sometidos a regulación de precios de las comunas no intensivas en generación",
+  "narrative": [],
+  "scholium": "'Intensity Factor' and 'generation-intensive commune' are Art. 225 terms (Part I). Hydro plants spanning several communes count in each, by share of generation. A commune that drops below 5% keeps a 7.5% discount until the next six-monthly fixing."
+ },
+ {
+  "id": "IV.P19",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 19,
+  "ref": "Art. 191°",
+  "statement": "In the national and medium systems, the maximum residential tariff, computed on a standard consumption, may not exceed the simple average of residential tariffs plus 10%; above that the VAD investment component is cut, and the differences are absorbed by the other regulated supplies, except non-residential supplies in the benefited communes served by the same distributor and residential users consuming 200 kWh a month or less (with a ramp up to 240 kWh), so that total revenue does not change; no absorbing residential tariff may exceed the average.",
+  "proof": "The rule departs from cost-reflective pricing (IV.A5) to cap residential bills where the network is costly. A benefit to a zone needs a law and must not discriminate arbitrarily (CPR:II.P23), and the burden it shifts must not draw arbitrary differences among those who bear it (CPR:II.P3), nor depart from the equal distribution of public burdens (Art. 19 No. 20). Q.E.D.",
+  "parent": [
+   "IV.A5",
+   "CPR:II.P3",
+   "CPR:II.P23"
+  ],
+  "source": "suministro a usuarios residenciales no podrán superar el promedio simple de éstas, calculadas sobre la base de un consumo tipo, incrementado en un 10%",
+  "narrative": [],
+  "scholium": "The adjustments are fixed in the six-monthly decree of Art. 158; the Coordinator computes the transfers between distributors and the Commission sets the settlement mechanism by exempt resolution. Art. 191 bis gives rural sanitation operators a discount equal to their peak-power node-price charge, recovered through the six-monthly fixing: another sector benefit by law."
+ },
+ {
+  "id": "IV.P20",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 20,
+  "ref": "Arts. 160°, 172°, 191°",
+  "statement": "Between fixings, tariffs move automatically by their indexation formulas: maximum distribution tariffs apply the variations of the price indices in the formulas (INE indices directly, others published by the Commission), after notice to the Commission and the Superintendency and publication in a national newspaper; short-term node prices are recalculated within fifteen days when indexation accumulates more than 10%, and companies publish them and reliquidate in the first bill.",
+  "proof": "The decree (IV.A3) fixes a formula rather than a number, so that the computed price (IV.P14) keeps its real value during the period. Q.E.D.",
+  "parent": [
+   "IV.A3",
+   "IV.P14"
+  ],
+  "source": "las tarifas máximas que las empresas podrán cobrar a sus clientes se obtendrán aplicando a dichas fórmulas las variaciones de los índices de precios",
+  "narrative": []
+ },
+ {
+  "id": "IV.P21",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 21,
+  "ref": "Arts. 158°, 171°, 178°, 192°, 204°",
+  "statement": "When any tariff decree expires, its prices and indexation formulas continue in force until the new ones are fixed.",
+  "proof": "Prices exist only as fixed by decree (IV.A3); a gap between decrees would leave supply without a lawful price, so the old one survives until replaced. Q.E.D.",
+  "parent": [
+   "IV.A3"
+  ],
+  "source": "los valores en él establecidos y sus respectivas fórmulas de indexación seguirán rigiendo, mientras no se dicte el siguiente decreto.",
+  "narrative": []
+ },
+ {
+  "id": "IV.P21.C1",
+  "part": "IV",
+  "kind": "corollary",
+  "number": 1,
+  "ref": "Arts. 171°, 178°, 192°",
+  "statement": "Hence, once the new tariffs are fixed, the differences between what was billed and what the new tariffs give, for the whole interval since expiry, are credited or charged to users (and between suppliers and distributors), adjusted at the current interest rate, the new distribution and medium-system tariffs being deemed in force from the expiry of the old.",
+  "proof": "The old prices survive only provisionally (IV.P21), so the statute settles the gap backwards. A settled bill is a patrimonial right over an incorporeal good (CPR:II.D4), protected by the guarantee of property (CPR:II.P25); the statute's answer is that, because the rule stood in the law before the supply, no right to the old price was ever acquired for the interval. Q.E.D.",
+  "parent": [
+   "IV.P21",
+   "CPR:II.D4",
+   "CPR:II.P25"
+  ],
+  "source": "En todo caso, se entenderá que las nuevas fórmulas tarifarias entrarán en vigencia a contar del vencimiento del cuadrienio de las tarifas anteriores.",
+  "narrative": [],
+  "scholium": "Some tariff decrees have been issued years late (general knowledge, not verified against a source), so the settlements can reach far back."
+ },
+ {
+  "id": "IV.P22",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 22,
+  "ref": "Art. 171°",
+  "statement": "For short-term node prices, the law itself fixes how far back the settlement of differences reaches: the whole period between the end of the respective semester and the publication of the new decree; the date from which the new prices take effect, which the statute leaves to the regulation, must fall within that legal span.",
+  "proof": "The settlement of IV.P21.C1 needs a span; for short-term node prices Art. 171 inc. 3 fixes it by law, so the reach of the settlement over the parties' patrimony (Art. 19 No. 24), a matter of law (Art. 63), stays in the statute. The closing remission of the entry-into-force date to the regulation, an instrument of the President's regulatory power (CPR:III.P4), only places that date within the legal span. Q.E.D.",
+  "parent": [
+   "IV.P21.C1",
+   "CPR:III.P4"
+  ],
+  "source": "por todo el período transcurrido entre el día",
+  "narrative": []
+ },
+ {
+  "id": "IV.P23",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 23,
+  "ref": "Art. 163°",
+  "statement": "The Ministry of Energy, on the Commission's report, may issue a rationing decree when a generation deficit occurs or is reasonably projected (prolonged plant failures, drought or any other insufficiency); the decree orders the measures, within the authority's powers, to avoid, manage or overcome the deficit, aimed chiefly at reducing its impact on users, encouraging new capacity, rewarding voluntary saving and lowering its economic cost.",
+  "proof": "A deficit makes the rationing cost (IV.D6) the price of every unserved kilowatt-hour; the State, whose end is the common good (CPR:I.P1), must then act to reduce that damage. Q.E.D.",
+  "parent": [
+   "IV.D6",
+   "CPR:I.P1"
+  ],
+  "source": "un decreto de racionamiento, en caso de producirse o proyectarse fundadamente un déficit de generación en un sistema eléctrico",
+  "narrative": [],
+  "scholium": "In the medium systems the regulation sets the rules and conditions for rationing."
+ },
+ {
+  "id": "IV.P24",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 24,
+  "ref": "Art. 163°",
+  "statement": "Under a rationing decree in the national system, the deficit is distributed proportionally and without discrimination among all generators on their total commitments; each pays its regulated customers, for every kWh of deficit measured against normal consumption, the difference between the rationing cost and the basic energy price; drought, plant failures and cuts of imported gas can never be force majeure, the deficit to pay is not limited to the first dry year, and judicial actions do not stay payment.",
+  "proof": "Under a rationing decree (IV.P23) the cost of unserved energy is measured against the basic energy price of the node-price computation (IV.P14). The generator is made to bear it as the insurer of supply, whatever the cause. A liability for causes beyond its control, payable before any judgment, touches the guarantees of due process (CPR:II.P4) and of property (CPR:II.P25), and is measured against the bar on affecting rights in their essence (Art. 19 No. 26); the statute imposes it as the price of selling at regulated prices to permanent, very-low-risk users. Q.E.D.",
+  "parent": [
+   "IV.P23",
+   "IV.P14",
+   "CPR:II.P4",
+   "CPR:II.P25"
+  ],
+  "source": "en ningún caso podrán ser calificadas como fuerza mayor o caso fortuito.",
+  "narrative": [],
+  "scholium": "In cases the article does not cover, the Superintendency may declare force majeure, subject to judicial challenge under Art. 19 of Law 18.410. The rationing cost used may not exceed, in UF, the average of the last six fixings. Energy transfers during rationing are valued at the failure cost."
+ },
+ {
+  "id": "IV.P24.C1",
+  "part": "IV",
+  "kind": "corollary",
+  "number": 1,
+  "ref": "Art. 164°",
+  "statement": "Hence every price-regulated customer is entitled to the compensations, whatever the origin of the generators' obligation to supply its distributor.",
+  "proof": "The compensation of IV.P24 is owed to the regulated customers (IV.D1); the statute adds that the source of the supply duty, by tender contract or otherwise, makes no difference. Q.E.D.",
+  "parent": [
+   "IV.P24",
+   "IV.D1"
+  ],
+  "source": "abastecer a la concesionaria de servicio público de distribución por las empresas generadoras.",
+  "narrative": []
+ },
+ {
+  "id": "IV.P25",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 25,
+  "ref": "Arts. 173°–178°",
+  "statement": "In each medium system, the expansion plans for generation, storage and transmission and the node prices of energy and power are set jointly every four years, by a study the Commission directs and a decree; prices are based on the incremental development cost and the long-run total cost of efficiently sized systems; the tariff structure follows the incremental cost, and the tariff level must cover the long-run total cost (globally, for a vertically integrated firm holding over half of the facilities), discounted at 10% real.",
+  "proof": "Prices must reflect the cost of the resources used (IV.A5) and are fixed by decree (IV.A3). In small systems without a market, the statute sets the level to cover the whole long-run cost at a fixed rate, so that the limit on price never reaches the essential content of the investor's rights (CPR:II.P29). Q.E.D.",
+  "parent": [
+   "IV.A5",
+   "IV.A3",
+   "CPR:II.P29"
+  ],
+  "source": "el nivel de tarifas de las instalaciones correspondientes se fijará de modo de cubrir el costo total de largo plazo global de la empresa.",
+  "narrative": [],
+  "scholium": "Summarized machinery: renewables are prioritized in the plans (Art. 174 bis); a project register (176 bis); the Commission projects demand (176 ter); a public participation register (176 quáter); bases, observations and the Panel of Experts (177); a consultant's study supervised by a committee with company and promoters' representatives, paid by the companies pro rata of generation capacity (177 bis–ter); public hearing, preliminary and final reports, Panel (177 quáter–quinquies); decree within thirty days (178); inter-period updates on relevant deviations (180). Arts. 180-1 to 180-6 govern open access and interconnections in these systems; Part III, on transmission, is the natural home for them."
+ },
+ {
+  "id": "IV.P26",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 26,
+  "ref": "Art. 179°",
+  "statement": "The expansion plans in the medium-system decree, and the network reinforcements it includes, are obligatory and must be executed with the type, size and timing the decree defines, by those it designates; renewable and storage investments are remunerated in the long-run cost for the current and the next three tariff processes if executed or on schedule.",
+  "proof": "Plans and prices are set jointly (IV.P25), so the price assumes the works are built; the statute makes them binding. An obligation to invest is a regulation of economic activity, admissible only through law (CPR:II.P22), so the decree that individualizes it must stay within the matters of law the statute has settled (Art. 63). Q.E.D.",
+  "parent": [
+   "IV.P25",
+   "CPR:II.P22"
+  ],
+  "source": "tendrán carácter de obligatorios, y deberán ejecutarse conforme al tipo, dimensionamiento y plazos que se definan en el decreto",
+  "narrative": [],
+  "scholium": "Companies may advance or delay works with the Commission's leave, without effect on tariffs (Art. 180)."
+ },
+ {
+  "id": "IV.P27",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 27,
+  "ref": "Art. 180-2",
+  "statement": "Systems for productive processes (private networks serving industrial processes) are under an open-access regime: third parties may ask to connect under non-discriminatory technical and economic conditions, the Coordinator grants the connection permits, limits, pricing and other aspects are left to the regulation, and disputes go to the Panel of Experts.",
+  "proof": "Only a law may establish the limitations deriving from property's social function (CPR:II.P25), whose content includes the general interests of the Nation and public utility (CPR:II.D2). Opening a private industrial network to third parties is such a limitation; the statute states it and leaves its measure to regulation, which is measured against the domain of law (Art. 63) and, if the pricing is inadequate, against the bar on affecting the right in its essence (Art. 19 No. 26). Q.E.D.",
+  "parent": [
+   "CPR:II.D2",
+   "CPR:II.P25"
+  ],
+  "source": "Los sistemas para procesos productivos están sometidos a un régimen de acceso abierto.",
+  "narrative": [],
+  "scholium": "The statute's own text reads 'el Coordinador deberáI otorgar permiso de conexión', a typo, to be recorded alongside the other textual defects of the LGSE."
+ },
+ {
+  "id": "IV.P28",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 28,
+  "ref": "Arts. 180-7 a 180-13",
+  "statement": "The Commission may call public, transparent and non-discriminatory supply tenders for the medium systems; distributors award them to the cheapest offers, under bases with standard contracts of up to twenty years approved by the Commission; the average awarded price is added to the node price as the 'average node price of the medium system', and the new plants enter the expansion and replacement plans so that they are not paid twice.",
+  "proof": "Tenders complement the joint planning and pricing of IV.P25, and their price reaches customers by pass-through, as in the national system (IV.P16). Q.E.D.",
+  "parent": [
+   "IV.P25",
+   "IV.P16"
+  ],
+  "source": "podrá considerar la realización de licitaciones públicas de suministro necesarias para abastecer la demanda de los sistemas medianos",
+  "narrative": []
+ },
+ {
+  "id": "IV.P29",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 29,
+  "ref": "Art. 180-10",
+  "statement": "The maximum value of the energy offers for each block is fixed by the Commission in a separate reserved administrative act, which stays secret until the offers are opened; it must be founded and defined by the block tendered.",
+  "proof": "A ceiling known in advance would become the offers' floor, defeating the tender (IV.P28). The acts of State organs are public and may be made secret only by a qualified-quorum law on specified grounds (CPR:I.P8); the statute itself makes the act reserved and limits the secrecy to the time before the opening. Q.E.D.",
+  "parent": [
+   "IV.P28",
+   "CPR:I.P8"
+  ],
+  "source": "en un acto administrativo separado de carácter reservado, que permanecerá en secreto hasta la apertura de",
+  "narrative": []
+ },
+ {
+  "id": "IV.P30",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 30,
+  "ref": "Arts. 176 quáter, 183 bis, 190°",
+  "statement": "Within thirty days after each distribution tariff decree, the Commission must publish electronically the basic contents of its own and the companies' cost studies and all relevant background, which remain publicly accessible; tariff processes keep public registers of participants, open to any person, whose admission requirements may not discriminate.",
+  "proof": "Tariffs are acts of State organs (IV.A3), and the acts of State organs, their grounds and procedures are public (CPR:I.P8); the statute extends this to the studies that ground them. Q.E.D.",
+  "parent": [
+   "IV.A3",
+   "CPR:I.P8"
+  ],
+  "source": "deberán quedar a disposición y de acceso público los estudios de costos que sirvieron de base a las tarifas",
+  "narrative": [],
+  "scholium": "Registered participants may observe the bases and the studies and take discrepancies to the Panel, but may not take part in preparing the cost study (Art. 183 bis)."
+ },
+ {
+  "id": "IV.P31",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 31,
+  "ref": "Arts. 182°, 183°, 183 bis",
+  "statement": "The VAD considers fixed costs of administration, billing and customer service; average distribution losses in power and energy; and standard costs of investment, maintenance and operation per unit of power supplied, the annual investment cost being computed on the VNR of facilities adapted to demand, their useful life and the discount rate; the components are computed for typical distribution areas on a cost study a consultant makes for the Commission.",
+  "proof": "The value added of distribution prices (IV.D3) is measured on the model company (IV.A7), and its capital cost on the replacement value of the network (IV.D4). Q.E.D.",
+  "parent": [
+   "IV.A7",
+   "IV.D3",
+   "IV.D4"
+  ],
+  "source": "Costos estándares de inversión, mantención y operación asociados a la distribución, por unidad de potencia suministrada.",
+  "narrative": [],
+  "scholium": "Summarized machinery (Art. 183 bis): participant register; preliminary bases, observations, Panel; the study is tendered under Law 19.886, supervised by a committee of companies, Ministry and Commission, paid by the Commission, done within eight months; preliminary report, observations, corrected report, Panel, which may choose only among final values per category; definitive report and proposed formulas. 'Typical distribution areas' is an Art. 225 term (Part I). Art. 183 ter lets the Ministry call for quality investment plans (each at most 5% of VNR, 20% in all), approved by exempt decree and paid for twenty years through specific tariff components tied to quality targets, without double payment."
+ },
+ {
+  "id": "IV.P32",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 32,
+  "ref": "Art. 182 bis",
+  "statement": "The discount rate for distribution investment is computed by the Commission every four years, after tax, as the risk-free rate plus the market risk premium times the systematic risk, on a tendered study observed by participants and subject to the Panel; it may not be below 6% nor above 8%.",
+  "proof": "The VAD's capital cost (IV.P31) needs a rate; the statute makes it market-based but bounded. Q.E.D.",
+  "parent": [
+   "IV.P31"
+  ],
+  "source": "En todo caso, la tasa de actualización no podrá ser inferior al seis por ciento ni superior al ocho por ciento.",
+  "narrative": []
+ },
+ {
+  "id": "IV.P33",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 33,
+  "ref": "Art. 185°",
+  "statement": "Preliminary basic tariffs are structured for each company and distribution sector so as to reflect the VAD costs, and opened to observations; if they give all distributors together an after-tax economic return within two points above or three points below the discount rate, the VADs stand; otherwise they are adjusted proportionally to the nearest limit.",
+  "proof": "The VAD (IV.P31) is checked against the rate (IV.P32) by measuring the economic rate of return (IV.D5) on the industry as if it were one firm, over thirty years and with zero residual value. Q.E.D.",
+  "parent": [
+   "IV.P31",
+   "IV.P32",
+   "IV.D5"
+  ],
+  "source": "que no difiera en más de dos puntos al alza y tres puntos a la baja de la tasa de actualización",
+  "narrative": [],
+  "scholium": "A firm with more than half of aggregate revenues is weighted at 50%. Art. 185 still refers to the rate 'defined in Art. 182', which since Law 21.194 (2019) sits in Art. 182 bis; Art. 152 does the same."
+ },
+ {
+  "id": "IV.P34",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 34,
+  "ref": "Arts. 186°, 187°",
+  "statement": "The accepted VADs are corrected for each company by the share of facilities contributed by third parties in its VNR, plus the annuity to renew them; the Commission then structures indexed formulas by company and sector, valid four years, unless the CPI accumulates over 100% or the industry return departs more than five points from the rate, which triggers a restudy (or a unanimous adjustment).",
+  "proof": "Facilities paid by third parties are not the company's investment, so their share of the VNR (IV.D4) is taken out of the VAD accepted under IV.P33, leaving only their renewal. Q.E.D.",
+  "parent": [
+   "IV.P33",
+   "IV.D4"
+  ],
+  "source": "fórmulas tendrán un período de validez de cuatro años",
+  "narrative": [],
+  "scholium": "Art. 186 refers to the procedure of 'Arts. 182, 183 and 186', citing itself; Art. 185 is evidently meant."
+ },
+ {
+  "id": "IV.P35",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 35,
+  "ref": "Arts. 193°–196°",
+  "statement": "The Superintendency fixes each distributor's VNR every four years on its audited figure, which it may accept or modify within three months; if they disagree, the Panel of Experts determines it before 31 December; between fixings it moves with the CPI; the Superintendency may reject unnecessary or excessive additions, and the VNR excludes rights granted free by the State and payments for concessions won by tender.",
+  "proof": "The VNR (IV.D4) is the base of the company's remunerated capital, so its amount is a patrimonial question for the company. Jurisdiction belongs exclusively to the courts established by law (CPR:IV.A1), and every judgment requires due process (CPR:II.P4); the statute gives the final word on this dispute to a technical panel. Q.E.D.",
+  "parent": [
+   "IV.D4",
+   "CPR:IV.A1",
+   "CPR:II.P4"
+  ],
+  "source": "De no existir acuerdo entre el concesionario y la Superintendencia, el VNR será determinado por el panel de expertos.",
+  "narrative": [],
+  "scholium": "VNR, revenues and operating costs serve only the tariff study and have no tax effect (Art. 196). Intangibles may not exceed 2% of physical goods; working capital is one-twelfth of revenues; operating costs exclude depreciation and financial costs (Art. 193). Closed corporations holding concessions follow the rules for open ones and the securities regulator's oversight (Art. 197). Regulated consumption is billed monthly or bimonthly (Art. 198)."
+ },
+ {
+  "id": "IV.P36",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 36,
+  "ref": "Arts. 199°–207°",
+  "statement": "In isolated systems for small consumers only supplies No. 1 of Art. 147 are price-regulated; their maximum prices, readjustment, service quality and daily hours are agreed between the Mayor of the commune and the distribution concessionaire for at least four years, and fixed by the Ministry by publication in the Diario Oficial; failing a new agreement six months after expiry, the Commission recommends, and three months later computes, after hearing the parties, the tariffs that the Ministry fixes for four years.",
+  "proof": "Only the first class of regulated supply (IV.D1) is regulated there. The price is still fixed by decree (IV.A3), but its content is first sought by agreement with the municipality, the corporation whose end is to meet the needs of the local community (CPR:V.D6). Q.E.D.",
+  "parent": [
+   "IV.D1",
+   "IV.A3",
+   "CPR:V.D6"
+  ],
+  "source": "entre el Alcalde de la Municipalidad en la cual se efectúen los suministros y las empresas concesionarias de servicio público de distribución",
+  "narrative": []
+ },
+ {
+  "id": "IV.P37",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 37,
+  "ref": "Art. 199 bis",
+  "statement": "Regional governments may fund operating subsidies that keep supply going in isolated systems for small consumers, using as reference the lowest BT1 regulated tariff of the commune, province or region (or the agreed tariff), the transfers being made under the public-sector budget laws.",
+  "proof": "Isolated systems are priced locally (IV.P36), often above what users elsewhere pay. The regional government, with its own patrimony, exists for the region's social and economic development (CPR:V.D4), and its spending passes through the Budget Law (CPR:III.P28). Q.E.D.",
+  "parent": [
+   "IV.P36",
+   "CPR:V.D4",
+   "CPR:III.P28"
+  ],
+  "source": "Los Gobiernos Regionales podrán destinar recursos para el financiamiento de subsidios para la operación",
+  "narrative": []
+ },
+ {
+  "id": "IV.P38",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 38,
+  "ref": "Arts. 207-3, 207-5, 207-7",
+  "statement": "Distribution concessionaires must give each registered electrodependent person, at no cost, a backup system able to power all the life-support equipment for the whole of any interruption, install remote metering of the supply, and discount from the household's bill the energy the medical devices use, measured by a meter at the company's cost; the backup costs may be recognized as operating costs in the annual profitability checks, after audit.",
+  "proof": "The electrodependent person's life depends on the supply (IV.D8), and the right to life and to physical integrity (CPR:II.P1) grounds a duty of care. The duty falls on the company's property (CPR:II.P25), which the law may charge with burdens arising from its social function; the free energy, which the text does not say is recognized in tariffs, is measured against the equal distribution of public burdens (Art. 19 No. 20) and the bar on affecting rights in their essence (Art. 19 No. 26). Q.E.D.",
+  "parent": [
+   "IV.D8",
+   "CPR:II.P1",
+   "CPR:II.P25"
+  ],
+  "source": "Las empresas concesionarias descontarán el consumo de energía asociado al funcionamiento de los dispositivos de uso médico que requiera una persona electrodependiente.",
+  "narrative": []
+ },
+ {
+  "id": "IV.P38.C1",
+  "part": "IV",
+  "kind": "corollary",
+  "number": 1,
+  "ref": "Arts. 207-4, 207-8",
+  "statement": "Hence the concessionaires must give priority to restoring service where electrodependent persons live, give them at least five working days' notice of programmed interruptions, and, when a family loses the benefit with a debt outstanding, offer to reschedule it in 24 monthly instalments, during which supply may not be cut while the bills are paid.",
+  "proof": "The same duty of care toward a life that depends on the supply (IV.P38) orders the sequence of restoration and limits cut-offs. Q.E.D.",
+  "parent": [
+   "IV.P38"
+  ],
+  "source": "las empresas concesionarias deberán priorizar el restablecimiento del servicio a los usuarios finales donde residan personas electrodependientes.",
+  "narrative": []
+ },
+ {
+  "id": "IV.P39",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 39,
+  "ref": "Arts. 207-2, 207-2 bis",
+  "statement": "Distribution concessionaires must keep, update and report fortnightly a register of electrodependent persons in their zone, enrolled on a treating physician's certificate communicated through the Superintendency; the register's information is sensitive personal data, accessible only to the Ministry of Health and the Superintendency for their functions; failing to keep it is a very serious infringement.",
+  "proof": "Rights attach to persons who meet the definition (IV.D8), so they must be identified; but health data belong to private life, whose protection, personal data included, the Constitution assures (CPR:II.P6). Q.E.D.",
+  "parent": [
+   "IV.D8",
+   "CPR:II.P6"
+  ],
+  "source": "La información contenida en el registro se considerará datos sensibles de sus titulares",
+  "narrative": []
+ }
+]

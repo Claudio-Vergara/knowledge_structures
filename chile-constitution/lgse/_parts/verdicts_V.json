@@ -1,0 +1,288 @@
+{
+ "V.P1": {
+  "verdict": "compatible",
+  "note": "A permanent body fixed by law before the dispute satisfies the ban on special commissions in Art. 19 No. 3.",
+  "note_es": "Un órgano permanente fijado por la ley antes de la controversia satisface la prohibición de comisiones especiales del art. 19 N° 3.",
+  "against": [
+   "CPR:II.P4"
+  ]
+ },
+ "V.P2": {
+  "verdict": "compatible",
+  "note": "Notice, public hearing and a reasoned, published decision meet the rational and just procedure of Art. 19 No. 3 and the publicity of Art. 8.",
+  "note_es": "La notificación, la audiencia pública y una decisión fundada y pública cumplen el procedimiento racional y justo del art. 19 N° 3 y la publicidad del art. 8.",
+  "against": [
+   "CPR:II.D3",
+   "CPR:I.P8"
+  ]
+ },
+ "V.P4": {
+  "verdict": "tension",
+  "note": "If the binding dictamen is jurisdiction, the Panel is compatible only as a 'court established by law' under Art. 76, with all that entails (superintendence, LOC quorum for courts' attributions); if it is not jurisdiction, it is an administrative act that binds without judicial review. The statute does not choose.",
+  "note_es": "Si el dictamen vinculante es jurisdicción, el Panel solo es compatible como «tribunal establecido por la ley» del art. 76, con lo que ello implica (superintendencia, quórum orgánico para las atribuciones de los tribunales); si no lo es, es un acto administrativo que obliga sin revisión judicial. La ley no elige.",
+  "against": [
+   "CPR:IV.A1",
+   "CPR:IV.D1"
+  ]
+ },
+ "V.P4.C1": {
+  "verdict": "tension",
+  "note": "Read narrowly (statutory recursos only), the exclusion leaves the Art. 20 action of protection standing and is compatible; read literally ('ninguna clase … extraordinaria'), it would bar a constitutional remedy no statute can remove.",
+  "note_es": "Leída en sentido estricto (solo recursos legales), la exclusión deja en pie la acción de protección del art. 20 y es compatible; leída literalmente («ninguna clase … extraordinaria»), impediría un remedio constitucional que ninguna ley puede suprimir.",
+  "against": [
+   "CPR:II.P30"
+  ]
+ },
+ "V.P5": {
+  "verdict": "compatible",
+  "note": "Extending probity and public-employee offences to the Panel applies the Art. 8 principle to whoever holds a public function.",
+  "note_es": "Extender la probidad y los delitos funcionarios al Panel aplica el principio del art. 8 a quien ejerce una función pública.",
+  "against": [
+   "CPR:I.D5"
+  ]
+ },
+ "V.P6": {
+  "verdict": "tension",
+  "note": "Art. 82's exceptions are closed (TC, TRICEL, regional electoral courts); if the Panel is a court, it is under Supreme Court superintendence despite Art. 211; if it is not, it decides binding disputes outside every court, which strains Art. 76.",
+  "note_es": "Las excepciones del art. 82 son cerradas (TC, TRICEL, tribunales electorales regionales); si el Panel es tribunal, queda bajo la superintendencia de la Corte Suprema pese al art. 211; si no lo es, resuelve controversias vinculantes fuera de todo tribunal, lo que tensiona el art. 76.",
+  "against": [
+   "CPR:IV.P6",
+   "CPR:IV.A1"
+  ]
+ },
+ "V.P7": {
+  "verdict": "tension",
+  "note": "As a control of the Panel's competence by an act subject to toma de razón, compatible with Art. 7; if the Panel exercises jurisdiction, a ministerial declaration of inapplicability is the Executive reviewing a judicial decision, which Art. 76 forbids.",
+  "note_es": "Como control de la competencia del Panel por un acto sujeto a toma de razón, es compatible con el art. 7; si el Panel ejerce jurisdicción, la declaración ministerial de inaplicabilidad es el Ejecutivo revisando una resolución judicial, lo que el art. 76 prohíbe.",
+  "against": [
+   "CPR:IV.P1",
+   "CPR:IV.A1"
+  ]
+ },
+ "V.P8": {
+  "verdict": "formal",
+  "note": "The procedural guarantees of Art. 19 No. 3 belong to the legislator; letting a regulation set a different time limit is valid only if it stays within execution (Art. 32 No. 6) and does not reach a guarantee. The point is weak: the 30-day term is a deadline for the organ rather than a guarantee of the parties, and the secretary's admissibility review is already confined by law ('exclusivamente') to time limits and matters; the formal question holds only on the jurisdictional reading of the Panel.",
+  "note_es": "Las garantías procesales del art. 19 N° 3 corresponden al legislador; permitir que un reglamento fije un plazo distinto solo es válido si se mantiene en la ejecución (art. 32 N° 6) y no alcanza una garantía. El punto es débil: el plazo de 30 días es un plazo para el órgano más que una garantía de las partes, y la ley ya limita el examen de admisibilidad del secretario («exclusivamente») a plazos y materias; la cuestión formal sólo se sostiene en la lectura jurisdiccional del Panel.",
+  "against": [
+   "CPR:II.D3",
+   "CPR:III.D4"
+  ]
+ },
+ "V.P9": {
+  "verdict": "tension",
+  "note": "Read as a tariff for the sector's coordination services, the charge is compatible; read as a compulsory levy on all users to fund a public body, it is a tax earmarked to a destination, which Art. 19 No. 20 forbids save the Constitution's exceptions.",
+  "note_es": "Leído como tarifa por los servicios de coordinación del sector, el cargo es compatible; leído como exacción obligatoria a todos los usuarios para financiar un órgano público, es un tributo afecto a un destino, que el art. 19 N° 20 prohíbe salvo las excepciones constitucionales.",
+  "against": [
+   "CPR:II.P21"
+  ]
+ },
+ "V.A5": {
+  "verdict": "compatible",
+  "note": "The conduct (a malicious act interrupting the service) and the penalty are laid down by a prior law, as Art. 19 No. 3 requires.",
+  "note_es": "La conducta (un acto malicioso que interrumpe el servicio) y la pena están fijadas por una ley previa, como exige el art. 19 N° 3.",
+  "against": [
+   "CPR:II.P5"
+  ]
+ },
+ "V.P11": {
+  "verdict": "tension",
+  "note": "Offences qualified by the result are compatible if the result must be at least negligent; read as strict liability for any result, they presume culpability, which Art. 19 No. 3 forbids. Proportionality of the jump to reclusión mayor is also open.",
+  "note_es": "Los delitos calificados por el resultado son compatibles si el resultado debe ser al menos culposo; leídos como responsabilidad objetiva por cualquier resultado, presumen la culpabilidad, lo que el art. 19 N° 3 prohíbe. También queda abierta la proporcionalidad del salto a reclusión mayor.",
+  "against": [
+   "CPR:II.P5"
+  ]
+ },
+ "V.P12": {
+  "verdict": "tension",
+  "note": "Reasonable if the exclusion covers agents who exceed a lawful power to suspend in good faith; arbitrary if it shields a distributor's agent who maliciously interrupts supply while a private person doing the same faces prison.",
+  "note_es": "Razonable si la exclusión cubre a agentes que exceden de buena fe una facultad legal de suspender; arbitraria si protege al agente de la distribuidora que interrumpe maliciosamente el suministro mientras un particular que hace lo mismo arriesga presidio.",
+  "against": [
+   "CPR:II.P3"
+  ]
+ },
+ "V.P13": {
+  "verdict": "compatible",
+  "note": "A burden imposed by law on a public-service concessionaire, with recourse against the author, is a limitation from the social function, not a deprivation.",
+  "note_es": "Una carga impuesta por ley al concesionario de un servicio público, con acción contra el autor, es una limitación derivada de la función social, no una privación.",
+  "against": [
+   "CPR:II.P25",
+   "CPR:II.D2"
+  ]
+ },
+ "V.P14": {
+  "verdict": "compatible",
+  "note": "The conduct is expressly described and the penalty is set by reference to a prior law, which satisfies Art. 19 No. 3.",
+  "note_es": "La conducta está expresamente descrita y la pena se fija por remisión a una ley previa, lo que satisface el art. 19 N° 3.",
+  "against": [
+   "CPR:II.P5",
+   "CPR:II.D4"
+  ]
+ },
+ "V.P15": {
+  "verdict": "tension",
+  "note": "If administrative sanctions need only a legal basis, a residual fine for any breach of the law is compatible; if the typicity of Art. 19 No. 3 applies to them, a clause that sanctions 'toda infracción' without describing the conduct falls short. Art. 76 is not at stake: an administrative fine subject to judicial review is not an exercise of jurisdiction.",
+  "note_es": "Si a las sanciones administrativas les basta una base legal, una multa residual por cualquier infracción de la ley es compatible; si les alcanza la tipicidad del art. 19 N° 3, una cláusula que sanciona «toda infracción» sin describir la conducta queda corta. El art. 76 no está en juego: una multa administrativa sujeta a revisión judicial no es ejercicio de jurisdicción.",
+  "against": [
+   "CPR:II.P5"
+  ]
+ },
+ "V.P16": {
+  "verdict": "formal",
+  "note": "A sanction whose conduct and application are defined by regulations and technical norms ('ley en blanco') is valid only if the law fixes the core of the conduct; whether a generic duty to comply suffices is a reserva legal question.",
+  "note_es": "Una sanción cuya conducta y aplicación definen reglamentos y normas técnicas («ley en blanco») solo es válida si la ley fija el núcleo de la conducta; si basta un deber genérico de cumplir es una cuestión de reserva legal.",
+  "against": [
+   "CPR:II.P5",
+   "CPR:III.D4"
+  ]
+ },
+ "V.P17": {
+  "verdict": "compatible",
+  "note": "Removing a privilege of State-majority companies applies the equal treatment of State and private enterprise in Art. 19 Nos. 21–22 (note that the catalog flags II.P22.C1 as weak).",
+  "note_es": "Eliminar un privilegio de las empresas de mayoría estatal aplica la igualdad de trato entre empresa estatal y privada del art. 19 N° 21–22 (el catálogo marca II.P22.C1 como débil).",
+  "against": [
+   "CPR:II.P22.C1",
+   "CPR:II.P23"
+  ]
+ },
+ "V.P18": {
+  "verdict": "tension",
+  "note": "Read as a requisition under a declared state of assembly or catastrophe, compatible (Art. 45 compensation and judicial review are kept); read as a standing power triggered by the facts alone, it lets the Government take the use of property without a state of exception or an expropriation law.",
+  "note_es": "Leída como requisición bajo un estado de asamblea o de catástrofe declarado, es compatible (se conservan la indemnización y el recurso judicial del art. 45); leída como potestad permanente que gatillan los hechos, permite al Gobierno tomar el uso de la propiedad sin estado de excepción ni ley expropiatoria.",
+  "against": [
+   "CPR:III.P10",
+   "CPR:II.P25",
+   "CPR:III.P14"
+  ]
+ },
+ "V.P19": {
+  "verdict": "compatible",
+  "note": "A preference for routes that spare trees, with notice and indemnity where they must be cut, serves Art. 19 No. 8 and respects No. 24.",
+  "note_es": "La preferencia por trazados que respeten los árboles, con aviso e indemnización cuando deban cortarse, sirve al art. 19 N° 8 y respeta el N° 24.",
+  "against": [
+   "CPR:II.P9",
+   "CPR:II.P25"
+  ]
+ },
+ "V.P20": {
+  "verdict": "formal",
+  "note": "A licence requirement for electrical work rests on suitability (Art. 19 No. 16); but leaving to regulation which professional degrees qualify touches the reserve of law for professions requiring a degree (Art. 19 No. 16, para. 4, not in the catalog).",
+  "note_es": "Exigir licencia para trabajos eléctricos se funda en la idoneidad (art. 19 N° 16); pero dejar al reglamento qué títulos profesionales habilitan toca la reserva legal sobre profesiones que requieren título (art. 19 N° 16, inc. 4, no catalogado).",
+  "against": [
+   "CPR:II.P17",
+   "CPR:III.D4"
+  ]
+ },
+ "V.P21": {
+  "verdict": "compatible",
+  "note": "A mere application is not an acquired right; applying the new law to the content of a concession granted after it takes effect deprives no one of property.",
+  "note_es": "Una mera solicitud no es un derecho adquirido; aplicar la nueva ley al contenido de una concesión otorgada después de su vigencia no priva a nadie de su propiedad.",
+  "against": [
+   "CPR:II.P25",
+   "CPR:II.D4"
+  ]
+ },
+ "V.P22": {
+  "verdict": "compatible",
+  "note": "Preserving prices agreed in existing contracts respects the property in incorporeal rights of Art. 19 No. 24.",
+  "note_es": "Conservar los precios pactados en contratos vigentes respeta la propiedad sobre derechos incorporales del art. 19 N° 24.",
+  "against": [
+   "CPR:II.P25",
+   "CPR:II.D4"
+  ]
+ },
+ "V.P23": {
+  "verdict": "compatible",
+  "note": "Converting existing installations into concession rights is a lawful mode of acquisition (Art. 19 No. 24) that takes nothing away.",
+  "note_es": "Convertir instalaciones existentes en derechos de concesión es un modo legal de adquirir (art. 19 N° 24) que no priva de nada.",
+  "against": [
+   "CPR:II.P25"
+  ]
+ },
+ "V.P24": {
+  "verdict": "compatible",
+  "note": "Interim tariffs adjusted by decree, pending the statutory procedure, execute the law within the President's regulatory power.",
+  "note_es": "Tarifas provisorias reajustadas por decreto, mientras opera el procedimiento legal, ejecutan la ley dentro de la potestad reglamentaria.",
+  "against": [
+   "CPR:III.P4"
+  ]
+ },
+ "V.P25": {
+  "verdict": "compatible",
+  "note": "Keeping earlier regulations only where consistent with the new law preserves the hierarchy of norms.",
+  "note_es": "Conservar reglamentos anteriores solo si son conformes con la nueva ley preserva la jerarquía normativa.",
+  "against": [
+   "CPR:I.P6",
+   "CPR:III.P4"
+  ]
+ },
+ "V.P26": {
+  "verdict": "compatible",
+  "note": "A temporary, statutory price cap during the opening of a market regulates economic activity as Art. 19 No. 21 allows.",
+  "note_es": "Un tope de precios temporal y legal durante la apertura de un mercado regula la actividad económica como permite el art. 19 N° 21.",
+  "against": [
+   "CPR:II.P22"
+  ]
+ },
+ "V.P27": {
+  "verdict": "formal",
+  "note": "A statutory definition that a Superintendency norm may replace is a deslegalization: valid only if the threshold is a technical detail of execution, not a basis of the regime.",
+  "note_es": "Una definición legal que una norma de la Superintendencia puede reemplazar es una deslegalización: válida solo si el umbral es un detalle técnico de ejecución y no una base del régimen.",
+  "against": [
+   "CPR:III.D4",
+   "CPR:III.P4"
+  ]
+ },
+ "V.P28": {
+  "verdict": "formal",
+  "note": "An exempt resolution of the Commission standing in for a regulation is valid only as a statutory delegation of technical detail; it raises the question whether the President's regulatory power (Art. 32 No. 6) may be exercised by a subordinate agency.",
+  "note_es": "Una resolución exenta de la Comisión que suple un reglamento solo es válida como delegación legal de detalle técnico; plantea si la potestad reglamentaria del Presidente (art. 32 N° 6) puede ejercerla un organismo subordinado.",
+  "against": [
+   "CPR:III.P4"
+  ]
+ },
+ "V.P29": {
+  "verdict": "tension",
+  "note": "The reliquidation raises no retroactivity question: Law 19.940 applied the new regime from its own publication (13.03.2004) and declared the interim payments provisional from the start, the same ex-ante reliquidation that is compatible at III.P27 and IV.P21.C1. What remains is the freezing of servitude values at the figure in the CDEC reports in force on 6 May 2002: read as a valuation rule within a regulated price, compatible; read as fixing below their worth the value of servitudes the owners paid for, it reduces their remuneration, a proportionality question under Art. 19 Nos. 24 and 26.",
+  "note_es": "La reliquidación no plantea una cuestión de retroactividad: la ley 19.940 aplicó el nuevo régimen desde su propia publicación (13.03.2004) y declaró provisorios los pagos interinos desde el inicio, la misma reliquidación fijada de antemano que es compatible en III.P27 y IV.P21.C1. Lo que queda es el congelamiento del valor de las servidumbres en la cifra de los informes del CDEC vigentes al 6 de mayo de 2002: leído como una regla de valorización dentro de un precio regulado, compatible; leído como la fijación bajo su valor de servidumbres que los dueños pagaron, reduce su remuneración, una cuestión de proporcionalidad bajo el art. 19 N° 24 y 26.",
+  "against": [
+   "CPR:II.P25",
+   "CPR:II.P29"
+  ]
+ },
+ "V.P30": {
+  "verdict": "tension",
+  "note": "Compulsory expansion of one's own installations, remunerated by tolls, can be read as an obligation from the social function (compatible); or, since the definitive value is set afterwards by the Minister, as a compelled investment that limits economic freedom and property beyond what regulation allows. A proportionality question.",
+  "note_es": "La ampliación obligatoria de las propias instalaciones, remunerada por peajes, puede leerse como una obligación derivada de la función social (compatible); o, como el valor definitivo lo fija después el Ministro, como una inversión forzada que limita la libertad económica y la propiedad más allá de lo que permite la regulación. Es una cuestión de proporcionalidad.",
+  "against": [
+   "CPR:II.P22",
+   "CPR:II.P25"
+  ]
+ },
+ "V.P31": {
+  "verdict": "tension",
+  "note": "Grandfathering protects contracts (compatible with No. 24); but making generators who were not parties pay the exempted tolls is a special burden by law that is valid only if not arbitrary, which turns on whether generators as a class are the reasonable bearers.",
+  "note_es": "La protección de contratos anteriores es compatible con el N° 24; pero hacer pagar los peajes exceptuados a generadores que no fueron parte es un gravamen especial legal, válido solo si no es arbitrario, lo que depende de si los generadores como clase son los soportantes razonables.",
+  "against": [
+   "CPR:II.P23",
+   "CPR:II.P21"
+  ]
+ },
+ "V.P32": {
+  "verdict": "formal",
+  "note": "A statutory period that the Ministry may extend, and charges on regulated consumers whose procedure an exempt resolution sets, are valid only if the law fixed the essentials (cap, bearers, duration), which it did except for the extension; the extension power is a reserva legal question.",
+  "note_es": "Un plazo legal que el Ministerio puede prorrogar, y cargos a consumidores regulados cuyo procedimiento fija una resolución exenta, solo son válidos si la ley fijó lo esencial (tope, soportantes, duración), lo que hizo salvo la prórroga; la facultad de prórroga es una cuestión de reserva legal.",
+  "against": [
+   "CPR:III.D4",
+   "CPR:III.P4",
+   "CPR:II.P21"
+  ]
+ },
+ "V.P33": {
+  "verdict": "tension",
+  "note": "If there is no acquired right to a tariff rule until the decree is issued, applying the new paragraph to the pending process is mere 'retrospective' effect and compatible; if the rules in force when the process opened are part of the concessionaire's patrimony, it is retroactive and touches Art. 19 No. 24.",
+  "note_es": "Si no hay derecho adquirido a una regla tarifaria hasta que se dicta el decreto, aplicar el nuevo inciso al proceso pendiente es mero efecto «retrospectivo» y compatible; si las reglas vigentes al abrirse el proceso forman parte del patrimonio del concesionario, es retroactivo y toca el art. 19 N° 24.",
+  "against": [
+   "CPR:II.P25"
+  ]
+ }
+}

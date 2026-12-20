@@ -1,0 +1,701 @@
+[
+ {
+  "id": "V.D1",
+  "part": "V",
+  "kind": "definition",
+  "number": 1,
+  "ref": "Art. 208°",
+  "statement": "By the Expert Panel, I mean the body established by this law to whose dictamen are submitted the discrepancies the law names.",
+  "proof": null,
+  "parent": null,
+  "source": "Serán sometidas al dictamen del Panel de Expertos las discrepancias que se produzcan en",
+  "narrative": []
+ },
+ {
+  "id": "V.D2",
+  "part": "V",
+  "kind": "definition",
+  "number": 2,
+  "ref": "Art. 208°",
+  "statement": "By a discrepancy, I mean a disagreement over a matter the energy laws expressly submit to the Panel, or between the Coordinator and the companies it coordinates over its internal procedures, instructions and other acts of coordination.",
+  "proof": null,
+  "parent": null,
+  "source": "discrepancias que se susciten entre el Coordinador y las empresas sujetas a su coordinación",
+  "narrative": []
+ },
+ {
+  "id": "V.D3",
+  "part": "V",
+  "kind": "definition",
+  "number": 3,
+  "ref": "Art. 211°",
+  "statement": "By the dictamen, I mean the Panel's reasoned decision on a discrepancy; all the material it received becomes public once the dictamen is notified.",
+  "proof": null,
+  "parent": null,
+  "source": "El dictamen será fundado y todos los antecedentes recibidos serán públicos desde la notificación del dictamen.",
+  "narrative": []
+ },
+ {
+  "id": "V.D4",
+  "part": "V",
+  "kind": "definition",
+  "number": 4,
+  "ref": "Art. 210°",
+  "statement": "By the secretario abogado, I mean the lawyer, appointed by public contest like the members, who receives and certifies filings and examines their formal admissibility, limited to the time limits and to whether the matter is one the energy laws assign to the Panel.",
+  "proof": null,
+  "parent": null,
+  "source": "el cual se referirá exclusivamente al cumplimiento de los plazos fijados para cada discrepancia",
+  "narrative": []
+ },
+ {
+  "id": "V.A1",
+  "part": "V",
+  "kind": "axiom",
+  "number": 1,
+  "ref": "Art. 208°",
+  "statement": "Discrepancies over the matters this law and other energy laws expressly name, and those between the Coordinator and the coordinated companies over its acts, shall be submitted to the Panel's dictamen.",
+  "proof": null,
+  "parent": null,
+  "source": "relación con las materias que se señalen expresamente en la presente ley y en otras leyes en materia energética.",
+  "narrative": []
+ },
+ {
+  "id": "V.A2",
+  "part": "V",
+  "kind": "axiom",
+  "number": 2,
+  "ref": "Art. 208°",
+  "statement": "Electric companies may also, by common agreement, submit to the Panel their discrepancies with one another over the technical or economic application of the sector's regulation.",
+  "proof": null,
+  "parent": null,
+  "source": "Podrán, asimismo, someterse al dictamen del Panel de Expertos las discrepancias que las empresas eléctricas",
+  "narrative": [],
+  "scholium": "This is the arbitral (voluntary) branch of the Panel's competence; the compulsory branch is V.A1."
+ },
+ {
+  "id": "V.A3",
+  "part": "V",
+  "kind": "axiom",
+  "number": 3,
+  "ref": "Art. 209°",
+  "statement": "The Panel has seven members, five engineers or economists and two lawyers, of wide experience in the energy sector, selected by the Tribunal de Defensa de la Libre Competencia through a public contest on objective, transparent and non-discriminatory terms, named by resolution of the Ministry of Energy, for six-year terms renewed by halves every three years; it sits with five and decides by simple majority.",
+  "proof": null,
+  "parent": null,
+  "source": "público de antecedentes fundado en condiciones objetivas, transparentes y no discriminatorias",
+  "narrative": [],
+  "scholium": "Art. 24° transitorio staggered the first appointments (three members for three years, one of them a lawyer, the rest for six) so that the partial renewal could begin."
+ },
+ {
+  "id": "V.A4",
+  "part": "V",
+  "kind": "axiom",
+  "number": 4,
+  "ref": "Art. 209°",
+  "statement": "Membership of the Panel is incompatible with being a public official and with any position in, or ownership of, electricity or gas companies or their groups, up to a year after the term ends; members must abstain on the grounds of Art. 12 of Law 19.880, and the parties may ask for their disqualification.",
+  "proof": null,
+  "parent": null,
+  "source": "Es incompatible la función de integrante del panel con la condición de funcionario público",
+  "narrative": []
+ },
+ {
+  "id": "V.P1",
+  "part": "V",
+  "kind": "proposition",
+  "number": 1,
+  "ref": "Art. 209°",
+  "statement": "The Panel is a permanent body whose members are chosen before and independently of any discrepancy, for fixed terms, under incompatibilities and grounds of disqualification: it is not a commission set up for the case.",
+  "proof": "The Panel is created by law (V.D1); its members are selected by public contest for fixed, staggered terms (V.A3), so its composition precedes the disputes it will hear; incompatibilities and disqualification (V.A4) keep it apart from the interests in dispute. The Constitution forbids judgment by special commissions and requires the tribunal the law designates (CPR:II.P4); whatever the Panel's nature, it is not a special commission. Q.E.D.",
+  "parent": [
+   "V.D1",
+   "V.A3",
+   "V.A4",
+   "CPR:II.P4"
+  ],
+  "source": "La renovación de los integrantes se efectuará parcialmente cada tres años.",
+  "narrative": []
+ },
+ {
+  "id": "V.P2",
+  "part": "V",
+  "kind": "proposition",
+  "number": 2,
+  "ref": "Art. 211°",
+  "statement": "The procedure is contradictory and public: the discrepancy is filed in writing on the record as it stood when it arose; within three days the Panel notifies the parties, the Commission and the Superintendency and publishes it on its website; a public hearing with parties and interested persons is held no sooner than ten days after notice; and a reasoned dictamen issues within thirty days of the hearing.",
+  "proof": "A discrepancy (V.D2), once past the secretary's formal admissibility check (V.D4), is notified, heard in public and decided by a reasoned dictamen whose record becomes public (V.D3). Due process requires the legislator to secure a rational and just procedure (CPR:II.D3): notice, hearing and reasons are its core. The acts of State organs and their grounds are public (CPR:I.P8), and the Panel's file and hearing are. Q.E.D.",
+  "parent": [
+   "V.D2",
+   "V.D3",
+   "V.D4",
+   "CPR:II.D3",
+   "CPR:I.P8"
+  ],
+  "source": "especial, debiendo establecer en ella un programa de trabajo que considerará una audiencia pública con las partes y los interesados",
+  "narrative": [],
+  "scholium": "The rule that the record cannot be added to, corrected or amended after the discrepancy arose narrows the parties' defence to the administrative file below; it is the price of a thirty-day decision."
+ },
+ {
+  "id": "V.P3",
+  "part": "V",
+  "kind": "proposition",
+  "number": 3,
+  "ref": "Art. 211°",
+  "statement": "The dictamen rules only on the points in discrepancy and must choose one or the other of the alternatives in dispute, without adopting intermediate values.",
+  "proof": "The dictamen is a reasoned decision on a discrepancy (V.D3), reached on the closed record of a procedure that fixes each side's position before the hearing (V.P2). Since the positions are fixed, the decision is a choice between them. Q.E.D.",
+  "parent": [
+   "V.D3",
+   "V.P2"
+  ],
+  "source": "debiendo optar por una u otra alternativa en discusión, sin que pueda adoptar valores intermedios",
+  "narrative": [],
+  "scholium": "This is final-offer ('baseball') arbitration: it pushes each party toward a reasonable position, since an extreme one is likely to lose outright."
+ },
+ {
+  "id": "V.P4",
+  "part": "V",
+  "kind": "proposition",
+  "number": 4,
+  "ref": "Art. 211°",
+  "statement": "The dictamen binds everyone who took part as a party in the legal procedure from which the discrepancy arose; it does not, however, alter the general application and scope of the instruments it rules on.",
+  "proof": "The Panel's competence is compulsory over the matters the law names (V.A1), and it decides by choosing one party's position (V.P3); a binding choice between parties is what makes a dispute end. Jurisdiction is the power to hear causes, decide them and have the judgment carried out (CPR:IV.D1), and it belongs exclusively to the courts established by law (CPR:IV.A1). Either the Panel's binding dictamen is jurisdiction, and then the Panel must count as a court established by law, or it is not, and the binding force is that of an administrative act. Q.E.D.",
+  "parent": [
+   "V.A1",
+   "V.P3",
+   "CPR:IV.D1",
+   "CPR:IV.A1"
+  ],
+  "source": "vinculante para todos los que participen, en calidad de partes, en el procedimiento legal",
+  "narrative": [],
+  "scholium": "Art. 76 speaks of 'causas civiles y criminales'. One reading says regulatory discrepancies between companies and the Coordinator or the Commission are not civil causes, so the Panel is a technical administrative organ. Another says a body that decides a dispute between parties with binding effect exercises jurisdiction in the broad sense of Art. 19 No. 3 ('órgano que ejerza jurisdicción'), so it is a special court. Commentators and the courts have divided on the question (general knowledge, not verified against a source)."
+ },
+ {
+  "id": "V.P4.C1",
+  "part": "V",
+  "kind": "corollary",
+  "number": 1,
+  "ref": "Art. 211°",
+  "statement": "Hence no recourse of any kind lies against the dictamen, jurisdictional or administrative, ordinary or extraordinary.",
+  "proof": "A dictamen that binds the parties (V.P4) and admits no review is final the moment it is notified. But the action of protection lets anyone deprived, disturbed or threatened in a guarantee by an arbitrary or illegal act go to the Court of Appeals (CPR:II.P30), and a statute cannot take away a remedy the Constitution grants. So the exclusion reaches statutory recursos, and must be read as leaving the constitutional action standing. Q.E.D.",
+  "parent": [
+   "V.P4",
+   "CPR:II.P30"
+  ],
+  "source": "no procederá ninguna clase de recursos, jurisdiccionales o administrativos, de naturaleza ordinaria o extraordinaria.",
+  "narrative": [],
+  "scholium": "The words 'ninguna clase de recursos … extraordinaria' are written broadly enough to reach the recurso de queja and, read literally, the recurso de protección. Protección is a constitutional 'acción', and practice has admitted it against dictámenes in some cases (general knowledge, not verified against a source)."
+ },
+ {
+  "id": "V.P5",
+  "part": "V",
+  "kind": "proposition",
+  "number": 5,
+  "ref": "Art. 212°",
+  "statement": "The members, the secretary and the staff of the Panel are not personnel of the State Administration, but the rules on administrative responsibility and probity of DFL 1/19.653 and the crimes of public employees in Title V of the Penal Code apply to them, the action belonging to the Subsecretaría de Energía or to the Ministerio Público.",
+  "proof": "The incompatibilities already separate the members from the regulated interests (V.A4). Probity binds every holder of a public function (CPR:I.D5), and the Panel exercises one whether or not it is part of the Administration; so the statute extends probity and the public-employee offences to those who are not public employees. Q.E.D.",
+  "parent": [
+   "V.A4",
+   "CPR:I.D5"
+  ],
+  "source": "no tendrán carácter de personal de la Administración del Estado",
+  "narrative": []
+ },
+ {
+  "id": "V.P6",
+  "part": "V",
+  "kind": "proposition",
+  "number": 6,
+  "ref": "Arts. 209°, 211°–212°",
+  "statement": "The Panel stands outside both the judiciary and the Administration: it is selected by the Tribunal de Defensa de la Libre Competencia, named by ministerial resolution, its staff are not public employees, and the statute gives no channel, hierarchical or disciplinary, to the Supreme Court.",
+  "proof": "Members are selected by the competition tribunal and named by the Ministry (V.A3); they are not Administration personnel (V.P5); and the dictamen binds the parties with no recourse (V.P4). The Supreme Court has directive, correctional and economic superintendence over all the courts of the nation, with three listed exceptions (CPR:IV.P6). If the Panel is a court, it falls under that superintendence, which the statute cannot exclude; if it is not, the superintendence does not reach it and nothing in the judiciary does. Q.E.D.",
+  "parent": [
+   "V.A3",
+   "V.P4",
+   "V.P5",
+   "CPR:IV.P6"
+  ],
+  "source": "El nombramiento de los integrantes así designados se efectuará mediante resolución del Ministerio de Energía.",
+  "narrative": []
+ },
+ {
+  "id": "V.P7",
+  "part": "V",
+  "kind": "proposition",
+  "number": 7,
+  "ref": "Art. 211°",
+  "statement": "Within ten days of notice, the Minister of Energy may, by reasoned resolution subject to toma de razón, declare a dictamen inapplicable when it concerns matters outside those of Art. 208.",
+  "proof": "The Panel's competence is limited to the matters of Art. 208 (V.A1), and its dictamen binds without recourse (V.P4). An act beyond conferred competence is null (CPR:I.P7), and the Comptroller's toma de razón (CPR:IV.D5) checks the Minister's resolution. But the Minister is the President's collaborator (CPR:III.D2), and the President may not review judicial decisions or revive closed cases (CPR:IV.P1). If the dictamen is jurisdictional, an executive veto over it reviews a judicial decision; if it is administrative, the veto is a control of competence. Q.E.D.",
+  "parent": [
+   "V.A1",
+   "V.P4",
+   "CPR:III.D2",
+   "CPR:IV.P1",
+   "CPR:I.P7",
+   "CPR:IV.D5"
+  ],
+  "source": "dictamen, declararlo inaplicable, en caso que se refiera a materias ajenas a las señaladas en el artículo 208°.",
+  "narrative": [],
+  "scholium": "IV.P1 is itself flagged as in tension within the Constitution (Art. 76 vs. the Senate's functions under Art. 53). The Minister's power is limited to competence ('materias ajenas'), not merits."
+ },
+ {
+  "id": "V.P8",
+  "part": "V",
+  "kind": "proposition",
+  "number": 8,
+  "ref": "Arts. 210°–212°",
+  "statement": "Parts of the Panel's procedure are left to regulation: the thirty-day time limit yields to a different one set by 'normativa legal o reglamentaria', the secretary has 'the others the regulation states', and a supreme decree of the Ministry of Energy develops the procedures needed to execute the Title.",
+  "proof": "The procedure's guarantees are those of V.P2. The Constitution assigns to the legislator the guarantees of a rational and just procedure (CPR:II.D3), and procedure is within the domain of law (CPR:III.D4); the President's power to issue regulations that execute laws (CPR:III.P4) covers detail but not the guarantees themselves. The thirty-day term is a deadline for the organ rather than a guarantee of the parties, and the law already confines the secretary's admissibility review 'exclusivamente' to time limits and matters; so a regulation that changes the term reaches a guarantee only if the Panel is jurisdictional, when the procedure before it belongs to the legislator. Q.E.D.",
+  "parent": [
+   "V.P2",
+   "CPR:II.D3",
+   "CPR:III.P4",
+   "CPR:III.D4"
+  ],
+  "source": "salvo que la normativa legal o reglamentaria establezca un plazo diferente.",
+  "narrative": []
+ },
+ {
+  "id": "V.P9",
+  "part": "V",
+  "kind": "proposition",
+  "number": 9,
+  "ref": "Art. 212°",
+  "statement": "The Panel is financed by an annual budget approved in advance by the Subsecretaría de Energía, paid through the public-service charge of Art. 212°-13 levied on all final users; the members' fees are fixed by law at 320 UTM a month and the secretary's at 120 UTM, and the collection procedure is set by regulation.",
+  "proof": "The Panel (V.D1) is paid for not from general revenue but by a charge on every final user's bill earmarked to its budget. Public burdens must be shared equally and taxes may not be earmarked (CPR:II.P21). If the charge is a price for a service, the rule does not apply; if it is a compulsory levy to fund a public function, it is a tax with a fixed destination. Q.E.D.",
+  "parent": [
+   "V.D1",
+   "CPR:II.P21"
+  ],
+  "source": "El financiamiento del Panel se establecerá a través de un presupuesto anual, el que deberá ser aprobado por la Subsecretaria de Energía",
+  "narrative": [],
+  "scholium": "That the budget needs the prior approval of the Subsecretaría, an organ of the Executive whose decisions the Panel reviews, is a channel of dependence the statute does not otherwise allow."
+ },
+ {
+  "id": "V.P10",
+  "part": "V",
+  "kind": "proposition",
+  "number": 10,
+  "ref": "Art. 211°",
+  "statement": "The Panel is the statute's way of ending regulatory disputes without the ordinary courts: a permanent, expert and independent body, established by law, whose reasoned and public dictamen binds the parties without appeal, while the general instruments it rules on keep their general scope.",
+  "proof": "The Panel is permanent and independent (V.P1), it decides after a public, contradictory procedure (V.P2), its dictamen binds the parties (V.P4), and it answers neither to the judiciary nor to the Administration (V.P6). Q.E.D.",
+  "parent": [
+   "V.P1",
+   "V.P2",
+   "V.P4",
+   "V.P6"
+  ],
+  "source": "Lo anterior, en caso alguno alterará la aplicación y el alcance general de los instrumentos o actuaciones",
+  "narrative": []
+ },
+ {
+  "id": "V.A5",
+  "part": "V",
+  "kind": "axiom",
+  "number": 5,
+  "ref": "Art. 213°",
+  "statement": "Whoever maliciously performs an act that interrupts the electric service, not covered by Arts. 443 or 447 bis of the Penal Code, is punished with reclusión menor in its minimum degree.",
+  "proof": null,
+  "parent": null,
+  "source": "artículos 443 o 447 bis del Código Penal, será castigado con reclusión menor en su grado mínimo.",
+  "narrative": [],
+  "scholium": "The Law 21.833 margin note (Art. 1 N° 8 c)) beside the Título VII heading belongs to the amendments to Art. 212°-14, the FET article just before it, which also carries N° 8 a) and b); it does not annotate the heading. The text of Art. 213 itself is annotated to Law 20.273 (2008)."
+ },
+ {
+  "id": "V.P11",
+  "part": "V",
+  "kind": "proposition",
+  "number": 11,
+  "ref": "Art. 213°",
+  "statement": "The penalty rises with the result: reclusión menor in its medium degree for material damage or minor injuries, in its maximum degree for the grave injuries of Art. 397 No. 2 of the Penal Code, and reclusión mayor in its minimum degree for the injuries of Art. 397 No. 1 or a death.",
+  "proof": "The base offence is the malicious interruption (V.A5); the statute attaches higher penalties to the results the interruption causes. No law may presume criminal liability as a matter of law (CPR:II.P5). If the aggravation requires at least negligence as to the result, it is a qualified offence; if it attaches to any result causally linked to the act, liability for the death is presumed from the malice toward the service. Q.E.D.",
+  "parent": [
+   "V.A5",
+   "CPR:II.P5"
+  ],
+  "source": "Si se ocasionan algunas de las lesiones indicadas en el número 1° del artículo 397 del Código Penal o la muerte de una persona",
+  "narrative": []
+ },
+ {
+  "id": "V.P12",
+  "part": "V",
+  "kind": "proposition",
+  "number": 12,
+  "ref": "Art. 213°",
+  "statement": "The offence does not apply to suspensions of supply by agents of distribution companies that exceed the maximum the law and regulations allow, which are sanctioned administratively; nor where the act constitutes another offence with a higher penalty.",
+  "proof": "The offence punishes a malicious interruption (V.A5). An excessive suspension by a distributor's agent is also an interruption, but the statute takes it out of the criminal law and leaves it to administrative fines. Neither the law nor any authority may establish arbitrary differences (CPR:II.P3). The difference is reasonable if it rests on the agent acting under a lawful power to suspend that was merely exceeded; it is not if the agent acts with the same malice. Q.E.D.",
+  "parent": [
+   "V.A5",
+   "CPR:II.P3"
+  ],
+  "source": "de suministro efectuadas por agentes de las empresas distribuidoras de electricidad y que excedan el máximo permitido por la ley y los reglamentos",
+  "narrative": []
+ },
+ {
+  "id": "V.P13",
+  "part": "V",
+  "kind": "proposition",
+  "number": 13,
+  "ref": "Art. 214°",
+  "statement": "Whoever caused the accident must repair the damage to the concessionaire and to third parties; but restoring supply and the materials for it are always borne by the concessionaire, which may recover only from the author; during the interruption no fixed charges or meter rent accrue against users, and sums collected for them must be refunded.",
+  "proof": "Only the law may impose on property the obligations that derive from its social function (CPR:II.P25), which include what public utility requires (CPR:II.D2). A concessionaire of a public service must restore it whoever caused the fault; the law imposes that burden and keeps the concessionaire's claim against the author, so it regulates property without taking it. Q.E.D.",
+  "parent": [
+   "CPR:II.D2",
+   "CPR:II.P25"
+  ],
+  "source": "serán siempre y a todo evento de cargo del concesionario, que podrá repetir sólo contra el autor del hecho.",
+  "narrative": []
+ },
+ {
+  "id": "V.P14",
+  "part": "V",
+  "kind": "proposition",
+  "number": 14,
+  "ref": "Art. 215°",
+  "statement": "Whoever takes electric energy, directly or indirectly, through clandestine or fraudulent connections incurs the penalties of Art. 446 of the Penal Code, and repetition is dealt with under Art. 451.",
+  "proof": "Energy is a good, incorporeal or not, over which ownership is protected (CPR:II.D4). The statute describes the conduct (taking it through clandestine or fraudulent connections) and borrows the penalty of theft from a prior law; that is what criminal legality and typicity require (CPR:II.P5). Q.E.D.",
+  "parent": [
+   "CPR:II.D4",
+   "CPR:II.P5"
+  ],
+  "source": "en las penas señaladas en el artículo 446° del Código Penal. En los casos de reiteración",
+  "narrative": []
+ },
+ {
+  "id": "V.P15",
+  "part": "V",
+  "kind": "proposition",
+  "number": 15,
+  "ref": "Art. 216°",
+  "statement": "Every breach of this law that has no penalty expressly assigned is punished with a fine imposed by the Superintendency under Art. 16 A of Law 18.410.",
+  "proof": "A residual clause punishes any breach of any provision of the law. Criminal legality requires that the conduct be expressly described (CPR:II.P5); whether and how far that guarantee binds administrative sanctions is the question. And the fine is imposed by the Superintendency, not by a court established by law (CPR:IV.A1); it is valid as an administrative sanction subject to judicial review, not as jurisdiction. Q.E.D.",
+  "parent": [
+   "CPR:II.P5",
+   "CPR:IV.A1"
+  ],
+  "source": "de las disposiciones de esta ley que",
+  "narrative": [],
+  "scholium": "Every line of Art. 216 carries a margin note in lgse.txt, so the source quote is necessarily short. The view that the guarantees of Art. 19 No. 3 apply to administrative sanctions 'with nuances' is the usual position of the Constitutional Court (general knowledge, not verified against a source)."
+ },
+ {
+  "id": "V.P16",
+  "part": "V",
+  "kind": "proposition",
+  "number": 16,
+  "ref": "Art. 223°",
+  "statement": "Owners of every kind of electrical installation must comply with the technical norms and regulations issued under this law, and the Superintendency may sanction non-compliance with fines and/or disconnection of the installations, as the regulations establish.",
+  "proof": "The residual clause already gives the Superintendency power to fine (V.P15). Here the sanctioned conduct is defined by technical norms and regulations, and the sanction itself, including disconnection, is applied 'as the regulations establish'. The sanctioned conduct must be expressly described by law (CPR:II.P5), and the essential bases of a legal regime belong to the domain of law (CPR:III.D4). Q.E.D.",
+  "parent": [
+   "V.P15",
+   "CPR:II.P5",
+   "CPR:III.D4"
+  ],
+  "source": "el no cumplimiento de estas normas o reglamentos podrá ser sancionada por la Superintendencia con multas y/o desconexión de las instalaciones",
+  "narrative": []
+ },
+ {
+  "id": "V.A6",
+  "part": "V",
+  "kind": "axiom",
+  "number": 6,
+  "ref": "Art. 224°",
+  "statement": "All legal provisions on the matters of this law are repealed, and so are all regulatory provisions contrary to or incompatible with it.",
+  "proof": null,
+  "parent": null,
+  "source": "las disposiciones reglamentarias que le sean contrarias o incompatibles.",
+  "narrative": [],
+  "scholium": "The clause comes from DFL 1 of 1982 (Mining). In a texto refundido (DFL 4/20.018 of 2006) it repeats rather than enacts the repeal."
+ },
+ {
+  "id": "V.P17",
+  "part": "V",
+  "kind": "proposition",
+  "number": 17,
+  "ref": "Art. 217°",
+  "statement": "The power of companies in which the State holds more than half the shares to charge a 50% surcharge over current interest is repealed; any electric company may charge current interest on overdue bills.",
+  "proof": "State business activity is subject to the ordinary law applicable to private parties (CPR:II.P22.C1), and the State may not grant arbitrary benefits in economic matters (CPR:II.P23). A surcharge open only to State-majority companies was such a privilege; the statute repeals it and gives every company the same rule on late payment. Q.E.D.",
+  "parent": [
+   "CPR:II.P22.C1",
+   "CPR:II.P23"
+  ],
+  "source": "Cualquier empresa eléctrica podrá aplicar el interés corriente en los casos de mora en el pago de facturas",
+  "narrative": []
+ },
+ {
+  "id": "V.P18",
+  "part": "V",
+  "kind": "proposition",
+  "number": 18,
+  "ref": "Art. 218°",
+  "statement": "In case of external war or public calamity the Government may take over the use of electric services, paying the concessionaire compensation based on its average profits over the last three years, or fixed by experts if it has less history; the affected parties keep their right to go to the ordinary courts, which will set the indemnity due.",
+  "proof": "External war and public calamity are the situations of the states of assembly and catastrophe (CPR:III.D6), and rights may be affected only under a declared state of exception (CPR:III.P10); under one, requisitions are allowed and give a right to compensation, with recourse to the courts (CPR:III.P14). Outside one, taking the use of a concession deprives the owner of an essential attribute of property, which only an expropriation law with prior cash payment allows (CPR:II.P25). The article names the facts, not the declaration. Q.E.D.",
+  "parent": [
+   "CPR:III.D6",
+   "CPR:III.P10",
+   "CPR:III.P14",
+   "CPR:II.P25"
+  ],
+  "source": "tomando por base el término medio de las utilidades que hubiere tenido la empresa en los últimos tres años precedentes",
+  "narrative": [],
+  "scholium": "The provision is from DFL 1 of 1982 and predates the present Arts. 39–45 (as reformed in 1989 and 2005)."
+ },
+ {
+  "id": "V.P19",
+  "part": "V",
+  "kind": "proposition",
+  "number": 19,
+  "ref": "Arts. 221°–222°",
+  "statement": "Concessionaires may open pavements on public roads under municipal rules to work their concessions; overhead lines over national goods of public use must be laid so as to avoid cutting or pruning trees, and where there is no alternative the owner of the line must give ten days' notice to the road authority or the municipality and to the affected owners, agreeing the indemnities due as the regulations provide.",
+  "proof": "The State must protect the preservation of nature (CPR:II.P9), so the law prefers a route that spares the trees. Where cutting is unavoidable, the affected owners are notified and indemnified (CPR:II.P25). Q.E.D.",
+  "parent": [
+   "CPR:II.P9",
+   "CPR:II.P25"
+  ],
+  "source": "o poden los árboles ubicados a lo largo del trazado de la línea.",
+  "narrative": [],
+  "scholium": "Art. 219 (railway installations subject to this law and the Superintendency) is technical and not modelled separately."
+ },
+ {
+  "id": "V.P20",
+  "part": "V",
+  "kind": "proposition",
+  "number": 20,
+  "ref": "Art. 223°",
+  "statement": "New installations must be notified to the Superintendency before being energized, and only holders of an electrical installer's licence, or of a degree in the professions the regulations determine, may build electrical installations and sign their plans.",
+  "proof": "Freedom of work allows distinctions based on capacity or suitability (CPR:II.P17), and a licence for electrical work is one. But which professions qualify is left to the regulations, while the requirements of a profession are a matter for law (CPR:III.D4). Q.E.D.",
+  "parent": [
+   "CPR:II.P17",
+   "CPR:III.D4"
+  ],
+  "source": "posean licencia de instalador eléctrico, o bien los que posean título en las profesiones que determinen los reglamentos.",
+  "narrative": [],
+  "scholium": "Art. 19 No. 16, fourth paragraph ('La ley determinará las profesiones que requieren grado o título universitario'), is the rule at stake but is not modelled in the catalog."
+ },
+ {
+  "id": "V.A7",
+  "part": "V",
+  "kind": "axiom",
+  "number": 7,
+  "ref": "Art. 12° transitorio",
+  "statement": "Concession applications pending on 13 September 1982 continue to be processed under DFL 4 of 1959 until granted, but the rights and obligations the concession gives rise to are governed by the new law.",
+  "proof": null,
+  "parent": null,
+  "source": "julio de 1959, pero los derechos y obligaciones que ella origine se regirán por la presente ley.",
+  "narrative": [],
+  "scholium": "Art. 29° transitorio (from Law 20.018, 2005) refers to 'letra b) del artículo 225° del decreto con fuerza de ley N° 1, de 1982', citing expressly DFL 1/1982's own numbering, not the refundido's. It is spent: it governed the election of the directors of the CDEC directions, and the CDECs have been replaced by the Coordinador."
+ },
+ {
+  "id": "V.P21",
+  "part": "V",
+  "kind": "proposition",
+  "number": 21,
+  "ref": "Art. 12° transitorio",
+  "statement": "Hence an applicant whose concession was pending in 1982 acquires no right to the old law's terms: the procedure is the old one, the content of the right the new one.",
+  "proof": "The old law governs the procedure and the new one the rights the grant creates (V.A7). Property extends to incorporeal goods, including rights (CPR:II.D4), and only an expropriation law may take them (CPR:II.P25). But a pending application is not yet a right; the concession comes into being when granted, already under the new law, so nothing acquired is taken. Q.E.D.",
+  "parent": [
+   "V.A7",
+   "CPR:II.D4",
+   "CPR:II.P25"
+  ],
+  "source": "por las disposiciones del decreto con fuerza de ley N° 4 del 24 de julio de 1959",
+  "narrative": []
+ },
+ {
+  "id": "V.P22",
+  "part": "V",
+  "kind": "proposition",
+  "number": 22,
+  "ref": "Arts. 1°, 25° transitorios",
+  "statement": "Contracts concluded under the earlier regime are respected: for twenty years, plants installed before 1990 in Regions I and II sell to the local distributors at the prices agreed in contracts that resulted from a public tender; and supply contracts between generators and distributors signed before 19 May 2005 keep counting, alongside the new tendered contracts, in the average price passed to regulated customers.",
+  "proof": "Rights under a contract are incorporeal goods over which there is property (CPR:II.D4), and no one may be deprived of them except by an expropriation law (CPR:II.P25). The new pricing regimes therefore take existing contracts as they are and fold their prices into the regulated price instead of overriding them. Q.E.D.",
+  "parent": [
+   "CPR:II.D4",
+   "CPR:II.P25"
+  ],
+  "source": "suscritos antes del día 19 de mayo de 2005, el precio promedio por traspasar a los clientes regulados",
+  "narrative": []
+ },
+ {
+  "id": "V.P23",
+  "part": "V",
+  "kind": "proposition",
+  "number": 23,
+  "ref": "Arts. 2°–4°, 6° transitorios",
+  "statement": "The 1982 transition recognized what existed: a distributor's minimum concession zone included every installation in operation, under construction or with a concession granted or pending, even installations it held without a concession; it had a year to regularize them; and companies in systems under 1,500 kW could choose between a public-service concession and municipal permits for up to thirty years, free of price regulation, defaulting to the concession.",
+  "proof": "Only the law may set how property is acquired and the limits on it (CPR:II.P25). The transitory articles use that power to turn existing installations into concession rights rather than take them away, and give small systems a choice of regime. Q.E.D.",
+  "parent": [
+   "CPR:II.P25"
+  ],
+  "source": "Respecto de las instalaciones en operación a dicha fecha, ellas definirán zona de concesión aun cuando la empresa distribuidora no tenga concesión por dichas instalaciones.",
+  "narrative": [],
+  "scholium": "Art. 6° transitorio had the Superintendency fix the initial VNR (new replacement value) of distribution installations within a year."
+ },
+ {
+  "id": "V.P24",
+  "part": "V",
+  "kind": "proposition",
+  "number": 24,
+  "ref": "Arts. 5°, 7°–8° transitorios",
+  "statement": "Until the first tariffs under the new law were fixed (the first formulas in October 1984), the maximum tariffs were those in force on 13 September 1982, with the adjustments set by the Ministry of Economy, and provisional formulas were fixed by the Ministry on the Commission's report.",
+  "proof": "The distributors' regime was settled (V.P23), but tariffs under it did not yet exist; the statute keeps the old ones in force, adjusted by decree, until the new procedure delivers. Executing the law in the interval is the regulatory power's task (CPR:III.P4). Q.E.D.",
+  "parent": [
+   "V.P23",
+   "CPR:III.P4"
+  ],
+  "source": "las tarifas máximas que pueden aplicar dichas empresas serán las vigentes al día 13 de septiembre de 1982",
+  "narrative": []
+ },
+ {
+  "id": "V.P25",
+  "part": "V",
+  "kind": "proposition",
+  "number": 25,
+  "ref": "Art. 9° transitorio",
+  "statement": "The regulations and technical norms in force when DFL 1 of 1982 was promulgated keep their force, insofar as they are not contrary to it, until the new regulations are issued.",
+  "proof": "The organs of the State act under the Constitution and the norms issued according to it (CPR:I.P6), and regulations execute the laws (CPR:III.P4). A regulation survives a change of law only if it still executes the new one, which is what the condition 'not contrary' secures. Q.E.D.",
+  "parent": [
+   "CPR:I.P6",
+   "CPR:III.P4"
+  ],
+  "source": "conservarán su vigencia, en tanto no sean contrarios a esta última",
+  "narrative": []
+ },
+ {
+  "id": "V.P26",
+  "part": "V",
+  "kind": "proposition",
+  "number": 26,
+  "ref": "Arts. 10°–11° transitorios",
+  "statement": "Supplies that passed from fixed to free prices kept, for one year, prices no higher than those fixed for customers up to 2,000 kW; and until the operation of the systems was coordinated, transfers between generators followed Resolutions 15 and 16 of 1980 of the Ministry of Economy.",
+  "proof": "Economic activity is free, respecting the laws that regulate it (CPR:II.P22). A one-year cap while customers move from regulated to free prices, and an interim rule for transfers, are regulation by law of a market being opened, limited in time. Q.E.D.",
+  "parent": [
+   "CPR:II.P22"
+  ],
+  "source": "un período de un año precios no superiores a los que se fijen para suministros a usuarios de potencia",
+  "narrative": []
+ },
+ {
+  "id": "V.P27",
+  "part": "V",
+  "kind": "proposition",
+  "number": 27,
+  "ref": "Art. 13° transitorio",
+  "statement": "For the definition in letter o) of Art. 225, and until the Superintendency issues a new norm, high-voltage distribution means any voltage above 400 V and up to 23,000 V.",
+  "proof": "The threshold decides which installations fall under which regime of the law, so it is part of the law's bases (CPR:III.D4). The regulatory power belongs to the President (CPR:III.P4); here a statutory threshold can be displaced by a norm of the Superintendency. Q.E.D.",
+  "parent": [
+   "CPR:III.D4",
+   "CPR:III.P4"
+  ],
+  "source": "tensión de distribución a cualquiera que sea superior a 400 volts e inferior o igual a 23.000 volts.",
+  "narrative": []
+ },
+ {
+  "id": "V.P28",
+  "part": "V",
+  "kind": "proposition",
+  "number": 28,
+  "ref": "Arts. 14°–15°, 17°–21° transitorios",
+  "statement": "The 2004 transition (Law 19.940) listed the lines and substations that formed the trunk system and its common influence area for the first tariff fixing, regardless of their ownership; set deadlines for the first trunk, subtransmission and medium-system fixings, keeping the old rules meanwhile; and, while the regulation was missing, required the time limits to be set beforehand in an exempt resolution of the Commission.",
+  "proof": "Executing a law through general rules is the President's regulatory power (CPR:III.P4). Where the regulation was missing, the statute let an exempt resolution of the Commission, an organ below the President and without toma de razón, supply the time limits of a tariff process. Q.E.D.",
+  "parent": [
+   "CPR:III.P4"
+  ],
+  "source": "estar expresa y previamente contenidos en una resolución exenta de la Comisión",
+  "narrative": [],
+  "scholium": "The trunk lists of Art. 14° transitorio (49 sections in the SIC and SING) are technical and not modelled. Art. 21° transitorio delayed by two years the free-price option of Art. 147 d)."
+ },
+ {
+  "id": "V.P29",
+  "part": "V",
+  "kind": "proposition",
+  "number": 29,
+  "ref": "Art. 16° transitorio",
+  "statement": "The new trunk toll regime applied from 13 March 2004, with provisional payments under the old rules; the first trunk study then fixed investment values also for the period already elapsed, valuing the servitudes of existing installations at the figure in the CDEC reports in force on 6 May 2002, and the CDECs reliquidated past payments on that basis.",
+  "proof": "Property may be limited only by law and not deprived without expropriation (CPR:II.P25), and a law that regulates a right may not affect its essence (CPR:II.P29). Here the statute recomputes, after the fact, what transmission owners earned since March 2004, and freezes the servitude value of their existing lines at a 2002 figure. The payments were declared provisional and subject to reliquidation from the start, which supports reading this as a regulated price rather than a taking; but the remuneration for the period before the study was fixed by a rule set after it. Q.E.D.",
+  "parent": [
+   "CPR:II.P25",
+   "CPR:II.P29"
+  ],
+  "source": "en la valorización de las instalaciones empleada por la Dirección de Peajes del respectivo CDEC en sus informes vigentes al 6 de mayo de 2002.",
+  "narrative": [],
+  "scholium": "Art. 16° transitorio also phased in the single charge of Art. 102 a) (consumption up to 45 MW for four years, then 30 MW)."
+ },
+ {
+  "id": "V.P30",
+  "part": "V",
+  "kind": "proposition",
+  "number": 30,
+  "ref": "Art. 22° transitorio",
+  "statement": "A ministerial decree issued 'por orden del Presidente' determined the trunk expansions needing immediate construction: new lines went to public tender, while expansions of existing installations were compulsory for their owners, who had to tender the works; they were paid at a referential investment value until the Minister fixed the definitive one, with reliquidation.",
+  "proof": "The social function of property includes what the general interest and public utility require (CPR:II.D2), and the law may impose obligations on that ground (CPR:II.P25); security of supply is such a ground. But economic activity is free within the laws that regulate it (CPR:II.P22), and an obligation to invest, at a value the Minister fixes afterwards, is more than a limit on use. Q.E.D.",
+  "parent": [
+   "CPR:II.D2",
+   "CPR:II.P22",
+   "CPR:II.P25"
+  ],
+  "source": "serán de construcción obligatoria para las empresas propietarias de dichas instalaciones",
+  "narrative": []
+ },
+ {
+  "id": "V.P31",
+  "part": "V",
+  "kind": "proposition",
+  "number": 31,
+  "ref": "Art. 23° transitorio",
+  "statement": "Until 2010, unregulated customers whose withdrawals matched contracts signed with generators before 6 May 2002 paid tolls under the rules in force when they signed; the tolls so exempted were financed by all the system's generators, pro rata to their injections.",
+  "proof": "Respecting the terms of contracts already signed protects the customers' rights under them (CPR:II.P25). But the cost is shifted to every generator, including those that were not party to the contracts, and special burdens on a sector are allowed only by law and without arbitrary discrimination (CPR:II.P23), as public burdens must be shared equally (CPR:II.P21). Q.E.D.",
+  "parent": [
+   "CPR:II.P25",
+   "CPR:II.P23",
+   "CPR:II.P21"
+  ],
+  "source": "serán financiados por los generadores del sistema, a prorrata de sus inyecciones",
+  "narrative": []
+ },
+ {
+  "id": "V.P32",
+  "part": "V",
+  "kind": "proposition",
+  "number": 32,
+  "ref": "Arts. 26°–28° transitorios",
+  "statement": "The 2005 transition (Law 20.018) left the terms of the first year's supply tenders to an exempt resolution of the Commission; from 2005 to 2008 it paid generators the node price corrected by the difference with marginal cost, absorbed by all regulated consumers within ±20% and set by exempt resolution, a period the Ministry could extend once by up to a year; and it had node prices readjusted by decree to the market price band.",
+  "proof": "A charge on all regulated consumers is a burden that must be set and shared by law (CPR:II.P21); its basic terms belong to the domain of law (CPR:III.D4), and the regulatory power executes the law but does not extend it (CPR:III.P4). Here the procedures were left to exempt resolutions of the Commission, and the statutory period could be extended by the Ministry. Q.E.D.",
+  "parent": [
+   "CPR:III.D4",
+   "CPR:III.P4",
+   "CPR:II.P21"
+  ],
+  "source": "podrá prorrogar por una única vez y hasta por un año, el plazo señalado en el inciso primero.",
+  "narrative": []
+ },
+ {
+  "id": "V.P33",
+  "part": "V",
+  "kind": "proposition",
+  "number": 33,
+  "ref": "Art. 30° transitorio",
+  "statement": "The fifth paragraph of Art. 193, added in 2023 by Law 21.647, applies to the tariff process for distribution for the four years November 2024 to November 2028.",
+  "proof": "As with concessions (V.A7), the statute applies new content to a process under way: a rule enacted in December 2023 governs a tariff fixing for a period beginning in 2024. A concessionaire has no property in a tariff not yet fixed (CPR:II.P25), but the process had begun under the earlier rule. Q.E.D.",
+  "parent": [
+   "V.A7",
+   "CPR:II.P25"
+  ],
+  "source": "Lo dispuesto en el inciso quinto del artículo 193 se aplicará al proceso de fijación de fórmulas tarifarias",
+  "narrative": [],
+  "scholium": "The sentence in question (IV.D4, Part IV) provides that the 'derechos que haya concedido el Estado a título gratuito', excluded from the VNR, do not include the rural-electrification installations built by distributors and financed through the Fondo Nacional de Desarrollo Regional (FNDR). Distribution tariff studies start well before the period they price, so the 2024–2028 process was probably under way when Law 21.647 was published (general knowledge, not verified against a source)."
+ },
+ {
+  "id": "V.P34",
+  "part": "V",
+  "kind": "proposition",
+  "number": 34,
+  "ref": "Título IX",
+  "statement": "Across its transitions (1982, 2004, 2005, 2023) the statute applies the new regime at once to what is pending, procedures and tariffs alike, while keeping contracts already concluded and installations already in service; payments made in the interval stay provisional until reliquidated.",
+  "proof": "Pending concession applications receive the new content (V.P21) and so do pending tariff processes (V.P33); concluded contracts keep their prices (V.P22); interim payments are recomputed under the new rules (V.P29). Q.E.D.",
+  "parent": [
+   "V.P21",
+   "V.P22",
+   "V.P29",
+   "V.P33"
+  ],
+  "source": "sin perjuicio de las reliquidaciones a que hubiere lugar, conforme lo dispuesto en el inciso final de este artículo.",
+  "narrative": []
+ }
+]

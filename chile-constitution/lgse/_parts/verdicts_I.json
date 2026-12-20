@@ -1,0 +1,360 @@
+{
+ "I.A1": {
+  "verdict": "formal",
+  "note": "The DFL does not rest on a delegation. Art. 64 para. 5 itself authorizes the President to fix the consolidated, coordinated and systematized text of the laws, 'sin perjuicio de lo dispuesto en los incisos anteriores', so no delegating law is needed and the para. 2 bar on delegating constitutional guarantees does not apply; '4/20.018' is a filing number, not a delegating law. The only limit is that the refundido not alter the laws' 'verdadero sentido y alcance', checked by the Comptroller's toma de razón (para. 6). Moreover, almost every provision in force was written by later laws that amend the DFL directly (Laws 19.940, 20.402, 20.936, 21.804 and others), whose source is Congress. The residual question, whether the 2006 refundido altered any substance, has no textual indication. Art. 64 paras. 5–6 are not in the base.",
+  "note_es": "El DFL no descansa en una delegación. El propio art. 64 inc. 5° autoriza al Presidente para fijar el texto refundido, coordinado y sistematizado de las leyes, 'sin perjuicio de lo dispuesto en los incisos anteriores', de modo que no se requiere ley delegatoria y no rige la prohibición del inc. 2° de delegar en materia de garantías constitucionales; '4/20.018' es un número de registro, no una ley delegatoria. El único límite es que el refundido no altere el 'verdadero sentido y alcance' de las leyes, controlado por la toma de razón de la Contraloría (inc. 6°). Además, casi todas las disposiciones vigentes fueron escritas por leyes posteriores que modifican directamente el DFL (leyes 19.940, 20.402, 20.936, 21.804 y otras), cuya fuente es el Congreso. La pregunta residual, si el refundido de 2006 alteró alguna sustancia, no tiene indicio textual. El art. 64 incs. 5° y 6° no está en la base.",
+  "against": [
+   "CPR:III.P25",
+   "CPR:III.D7"
+  ]
+ },
+ "I.A3": {
+  "verdict": "compatible",
+  "note": "Making the concession optional leaves the activity itself free, as Art. 19 No. 21 requires.",
+  "note_es": "Hacer voluntaria la concesión deja libre la actividad misma, como exige el art. 19 N° 21.",
+  "against": [
+   "CPR:II.P22"
+  ]
+ },
+ "I.A4": {
+  "verdict": "tension",
+  "note": "Reading 1: the electric servitude is a limitation deriving from the social function of property (public utility), which the law may impose. Reading 2: permanent occupation and enclosure of land by towers, substations or reservoirs deprives the owner of an essential attribute (use and enjoyment) of that part, which only an expropriation law, with prior cash indemnity, may do. The statute's own compensation scheme (I.P31–I.P34) leans toward the second reading in substance, while keeping the servitude form.",
+  "note_es": "Lectura 1: la servidumbre eléctrica es una limitación que deriva de la función social de la propiedad (utilidad pública), que la ley puede imponer. Lectura 2: la ocupación y cierre permanente del terreno con torres, subestaciones o embalses priva al dueño de un atributo esencial (uso y goce) de esa porción, lo que sólo puede hacer una ley expropiatoria con indemnización previa en dinero. El propio régimen de indemnización de la ley (I.P31–I.P34) se inclina en sustancia por la segunda lectura, manteniendo la forma de servidumbre.",
+  "against": [
+   "CPR:II.P25",
+   "CPR:II.P29",
+   "CPR:II.D2"
+  ]
+ },
+ "I.A5": {
+  "verdict": "tension",
+  "note": "Reading 1: what the title does not settle is open to future regulation, and the concession holder has no right to the permanence of a legal regime. Reading 2: a granted concession is incorporeal property, and a future law that empties its content (not merely fills gaps) would deprive the holder of an essential attribute without expropriation. The clause is compatible insofar as 'en lo que ellas no prevean' limits it to gaps.",
+  "note_es": "Lectura 1: lo que el título no resuelve queda abierto a la regulación futura, y el concesionario no tiene derecho a la permanencia de un régimen legal. Lectura 2: la concesión otorgada es propiedad incorporal, y una ley futura que vacíe su contenido (no sólo llene vacíos) privaría al titular de un atributo esencial sin expropiación. La cláusula es compatible en cuanto 'en lo que ellas no prevean' la limita a los vacíos.",
+  "against": [
+   "CPR:II.D4",
+   "CPR:II.P25",
+   "CPR:II.P29"
+  ]
+ },
+ "I.A6": {
+  "verdict": "compatible",
+  "note": "Grant by supreme decree signed by the Minister satisfies Art. 35, and the environmental proviso serves Art. 19 No. 8.",
+  "note_es": "El otorgamiento por decreto supremo firmado por el Ministro cumple el art. 35, y la salvedad ambiental sirve al art. 19 N° 8.",
+  "against": [
+   "CPR:III.P6",
+   "CPR:II.P9"
+  ]
+ },
+ "I.A7": {
+  "verdict": "compatible",
+  "note": "Technical standards issued under regulations that execute the law fall within the President's power to execute the laws (Art. 32 No. 6), exercised through the Superintendency.",
+  "note_es": "Las normas técnicas dictadas en virtud de reglamentos de ejecución caben en la potestad de ejecución de las leyes (art. 32 N° 6), ejercida por medio de la Superintendencia.",
+  "against": [
+   "CPR:III.P4"
+  ]
+ },
+ "I.P1": {
+  "verdict": "compatible",
+  "note": "The reserved zone reaches only supply that uses national goods of public use, which belong to the Nation; the exceptions keep every other supply free.",
+  "note_es": "La zona reservada alcanza sólo el suministro que usa bienes nacionales de uso público, que pertenecen a la Nación; las excepciones mantienen libre todo otro suministro.",
+  "against": [
+   "CPR:II.P24",
+   "CPR:II.P22"
+  ]
+ },
+ "I.P2": {
+  "verdict": "compatible",
+  "note": "Overlapping concessions on equal terms avoid a legal monopoly and apply non-discrimination.",
+  "note_es": "Las concesiones superpuestas en igualdad de condiciones evitan un monopolio legal y aplican la no discriminación.",
+  "against": [
+   "CPR:II.P23"
+  ]
+ },
+ "I.P3": {
+  "verdict": "compatible",
+  "note": "Withdrawing the cooperatives' franchises in the reserved activity removes a benefit to a sector instead of creating one.",
+  "note_es": "Retirar las franquicias de las cooperativas en la actividad reservada suprime un beneficio a un sector en lugar de crearlo.",
+  "against": [
+   "CPR:II.P23",
+   "CPR:II.P21"
+  ]
+ },
+ "I.P4": {
+  "verdict": "compatible",
+  "note": "Vertical separation regulates how the activity is carried on without forbidding any segment; Art. 19 No. 21 allows legal regulation of economic activity.",
+  "note_es": "La separación vertical regula cómo se desarrolla la actividad sin prohibir ningún segmento; el art. 19 N° 21 admite la regulación legal de la actividad económica.",
+  "against": [
+   "CPR:II.P22"
+  ]
+ },
+ "I.P5": {
+  "verdict": "formal",
+  "note": "The caps limit the acquisition of a kind of good (shares in transmission), and the statute calls them 'limitaciones a la propiedad'. Art. 19 No. 23 para. 2 requires a qualified-quorum law to set limitations or requirements for acquiring ownership of some goods (that paragraph is not in the base). The caps did not originate in Law 20.936: the paragraph sits under the Law 19.940 (2004) margin note and was re-worded in 2016, so the historia of both Law 19.940 and Law 20.936 would have to show that it was approved by the absolute majority of members in office; if it was approved as ordinary law, the caps have a quorum defect. On substance they are a proportionality question (tension at most).",
+  "note_es": "Los topes limitan la adquisición de una clase de bienes (participación en la transmisión), y la ley los llama 'limitaciones a la propiedad'. El art. 19 N° 23 inc. 2° exige ley de quórum calificado para establecer limitaciones o requisitos para adquirir el dominio de algunos bienes (ese inciso no está en la base). Los topes no nacieron en la ley 20.936: el inciso está bajo la nota al margen de la ley 19.940 (2004) y fue reformulado en 2016, de modo que la historia de ambas leyes, 19.940 y 20.936, tendría que mostrar que se aprobó con la mayoría absoluta de los miembros en ejercicio; si se aprobó como ley simple, los topes tienen un vicio de quórum. En el fondo son una cuestión de proporcionalidad (tensión a lo más).",
+  "against": [
+   "CPR:II.P24",
+   "CPR:III.P24"
+  ]
+ },
+ "I.P6": {
+  "verdict": "tension",
+  "note": "Reading 1: owners keep their facilities, and the duty to restructure into a transmission company and the exclusion from expansions regulate the future use of property. Reading 2: a facility lawfully built becomes subject, by a later declaration, to a forced corporate reorganization within a year and a permanent bar on investing in expansions, a burden on vested property that approaches deprivation of attributes (the power to dispose of and develop the asset) without indemnity.",
+  "note_es": "Lectura 1: los dueños conservan sus instalaciones, y el deber de reorganizarse en sociedad de giro de transmisión y la exclusión de las ampliaciones regulan el uso futuro de la propiedad. Lectura 2: una instalación construida lícitamente queda sujeta, por una declaración posterior, a una reorganización societaria forzosa en un año y a una prohibición permanente de invertir en ampliaciones, un gravamen sobre propiedad adquirida que se acerca a la privación de atributos (disponer y desarrollar el activo) sin indemnización.",
+  "against": [
+   "CPR:II.P25",
+   "CPR:II.P29"
+  ]
+ },
+ "I.P7": {
+  "verdict": "compatible",
+  "note": "Company form, domicile and exclusive-line requirements regulate the vehicle of the activity without preventing its exercise.",
+  "note_es": "Los requisitos de forma societaria, domicilio y giro exclusivo regulan el vehículo de la actividad sin impedir su ejercicio.",
+  "against": [
+   "CPR:II.P22",
+   "CPR:II.P29"
+  ]
+ },
+ "I.P8": {
+  "verdict": "compatible",
+  "note": "The law fixes the categories and their thresholds; the Commission's resolution applies them, under a regulation of execution. Whether the 'reglamento' may set the criteria that decide which regime a system falls under is the only point a stricter reading of the reserva legal (Art. 63) could press.",
+  "note_es": "La ley fija las categorías y sus umbrales; la resolución de la Comisión las aplica, conforme a un reglamento de ejecución. Si el reglamento puede fijar los criterios que deciden a qué régimen queda sujeto un sistema es el único punto que una lectura más estricta de la reserva legal (art. 63) podría discutir.",
+  "against": [
+   "CPR:III.P4"
+  ]
+ },
+ "I.P9": {
+  "verdict": "tension",
+  "note": "Reading 1: the concession is not the activity but a grant of public powers (servitudes, use of public goods), and the law may reserve those powers to citizens and Chilean companies; foreigners can act through a Chilean company. Reading 2: Art. 19 No. 21 assures economic freedom to 'toda persona', and requiring citizenship (not even nationality) of natural persons is a difference of treatment by nationality and age in economic matters whose reasonable ground the text does not state.",
+  "note_es": "Lectura 1: la concesión no es la actividad sino el otorgamiento de potestades públicas (servidumbres, uso de bienes públicos), y la ley puede reservar esas potestades a ciudadanos y sociedades chilenas; el extranjero puede actuar por medio de una sociedad chilena. Lectura 2: el art. 19 N° 21 asegura la libertad económica a 'toda persona', y exigir ciudadanía (ni siquiera nacionalidad) a las personas naturales es una diferencia de trato por nacionalidad y edad en materia económica cuyo fundamento razonable el texto no expresa.",
+  "against": [
+   "CPR:II.P22",
+   "CPR:II.P3",
+   "CPR:II.P23"
+  ]
+ },
+ "I.P10": {
+  "verdict": "tension",
+  "note": "Reading 1: the public tender supplies an objective criterion and the Minister's decision must be founded, so the choice is reviewable. Reading 2: the article sets no award criterion ('determinará a cuál o cuáles'), leaving the Minister free to grant to someone other than the best bidder, which opens room for arbitrary discrimination in a grant of economic rights.",
+  "note_es": "Lectura 1: la licitación pública aporta un criterio objetivo y la decisión del Ministro debe ser fundada, de modo que la elección es revisable. Lectura 2: el artículo no fija criterio de adjudicación ('determinará a cuál o cuáles'), dejando al Ministro libre para otorgar a alguien distinto del mejor oferente, lo que abre espacio a una discriminación arbitraria en el otorgamiento de derechos económicos.",
+  "against": [
+   "CPR:II.P23",
+   "CPR:I.P7"
+  ]
+ },
+ "I.P11": {
+  "verdict": "compatible",
+  "note": "The procedure is public and the decision founded, as Art. 8 requires.",
+  "note_es": "El procedimiento es público y la decisión fundada, como exige el art. 8.",
+  "against": [
+   "CPR:I.P8"
+  ]
+ },
+ "I.P12": {
+  "verdict": "compatible",
+  "note": "Entry for studies is authorized and compensated by a judge, under a procedure set by law.",
+  "note_es": "La entrada para estudios la autoriza e indemniza un juez, conforme a un procedimiento legal.",
+  "against": [
+   "CPR:II.P25",
+   "CPR:IV.A1"
+  ]
+ },
+ "I.P13": {
+  "verdict": "compatible",
+  "note": "Personal notice of the servitude plans to each owner and public notice to others satisfy publicity and the right to be heard.",
+  "note_es": "La notificación personal de los planos de servidumbre a cada dueño y la publicidad para los demás cumplen la publicidad y el derecho a ser oído.",
+  "against": [
+   "CPR:I.P8",
+   "CPR:II.D3"
+  ]
+ },
+ "I.P14": {
+  "verdict": "tension",
+  "note": "Reading 1: the owner's patrimonial interest is fully protected later, before a court, on the amount (I.P33), so confining the administrative stage to identification errors and legal exemptions is rational. Reading 2: the owner can never contest before anyone the route or the necessity of the burden on their land, only its price; a procedure that excludes the main question affecting the owner is hardly 'racional y justo'.",
+  "note_es": "Lectura 1: el interés patrimonial del dueño queda plenamente protegido después, ante un tribunal, en cuanto al monto (I.P33), de modo que limitar la etapa administrativa a errores de identificación y exenciones legales es racional. Lectura 2: el dueño nunca puede discutir ante nadie el trazado ni la necesidad del gravamen sobre su predio, sólo su precio; un procedimiento que excluye la cuestión principal que afecta al dueño difícilmente es 'racional y justo'.",
+  "against": [
+   "CPR:II.D3",
+   "CPR:II.P4"
+  ]
+ },
+ "I.P15": {
+  "verdict": "compatible",
+  "note": "The Minister acts within competence, on the required report, by founded and published decree.",
+  "note_es": "El Ministro actúa dentro de su competencia, con el informe exigido, por decreto fundado y publicado.",
+  "against": [
+   "CPR:I.D4"
+  ]
+ },
+ "I.P16": {
+  "verdict": "tension",
+  "note": "Reading 1: arbitrators under the Código Orgánico de Tribunales are tribunals established by law, and the 'no obstacle' clause only lets several titles coexist on the same land, each holder keeping its right to compensation. Reading 2: a mining concession and water rights are constitutionally protected property, and a statute that declares them no obstacle to electric works subordinates them by law, without expropriation. The compulsory arbitration raises no Art. 76 question: an arbitrator of Art. 223 of the Código Orgánico de Tribunales is a tribunal established by law.",
+  "note_es": "Lectura 1: los árbitros del Código Orgánico de Tribunales son tribunales establecidos por ley, y la cláusula de 'no obstáculo' sólo permite que varios títulos coexistan en el mismo predio, conservando cada titular su derecho a indemnización. Lectura 2: la concesión minera y los derechos de aguas son propiedad protegida constitucionalmente, y una ley que los declara sin aptitud para obstar a las obras eléctricas los subordina por ley, sin expropiación. El arbitraje forzoso no plantea una cuestión del art. 76: el árbitro del art. 223 del Código Orgánico de Tribunales es un tribunal establecido por la ley.",
+  "against": [
+   "CPR:II.P26.C1",
+   "CPR:II.P27"
+  ]
+ },
+ "I.P17": {
+  "verdict": "tension",
+  "note": "Reading 1: the court keeps the case, fixes the caution and may still order demolition and damages; the law only changes the interim measure for works of public utility, a reasonable ground for the difference. Reading 2: a law that neutralizes, for one class of litigants, the interim protection a court has granted, and declares servitude rights exercisable 'plenamente' despite pending actions, weakens judicial protection of property by legislative privilege.",
+  "note_es": "Lectura 1: el tribunal conserva la causa, fija la caución y puede aún ordenar la demolición y la indemnización; la ley sólo cambia la medida provisional para obras de utilidad pública, fundamento razonable de la diferencia. Lectura 2: una ley que neutraliza, para una clase de litigantes, la protección provisional que un tribunal concedió, y declara ejercibles 'plenamente' los derechos de servidumbre pese a las acciones pendientes, debilita por privilegio legal la protección judicial de la propiedad.",
+  "against": [
+   "CPR:II.P3",
+   "CPR:IV.P2",
+   "CPR:IV.A1"
+  ]
+ },
+ "I.P18": {
+  "verdict": "compatible",
+  "note": "A precarious, temporary and founded municipal permit over public goods respects their national character and local competence.",
+  "note_es": "Un permiso municipal precario, temporal y fundado sobre bienes públicos respeta su carácter nacional y la competencia local.",
+  "against": [
+   "CPR:II.P24",
+   "CPR:V.D6",
+   "CPR:I.P8"
+  ]
+ },
+ "I.P19": {
+  "verdict": "compatible",
+  "note": "Lapse on grounds the law lists, by founded decree, with a force-majeure excuse, is lawful administration of the grant.",
+  "note_es": "La caducidad por causales que la ley enumera, por decreto fundado y con excusa de fuerza mayor, es administración legal del título.",
+  "against": [
+   "CPR:I.P7"
+  ]
+ },
+ "I.P20": {
+  "verdict": "tension",
+  "note": "Reading 1: the concession is granted subject to its conditions, its lapse for breach is a sanction the law foresees, and the owner receives the net auction price, so there is no uncompensated deprivation. Reading 2: the network is the concessionaire's property, the forced sale price may be far below its value, the decree is issued without a hearing the law spells out, and creditors are barred from opposing; that is a deprivation by administrative act outside the expropriation guarantees.",
+  "note_es": "Lectura 1: la concesión se otorga sujeta a sus condiciones, su caducidad por incumplimiento es una sanción que la ley prevé y el dueño recibe el precio neto de la licitación, de modo que no hay privación sin compensación. Lectura 2: la red es propiedad del concesionario, el precio de la venta forzada puede quedar muy por debajo de su valor, el decreto se dicta sin una audiencia que la ley explicite y los acreedores no pueden oponerse; eso es una privación por acto administrativo fuera de las garantías de la expropiación.",
+  "against": [
+   "CPR:II.P25",
+   "CPR:II.D3"
+  ]
+ },
+ "I.P21": {
+  "verdict": "compatible",
+  "note": "The law itself regulates the disposal of the concession and keeps transfer costs off regulated tariffs, without forbidding transfers.",
+  "note_es": "La propia ley regula la disposición de la concesión y mantiene los costos de la transferencia fuera de las tarifas reguladas, sin prohibir las transferencias.",
+  "against": [
+   "CPR:II.P25",
+   "CPR:II.P22"
+  ]
+ },
+ "I.P23": {
+  "verdict": "tension",
+  "note": "Reading 1: a line that itself rides on servitudes or public goods can be required, by its social function, to share its supports so land is burdened once. Reading 2: the poles are the line owner's property and Art. 52 states no compensation; a compulsory use of another's property without payment is a limitation that may reach an essential attribute.",
+  "note_es": "Lectura 1: una línea que a su vez usa servidumbres o bienes públicos puede ser obligada, por su función social, a compartir sus apoyos para que el predio se grave una sola vez. Lectura 2: los postes son propiedad del dueño de la línea y el art. 52 no fija compensación; un uso forzoso de propiedad ajena sin pago es una limitación que puede alcanzar un atributo esencial.",
+  "against": [
+   "CPR:II.P25",
+   "CPR:II.D2"
+  ]
+ },
+ "I.P24": {
+  "verdict": "compatible",
+  "note": "Exempting buildings and burdening their surroundings only lightly protects the home and the essence of ownership.",
+  "note_es": "Eximir los edificios y gravar sus dependencias sólo levemente protege el hogar y la esencia del dominio.",
+  "against": [
+   "CPR:II.P6",
+   "CPR:II.P29"
+  ]
+ },
+ "I.P25": {
+  "verdict": "tension",
+  "note": "Reading 1: large hydro plants are of high public utility and the owner is compensated for land and damage (I.P34). Reading 2: subjecting buildings, homes included, to a hydro servitude takes the whole use of the good; that is a deprivation which should be done by expropriation, not by a servitude. The property limb carries the verdict; the inviolability of the home (Art. 19 No. 5) is a stretch, since it protects against entry and searches, not land-use burdens.",
+  "note_es": "Lectura 1: las grandes centrales hidráulicas son de alta utilidad pública y el dueño es indemnizado por terreno y perjuicios (I.P34). Lectura 2: sujetar los edificios, incluidas las viviendas, a una servidumbre hidroeléctrica priva del uso entero del bien; es una privación que debiera hacerse por expropiación, no por servidumbre. La vertiente de propiedad sostiene el veredicto; la inviolabilidad del hogar (art. 19 N° 5) es forzada, pues protege contra allanamientos, no contra gravámenes de uso.",
+  "against": [
+   "CPR:II.P25",
+   "CPR:II.P29",
+   "CPR:II.P6"
+  ]
+ },
+ "I.P26": {
+  "verdict": "compatible",
+  "note": "Entry is limited to repairs on the land, under the concessionaire's responsibility, with a judge regulating it on request.",
+  "note_es": "La entrada se limita a reparaciones en el terreno, bajo responsabilidad del concesionario, y la regula un juez a petición del dueño.",
+  "against": [
+   "CPR:II.P6",
+   "CPR:IV.A1"
+  ]
+ },
+ "I.P27": {
+  "verdict": "tension",
+  "note": "Reading 1: removing what obstructs an existing, registered servitude is the exercise of the right itself, and the owner can sue for any excess (I.P33). Reading 2: it is self-help: the private holder decides that an infringement exists and executes the remedy on another's land at their cost, without any court or procedure, which the exclusive jurisdiction of the courts excludes.",
+  "note_es": "Lectura 1: retirar lo que obstruye una servidumbre existente e inscrita es ejercer el propio derecho, y el dueño puede demandar por cualquier exceso (I.P33). Lectura 2: es autotutela: el titular privado decide que hay infracción y ejecuta el remedio en terreno ajeno a costa del dueño, sin tribunal ni procedimiento, lo que la jurisdicción exclusiva de los tribunales excluye.",
+  "against": [
+   "CPR:IV.A1",
+   "CPR:II.D3"
+  ]
+ },
+ "I.P28": {
+  "verdict": "compatible",
+  "note": "Temporary occupation is paid with rent and full damages, fixed by a judge if disputed.",
+  "note_es": "La ocupación temporal se paga con renta y todos los perjuicios, fijados por un juez si hay discusión.",
+  "against": [
+   "CPR:II.P25",
+   "CPR:IV.A1"
+  ]
+ },
+ "I.P29": {
+  "verdict": "tension",
+  "note": "Reading 1: the Superintendency's amount is an administrative act subject to the general claim before the courts (Art. 38). Reading 2: unlike every other servitude, here an administrative authority both imposes the burden on another's installations and fixes its price, which could fall short of the indemnity guarantee. But Art. 71 sends 'todas las dificultades o cuestiones posteriores de cualquier naturaleza' arising from the servitudes of this Título, Art. 61's among them, to the courts in summary proceedings, so the Superintendency's amount is judicially reviewable and the second reading is weak.",
+  "note_es": "Lectura 1: el monto que fija la Superintendencia es un acto administrativo sujeto al reclamo general ante los tribunales (art. 38). Lectura 2: a diferencia de toda otra servidumbre, aquí una autoridad administrativa impone el gravamen sobre instalaciones ajenas y fija su precio, lo que podría no alcanzar la garantía de indemnización. Pero el art. 71 lleva 'todas las dificultades o cuestiones posteriores de cualquier naturaleza' a que den lugar las servidumbres de este Título, entre ellas la del art. 61, al juicio sumario, de modo que el monto de la Superintendencia es revisable judicialmente y la segunda lectura es débil.",
+  "against": [
+   "CPR:II.P25",
+   "CPR:IV.A1",
+   "CPR:III.P9"
+  ]
+ },
+ "I.P31": {
+  "verdict": "compatible",
+  "note": "Valuation by independent commissions, excluding the increase the works bring, measures the actual damage, and the courts have the final word (I.P33).",
+  "note_es": "La tasación por comisiones independientes, excluyendo el mayor valor que dan las obras, mide el daño efectivo, y los tribunales tienen la última palabra (I.P33).",
+  "against": [
+   "CPR:II.P25",
+   "CPR:II.D3"
+  ]
+ },
+ "I.P32": {
+  "verdict": "compatible",
+  "note": "Possession follows payment or deposit of the valued amount, mirroring the constitutional rule of payment before the taking; enforcement is ordered by a judge.",
+  "note_es": "La posesión sigue al pago o consignación del monto tasado, reflejando la regla constitucional del pago antes de la toma de posesión; la ejecución la ordena un juez.",
+  "against": [
+   "CPR:II.P25",
+   "CPR:IV.P3"
+  ]
+ },
+ "I.P33": {
+  "verdict": "compatible",
+  "note": "Every dispute over valuation and servitudes goes to the ordinary courts, with appeal.",
+  "note_es": "Toda contienda sobre tasación y servidumbres va a los tribunales ordinarios, con apelación.",
+  "against": [
+   "CPR:IV.A1",
+   "CPR:III.P9",
+   "CPR:II.D3"
+  ]
+ },
+ "I.P34": {
+  "verdict": "tension",
+  "note": "Reading 1: the twenty percent surcharge on land more than offsets the cap on the transit indemnity, so overall the owner receives at least the actual damage. Reading 2: the Constitution guarantees indemnity for the damage actually caused, item by item, and a statutory ceiling (a two-metre strip) may leave the real damage of transit uncompensated.",
+  "note_es": "Lectura 1: el veinte por ciento de aumento sobre el terreno compensa con creces el tope a la indemnización por tránsito, de modo que en conjunto el dueño recibe al menos el daño efectivo. Lectura 2: la Constitución garantiza la indemnización del daño efectivamente causado, rubro por rubro, y un techo legal (una faja de dos metros) puede dejar sin compensar el daño real del tránsito.",
+  "against": [
+   "CPR:II.P25"
+  ]
+ },
+ "I.P35": {
+  "verdict": "tension",
+  "note": "Reading 1: the service is tied to the property's connection, the obligation is a propter rem burden the law may impose, and the owner is protected by the duty to suspend promptly. Reading 2: the owner answers for debts of a tenant they did not contract, a burden on property without the owner's act and a difference of treatment whose ground is the supplier's convenience.",
+  "note_es": "Lectura 1: el servicio está ligado al empalme del inmueble, la obligación es una carga propter rem que la ley puede imponer, y el dueño queda protegido por el deber de suspender con prontitud. Lectura 2: el dueño responde por deudas de un arrendatario que no contrajo, un gravamen sobre la propiedad sin acto del dueño y una diferencia de trato cuyo fundamento es la conveniencia del suministrador.",
+  "against": [
+   "CPR:II.P25",
+   "CPR:II.P3"
+  ]
+ },
+ "I.P36": {
+  "verdict": "compatible",
+  "note": "Charging storage and self-supplied energy only on net withdrawals relates the burden to the use of the network, avoiding arbitrary discrimination.",
+  "note_es": "Cobrar al almacenamiento y a la energía autoabastecida sólo por los retiros netos relaciona la carga con el uso de la red, evitando una discriminación arbitraria.",
+  "against": [
+   "CPR:II.P23"
+  ]
+ }
+}

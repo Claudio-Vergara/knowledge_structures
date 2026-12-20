@@ -1,0 +1,64 @@
+[
+ {
+  "step": "scaffolding, text extraction, Part grouping, brief (lead session)",
+  "who": "agent",
+  "minutes": 0,
+  "tokens": 0,
+  "note": "lead session: time and tokens not measured"
+ },
+ {
+  "step": "draft Part I (Títulos I, I bis, II, Art. 225)",
+  "who": "agent",
+  "minutes": 11.2,
+  "tokens": 219736
+ },
+ {
+  "step": "draft Part II (Títulos II bis, IV, VI bis)",
+  "who": "agent",
+  "minutes": 11.5,
+  "tokens": 240736
+ },
+ {
+  "step": "draft Part III (Título III)",
+  "who": "agent",
+  "minutes": 9.6,
+  "tokens": 224563
+ },
+ {
+  "step": "draft Part IV (Título V)",
+  "who": "agent",
+  "minutes": 13.8,
+  "tokens": 291243
+ },
+ {
+  "step": "draft Part V (Títulos VI, VII, VIII, IX)",
+  "who": "agent",
+  "minutes": 9.6,
+  "tokens": 192584
+ },
+ {
+  "step": "user exported PDF from LeyChile",
+  "who": "human",
+  "minutes": 0,
+  "tokens": 0,
+  "note": "not measured"
+ },
+ {
+  "step": "independent review A (Parts I–II, 82 verdicts, all examined)",
+  "who": "agent",
+  "minutes": 6.8,
+  "tokens": 210569
+ },
+ {
+  "step": "independent review B (Parts III–V, 95 verdicts, all examined)",
+  "who": "agent",
+  "minutes": 12.5,
+  "tokens": 292063
+ },
+ {
+  "step": "apply 24 review text corrections (make scripts I–V)",
+  "who": "agent",
+  "minutes": 18.9,
+  "tokens": 204925
+ }
+]

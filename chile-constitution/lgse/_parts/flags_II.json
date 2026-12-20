@@ -1,0 +1,10 @@
+{
+ "II.P19": {
+  "kind": "weak",
+  "note": "The derivation from II.P14 assumes fault; Art. 72°-20 imposes compensation for any event outside the standards, whatever its cause, so the parent supports only part of the statement.",
+  "note_es": "La derivación desde II.P14 supone culpa; el art. 72°-20 impone compensación por todo evento fuera de los estándares, cualquiera sea su causa, de modo que el antecedente sostiene sólo parte del enunciado.",
+  "with": [
+   "II.P14"
+  ]
+ }
+}

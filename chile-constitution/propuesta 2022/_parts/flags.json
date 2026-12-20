@@ -1,0 +1,141 @@
+{
+  "II.P6": {
+    "kind": "contradiction",
+    "with": [
+      "II.P18"
+    ],
+    "note": "Art. 24 N° 3 says the investigation of the crimes listed in N° 2 'no será susceptible de impedimento alguno', while Art. 111 h) guarantees every person not to be subjected to a new procedure, investigation or prosecution for a fact on which they were finally convicted, acquitted or definitively dismissed. Read literally, the first excludes the res judicata the second protects, and the text sets no priority between them (II.P18).",
+    "note_es": "El art. 24 N° 3 dispone que la investigación de los crímenes señalados en su N° 2 'no será susceptible de impedimento alguno', mientras el art. 111 letra h) garantiza a toda persona no ser sometida a un nuevo procedimiento, investigación o persecución penal por el mismo hecho respecto del cual haya sido condenada, absuelta o sobreseída definitivamente por sentencia ejecutoriada. Leído literalmente, el primero excluye la cosa juzgada que el segundo ampara, y el texto no fija prelación entre ambos (II.P18)."
+  },
+  "II.P18": {
+    "kind": "contradiction",
+    "with": [
+      "II.P6"
+    ],
+    "note": "Art. 111 h) shields anyone finally convicted, acquitted or definitively dismissed from a new investigation or prosecution for the same fact, without exception, while Art. 24 N° 3 says the investigation of enforced disappearance, torture, war crimes, crimes against humanity, genocide and aggression admits no impediment of any kind (II.P6).",
+    "note_es": "El art. 111 letra h) protege, sin excepción, a quien ha sido condenado, absuelto o sobreseído definitivamente por sentencia ejecutoriada frente a una nueva investigación o persecución penal por el mismo hecho, mientras el art. 24 N° 3 dispone que la investigación de la desaparición forzada, la tortura, los crímenes de guerra y de lesa humanidad, el genocidio y el crimen de agresión no admite impedimento alguno (II.P6)."
+  },
+  "II.P10": {
+    "kind": "contradiction",
+    "with": [
+      "V.P14"
+    ],
+    "note": "Art. 66 gives the indigenous peoples a right to prior consultation on the administrative and legislative measures that affect them, not a right of consent, while Art. 191 N° 2 says they 'deberán ser consultados y otorgarán el consentimiento libre, previo e informado' in matters affecting their constitutional rights. The text sets two standards for measures touching the same rights and does not say which governs (V.P14).",
+    "note_es": "El art. 66 reconoce a los pueblos y naciones indígenas el derecho a ser consultados previamente respecto de las medidas administrativas y legislativas que les afecten, no un derecho de consentimiento, mientras el art. 191 N° 2 dispone que 'deberán ser consultados y otorgarán el consentimiento libre, previo e informado' en las materias que afecten sus derechos constitucionales. El texto fija dos estándares para medidas que inciden en los mismos derechos y no señala cuál prevalece (V.P14)."
+  },
+  "V.P14": {
+    "kind": "contradiction",
+    "with": [
+      "II.P10"
+    ],
+    "note": "Art. 191 N° 2 requires that the indigenous peoples be consulted and 'otorgarán el consentimiento' on matters affecting their constitutional rights, whereas Art. 66 grants them only prior consultation on the measures that affect them (II.P10). The proof's premise that self-determination 'requires more than being heard: their consent' is in neither article.",
+    "note_es": "El art. 191 N° 2 exige que los pueblos y naciones indígenas sean consultados y 'otorgarán el consentimiento' en las materias que afecten sus derechos constitucionales, mientras el art. 66 solo les reconoce la consulta previa respecto de las medidas que les afecten (II.P10). La premisa de la demostración, según la cual la libre determinación 'exige más que ser oídos: su consentimiento', no está en ninguno de los dos artículos."
+  },
+  "III.P18": {
+    "kind": "contradiction",
+    "with": [
+      "III.P29"
+    ],
+    "note": "Art. 254 N° 5 says the Chamber of the Regions 'no podrá fiscalizar los actos del Gobierno', yet Art. 293 N° 2 obliges ministers to attend, personally and compulsorily, the special sessions the Chamber convenes 'para informarse' on matters of their portfolio. That is the instrument the current Constitution lists among the oversight powers of the Chamber of Deputies (Art. 52 N° 1 b), so the text gives the Chamber a tool of the function it denies it (III.P29).",
+    "note_es": "El art. 254 N° 5 dispone que la Cámara de las Regiones 'no podrá fiscalizar los actos del Gobierno', pero el art. 293 N° 2 obliga a las ministras y ministros a concurrir personal y obligatoriamente a las sesiones especiales que la Cámara convoque 'para informarse' sobre asuntos de su cartera. Es el mismo instrumento que la Constitución vigente incluye entre las atribuciones fiscalizadoras de la Cámara de Diputados (art. 52 N° 1 letra b), de modo que el texto entrega a la Cámara una herramienta de la función que le niega (III.P29)."
+  },
+  "III.P29": {
+    "kind": "contradiction",
+    "with": [
+      "III.P18"
+    ],
+    "note": "Art. 293 N° 2 obliges ministers to attend the special sessions convened by the Congress 'o la Cámara' to inform them on matters of their portfolios, while Art. 254 N° 5 denies the Chamber of the Regions any oversight of the acts of the Government (III.P18).",
+    "note_es": "El art. 293 N° 2 obliga a las ministras y ministros a concurrir a las sesiones especiales que convoque el Congreso 'o la Cámara' para informarse sobre asuntos de su cartera, mientras el art. 254 N° 5 niega a la Cámara de las Regiones toda fiscalización de los actos del Gobierno (III.P18)."
+  },
+  "III.P33": {
+    "kind": "contradiction",
+    "with": [
+      "III.P36"
+    ],
+    "note": "Arts. 300 N° 1 and 303 Nos. 1 and 3 let states of exception 'suspender' rights, and Art. 301 N° 6 lets the President suspend the right of assembly under a state of siege, while Art. 303 N° 2 forbids measures that 'impedir de manera total el legítimo ejercicio de cualquier derecho'. A suspended right is one whose exercise is wholly prevented (III.P36).",
+    "note_es": "Los arts. 300 N° 1 y 303 N° 1 y N° 3 permiten que los estados de excepción 'suspendan' derechos, y el art. 301 N° 6 faculta a la Presidenta o al Presidente para suspender el derecho de reunión durante el estado de sitio, mientras el art. 303 N° 2 prohíbe las medidas que 'impidan de manera total el legítimo ejercicio de cualquier derecho'. Un derecho suspendido es precisamente uno cuyo ejercicio se impide totalmente (III.P36)."
+  },
+  "III.P36": {
+    "kind": "contradiction",
+    "with": [
+      "III.P33"
+    ],
+    "note": "Art. 303 N° 2 bars measures that prevent 'de manera total' the exercise of any constitutional right, but Art. 300 N° 1, Art. 301 N° 6 and Art. 303 Nos. 1 and 3 themselves contemplate the suspension of rights, which is a total impediment of their exercise while it lasts (III.P33).",
+    "note_es": "El art. 303 N° 2 prohíbe las medidas que impidan 'de manera total' el ejercicio de cualquier derecho constitucional, pero el art. 300 N° 1, el art. 301 N° 6 y el propio art. 303 N° 1 y N° 3 contemplan la suspensión de derechos, que es un impedimento total de su ejercicio mientras dura (III.P33)."
+  },
+  "III.P35": {
+    "kind": "contradiction",
+    "with": [],
+    "note": "Art. 302 regulates the extension of a state of catastrophe twice and differently: N° 1 requires the agreement 'del Congreso de Diputadas y Diputados', processed as under Art. 301 N° 2, while N° 4 requires the approval, in joint session, of the majority of members in office of the Congress and of the Chamber of the Regions. The text does not say which organ decides.",
+    "note_es": "El art. 302 regula dos veces y de manera distinta la prórroga del estado de catástrofe: el N° 1 exige el acuerdo 'del Congreso de Diputadas y Diputados', tramitado conforme al art. 301 N° 2, mientras el N° 4 exige la aprobación, en sesión conjunta, de la mayoría de los integrantes en ejercicio del Congreso y de la Cámara de las Regiones. El texto no precisa qué órgano resuelve."
+  },
+  "III.P3": {
+    "kind": "contradiction",
+    "with": [],
+    "note": "Art. 118 N° 2 guarantees Chileans abroad the vote in 'elecciones de carácter nacional, presidenciales, parlamentarias, plebiscitos y consultas', but Art. 160 N° 4 lets them vote only in national plebiscites and consultations and in presidential and deputies' elections, leaving out the regional representatives, who also make up the Legislative Power (Art. 251).",
+    "note_es": "El art. 118 N° 2 garantiza a las chilenas y chilenos en el exterior el derecho a votar en las 'elecciones de carácter nacional, presidenciales, parlamentarias, plebiscitos y consultas', pero el art. 160 N° 4 solo les permite sufragar en los plebiscitos y consultas nacionales y en las elecciones presidenciales y de diputadas y diputados, excluyendo a los representantes regionales, que también integran el Poder Legislativo (art. 251)."
+  },
+  "IV.P7": {
+    "kind": "contradiction",
+    "with": [
+      "IV.P10.C1",
+      "III.P22"
+    ],
+    "note": "Art. 307 N° 2 vests jurisdiction 'exclusivamente' in the courts and the indigenous authorities, while Art. 310 N° 2 vests the jurisdictional function 'exclusivamente' in 'los tribunales establecidos por ley' and denies it to any other organ, person or group (IV.P10.C1). The proof's conclusion that the Legislative Power is excluded from judging also clashes with Art. 255, under which the Chamber of the Regions decides 'como jurado' whether an accused is guilty (III.P22).",
+    "note_es": "El art. 307 N° 2 radica la jurisdicción 'exclusivamente' en los tribunales de justicia y en las autoridades de los pueblos y naciones indígenas, mientras el art. 310 N° 2 radica la función jurisdiccional 'exclusivamente' en 'los tribunales establecidos por ley' y la niega a todo otro órgano, persona o grupo de personas (IV.P10.C1). La conclusión de la demostración, según la cual el Poder Legislativo queda excluido de juzgar, choca además con el art. 255, conforme al cual la Cámara de las Regiones resuelve 'como jurado' si la persona acusada es o no culpable (III.P22)."
+  },
+  "IV.P10.C1": {
+    "kind": "contradiction",
+    "with": [
+      "IV.P7",
+      "III.P22"
+    ],
+    "note": "Art. 310 N° 2 says only the courts established by law exercise the jurisdictional function and that no other organ, person or group may, which excludes the indigenous authorities to which Art. 307 N° 2 also gives jurisdiction (IV.P7). It also sits against Art. 255, which has the Chamber of the Regions judge constitutional accusations as a jury, with removal as the effect (III.P22).",
+    "note_es": "El art. 310 N° 2 dispone que la función jurisdiccional la ejercen exclusivamente los tribunales establecidos por ley y que ningún otro órgano, persona o grupo de personas puede ejercerla, lo que excluye a las autoridades indígenas a las que el art. 307 N° 2 también confiere jurisdicción (IV.P7). Se opone, además, al art. 255, que encarga a la Cámara de las Regiones conocer como jurado de las acusaciones constitucionales, con la destitución como efecto (III.P22)."
+  },
+  "III.P22": {
+    "kind": "contradiction",
+    "with": [
+      "IV.P7",
+      "IV.P10.C1"
+    ],
+    "note": "Art. 255 has the Chamber of the Regions resolve 'como jurado' whether the accused is guilty, with removal and disqualification as effects, while Art. 307 N° 2 reserves jurisdiction exclusively to the courts and indigenous authorities and Art. 310 N° 2 forbids any other organ to exercise the jurisdictional function (IV.P7, IV.P10.C1). The current Constitution and the 2023 proposal show the same tension.",
+    "note_es": "El art. 255 encarga a la Cámara de las Regiones resolver 'como jurado' si la persona acusada es o no culpable, con la destitución y la inhabilidad como efectos, mientras el art. 307 N° 2 reserva la jurisdicción exclusivamente a los tribunales de justicia y a las autoridades indígenas, y el art. 310 N° 2 prohíbe a cualquier otro órgano ejercer la función jurisdiccional (IV.P7, IV.P10.C1). La Constitución vigente y la propuesta de 2023 presentan la misma tensión."
+  },
+  "V.P29": {
+    "kind": "contradiction",
+    "with": [],
+    "note": "Art. 384 N° 1 requires a ratifying referendum only for reforms that substantially alter the listed matters, and N° 2 exempts those approved by two-thirds; yet N° 4 says every reform approved by the two organs must be submitted by the President to a ratifying referendum within thirty days, with neither qualification.",
+    "note_es": "El art. 384 N° 1 exige referéndum ratificatorio solo para las reformas que alteren sustancialmente las materias que enumera, y el N° 2 exime a las aprobadas por dos tercios; sin embargo, el N° 4 dispone que todo proyecto de reforma aprobado por ambos órganos debe ser sometido por la Presidenta o el Presidente a referéndum ratificatorio dentro de treinta días, sin ninguna de esas salvedades."
+  },
+  "II.P34": {
+    "kind": "weak",
+    "with": [],
+    "note": "The proof places mountains, river banks and lakeshores among the things 'nature has made common to all' (II.D7), but Art. 134 N° 3 makes only water, air, the territorial sea and beaches inappropriable, and Art. 134 N° 4 and Art. 107 N° 2 ('propietarios aledaños') presuppose private ownership of such places. The scholium's conclusion that the owners' obligations are an uncompensated limit of content is stated in neither Art. 107 nor Art. 78.",
+    "note_es": "La demostración incluye las montañas, las riberas de ríos y las orillas de lagos entre las cosas 'que la naturaleza ha hecho comunes a todas las personas' (II.D7), pero el art. 134 N° 3 declara inapropiables solo el agua, el aire, el mar territorial y las playas, y el art. 134 N° 4 y el art. 107 N° 2 ('propietarios aledaños') suponen el dominio privado sobre esos lugares. La conclusión del escolio, según la cual las obligaciones de los propietarios son un límite de contenido no indemnizable, no figura en el art. 107 ni en el art. 78."
+  },
+  "II.P38": {
+    "kind": "weak",
+    "with": [],
+    "note": "The statement says the State must satisfy every right 'without regression', but Art. 20 N° 1 bars only measures that 'injustificadamente' diminish, impair or impede their exercise. The scholium's claim that rights are 'immediately enforceable' also overreaches: Art. 119 is a subsidiary precautionary action (N° 2) in which 'de inmediato' qualifies the court's measures to restore the rule of law for the 'legítimo ejercicio' of a right, and the court must indicate the proper procedure (N° 3).",
+    "note_es": "El enunciado afirma que el Estado debe satisfacer todo derecho 'sin regresión', pero el art. 20 N° 1 solo prohíbe las medidas que 'injustificadamente' disminuyan, menoscaben o impidan su ejercicio. También excede al texto la afirmación del escolio de que los derechos serían 'inmediatamente exigibles': el art. 119 es una acción cautelar subsidiaria (N° 2), en la que 'de inmediato' califica las providencias del tribunal para restablecer el imperio del derecho en el 'legítimo ejercicio' de un derecho, y el tribunal debe señalar el procedimiento que en derecho corresponda (N° 3)."
+  },
+  "II.P39": {
+    "kind": "weak",
+    "with": [],
+    "note": "The statement says the four systems are 'financed principally by general revenues' and that provision 'is a public function and not a market', but Art. 45 N° 3 finances social security through compulsory contributions of workers and employers as well as general revenues, Art. 50 names no source for care funding, and Arts. 36 N° 1, 37 N° 6 and 44 N° 7 admit private establishments and providers into the education and health systems.",
+    "note_es": "El enunciado afirma que los cuatro sistemas se financian 'principalmente con rentas generales' y que su provisión 'es una función pública y no un mercado', pero el art. 45 N° 3 financia la seguridad social con cotizaciones obligatorias de trabajadores y empleadores además de rentas generales, el art. 50 no señala la fuente del financiamiento de los cuidados, y los arts. 36 N° 1, 37 N° 6 y 44 N° 7 admiten establecimientos y prestadores privados en los sistemas de educación y de salud."
+  },
+  "V.P11": {
+    "kind": "weak",
+    "with": [],
+    "note": "The statement says nature's 'vital elements are removed from property' and the proof that 'the commons are held in custody, not owned', but Art. 134 N° 3 makes only water, air, the territorial sea and beaches inappropriable, and Art. 134 N° 4 expressly contemplates natural commons 'que se encuentren en el dominio privado', as the parent V.P4 itself states.",
+    "note_es": "El enunciado afirma que los 'elementos vitales' de la naturaleza quedan sustraídos de la propiedad, y la demostración que 'los bienes comunes se custodian, no se poseen en dominio', pero el art. 134 N° 3 declara inapropiables solo el agua, el aire, el mar territorial y las playas, y el art. 134 N° 4 contempla expresamente bienes comunes naturales 'que se encuentren en el dominio privado', como lo reconoce la propia V.P4, que le sirve de premisa."
+  },
+  "V.P27": {
+    "kind": "weak",
+    "with": [],
+    "note": "The statement says that 'even in a state of exception' force 'obeys a civil head', but only Art. 302 N° 3 requires the head of a state of catastrophe to be a civil authority; Arts. 301 and 303 N° 4 say nothing about the head of a state of assembly or siege. Its premise V.P26 supports the claim for catastrophe alone.",
+    "note_es": "El enunciado afirma que 'aun en un estado de excepción' la fuerza 'obedece a una jefatura civil', pero solo el art. 302 N° 3 exige que la jefatura del estado de catástrofe sea una autoridad civil; los arts. 301 y 303 N° 4 nada dicen sobre quién ejerce la jefatura en los estados de asamblea o de sitio. Su premisa, V.P26, sustenta la afirmación únicamente para el estado de catástrofe."
+  }
+}

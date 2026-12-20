@@ -1,0 +1,917 @@
+[
+ {
+  "id": "II.D1",
+  "part": "II",
+  "kind": "definition",
+  "number": 1,
+  "ref": "Art. 212°-1",
+  "statement": "By the Coordinador, I mean the Coordinador Independiente del Sistema Eléctrico Nacional: the technical and independent body in charge of coordinating the operation of all the installations of the national electric system that operate interconnected with one another.",
+  "proof": null,
+  "parent": null,
+  "source": "es el organismo técnico e independiente encargado de la coordinación de la operación del conjunto de instalaciones",
+  "narrative": []
+ },
+ {
+  "id": "II.D2",
+  "part": "II",
+  "kind": "definition",
+  "number": 2,
+  "ref": "Art. 72°-2",
+  "statement": "By the coordinados, I mean every owner, lessee, usufructuary or operator, by any title, of generating plants, transport systems, ancillary-service installations, storage systems, distribution installations and free customers' installations interconnected to the system, together with the small distributed generation means that do not meet Art. 149° bis.",
+  "proof": null,
+  "parent": null,
+  "source": "Todo propietario, arrendatario, usufructuario o quien opere, a cualquier título, centrales generadoras",
+  "narrative": []
+ },
+ {
+  "id": "II.D3",
+  "part": "II",
+  "kind": "definition",
+  "number": 3,
+  "ref": "Art. 72°-17",
+  "statement": "By the commissioning stage (puesta en servicio), I mean the period from an installation's interconnection and energization until its tests are finished; from its start the installation is a coordinado.",
+  "proof": null,
+  "parent": null,
+  "source": "Se entenderá que una instalación se encuentra en etapa de puesta en servicio, una vez materializada su interconexión y energización",
+  "narrative": []
+ },
+ {
+  "id": "II.D4",
+  "part": "II",
+  "kind": "definition",
+  "number": 4,
+  "ref": "Art. 72°-20",
+  "statement": "By the EAF (Estudio de Análisis de Falla), I mean the report the Coordinador must prepare after an event that left final users without supply, identifying the owners or operators of the installations where it occurred, the origin of the failure, its propagation, effects and recovery, and its technical causes.",
+  "proof": null,
+  "parent": null,
+  "source": "el Coordinador deberá elaborar un Informe de Estudio de Análisis de Falla, en adelante EAF",
+  "narrative": []
+ },
+ {
+  "id": "II.D5",
+  "part": "II",
+  "kind": "definition",
+  "number": 5,
+  "ref": "Art. 212°-13",
+  "statement": "By the public-service charge (cargo por servicio público), I mean the charge per unit of energy, paid by all final users, free and regulated, through their bills, that finances the budgets of the Coordinador, the Expert Panel and the corridor (franja) study.",
+  "proof": null,
+  "parent": null,
+  "source": "será financiado por la totalidad de usuarios finales, libres y sujetos a fijación de precios, a través de un cargo por servicio público",
+  "narrative": []
+ },
+ {
+  "id": "II.D6",
+  "part": "II",
+  "kind": "definition",
+  "number": 6,
+  "ref": "Art. 126°",
+  "statement": "By a reimbursable financing contribution (aporte financiero reembolsable), I mean the sum an electric company may require from a user who asks for service or more connected capacity, to finance the expansion it needs, and which the company must later repay.",
+  "proof": null,
+  "parent": null,
+  "source": "aportes de financiamiento reembolsables para la ejecución de las ampliaciones de capacidad",
+  "narrative": []
+ },
+ {
+  "id": "II.A1",
+  "part": "II",
+  "kind": "axiom",
+  "number": 1,
+  "ref": "Art. 72°-1",
+  "statement": "The operation of interconnected electric installations must be coordinated in order to preserve the security of service, guarantee the most economic operation of the whole, and guarantee open access to all transmission systems.",
+  "proof": null,
+  "parent": null,
+  "source": "La operación de las instalaciones eléctricas que operen interconectadas entre sí, deberá coordinarse",
+  "narrative": []
+ },
+ {
+  "id": "II.A2",
+  "part": "II",
+  "kind": "axiom",
+  "number": 2,
+  "ref": "Art. 212°-1",
+  "statement": "The Coordinador is an autonomous, non-profit corporation of public law, with its own patrimony and indefinite duration, contracting under the common law; it is not part of the Administration of the State, and the general or special rules for the public sector do not apply to it save by express mention.",
+  "proof": null,
+  "parent": null,
+  "source": "El Coordinador no forma parte de la Administración del Estado, no siéndole aplicable las disposiciones generales o especiales",
+  "narrative": [],
+  "scholium": "The Coordinador replaced the two CDECs (SIC and SING) under Law 20.936 (2016). It is the only body of this kind in the LGSE: a creature of statute that exercises binding public powers over private firms while standing outside the Administration. Its statute (Art. 212°-1) says its organization, composition, functions and powers are governed 'by this law and its regulation'."
+ },
+ {
+  "id": "II.A3",
+  "part": "II",
+  "kind": "axiom",
+  "number": 3,
+  "ref": "Art. 125°",
+  "statement": "Within their concession zone, public-service distribution companies must give service to whoever requests it, whether the user is inside the zone or connects to the company's installations by its own or third-party lines, at the voltage of the line to which the user connects.",
+  "proof": null,
+  "parent": null,
+  "source": "dar servicio a quien lo solicite",
+  "narrative": []
+ },
+ {
+  "id": "II.A4",
+  "part": "II",
+  "kind": "axiom",
+  "number": 4,
+  "ref": "Art. 72°-19",
+  "statement": "The Comisión Nacional de Energía fixes, by exempt resolution, the technical norms that govern the technical, security, coordination, quality, information and economic aspects of the sector, through a public and participatory process with a consultative committee and a public consultation answered with reasons.",
+  "proof": null,
+  "parent": null,
+  "source": "y fijará, mediante resolución exenta, las normas técnicas que rijan los aspectos técnicos, de seguridad, coordinación, calidad, información y económicos",
+  "narrative": [],
+  "scholium": "The procedure is detailed: anyone with an interest may ask for a norm; whoever asked cannot sit on the committee; the norm is published together with the report rejecting or modifying observations, and the regulation sets the rest. The participatory process answers part of the publicity concern, not the reserva legal one."
+ },
+ {
+  "id": "II.A5",
+  "part": "II",
+  "kind": "axiom",
+  "number": 5,
+  "ref": "Art. 130°",
+  "statement": "The quality of service of public distribution companies (voltage, frequency, availability and others) corresponds to normal standards with maximum variations set by the regulation and technical norms; users may not demand special qualities above the standards at the fixed prices.",
+  "proof": null,
+  "parent": null,
+  "source": "corresponderá a estándares normales con límites máximos de variación que serán los que determinen el reglamento",
+  "narrative": [],
+  "scholium": "Art. 140° adds that the quality provisions do not apply during rationing or to failures not attributable to the supplier, and that caducity is not declared for duly proven acts of God or force majeure."
+ },
+ {
+  "id": "II.A6",
+  "part": "II",
+  "kind": "axiom",
+  "number": 6,
+  "ref": "Art. 139°",
+  "statement": "Every public-service concessionaire must keep its installations in good condition and able to avoid danger to persons or things, and private-use installations must meet the same safety conditions.",
+  "proof": null,
+  "parent": null,
+  "source": "condiciones de evitar peligro para las personas o cosas",
+  "narrative": []
+ },
+ {
+  "id": "II.P1",
+  "part": "II",
+  "kind": "proposition",
+  "number": 1,
+  "ref": "Art. 72°-2",
+  "statement": "Every coordinado must submit to the coordination of the system carried out by the Coordinador under the regulations in force.",
+  "proof": "Interconnected operation must be coordinated (II.A1), and the Coordinador is the body charged with it (II.D1); coordination binds no one unless the coordinados (II.D2) are bound to follow it. Their economic activity is free, but it is exercised respecting the laws that regulate it (CPR:II.P22), and this is such a law. Q.E.D.",
+  "parent": [
+   "II.D1",
+   "II.D2",
+   "II.A1",
+   "CPR:II.P22"
+  ],
+  "source": "estará obligado a sujetarse a la coordinación del sistema que efectúe el Coordinador",
+  "narrative": []
+ },
+ {
+  "id": "II.P2",
+  "part": "II",
+  "kind": "proposition",
+  "number": 2,
+  "ref": "Art. 72°-1",
+  "statement": "The Coordinador may directly operate only the systemic control, communication and monitoring installations needed to coordinate the national system; the coordinados' installations it instructs but does not operate.",
+  "proof": "The Coordinador coordinates (II.D1) and the coordinados submit to it (II.P1), but submission is not dispossession: the owners keep the use of their goods, which only a law may limit (CPR:II.P25). Hence direct operation is confined to the Coordinador's own systemic installations. Q.E.D.",
+  "parent": [
+   "II.D1",
+   "II.P1",
+   "CPR:II.P25"
+  ],
+  "source": "El Coordinador sólo podrá operar directamente las instalaciones sistémicas de control, comunicación y monitoreo",
+  "narrative": [],
+  "scholium": "Added by Law 21.804 (2026)."
+ },
+ {
+  "id": "II.P3",
+  "part": "II",
+  "kind": "proposition",
+  "number": 3,
+  "ref": "Art. 72°-2",
+  "statement": "The regulation may set different requirements for coordinados according to their capacity, technology, availability or systemic impact, among other technical criteria.",
+  "proof": "All coordinados are bound (II.P1), but they are not alike, so equal burdens on unequal installations would themselves be arbitrary. The President's regulatory power executes the laws (CPR:III.P4); the prohibition of arbitrary economic discrimination allows special burdens on a sector or activity only by law (CPR:II.P23). Hence the law names the criteria and leaves their application to the regulation. Q.E.D.",
+  "parent": [
+   "II.P1",
+   "CPR:II.P23",
+   "CPR:III.P4"
+  ],
+  "source": "para los coordinados de acuerdo a su capacidad, tecnología, disponibilidad o impacto sistémico",
+  "narrative": []
+ },
+ {
+  "id": "II.P4",
+  "part": "II",
+  "kind": "proposition",
+  "number": 4,
+  "ref": "Art. 72°-2",
+  "statement": "Coordinados must give the Coordinador, timely and kept up to date, all the complete and truthful information it requires for its functions, and the Coordinador may audit it, require tests of their installations or certification of their information and processes, and set periodic inspections.",
+  "proof": "The Coordinador cannot coordinate (II.D1) installations it does not know, and the coordinados' submission (II.P1) would be empty if they could withhold or falsify the data on which coordination runs. Q.E.D.",
+  "parent": [
+   "II.D1",
+   "II.P1"
+  ],
+  "source": "Los Coordinados estarán obligados a proporcionar oportunamente al Coordinador y actualizar toda la información, en forma cabal, completa y veraz",
+  "narrative": []
+ },
+ {
+  "id": "II.P5",
+  "part": "II",
+  "kind": "proposition",
+  "number": 5,
+  "ref": "Art. 72°-2",
+  "statement": "The Coordinador formulates the operation and maintenance programmes and issues the instructions needed for the ends of coordinated operation, which bind the coordinados.",
+  "proof": "The coordinados must submit to coordination (II.P1), and coordination is exercised by programmes and instructions. A body outside the Administration (II.A2) holds this power only because a law expressly confers it (CPR:I.P7), and the instructions reach how owners use their installations, which only a law may limit (CPR:II.P25): the law is the source and the measure of the power. Q.E.D.",
+  "parent": [
+   "II.A2",
+   "II.P1",
+   "CPR:I.P7",
+   "CPR:II.P25"
+  ],
+  "source": "formulará los programas de operación y mantenimiento, emitirá las instrucciones necesarias para el cumplimiento de los fines de la operación coordinada",
+  "narrative": [],
+  "scholium": "The instructions are not administrative acts in the strict sense, so neither the Comptroller's toma de razón nor the Law on Administrative Procedure applies to them by default; disputes about them go mostly to the Expert Panel (Art. 208°, Part V)."
+ },
+ {
+  "id": "II.P6",
+  "part": "II",
+  "kind": "proposition",
+  "number": 6,
+  "ref": "Arts. 72°-3, 72°-11",
+  "statement": "The Coordinador determines the economic transfers among the companies it coordinates (instantaneous marginal costs, energy, capacity, ancillary-service and transmission balances, and every other payment the regulations set), and adopts measures to guarantee the continuity of the chain of payments, reporting to the SEC any conduct that endangers it.",
+  "proof": "Coordinated dispatch (II.D1) separates who injects from who sells; the bound coordinados (II.P1) must therefore settle among themselves by a reckoning none of them controls, which the Coordinador makes. Q.E.D.",
+  "parent": [
+   "II.D1",
+   "II.P1"
+  ],
+  "source": "le corresponderá al Coordinador la coordinación y determinación de las transferencias económicas entre empresas sujetas a su coordinación",
+  "narrative": [],
+  "scholium": "Art. 72°-10 also charges the Coordinador with permanently monitoring competition and reporting indications of anticompetitive conduct to the Fiscalía Nacional Económica; Art. 72°-12 with coordinating international interconnections; Art. 72°-13 with research and innovation."
+ },
+ {
+  "id": "II.P7",
+  "part": "II",
+  "kind": "proposition",
+  "number": 7,
+  "ref": "Art. 72°-4",
+  "statement": "The Coordinador may define internal procedures setting its own rules, its communications with authorities, coordinados and the public, and the working methodologies and detailed requirements needed for its functions, all subject to the law, the regulation and the CNE's technical norms.",
+  "proof": "A body that coordinates (II.D1) needs working rules below the technical norms (II.A4). But the President holds the regulatory power (CPR:III.P4), and what lays down the essential bases of a legal order belongs to law (CPR:III.D4); so the procedures can only detail what those higher norms already contain. Q.E.D.",
+  "parent": [
+   "II.D1",
+   "II.A4",
+   "CPR:III.P4",
+   "CPR:III.D4"
+  ],
+  "source": "el Coordinador podrá definir procedimientos internos, los que estarán destinados a determinar las normas internas que rijan su actuar",
+  "narrative": []
+ },
+ {
+  "id": "II.P8",
+  "part": "II",
+  "kind": "proposition",
+  "number": 8,
+  "ref": "Art. 72°-5",
+  "statement": "To guarantee open access, the Coordinador authorizes third parties' connection to the transmission systems, instructing the measures that secure it, and determines with reasons the technical capacity available in dedicated transmission systems and authorizes its use.",
+  "proof": "Open access is one of the ends of coordination (II.A1), and the Coordinador is its executor (II.D1). A dedicated line is private property, but property bears what its social function requires (CPR:II.D2) and may be limited by law on that ground (CPR:II.P25), provided the limit does not reach its essence (CPR:II.P29). Opening only the spare capacity, determined with reasons, is the limit so drawn. Q.E.D.",
+  "parent": [
+   "II.D1",
+   "II.A1",
+   "CPR:II.D2",
+   "CPR:II.P25",
+   "CPR:II.P29"
+  ],
+  "source": "el Coordinador deberá autorizar la conexión a los sistemas de transmisión por parte de terceros",
+  "narrative": []
+ },
+ {
+  "id": "II.P9",
+  "part": "II",
+  "kind": "proposition",
+  "number": 9,
+  "ref": "Arts. 72°-6, 72°-7",
+  "statement": "Coordinados must put at the Coordinador's disposal the technical resources and infrastructure they have for ancillary services; if these are insufficient, the Coordinador instructs the mandatory implementation of what is needed. Ancillary services are procured by tenders or auctions, and directly only when markets are not competitive or the tender is void; new infrastructure is paid over its useful life by final users through a charge in the single charge (cargo único), and resources by the generators that withdraw energy for final users.",
+  "proof": "Security of service needs resources beyond what the market sells spontaneously. The coordinados are bound to coordination (II.P1) and to the Coordinador's instructions (II.P5), so the law may require them to make their resources available and, where lacking, to install them. Economic activity is free within the laws that regulate it (CPR:II.P22), and the owner's goods may be burdened only by law (CPR:II.P25), which is why competitive procurement comes first and every forced service is paid. Q.E.D.",
+  "parent": [
+   "II.P1",
+   "II.P5",
+   "CPR:II.P22",
+   "CPR:II.P25"
+  ],
+  "source": "el Coordinador deberá instruir la implementación obligatoria de los recursos o infraestructura necesaria.",
+  "narrative": [],
+  "scholium": "'Servicios complementarios' is defined in Art. 225 (Part I). The rule against double payment closes Art. 72°-7."
+ },
+ {
+  "id": "II.P10",
+  "part": "II",
+  "kind": "proposition",
+  "number": 10,
+  "ref": "Art. 72°-7",
+  "statement": "Ancillary services instructed directly are valued by an efficient-cost study carried out by the Coordinador, on bases approved by the CNE; the coordinados' discrepancies over the annual ancillary-services report and over the valuation go to the Expert Panel within ten days.",
+  "proof": "A forced service (II.P9) must be paid, and its price, unlike a tender's, is not set by competition; hence a cost study. Disputes over it are referred to a technical panel; but jurisdiction belongs exclusively to the courts established by law (CPR:IV.A1), and everyone has equal protection in the exercise of rights before a pre-established tribunal (CPR:II.P4), so the Panel's decision stands only as far as it is not a judgment withheld from the courts, and it cannot bar the action of protection (Art. 20) or, if the Panel is a tribunal, the Supreme Court's superintendence (Art. 82). Q.E.D.",
+  "parent": [
+   "II.P9",
+   "CPR:IV.A1",
+   "CPR:II.P4"
+  ],
+  "source": "Los servicios que deban ser prestados o instalados directamente serán valorizados mediante un estudio de costos eficientes",
+  "narrative": []
+ },
+ {
+  "id": "II.P11",
+  "part": "II",
+  "kind": "proposition",
+  "number": 11,
+  "ref": "Art. 72°-7",
+  "statement": "The CNE may fix by exempt resolution the maximum value of offers in ancillary-service tenders and auctions; for tenders that resolution may be reserved and stays hidden until the offers are opened.",
+  "proof": "Competitive procurement comes first (II.P9), and a ceiling known in advance would become everyone's bid; hence the secret ceiling. But the acts of State organs are public, and only a law of qualified quorum may make them reserved, on the grounds the Constitution names (CPR:I.P8). The reserve is temporary and ends at the opening. Q.E.D.",
+  "parent": [
+   "II.P9",
+   "CPR:I.P8"
+  ],
+  "source": "la que, en el caso de licitaciones, podrá tener el carácter de reservado y permanecerá oculto hasta la apertura de las ofertas",
+  "narrative": []
+ },
+ {
+  "id": "II.P12",
+  "part": "II",
+  "kind": "proposition",
+  "number": 12,
+  "ref": "Art. 72°-8",
+  "statement": "The Coordinador must keep public information systems with the main technical and economic features of the coordinated installations: their technical data, the expected and real operation, compliance with technical norms, the economic transfers, the main features of supply contracts (save their commercial and economic aspects), audits, the valuation of land-use rights, and its communications with coordinados not covered by legal secrecy; it answers for their completeness and accuracy.",
+  "proof": "The Coordinador (II.D1) gathers what the coordinados (II.D2) must tell it, and a system run by an organ that decides on others' goods should be visible, in the spirit of the publicity that governs public functions (CPR:I.P8). Private life and personal data are protected (CPR:II.P6), so the commercial terms of contracts and legally secret communications stay out. Q.E.D.",
+  "parent": [
+   "II.D1",
+   "II.D2",
+   "CPR:I.P8",
+   "CPR:II.P6"
+  ],
+  "source": "El Coordinador deberá implementar sistemas de información pública que contengan las principales características técnicas y económicas",
+  "narrative": []
+ },
+ {
+  "id": "II.P13",
+  "part": "II",
+  "kind": "proposition",
+  "number": 13,
+  "ref": "Art. 72°-9",
+  "statement": "If an audit of a transmission company's inventory shows that the information it gave differs substantially from the real installations, those installations are excluded entirely from the next tariff process, and the sums received in excess for up to five tariff periods are discounted, adjusted by CPI; non-substantial differences are only corrected, and discrepancies go to the Expert Panel.",
+  "proof": "The coordinados (II.D2) must inform truthfully (II.P4), and the transmission tariff is paid on the inventory they declare; overstating it takes users' money. Returning the excess with CPI restores what was not owed. Total exclusion goes further: it withholds a remuneration for real installations, a patrimonial right protected as property (CPR:II.P25), and does so as a consequence of a fault, which calls for the guarantees of a rational and just procedure (CPR:II.P4). Q.E.D.",
+  "parent": [
+   "II.D2",
+   "II.P4",
+   "CPR:II.P25",
+   "CPR:II.P4"
+  ],
+  "source": "las instalaciones respectivas serán excluidas íntegramente del siguiente proceso de tarificación",
+  "narrative": []
+ },
+ {
+  "id": "II.P13.C1",
+  "part": "II",
+  "kind": "corollary",
+  "number": 1,
+  "ref": "Art. 72°-9",
+  "statement": "Hence a company whose inventory differs substantially may file a voluntary compliance report with corrected inventories and remediation; if the Coordinador agrees, its installations are not excluded from the next tariff process, though the case still goes to the SEC for any sanction under Law 18.410 and the fines feed the Tariff Stabilization Fund.",
+  "proof": "Follows from II.P13: if exclusion answers unreliable data, data corrected voluntarily remove its ground, while the fault that preceded the correction can still be sanctioned.",
+  "parent": [
+   "II.P13"
+  ],
+  "source": "las empresas podrán presentar ante la Comisión un reporte voluntario de cumplimiento",
+  "narrative": [],
+  "scholium": "Added by Law 21.833 (D.O. 31.07.2026), the most recent amendment in the text. The rule that only land-use rights with a fully proven price and registered in the public system are valued (Art. 72°-9, second paragraph) bears on the servitudes Part III models."
+ },
+ {
+  "id": "II.P14",
+  "part": "II",
+  "kind": "proposition",
+  "number": 14,
+  "ref": "Art. 72°-14",
+  "statement": "Each coordinado is individually responsible for complying with the obligations of the law, the regulation, the CNE's technical norms, and the procedures, instructions and programmes the Coordinador establishes.",
+  "proof": "The coordinados are bound to coordination (II.P1), which runs through instructions and programmes (II.P5) and through the Coordinador's procedures (II.P7). Since the CDECs were abolished, no collective of companies stands between them, so each answers for itself. Q.E.D.",
+  "parent": [
+   "II.P1",
+   "II.P5",
+   "II.P7"
+  ],
+  "source": "Los coordinados serán responsables individualmente por el cumplimiento de las obligaciones",
+  "narrative": []
+ },
+ {
+  "id": "II.P15",
+  "part": "II",
+  "kind": "proposition",
+  "number": 15,
+  "ref": "Arts. 72°-2, 72°-16 to 72°-18; Law 18.410",
+  "statement": "Breaches of the duties of coordination (withholding or falsifying information, breaching the Coordinador's instructions, missing the notice and commissioning deadlines, operating outside performance standards) are sanctioned by the Superintendencia de Electricidad y Combustibles under Law 18.410.",
+  "proof": "The duty to inform (II.P4) and the individual responsibility of each coordinado (II.P14) would bind nobody without a sanction. The power to punish requires the conduct to be described in law (CPR:II.P5), the sanction must come out of a rational and just procedure (CPR:II.D3), and judgment belongs to the courts (CPR:IV.A1); so the SEC sanctions under a law, with the sanction open to judicial review. Q.E.D.",
+  "parent": [
+   "II.P4",
+   "II.P14",
+   "CPR:II.P5",
+   "CPR:II.D3",
+   "CPR:IV.A1"
+  ],
+  "source": "la entrega de información falsa, incompleta o manifiestamente errónea, o el incumplimiento a lo dispuesto en el presente artículo, serán sancionadas por la Superintendencia",
+  "narrative": [],
+  "scholium": "Law 18.410 (the SEC's organic law, with its sanctions and the reclamation before the Court of Appeals) is outside this text. The Constitutional Court has held that the principles of Art. 19 No. 3 apply, with nuances, to administrative sanctions (general knowledge, not verified against a source)."
+ },
+ {
+  "id": "II.P16",
+  "part": "II",
+  "kind": "proposition",
+  "number": 16,
+  "ref": "Art. 72°-16",
+  "statement": "The SEC supervises the Coordinador's and its councillors' compliance with the functions and obligations the law assigns them, and may order modifications and rectifications or apply sanctions.",
+  "proof": "The Coordinador holds public powers (II.D1) yet stands outside the Administration (II.A2); without an external check, nothing would hold it to its legal limits. No authority beyond those expressly conferred may be assumed (CPR:I.P7), and the SEC's oversight is the means by which those limits are enforced. Q.E.D.",
+  "parent": [
+   "II.D1",
+   "II.A2",
+   "CPR:I.P7"
+  ],
+  "source": "Le corresponderá a la Superintendencia la fiscalización del cumplimento de las funciones y obligaciones que la ley le asigna al Coordinador",
+  "narrative": []
+ },
+ {
+  "id": "II.P17",
+  "part": "II",
+  "kind": "proposition",
+  "number": 17,
+  "ref": "Art. 72°-17",
+  "statement": "New generation, storage and transmission installations must first be declared 'in construction' by the CNE, which grants it only to projects with sectoral permits, purchase orders, works schedule and the other requirements the regulation sets, and may revoke it for unjustified delays or significant changes; only declared installations authorized by the Coordinador to energize may start commissioning, and only those in operation take part in capacity transfers.",
+  "proof": "A new installation becomes a coordinado at commissioning (II.D3) and must then submit to coordination (II.P1); so the system must know in advance what is coming and in what state. Economic activity is free but is exercised respecting the laws that regulate it (CPR:II.P22), and this is such a regulation of the entry of a plant into an interconnected system. Q.E.D.",
+  "parent": [
+   "II.D3",
+   "II.P1",
+   "CPR:II.P22"
+  ],
+  "source": "Sólo podrán iniciar su puesta en servicio, aquellas instalaciones que hayan sido declaradas en construcción por la Comisión",
+  "narrative": []
+ },
+ {
+  "id": "II.P18",
+  "part": "II",
+  "kind": "proposition",
+  "number": 18,
+  "ref": "Art. 72°-18",
+  "statement": "The withdrawal, relevant modification, disconnection or cessation of generating units, storage and transmission installations must be notified at least 24 months (generation) or 36 months (transmission) in advance; for national, zonal and development-pole transmission it needs the CNE's prior authorization, which may deny it on the ground of the public-service character of the services those installations support, and may extend the notice periods up to twelve months for security.",
+  "proof": "The coordinados are bound to coordination (II.P1), and the security of service cannot be left to a unit's sudden exit. Economic activity is free within the laws that regulate it (CPR:II.P22), and property may bear limits from its social function (CPR:II.P25); but a law that limits a guarantee may not affect it in its essence (CPR:II.P29). Notice periods regulate exit; a refusal to let a transmission owner exit is the furthest the law goes. Q.E.D.",
+  "parent": [
+   "II.P1",
+   "CPR:II.P22",
+   "CPR:II.P25",
+   "CPR:II.P29"
+  ],
+  "source": "podrá negar el retiro, modificación o la desconexión o cese de operaciones basado en el carácter de servicio público",
+  "narrative": []
+ },
+ {
+  "id": "II.P19",
+  "part": "II",
+  "kind": "proposition",
+  "number": 19,
+  "ref": "Art. 72°-20",
+  "statement": "Every event or failure in installations not devoted to public distribution that leaves final users without supply, is not authorized, and falls outside the technical-norm standards gives rise, besides any sanction, to compensation: for regulated users, the energy not supplied valued at fifteen times the energy tariff; for free users, fifteen times the energy component of the average market price, unless their contracts contain special clauses. Per event, compensation is capped at 5% of the payer's prior-year revenues and 20,000 UTA (2,000 UTA for a company without a year of revenues).",
+  "proof": "Each coordinado answers individually for its compliance (II.P14), so a failure outside the standards falls on whoever caused it, and its cost to users is fixed in advance rather than litigated case by case; the compensation is paid out of the payer's patrimony, which the law may burden only within the guarantee of property (CPR:II.P25), here by a statutory proxy for damage with a cap. The law distinguishes users and payers by their regime and size, not arbitrarily (CPR:II.P3): regulated and free users are valued on their respective prices, and the cap is proportional to each payer's revenues. Q.E.D.",
+  "parent": [
+   "II.P14",
+   "CPR:II.P25",
+   "CPR:II.P3"
+  ],
+  "source": "la compensación corresponderá al equivalente de la energía no suministrada durante ese evento, valorizada a quince veces la tarifa de energía",
+  "narrative": [],
+  "scholium": "Compensation for failures in distribution itself is governed elsewhere (Art. 16 B of Law 18.410, not in this text)."
+ },
+ {
+  "id": "II.P20",
+  "part": "II",
+  "kind": "proposition",
+  "number": 20,
+  "ref": "Art. 72°-20",
+  "statement": "After the Coordinador's EAF, the SEC decides whether compensation is due and orders the users' suppliers to pay it in the next bill; once paid, it orders, through the Coordinador, the owners or operators of the installations where the failure occurred or spread to reimburse the suppliers in full and at once. Only after reimbursing may they claim before the SEC against the obligation, its amount or their share, without prejudice to judicial challenges and actions against those finally responsible.",
+  "proof": "Compensation is due by law (II.P19), and the EAF (II.D4) identifies whose installations failed. Paying users first protects them from the companies' dispute. But who caused a failure and how much is owed are questions of right, whose judgment belongs to the courts (CPR:IV.A1) after a rational and just procedure (CPR:II.D3); the law answers by keeping judicial challenges open and by recomputing the payments when they end. Q.E.D.",
+  "parent": [
+   "II.D4",
+   "II.P19",
+   "CPR:IV.A1",
+   "CPR:II.D3"
+  ],
+  "source": "instruirá a través del Coordinador a los propietarios o a quien opere las instalaciones donde se produjo la falla",
+  "narrative": []
+ },
+ {
+  "id": "II.P21",
+  "part": "II",
+  "kind": "proposition",
+  "number": 21,
+  "ref": "Art. 72°-21",
+  "statement": "In earthquakes or natural catastrophes the President, on a report of the Ministry of Energy, may issue an energy-emergency decree with the measures the authority deems conducive and necessary, chiefly to secure supply to regulated customers, including relaxing quality and security norms and ordering the best use of any coordinated installation, for the strictly necessary period and never beyond the emergency.",
+  "proof": "The coordinados are already bound to coordination (II.P1); a catastrophe calls for more. The Constitution allows the exercise of rights to be affected only in the states of exception (CPR:III.P10), among them the state of catastrophe the President declares (CPR:III.P12), where requisitions give a right to compensation (CPR:III.P14); outside them, the use of property may be limited only by law (CPR:II.P25). The decree follows the logic of a state of catastrophe (cause, strict necessity, temporal limit) without being one. Q.E.D.",
+  "parent": [
+   "II.P1",
+   "CPR:III.P10",
+   "CPR:III.P12",
+   "CPR:III.P14",
+   "CPR:II.P25"
+  ],
+  "source": "la flexibilización de las normas sobre calidad y seguridad de servicio establecidas en la normativa eléctrica vigente, y que se disponga el mejor uso de cualquier instalación coordinada",
+  "narrative": [],
+  "scholium": "CPR:III.P10 is itself flagged in the Constitution (Art. 39 vs the 'afectaciones' of Art. 32 No. 21). The decree does not require a declared state of catastrophe, and says nothing about compensation for the use of installations."
+ },
+ {
+  "id": "II.P22",
+  "part": "II",
+  "kind": "proposition",
+  "number": 22,
+  "ref": "Art. 124°",
+  "statement": "Mayors may order a concessionaire to put existing distribution lines underground, but the concessionaire may require a reimbursable contribution from the municipality for the net cost, and the order is conditional on its delivery; when the State or a municipality carries out works on streets or roads and orders the concessionaire to modify its installations, the cost falls on whoever ordered them.",
+  "proof": "The concessionaire serves the public (II.A3) on streets the public authority governs, so the authority may order its lines moved. But the lines are its property, which may be burdened only by law and without a loss not compensated (CPR:II.P25); hence whoever orders the change pays for it. Q.E.D.",
+  "parent": [
+   "II.A3",
+   "CPR:II.P25"
+  ],
+  "source": "El costo de estas modificaciones será de cargo del Estado o de la municipalidad u organismo que las haya dispuesto.",
+  "narrative": []
+ },
+ {
+  "id": "II.P23",
+  "part": "II",
+  "kind": "proposition",
+  "number": 23,
+  "ref": "Arts. 126°-129°",
+  "statement": "Electric companies may require reimbursable contributions (and, above 10 kW, a guarantee) from users who ask for service or more capacity, at maximum amounts the companies themselves set and publish; the contributions are repaid at their adjusted initial value plus interest, within fifteen years unless repaid in shares, in a form the company chooses, though the contributor may object when it would not mean a real reimbursement, the SEC deciding failing agreement; the company may charge nothing for the refund.",
+  "proof": "The duty to serve whoever asks (II.A3) would force the company to finance every expansion a user demands; the reimbursable contribution (II.D6) shifts that financing to the user without making it a gift. Because the user's money is property (CPR:II.P25), it must come back with its real value; because it is a compulsory charge imposed by law on access to a public service, it must not become an unequal or disproportionate burden (CPR:II.P21). Q.E.D.",
+  "parent": [
+   "II.D6",
+   "II.A3",
+   "CPR:II.P25",
+   "CPR:II.P21"
+  ],
+  "source": "oponerse a ella cuando la devolución propuesta por la empresa no le significare un reembolso real",
+  "narrative": []
+ },
+ {
+  "id": "II.P24",
+  "part": "II",
+  "kind": "proposition",
+  "number": 24,
+  "ref": "Arts. 131°-132°",
+  "statement": "Distribution concessionaires must at all times have supply for all their regulated customers, under contracts resulting from public tenders designed, coordinated and directed by the CNE at least five years ahead, for terms of up to twenty years, which may not include free customers; the tenders must respect non-arbitrary discrimination, transparency and strict adherence to the bases, and the offers' information is public.",
+  "proof": "The duty to serve whoever asks (II.A3) implies a duty to have energy to serve them. Buying it through tenders designed by a State organ makes that organ answer for not discriminating arbitrarily in economic matters (CPR:II.P23) and for the publicity of its acts (CPR:I.P8); hence the principles the law imposes and the publicity of the offers. Q.E.D.",
+  "parent": [
+   "II.A3",
+   "CPR:II.P23",
+   "CPR:I.P8"
+  ],
+  "source": "discriminación arbitraria, transparencia y estricta sujeción a las bases de licitación",
+  "narrative": [],
+  "scholium": "Arts. 131° bis-132° set the procedure: an annual CNE report on the tenders needed 'al menor costo de suministro', with observations and Expert Panel review of demand projections, and bases approved by exempt resolution, with a model supply contract. Art. 134° has the offers adjudicated to the most economic ones, the contract signed by public deed and registered at the SEC, and a price-review mechanism for substantial, non-transitory sector or tax changes (excluding general ones), with consumer associations allowed to take part. Art. 135° ter lets contracts with new projects postpone start (up to two years) or terminate early (up to three) for causes not attributable to the supplier."
+ },
+ {
+  "id": "II.P25",
+  "part": "II",
+  "kind": "proposition",
+  "number": 25,
+  "ref": "Art. 133°",
+  "statement": "The security and quality requirements set for each tender must be homogeneous and non-discriminatory among offerors, and no offeror may offer special qualities of service or include royalties or benefits additional to the supply.",
+  "proof": "Tenders must be adjudicated to the most economic offer under non-discriminatory bases (II.P24); offers can only be compared on price if they are for the same thing. Equality forbids arbitrary differences (CPR:II.P3), and a royalty or side benefit would introduce one that has nothing to do with supply. Q.E.D.",
+  "parent": [
+   "II.P24",
+   "CPR:II.P3"
+  ],
+  "source": "ofrecer calidades especiales de servicio, ni incluir regalías o beneficios adicionales al suministro",
+  "narrative": []
+ },
+ {
+  "id": "II.P26",
+  "part": "II",
+  "kind": "proposition",
+  "number": 26,
+  "ref": "Art. 133°",
+  "statement": "Distribution companies must ensure that customer service is given by a human being when the customer asks for it in telephone and electronic interactions; exclusively automated service is forbidden for queries, complaints and requests for information, human attention must be available within five minutes, breaches are sanctioned under Law 18.410, and the costs may not be passed on to customers.",
+  "proof": "A company bound to serve whoever asks (II.A3) owes them a hearing as well as energy. How it organizes customer service is part of an economic activity that is free within the laws that regulate it (CPR:II.P22), and a special burden on a sector may be set by law if it is not arbitrary (CPR:II.P23); this one rests on the public-service character of the activity. Q.E.D.",
+  "parent": [
+   "II.A3",
+   "CPR:II.P22",
+   "CPR:II.P23"
+  ],
+  "source": "Las empresas estarán obligadas a asegurar la disponibilidad de una atención personalizada dentro de un plazo máximo de cinco minutos",
+  "narrative": [],
+  "scholium": "Added by Law 21.806 (D.O. 05.02.2026) inside Art. 133°, an article about supply tenders, where it does not belong systematically. The bar on passing costs to customers sits uneasily with tariffs built on the costs of an efficient company (Part IV)."
+ },
+ {
+  "id": "II.P27",
+  "part": "II",
+  "kind": "proposition",
+  "number": 27,
+  "ref": "Art. 135°",
+  "statement": "In each supply tender the CNE fixes the maximum value of energy offers for each block in a separate administrative act of reserved character, hidden until the offers are opened, when it ceases to be reserved; the value must be grounded on estimates of efficient supply costs.",
+  "proof": "Supply tenders must find the most economic offer (II.P24), and the reasoning for a hidden ceiling in ancillary services (II.P11) applies here too. The acts of a State organ are public, and only a qualified-quorum law may make them reserved (CPR:I.P8). Q.E.D.",
+  "parent": [
+   "II.P24",
+   "II.P11",
+   "CPR:I.P8"
+  ],
+  "source": "en un acto administrativo separado de carácter reservado, que permanecerá oculto hasta la apertura de las ofertas",
+  "narrative": []
+ },
+ {
+  "id": "II.P28",
+  "part": "II",
+  "kind": "proposition",
+  "number": 28,
+  "ref": "Art. 135° quinquies",
+  "statement": "When a distributor's regulated consumption exceeds its contracted supply, the excess is withdrawn from all the generators of the system in proportion to their hourly physical injections, and paid at the higher of the node price and each plant's variable cost (plus the marginal-cost difference between buses); beyond 5% of regulated demand the excess is paid at the marginal cost of the withdrawal bus, and the CNE must call short-term tenders to end the situation as soon as possible.",
+  "proof": "Regulated customers must be supplied (II.P24) even when contracts fall short, and the generators are bound to the coordinated system (II.P1), whose dispatch already decides who injects. Their economic activity is free within the laws that regulate it (CPR:II.P22), and their energy is their property (CPR:II.P25); so the law distributes the forced sale among all of them and pays at least each plant's variable cost. Q.E.D.",
+  "parent": [
+   "II.P1",
+   "II.P24",
+   "CPR:II.P22",
+   "CPR:II.P25"
+  ],
+  "source": "sean realizados por todas las empresas de generación del respectivo sistema eléctrico, en función de las inyecciones físicas horarias de energía",
+  "narrative": [],
+  "scholium": "The same article sets a price-adjustment band (50%-70%) for short-term contracts, monitored by the Coordinador. Art. 135° quáter allows distributors to transfer contracted surpluses to one another."
+ },
+ {
+  "id": "II.P29",
+  "part": "II",
+  "kind": "proposition",
+  "number": 29,
+  "ref": "Art. 136°",
+  "statement": "Service extension in concession zones must be made within the deadlines the SEC sets, hearing the concessionaire; the SEC may compel compliance with a fine of at least five UTM per day of delay, and if the works are still not done the President may declare the concession forfeited (caducada) and transfer it to third parties under Arts. 43° ff.",
+  "proof": "A concession exists for the service it promises (II.A3); a concessionaire that will not extend it defeats the grant. But the concession is an incorporeal good protected as property, of which no one may be deprived except by a law of expropriation (CPR:II.P25), and a forfeiture is decided after a procedure that must give the guarantees of due process (CPR:II.P4). The law grounds forfeiture on the concessionaire's own breach after fines have failed. Q.E.D.",
+  "parent": [
+   "II.A3",
+   "CPR:II.P25",
+   "CPR:II.P4"
+  ],
+  "source": "el Presidente de la República podrá declarar caducada la concesión",
+  "narrative": [],
+  "scholium": "Art. 140° excludes forfeiture for duly proven acts of God or force majeure."
+ },
+ {
+  "id": "II.P30",
+  "part": "II",
+  "kind": "proposition",
+  "number": 30,
+  "ref": "Art. 139°",
+  "statement": "Breaches of the duty to keep installations safe are sanctioned with the fines the regulation establishes beforehand.",
+  "proof": "The safety duty (II.A6) needs a sanction. But no penalty may be established unless a law describes the conduct and fixes the penalty (CPR:II.P5), and the regulatory power executes the laws without replacing them (CPR:III.P4); so a fine whose amount the regulation sets rests on a law only for the conduct, not for the penalty. Q.E.D.",
+  "parent": [
+   "II.A6",
+   "CPR:II.P5",
+   "CPR:III.P4"
+  ],
+  "source": "Las infracciones a lo dispuesto en los incisos anteriores serán sancionadas con las multas que establezca previamente el reglamento",
+  "narrative": [],
+  "scholium": "The wording comes from DFL 1 of 1982 (Art. 82°). Law 18.410 (1985) later set the SEC's general scale of fines by law, which may have overtaken the reference to the regulation (general knowledge, not verified against a source)."
+ },
+ {
+  "id": "II.P31",
+  "part": "II",
+  "kind": "proposition",
+  "number": 31,
+  "ref": "Art. 139° bis",
+  "statement": "The service connection (empalme) and the meter are part of the distribution network and therefore the property and responsibility of the distribution concessionaire; the tariff decrees set how their remuneration enters the tariffs.",
+  "proof": "The duty to serve (II.A3) runs up to the customer's point of connection, so the equipment that makes that connection belongs to the network that serves. But meters and connections were paid for and owned by customers before this rule, and no one may be deprived of property except by a law of expropriation with compensation (CPR:II.P25), nor may a law affect a right in its essence (CPR:II.P29). Q.E.D.",
+  "parent": [
+   "II.A3",
+   "CPR:II.P25",
+   "CPR:II.P29"
+  ],
+  "source": "El empalme y el medidor son parte de la red de distribución y, por tanto, de propiedad y responsabilidad de la concesionaria",
+  "narrative": [],
+  "scholium": "Added by Law 21.076 (2018), passed after the controversy over the smart-meter rollout charged to customers (general knowledge, not verified against a source). The text gives no transitional rule for meters customers owned before."
+ },
+ {
+  "id": "II.P32",
+  "part": "II",
+  "kind": "proposition",
+  "number": 32,
+  "ref": "Art. 141°",
+  "statement": "A concessionaire may suspend supply for unpaid service only 45 days after the first unpaid bill falls due; the consumer may complain to the SEC by depositing the sum charged, both parties must obey the SEC's resolution without prejudice to the ordinary courts, and supply may not be suspended to the home of an electro-dependent person, nor to hospitals or prisons, though the concessionaire then has an executive action on a sworn statement before a notary of three or more unpaid months.",
+  "proof": "The duty to serve (II.A3) is a duty to serve those who pay, but cutting electricity can endanger life and physical integrity (CPR:II.P1), so for the electro-dependent, hospitals and prisons the creditor is left to the courts instead of the switch. Jurisdiction belongs to the courts (CPR:IV.A1) and every judgment rests on a rational and just procedure (CPR:II.D3), which is why the SEC's decision leaves the ordinary courts open. Q.E.D.",
+  "parent": [
+   "II.A3",
+   "CPR:II.P1",
+   "CPR:II.D3",
+   "CPR:IV.A1"
+  ],
+  "source": "suministro sólo después de haber transcurrido 45 días",
+  "narrative": [],
+  "scholium": "The electro-dependent exception was added by Law 21.304 (2021)."
+ },
+ {
+  "id": "II.P33",
+  "part": "II",
+  "kind": "proposition",
+  "number": 33,
+  "ref": "Art. 142°",
+  "statement": "If concessionaires change their supply systems on their own initiative, they must adapt at their own cost the motors and appliances their consumers use, or agree a compensation with them taking into account their condition; failing agreement, the SEC decides.",
+  "proof": "The concessionaire serves its consumers (II.A3) on the terms they connected under; a change of its own making that makes their appliances useless would take their property's value (CPR:II.P25), so it must adapt or compensate. Whoever is injured by an administrative decision may claim before the courts (CPR:III.P9), so the SEC's decision is not the last word. Q.E.D.",
+  "parent": [
+   "II.A3",
+   "CPR:II.P25",
+   "CPR:III.P9"
+  ],
+  "source": "por su cuenta a las nuevas condiciones los motores y aparatos que estuvieren utilizando sus consumidores",
+  "narrative": []
+ },
+ {
+  "id": "II.P34",
+  "part": "II",
+  "kind": "proposition",
+  "number": 34,
+  "ref": "Arts. 143°-145°",
+  "statement": "Each year distributors must commission, at their own cost and through registered firms, a representative survey in which their customers rate the service, and keep a continuity index; from the surveys, the index and direct complaints the SEC ranks all distribution concessionaires by quality, and may admonish, fine or even recommend the provisional-service measure of Art. 146° if a company's quality is repeatedly deficient.",
+  "proof": "Quality must meet the standards (II.A5), and breaches are sanctioned by the SEC (II.P15). Surveys and a public ranking make quality known before it becomes a breach. But a sanction for quality 'reiteradamente deficiente' must rest on a conduct described in law (CPR:II.P5), which here is described only by its result. Q.E.D.",
+  "parent": [
+   "II.A5",
+   "II.P15",
+   "CPR:II.P5"
+  ],
+  "source": "un ordenamiento de todas las empresas concesionarias de servicio público de distribución, atendiendo a la calidad de servicio entregado",
+  "narrative": []
+ },
+ {
+  "id": "II.P35",
+  "part": "II",
+  "kind": "proposition",
+  "number": 35,
+  "ref": "Art. 146°",
+  "statement": "If a public distribution service is run in an extremely deficient way, under rules the regulations set beforehand, the Minister of Energy may authorize the SEC to take the measures needed, at the concessionaire's expense, to secure the service provisionally; if within three months the concessionaire does not take the service back guaranteeing its continuity, the President may declare the concession forfeited and transfer it to third parties.",
+  "proof": "Repeatedly deficient quality is sanctioned (II.P34), and a concession whose service is not delivered may be forfeited (II.P29); between the two stands the provisional takeover. It interferes with the concessionaire's possession and administration of its goods, which only a law may limit (CPR:II.P25), and is the most intense limit in the Part short of forfeiture, which is why the essential-content clause bears on it (CPR:II.P29). Q.E.D.",
+  "parent": [
+   "II.P29",
+   "II.P34",
+   "CPR:II.P25",
+   "CPR:II.P29"
+  ],
+  "source": "el Ministro de Energía podrá autorizar a la Superintendencia para tomar las medidas necesarias a expensas del concesionario para asegurar provisionalmente el servicio",
+  "narrative": []
+ },
+ {
+  "id": "II.P36",
+  "part": "II",
+  "kind": "proposition",
+  "number": 36,
+  "ref": "Art. 146° bis",
+  "statement": "In every suit to terminate a supply contract between a generator and a distribution concessionaire for regulated customers, the SEC must become a party to provide what is needed to protect those customers' supply, and in any suit between the parties to such a contract the judge or arbitrator must notify the SEC and the CNE within 24 hours, which may then intervene at any stage.",
+  "proof": "Supply contracts exist to secure regulated customers (II.P24), who are not parties to them. The dispute still belongs to the court or arbitrator (CPR:IV.A1); the agencies enter only as parties, to put the customers' interest before the judge. Q.E.D.",
+  "parent": [
+   "II.P24",
+   "CPR:IV.A1"
+  ],
+  "source": "Superintendencia deberá hacerse parte en los mismos, con el objeto de aportar todos los antecedentes necesarios",
+  "narrative": []
+ },
+ {
+  "id": "II.P37",
+  "part": "II",
+  "kind": "proposition",
+  "number": 37,
+  "ref": "Art. 146° ter",
+  "statement": "In the liquidation of a generation, transmission or distribution company, if the court, on the SEC's and CNE's report, finds that the objectives of coordination or the sufficiency of a system are compromised, the liquidation order provides for the definitive continuation of the business under a provisional administrator; secured creditors' separate enforcement against the assets so continued is suspended, and the assets must be sold as an economic unit within eighteen months, on bases the SEC and the CNE draw up.",
+  "proof": "The ends of coordination (II.A1) outlast any single company, so its insolvency may not interrupt the service. The decision stays with the bankruptcy court (CPR:IV.A1). But the secured creditors' liens are property (CPR:II.P25), and suspending their separate enforcement must not reach the essence of the security, which is to be paid from the asset (CPR:II.P29); hence the sale as a unit within a fixed term, whose proceeds still answer to them. Q.E.D.",
+  "parent": [
+   "II.A1",
+   "CPR:II.P25",
+   "CPR:II.P29",
+   "CPR:IV.A1"
+  ],
+  "source": "se suspenderá el derecho de los acreedores hipotecarios, prendarios y retencionarios para iniciar o proseguir en forma separada",
+  "narrative": []
+ },
+ {
+  "id": "II.P38",
+  "part": "II",
+  "kind": "proposition",
+  "number": 38,
+  "ref": "Art. 212°-2",
+  "statement": "The principle of transparency applies to the Coordinador: it must keep on its website, updated at least monthly, its legal framework, structure, functions, financial statements, board, staff, every remuneration of its councillors and executive director, and an annual public account; it must deliver any information requested, save legal or constitutional grounds of secrecy or where publicity would affect its functions or the rights of persons, especially private life and commercial or economic rights; refusals must be written and reasoned, and the Consejo para la Transparencia sanctions breaches.",
+  "proof": "The Coordinador is outside the Administration (II.A2), so Art. 8 does not reach it of its own force; but its system information is already public (II.P12), and the reasons for publicity in public functions (CPR:I.P8) apply to a body that exercises them. Hence the law extends to it the active and passive transparency of State organs, with grounds of reserve modelled on theirs. Q.E.D.",
+  "parent": [
+   "II.A2",
+   "II.P12",
+   "CPR:I.P8"
+  ],
+  "source": "El principio de transparencia es aplicable al Coordinador, de modo que deberá mantener a disposición permanente del público",
+  "narrative": []
+ },
+ {
+  "id": "II.P39",
+  "part": "II",
+  "kind": "proposition",
+  "number": 39,
+  "ref": "Arts. 212°-3, 212°-5, 212°-7, 212°-8",
+  "statement": "The Coordinador is directed by a Board of five councillors, elected separately (the President of the Board too) in public and open processes by a Special Nominations Committee (the CNE's Executive Secretary, a councillor of the Alta Dirección Pública council, the President of the Expert Panel and the President of the Competition Tribunal, deciding by three of four), from candidates proposed by recruitment firms; they serve five years, may be re-elected once, are renewed partially every three years, and may be removed by the Committee, at the SEC's request, for abandonment, manifest negligence or certain convictions. The Board appoints and removes the Executive Director by four votes; its staff are governed by the Labour Code and are public employees only for the crime of bribery (Art. 260 of the Penal Code).",
+  "proof": "An independent body (II.D1) outside the Administration (II.A2) cannot be appointed by the President's free will without ceasing to be independent, nor by the companies it coordinates without ceasing to be impartial; hence a committee of officials from several distinct institutions, a public contest, fixed terms and removal only for cause. Q.E.D.",
+  "parent": [
+   "II.D1",
+   "II.A2"
+  ],
+  "source": "serán elegidos, separadamente, en procesos públicos y abiertos, por el Comité Especial de Nominaciones",
+  "narrative": [],
+  "scholium": "The Executive Director who believes a Board resolution unlawful must object in writing; if the Board repeats it in the same form he must execute it and is exempt from liability (Art. 212°-8), a private-law echo of the Comptroller's insistence procedure. The Board's sessions need four of five members, and its resolutions a majority."
+ },
+ {
+  "id": "II.P40",
+  "part": "II",
+  "kind": "proposition",
+  "number": 40,
+  "ref": "Art. 212°-6",
+  "statement": "The office of councillor is full-time and incompatible with any paid post in the public or private sector (save unpaid non-profit work and up to twelve hours a week of teaching not financed by coordinados), and with holding shares or rights in any entity subject to coordination or its group; the incompatibilities last six months after leaving office, and breaches are sanctioned by the SEC and may justify removal.",
+  "proof": "Councillors decide on the operation and payments of the coordinados (II.P39); an interest in any of them would bend those decisions. Probity is the principle that binds the holders of public functions (CPR:I.D5), and the law extends it to those who exercise them from outside the State. Q.E.D.",
+  "parent": [
+   "II.P39",
+   "CPR:I.D5"
+  ],
+  "source": "la condición de tenedor, poseedor o propietario de acciones o derechos, por sí o a través de terceros, de una persona jurídica sujeta a la coordinación del Coordinador",
+  "narrative": []
+ },
+ {
+  "id": "II.P41",
+  "part": "II",
+  "kind": "proposition",
+  "number": 41,
+  "ref": "Art. 212°-9",
+  "statement": "The Coordinador's breaches of the regulations in the exercise of its functions give rise to damages under the general rules; councillors are personally responsible for their acts and decisions, but the Coordinador answers civilly for them (save crimes) with recourse against them, must defend them in court even after they leave office, and the SEC may fine them up to 30 UTA per breach; the Board's minutes, with the dissenting votes, are public.",
+  "proof": "A body with binding powers (II.P39) must answer for the harm its breaches cause. The Constitution gives anyone injured by the Administration a claim before the courts (CPR:III.P9), but the Coordinador is not the Administration (II.A2); so the law sends its liability to the general rules of civil law. The publicity of the minutes (in the spirit of CPR:I.P8) makes each councillor's vote, and so his liability, known. Q.E.D.",
+  "parent": [
+   "II.A2",
+   "II.P39",
+   "CPR:III.P9",
+   "CPR:I.P8"
+  ],
+  "source": "Las infracciones a la normativa vigente en que incurra el Coordinador en el ejercicio de sus funciones darán lugar a las indemnizaciones de perjuicios correspondientes, según las reglas generales.",
+  "narrative": []
+ },
+ {
+  "id": "II.P42",
+  "part": "II",
+  "kind": "proposition",
+  "number": 42,
+  "ref": "Arts. 212°-11, 212°-12",
+  "statement": "The Coordinador is financed by an annual budget, with a work plan and management indicators, that the CNE must approve before it is executed and may require to be modified; it must report its execution in an audited report, may obtain credit or subsidies only with the CNE's approval, and its assets devoted to its functions are unseizable.",
+  "proof": "A body with its own patrimony outside the Administration (II.A2) is not funded through the Budget Law; but it exercises a public function (II.D1) at users' expense, so someone must control what it spends. The law gives that control to the CNE. Q.E.D.",
+  "parent": [
+   "II.D1",
+   "II.A2"
+  ],
+  "source": "El financiamiento del Coordinador se establecerá a través de un presupuesto anual, el que deberá ser aprobado por la Comisión en forma previa a su ejecución",
+  "narrative": [],
+  "scholium": "Internal tension: the Coordinador is 'independent' (Art. 212°-1), yet the CNE, an organ of the Administration under the President, approves its budget and its modifications 'necesariamente deberán ser incorporadas'. Independence is thus from the companies more than from the Government."
+ },
+ {
+  "id": "II.P43",
+  "part": "II",
+  "kind": "proposition",
+  "number": 43,
+  "ref": "Art. 212°-13",
+  "statement": "The public-service charge is fixed each year by the CNE by exempt resolution, as the sum of the budgets of the Coordinador, the Expert Panel and the corridor study divided by the projected energy to be billed; distributors and suppliers collect it in the bills and pass it monthly to the Coordinador, which shares it out in proportion to the budgets.",
+  "proof": "The Coordinador's approved budget (II.P42) must be paid by someone, and the law makes all final users pay it through the public-service charge (II.D5), in proportion to the energy they consume. A compulsory payment imposed by law on everyone must respect the equal distribution of public burdens and, if it is a tax, the rule that taxes enter the general patrimony of the Nation (CPR:II.P21). Q.E.D.",
+  "parent": [
+   "II.D5",
+   "II.P42",
+   "CPR:II.P21"
+  ],
+  "source": "el que será fijado anualmente por la Comisión, mediante resolución exenta",
+  "narrative": []
+ },
+ {
+  "id": "II.P44",
+  "part": "II",
+  "kind": "proposition",
+  "number": 44,
+  "ref": "Arts. 212°-13, 212°-14",
+  "statement": "Within the public-service charge there is an additional payment, until 2032 at the latest, by consumption tranches (exempt up to 350 kWh a month; up to 0.8, 1.8, 2.5 and 2.8 pesos per kWh above), adjusted by CPI and suspended while the fund holds the equivalent of USD 500 million, which finances the Tariff Stabilization Fund (FET). The FET, administered by the Treasury until 2035, stabilizes regulated tariffs, pays the balances owed under Laws 21.185, 21.472 and 21.667 and the debt with electric companies from the 2020-2026 reliquidations, and funds a transitory residential subsidy; it reports monthly and is externally audited.",
+  "proof": "The public-service charge (II.P43) is a vehicle already collected from every user, so the law loads it with a further purpose. Payments rising by tranche and exempting the smallest consumers distinguish by capacity to pay, not arbitrarily (CPR:II.P3). But a compulsory, graduated payment administered by the Treasury and spent on subsidies and on the State's tariff debts looks like a tax, and taxes must be equal and proportionate, may not be earmarked (CPR:II.P21), and are matters of the President's exclusive initiative (CPR:III.P27). Q.E.D.",
+  "parent": [
+   "II.P43",
+   "CPR:II.P21",
+   "CPR:III.P27",
+   "CPR:II.P3"
+  ],
+  "source": "se considerará un pago adicional máximo, cuya duración no podrá extenderse más allá del año 2032, que tendrá por objeto financiar el Fondo de Estabilización de Tarifas",
+  "narrative": [],
+  "scholium": "The FET (Law 21.472 of 2022, amended by Laws 21.667 of 2024 and 21.833 of 2026) belongs to the tariff-stabilization saga that began with Law 21.185 (2019). Its purposes and priorities were rewritten in 2026."
+ },
+ {
+  "id": "II.P45",
+  "part": "II",
+  "kind": "proposition",
+  "number": 45,
+  "ref": "Títulos II bis, IV, VI bis",
+  "statement": "The electric system is a public service carried on by private owners: they keep their property and their freedom to invest, but they operate under the binding coordination of an independent body that is not the State, they owe supply to whoever asks, and they answer to the SEC; the users pay for the coordination itself.",
+  "proof": "The coordinados are bound to coordination (II.P1) through binding instructions (II.P5) and are sanctioned for breaching them (II.P15); distributors must serve whoever asks (II.A3); and the users finance the coordination (II.P43). The economic activity stays private, for persons may carry on any economic activity within the laws that regulate it (CPR:II.P22), while its ends are those of the common good the State must promote (CPR:I.P1). Q.E.D.",
+  "parent": [
+   "II.A3",
+   "II.P1",
+   "II.P5",
+   "II.P15",
+   "II.P43",
+   "CPR:II.P22",
+   "CPR:I.P1"
+  ],
+  "source": "Coordinador deberá exigir a los coordinados el cumplimiento de la normativa técnica",
+  "narrative": []
+ }
+]

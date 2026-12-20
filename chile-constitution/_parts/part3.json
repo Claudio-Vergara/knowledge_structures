@@ -1,0 +1,673 @@
+[
+ {
+  "id": "III.D1",
+  "part": "III",
+  "kind": "definition",
+  "number": 1,
+  "ref": "Art. 24",
+  "statement": "By the President of the Republic, I mean the Head of State, to whom the government and the administration of the State belong.",
+  "proof": null,
+  "parent": null,
+  "source": "El Gobierno y la administración del Estado corresponden al Presidente de la República, quien es el Jefe del Estado.",
+  "narrative": []
+ },
+ {
+  "id": "III.D2",
+  "part": "III",
+  "kind": "definition",
+  "number": 2,
+  "ref": "Art. 33",
+  "statement": "By Ministers of State, I mean the direct and immediate collaborators of the President in governing and administering the State.",
+  "proof": null,
+  "parent": null,
+  "source": "Los Ministros de Estado son los colaboradores directos e inmediatos del Presidente de la República en el gobierno y administración del Estado.",
+  "narrative": []
+ },
+ {
+  "id": "III.D3",
+  "part": "III",
+  "kind": "definition",
+  "number": 3,
+  "ref": "Art. 46",
+  "statement": "By the National Congress, I mean the legislature of two branches, the Chamber of Deputies and the Senate.",
+  "proof": null,
+  "parent": null,
+  "source": "El Congreso Nacional se compone de dos ramas: la Cámara de Diputados y el Senado.",
+  "narrative": []
+ },
+ {
+  "id": "III.D4",
+  "part": "III",
+  "kind": "definition",
+  "number": 4,
+  "ref": "Art. 63 No. 20",
+  "statement": "By the domain of law, I mean the closed list of matters that only a law may regulate, ending with every general and binding norm that lays down the essential bases of a legal order.",
+  "proof": null,
+  "parent": null,
+  "source": "Toda otra norma de carácter general y obligatorio que estatuya las bases esenciales de un ordenamiento jurídico.",
+  "narrative": []
+ },
+ {
+  "id": "III.D5",
+  "part": "III",
+  "kind": "definition",
+  "number": 5,
+  "ref": "Art. 66",
+  "statement": "By the quorum classes of law, I mean the grades of majority the Constitution requires: four-sevenths for laws interpreting the Constitution, an absolute majority of members in office for constitutional organic laws and laws of qualified quorum, and a majority of those present for ordinary laws.",
+  "proof": null,
+  "parent": null,
+  "source": "Las normas legales a las cuales la Constitución confiere el carácter de ley orgánica constitucional y las leyes de quórum calificado se establecerán, modificarán o derogarán por la mayoría absoluta de los diputados y senadores en ejercicio.",
+  "narrative": [],
+  "scholium": "Constitutional organic laws required four-sevenths until Law 21.535 (D.O. 27.01.2023) lowered them to an absolute majority, the same as laws of qualified quorum. Only interpretive laws still require four-sevenths."
+ },
+ {
+  "id": "III.D6",
+  "part": "III",
+  "kind": "definition",
+  "number": 6,
+  "ref": "Art. 39",
+  "statement": "By constitutional states of exception, I mean the situations (external or internal war, internal commotion, emergency and public calamity) in which the exercise of rights may be affected, when they gravely disturb the normal working of the State's institutions.",
+  "proof": null,
+  "parent": null,
+  "source": "guerra externa o interna, conmoción interior, emergencia y calamidad pública",
+  "narrative": []
+ },
+ {
+  "id": "III.D7",
+  "part": "III",
+  "kind": "definition",
+  "number": 7,
+  "ref": "Art. 64",
+  "statement": "By a decree with force of law (DFL), I mean a provision the President issues on a matter within the domain of law, under a delegation from Congress lasting no more than one year.",
+  "proof": null,
+  "parent": null,
+  "source": "disposiciones con fuerza de ley durante un plazo no superior a un año sobre materias que correspondan al dominio de la ley",
+  "narrative": []
+ },
+ {
+  "id": "III.A1",
+  "part": "III",
+  "kind": "axiom",
+  "number": 1,
+  "ref": "Art. 46",
+  "statement": "Both branches of Congress take part in making the laws.",
+  "proof": null,
+  "parent": null,
+  "source": "Ambas concurren a la formación de las leyes en conformidad a esta Constitución",
+  "narrative": []
+ },
+ {
+  "id": "III.P1",
+  "part": "III",
+  "kind": "proposition",
+  "number": 1,
+  "ref": "Art. 26",
+  "statement": "The President is elected by direct vote and by an absolute majority of valid votes; if no candidate obtains it, a runoff is held between the two highest.",
+  "proof": "The President holds the government of the State (III.D1), and sovereignty is exercised through periodic elections (I.P4) in which suffrage is equal (I.P13). An office that speaks for the whole Nation must rest on more than half of it, hence the absolute majority and, failing it, the runoff. Q.E.D.",
+  "parent": [
+   "III.D1",
+   "I.P4",
+   "I.P13"
+  ],
+  "source": "El Presidente será elegido en votación directa y por mayoría absoluta de los sufragios válidamente emitidos.",
+  "narrative": []
+ },
+ {
+  "id": "III.P2",
+  "part": "III",
+  "kind": "proposition",
+  "number": 2,
+  "ref": "Art. 25",
+  "statement": "The President serves a four-year term and cannot be re-elected for the next period.",
+  "proof": "In a democratic republic (I.A4) power is temporary. Since the presidency concentrates government and administration (III.D1), the Constitution guards against its perpetuation by barring immediate re-election. Q.E.D.",
+  "parent": [
+   "III.D1",
+   "I.A4"
+  ],
+  "source": "no podrá ser reelegido para el período siguiente",
+  "narrative": [],
+  "scholium": "The term was eight years in the original 1980 text, six after 1994, and four, without immediate re-election, since the 2005 reform."
+ },
+ {
+  "id": "III.P3",
+  "part": "III",
+  "kind": "proposition",
+  "number": 3,
+  "ref": "Art. 24",
+  "statement": "The President's authority extends to everything that aims to preserve public order at home and the external security of the Republic, in accordance with the Constitution and the laws.",
+  "proof": "The State has the duty to safeguard national security and protect the population (I.P3). The government of the State belongs to the President (III.D1), so that duty falls to the President, but always under the Constitution (I.P6). Q.E.D.",
+  "parent": [
+   "III.D1",
+   "I.P3",
+   "I.P6"
+  ],
+  "source": "Su autoridad se extiende a todo cuanto tiene por objeto la conservación del orden público en el interior y la seguridad externa de la República",
+  "narrative": []
+ },
+ {
+  "id": "III.P4",
+  "part": "III",
+  "kind": "proposition",
+  "number": 4,
+  "ref": "Art. 32 No. 6",
+  "statement": "The President holds the regulatory power over all matters not within the domain of law, besides issuing the regulations needed to execute the laws.",
+  "proof": "The law reaches only the matters listed (III.D4). Whatever lies outside that list still needs rules, and the organ that governs and administers the State (III.D1) is the one to issue them. Q.E.D.",
+  "parent": [
+   "III.D1",
+   "III.D4"
+  ],
+  "source": "Ejercer la potestad reglamentaria en todas aquellas materias que no sean propias del dominio legal",
+  "narrative": [],
+  "scholium": "This 'autonomous' regulatory power, together with the closed list of Art. 63, is the 1980 Constitution's inversion of the classical model: the law is the exception, the decree the residual rule."
+ },
+ {
+  "id": "III.P5",
+  "part": "III",
+  "kind": "proposition",
+  "number": 5,
+  "ref": "Art. 32 No. 7",
+  "statement": "The President appoints and removes at will the Ministers of State, under-secretaries and presidential delegates, who remain in office while they keep the President's confidence.",
+  "proof": "Ministers are the President's direct collaborators (III.D2) in the government that belongs to the President (III.D1). A collaborator imposed from outside would divide that government. Hence their tenure depends on the President's confidence alone. Q.E.D.",
+  "parent": [
+   "III.D1",
+   "III.D2"
+  ],
+  "source": "Nombrar y remover a su voluntad a los ministros de Estado",
+  "narrative": []
+ },
+ {
+  "id": "III.P6",
+  "part": "III",
+  "kind": "proposition",
+  "number": 6,
+  "ref": "Art. 35",
+  "statement": "The President's regulations and decrees must be signed by the respective Minister and are not to be obeyed without that essential requirement.",
+  "proof": "An organ acts validly only in the form the law prescribes (I.D4). The Minister collaborates in every act of government (III.D2), and the countersignature is the prescribed form of that collaboration. Q.E.D.",
+  "parent": [
+   "III.D2",
+   "I.D4"
+  ],
+  "source": "deberán firmarse por el Ministro respectivo y no serán obedecidos sin este esencial requisito",
+  "narrative": []
+ },
+ {
+  "id": "III.P6.C1",
+  "part": "III",
+  "kind": "corollary",
+  "number": 1,
+  "ref": "Art. 36",
+  "statement": "Hence Ministers are individually responsible for the acts they sign and jointly responsible for those they agree with other Ministers.",
+  "proof": "Follows from III.P6: whoever must sign for an act to bind answers for it.",
+  "parent": [
+   "III.P6"
+  ],
+  "source": "Los Ministros serán responsables individualmente de los actos que firmaren y solidariamente de los que suscribieren o acordaren con los otros Ministros.",
+  "narrative": []
+ },
+ {
+  "id": "III.P7",
+  "part": "III",
+  "kind": "proposition",
+  "number": 7,
+  "ref": "Art. 32 No. 15",
+  "statement": "The President conducts foreign relations and negotiations, and concludes, signs and ratifies the treaties the President judges convenient, which must be submitted to Congress for approval.",
+  "proof": "As Head of State (III.D1) the President represents the Republic abroad, and the President's authority covers its external security (III.P3). Hence foreign relations are a presidential function. Q.E.D.",
+  "parent": [
+   "III.D1",
+   "III.P3"
+  ],
+  "source": "concluir, firmar y ratificar los tratados que estime convenientes para los intereses del país",
+  "narrative": []
+ },
+ {
+  "id": "III.P8",
+  "part": "III",
+  "kind": "proposition",
+  "number": 8,
+  "ref": "Art. 54 No. 1",
+  "statement": "Congress approves or rejects, before ratification, the international treaties the President submits, with the quorum their subject matter requires, following the steps of a law.",
+  "proof": "A treaty binds the Republic and, through Art. 5, can bound the exercise of sovereignty itself (I.P5). It cannot therefore be the President's act alone (III.P7): it must pass Congress with the quorum the corresponding law would need (III.D5). Q.E.D.",
+  "parent": [
+   "III.P7",
+   "III.D5",
+   "I.P5"
+  ],
+  "source": "Aprobar o desechar los tratados internacionales que le presentare el Presidente de la República antes de su ratificación.",
+  "narrative": []
+ },
+ {
+  "id": "III.P9",
+  "part": "III",
+  "kind": "proposition",
+  "number": 9,
+  "ref": "Art. 38",
+  "statement": "A constitutional organic law sets the basic organization of the Public Administration and guarantees an administrative career, and any person injured in their rights by the Administration may claim before the courts.",
+  "proof": "The Administration belongs to the President (III.D1) but serves equal participation in national life (I.P3), hence equal access to its posts. And since it may act only within its competence (I.P7), whoever it injures must have a judge to say so. Q.E.D.",
+  "parent": [
+   "III.D1",
+   "I.P3",
+   "I.P7"
+  ],
+  "source": "Cualquier persona que sea lesionada en sus derechos por la Administración del Estado, de sus organismos o de las municipalidades, podrá reclamar ante los tribunales que determine la ley",
+  "narrative": []
+ },
+ {
+  "id": "III.P10",
+  "part": "III",
+  "kind": "proposition",
+  "number": 10,
+  "ref": "Art. 39",
+  "statement": "The exercise of the rights and guarantees the Constitution secures may be affected only in the listed situations of exception.",
+  "proof": "Rights bound the exercise of sovereignty (I.P5), and no authority may invoke extraordinary circumstances to claim powers not conferred (I.P7). Hence the only lawful way to affect rights is through the exceptions the Constitution itself names (III.D6). Q.E.D.",
+  "parent": [
+   "III.D6",
+   "I.P5",
+   "I.P7"
+  ],
+  "source": "El ejercicio de los derechos y garantías que la Constitución asegura a todas las personas sólo puede ser afectado bajo las siguientes situaciones de excepción",
+  "narrative": []
+ },
+ {
+  "id": "III.P11",
+  "part": "III",
+  "kind": "proposition",
+  "number": 11,
+  "ref": "Art. 40",
+  "statement": "The states of assembly (external war) and of siege (internal war or grave commotion) are declared by the President with the agreement of Congress, which must accept or reject within five days without amending; its silence is approval.",
+  "proof": "The President keeps public order and external security (III.P3), so the President declares. But these states allow the gravest restrictions of rights (III.P10), so the representatives of the Nation (III.D3) must concur. Q.E.D.",
+  "parent": [
+   "III.P10",
+   "III.P3",
+   "III.D3"
+  ],
+  "source": "lo declarará el Presidente de la República, con acuerdo del Congreso Nacional",
+  "narrative": []
+ },
+ {
+  "id": "III.P12",
+  "part": "III",
+  "kind": "proposition",
+  "number": 12,
+  "ref": "Arts. 41–42",
+  "statement": "The states of catastrophe (public calamity) and emergency (grave disturbance of public order) are declared by the President alone, for limited periods, and their extension beyond those limits requires the agreement of Congress.",
+  "proof": "These states permit only milder restrictions (III.P10) and must answer to events at once, which is the President's charge (III.P3). Their brevity, and Congress's say over their prolongation, keeps them exceptional. Q.E.D.",
+  "parent": [
+   "III.P10",
+   "III.P3"
+  ],
+  "source": "El estado de emergencia no podrá extenderse por más de quince días",
+  "narrative": []
+ },
+ {
+  "id": "III.P13",
+  "part": "III",
+  "kind": "proposition",
+  "number": 13,
+  "ref": "Art. 44",
+  "statement": "The measures adopted under a state of exception are limited to what is strictly necessary to restore constitutional normality, cannot affect the competences of constitutional organs, and can never outlast the state itself.",
+  "proof": "A state of exception is permitted only to protect the institutional order (III.P10), which every organ must guarantee (I.P6). A measure that outlived the exception, or that displaced an organ, would destroy what it is meant to restore. Q.E.D.",
+  "parent": [
+   "III.P10",
+   "I.P6"
+  ],
+  "source": "Las medidas que se adopten durante los estados de excepción no podrán, bajo ninguna circunstancia, prolongarse más allá de la vigencia de los mismos.",
+  "narrative": []
+ },
+ {
+  "id": "III.P14",
+  "part": "III",
+  "kind": "proposition",
+  "number": 14,
+  "ref": "Art. 45",
+  "statement": "Courts may not assess the grounds or facts invoked to declare a state of exception, but recourse to the courts always remains against particular measures that affect constitutional rights, and requisitions give a right to compensation.",
+  "proof": "The declaration is a political judgment of President and Congress, but each measure is confined to what is strictly necessary (III.P13) and must respect the essential rights that bound all power (I.P5). Hence the judge reviews the measure, not the declaration. Q.E.D.",
+  "parent": [
+   "III.P13",
+   "I.P5"
+  ],
+  "source": "respecto de las medidas particulares que afecten derechos constitucionales, siempre existirá la garantía de recurrir ante las autoridades judiciales",
+  "narrative": []
+ },
+ {
+  "id": "III.P15",
+  "part": "III",
+  "kind": "proposition",
+  "number": 15,
+  "ref": "Art. 32 No. 21",
+  "statement": "By founded supreme decree the President may entrust the Armed Forces with protecting the country's critical infrastructure for up to ninety days, extendable with the agreement of Congress, without suspending or restricting any constitutional right.",
+  "proof": "Protecting energy, water, transport and health installations serves public order (III.P3). But rights may be restricted only in the listed states of exception (III.P10), and this is not one of them. Hence the power is granted on condition that it restrict no right. Q.E.D.",
+  "parent": [
+   "III.P3",
+   "III.P10"
+  ],
+  "source": "El ejercicio de esta atribución no implicará la suspensión, restricción o limitación de los derechos y garantías consagrados en esta Constitución",
+  "narrative": [],
+  "scholium": "A recent addition (2023). It creates a use of the Armed Forces in internal order outside the states of exception, which is why the text insists so heavily that rights remain untouched."
+ },
+ {
+  "id": "III.P16",
+  "part": "III",
+  "kind": "proposition",
+  "number": 16,
+  "ref": "Arts. 47–48",
+  "statement": "The Chamber of Deputies is elected by direct vote in electoral districts and is renewed entirely every four years.",
+  "proof": "Congress is one of the authorities through which sovereignty is exercised (III.D3, I.P4). Equal suffrage (I.P13) through a periodic, complete renewal keeps the Chamber closest to the people. Q.E.D.",
+  "parent": [
+   "III.D3",
+   "I.P4",
+   "I.P13"
+  ],
+  "source": "La Cámara de Diputados se renovará en su totalidad cada cuatro años.",
+  "narrative": []
+ },
+ {
+  "id": "III.P17",
+  "part": "III",
+  "kind": "proposition",
+  "number": 17,
+  "ref": "Art. 49",
+  "statement": "The Senate is elected by direct vote in senatorial constituencies based on the regions, each region forming at least one; senators serve eight years and are renewed alternately every four.",
+  "proof": "Congress exercises sovereignty for the people (III.D3, I.P4); the Senate adds the territorial dimension the Constitution promotes through regionalization (I.P11), and staggered terms give it continuity. Q.E.D.",
+  "parent": [
+   "III.D3",
+   "I.P4",
+   "I.P11"
+  ],
+  "source": "circunscripciones senatoriales, en consideración a las regiones del país",
+  "narrative": [],
+  "scholium": "The original text included designated and life senators (former Presidents, ex-commanders-in-chief and others); the 2005 reform (Law 20.050) abolished them, making the Senate wholly elected."
+ },
+ {
+  "id": "III.P18",
+  "part": "III",
+  "kind": "proposition",
+  "number": 18,
+  "ref": "Art. 52 No. 1",
+  "statement": "Overseeing the acts of the Government belongs exclusively to the Chamber of Deputies, through resolutions, requests for information, the summoning of Ministers and investigative commissions.",
+  "proof": "The Government is the President's, and its Ministers serve at the President's pleasure (III.P5), so some organ of the people must watch it; publicity (I.P8) gives that watch its material. The Constitution assigns it to the branch closest to the voters (III.D3). Q.E.D.",
+  "parent": [
+   "III.D3",
+   "III.P5",
+   "I.P8"
+  ],
+  "source": "Fiscalizar los actos del Gobierno.",
+  "narrative": []
+ },
+ {
+  "id": "III.P18.C1",
+  "part": "III",
+  "kind": "corollary",
+  "number": 1,
+  "ref": "Art. 52 No. 1(a)",
+  "statement": "Hence the Chamber's resolutions, observations and requests for information never affect the political responsibility of the Ministers.",
+  "proof": "Follows from III.P18, since oversight informs but the Ministers' tenure stays with the President.",
+  "parent": [
+   "III.P18"
+  ],
+  "source": "En ningún caso los acuerdos, observaciones o solicitudes de antecedentes afectarán la responsabilidad política de los Ministros de Estado",
+  "narrative": []
+ },
+ {
+  "id": "III.P18.C2",
+  "part": "III",
+  "kind": "corollary",
+  "number": 2,
+  "ref": "Art. 53",
+  "statement": "Hence the Senate, its commissions and organs may not oversee the acts of the Government or adopt resolutions that imply oversight.",
+  "proof": "Follows from III.P18: an exclusive power of the Chamber is denied to the Senate.",
+  "parent": [
+   "III.P18"
+  ],
+  "source": "no podrán fiscalizar los actos del gobierno ni de las entidades que de él dependan",
+  "narrative": []
+ },
+ {
+  "id": "III.P19",
+  "part": "III",
+  "kind": "proposition",
+  "number": 19,
+  "ref": "Art. 52 No. 2",
+  "statement": "The Chamber declares whether there are grounds for constitutional accusations brought by ten to twenty deputies against the President, Ministers, superior judges, the Comptroller General, generals and admirals, and presidential delegates.",
+  "proof": "Every organ must submit to the Constitution (I.P6), and acts beyond competence are null and engender responsibility (I.P7). For the highest authorities that responsibility needs a political forum: the Chamber (III.D3) accuses. Q.E.D.",
+  "parent": [
+   "III.D3",
+   "I.P6",
+   "I.P7"
+  ],
+  "source": "Declarar si han o no lugar las acusaciones que no menos de diez ni más de veinte de sus miembros formulen",
+  "narrative": []
+ },
+ {
+  "id": "III.P20",
+  "part": "III",
+  "kind": "proposition",
+  "number": 20,
+  "ref": "Art. 53 No. 1",
+  "statement": "The Senate hears the accusation as a jury and only declares whether the accused is guilty; for the President two-thirds of senators in office are required. The guilty are removed and barred from public office for five years.",
+  "proof": "The Chamber accuses (III.P19); because both branches share the legislature's work (III.A1), the other branch judges, so that no single chamber is both prosecutor and judge. Q.E.D.",
+  "parent": [
+   "III.P19",
+   "III.A1"
+  ],
+  "source": "El Senado resolverá como jurado y se limitará a declarar si el acusado es o no culpable",
+  "narrative": []
+ },
+ {
+  "id": "III.P21",
+  "part": "III",
+  "kind": "proposition",
+  "number": 21,
+  "ref": "Arts. 57–58",
+  "statement": "Ministers, judges, the Comptroller, Central Bank councillors, prosecutors and military officers cannot be candidates for Congress, and a parliamentary seat is incompatible with any post paid by public funds.",
+  "proof": "Probity (I.D5) requires that public function not serve private or other public interests. A legislator (III.D3) who held a post in the bodies Congress controls would judge their own case. Q.E.D.",
+  "parent": [
+   "III.D3",
+   "I.D5"
+  ],
+  "source": "Los cargos de diputados y senadores son incompatibles entre sí y con todo empleo o comisión retribuidos con fondos del Fisco",
+  "narrative": []
+ },
+ {
+  "id": "III.P22",
+  "part": "III",
+  "kind": "proposition",
+  "number": 22,
+  "ref": "Art. 60",
+  "statement": "A deputy or senator loses their seat for contracting with the State, for advocating change of the institutional order by means other than those the Constitution establishes, or for grave breaches of electoral-spending rules.",
+  "proof": "The incompatibilities (III.P21) would be idle without a sanction. A legislator must guarantee the institutional order (I.P6), not work against it, and owes their seat to an electoral system whose spending is controlled (I.P16). Q.E.D.",
+  "parent": [
+   "III.P21",
+   "I.P6",
+   "I.P16"
+  ],
+  "source": "propicie el cambio del orden jurídico institucional por medios distintos de los que establece esta Constitución",
+  "narrative": []
+ },
+ {
+  "id": "III.P23",
+  "part": "III",
+  "kind": "proposition",
+  "number": 23,
+  "ref": "Art. 63",
+  "statement": "Only the matters the Constitution lists are matters of law.",
+  "proof": "The law is made by both branches together (III.A1), and Congress, like every organ, has only the powers expressly conferred (I.P7). The domain of law (III.D4) is therefore a closed list. Q.E.D.",
+  "parent": [
+   "III.D4",
+   "III.A1",
+   "I.P7"
+  ],
+  "source": "Sólo son materias de ley:",
+  "narrative": []
+ },
+ {
+  "id": "III.P24",
+  "part": "III",
+  "kind": "proposition",
+  "number": 24,
+  "ref": "Art. 66",
+  "statement": "Laws interpreting the Constitution need four-sevenths of deputies and senators in office; organic and qualified-quorum laws an absolute majority in office; all others a majority of those present.",
+  "proof": "Within the domain of law (III.P23) matters differ in weight; the quorum classes (III.D5) grade the majority required to the closeness of each matter to the Constitution. Q.E.D.",
+  "parent": [
+   "III.D5",
+   "III.P23"
+  ],
+  "source": "Las demás normas legales requerirán la mayoría de los miembros presentes de cada Cámara",
+  "narrative": [],
+  "scholium": "The super-majority laws were long criticized as 'locks' (cerrojos) that let a minority veto change; their lowering in 2023 (Law 21.535) is part of the same debate that led to the constituent processes of Art. 142 ff."
+ },
+ {
+  "id": "III.P25",
+  "part": "III",
+  "kind": "proposition",
+  "number": 25,
+  "ref": "Art. 64",
+  "statement": "Congress may authorize the President to issue decrees with force of law for up to one year, but never on nationality, citizenship, elections, plebiscites, constitutional guarantees or organic or qualified-quorum matters, and the Comptroller rejects any that exceed the authorization.",
+  "proof": "The DFL lets the executive legislate within the domain of law (III.D7, III.P23). Matters for which the Constitution requires special majorities (III.P24), and the foundations of the political community, cannot be delegated, or the quorum would be evaded. Q.E.D.",
+  "parent": [
+   "III.D7",
+   "III.P23",
+   "III.P24"
+  ],
+  "source": "Esta autorización no podrá extenderse a la nacionalidad, la ciudadanía, las elecciones ni al plebiscito",
+  "narrative": []
+ },
+ {
+  "id": "III.P26",
+  "part": "III",
+  "kind": "proposition",
+  "number": 26,
+  "ref": "Art. 65",
+  "statement": "Laws originate in either Chamber, by message of the President or motion of members; tax and budget laws can only originate in the Chamber of Deputies, and amnesty laws only in the Senate.",
+  "proof": "Both branches take part in law-making (III.A1), and the President, who governs (III.D1), must be able to propose the laws government needs. Q.E.D.",
+  "parent": [
+   "III.A1",
+   "III.D1"
+  ],
+  "source": "por mensaje que dirija el Presidente de la República o por moción de cualquiera de sus miembros",
+  "narrative": []
+ },
+ {
+  "id": "III.P27",
+  "part": "III",
+  "kind": "proposition",
+  "number": 27,
+  "ref": "Art. 65",
+  "statement": "The President has exclusive initiative over the financial and budgetary administration of the State, taxes, the creation of public services and posts, public borrowing, public pay and pensions, collective bargaining and social security; Congress may only accept, reduce or reject what the President proposes.",
+  "proof": "Bills may come from either power (III.P26), but the administration of the State and its finances belong to the President (III.D1). Spending initiatives from Congress would make the executive answer for outlays it did not choose. Q.E.D.",
+  "parent": [
+   "III.P26",
+   "III.D1"
+  ],
+  "source": "El Congreso Nacional sólo podrá aceptar, disminuir o rechazar los servicios, empleos, emolumentos, préstamos, beneficios, gastos y demás iniciativas sobre la materia que proponga el Presidente de la República.",
+  "narrative": [],
+  "scholium": "The fiscal monopoly of initiative is one of the strongest features of Chilean presidentialism and the reason legislators file 'proyectos de acuerdo' asking the President to sponsor a bill."
+ },
+ {
+  "id": "III.P28",
+  "part": "III",
+  "kind": "proposition",
+  "number": 28,
+  "ref": "Art. 67",
+  "statement": "The President submits the Budget Bill at least three months in advance; if Congress does not pass it within sixty days the President's bill takes effect. Congress cannot change estimated revenues and may only reduce spending not fixed by permanent law.",
+  "proof": "The budget is the paradigm of financial administration, an exclusive presidential initiative that Congress may only reduce (III.P27). The sixty-day rule ensures the State is never left without a budget. Q.E.D.",
+  "parent": [
+   "III.P27"
+  ],
+  "source": "si el Congreso no lo despachare dentro de los sesenta días contados desde su presentación, regirá el proyecto presentado por el Presidente de la República",
+  "narrative": []
+ },
+ {
+  "id": "III.P28.C1",
+  "part": "III",
+  "kind": "corollary",
+  "number": 1,
+  "ref": "Art. 67",
+  "statement": "Hence Congress may approve no new expenditure without at the same time indicating the sources of funds to meet it.",
+  "proof": "Follows from III.P28: since Congress cannot raise the revenue estimate, any new expense must bring its own funding.",
+  "parent": [
+   "III.P28"
+  ],
+  "source": "No podrá el Congreso aprobar ningún nuevo gasto con cargo a los fondos de la Nación sin que se indiquen, al mismo tiempo, las fuentes de recursos necesarios para atender dicho gasto.",
+  "narrative": []
+ },
+ {
+  "id": "III.P29",
+  "part": "III",
+  "kind": "proposition",
+  "number": 29,
+  "ref": "Arts. 69–71",
+  "statement": "Amendments must relate directly to the central ideas (ideas matrices) of a bill; disagreements between the Chambers go to a mixed commission, and the President may then ask the originating Chamber to insist by two-thirds.",
+  "proof": "A bill enters by message or motion with a defined object (III.P26), and both branches must agree on the same text (III.A1). Unrelated riders would bypass the initiative rules, and an unresolved disagreement needs a rule for ending it. Q.E.D.",
+  "parent": [
+   "III.P26",
+   "III.A1"
+  ],
+  "source": "en ningún caso se admitirán las que no tengan relación directa con las ideas matrices o fundamentales del proyecto",
+  "narrative": []
+ },
+ {
+  "id": "III.P30",
+  "part": "III",
+  "kind": "proposition",
+  "number": 30,
+  "ref": "Art. 74",
+  "statement": "The President may declare an urgency for a bill in one or all of its stages, and the respective Chamber must then decide within thirty days at most.",
+  "proof": "The President proposes the laws government requires (III.P26) and answers for governing (III.D1). Hence the President may also set the pace at which Congress deals with them. Q.E.D.",
+  "parent": [
+   "III.P26",
+   "III.D1"
+  ],
+  "source": "El Presidente de la República podrá hacer presente la urgencia en el despacho de un proyecto",
+  "narrative": []
+ },
+ {
+  "id": "III.P31",
+  "part": "III",
+  "kind": "proposition",
+  "number": 31,
+  "ref": "Arts. 73, 75",
+  "statement": "The President may return a bill with observations within thirty days; the Chambers override by insisting with two-thirds of members present. A bill not returned in thirty days is deemed approved.",
+  "proof": "A bill that has passed both Chambers (III.P29) still needs the sanction of the President, who must execute it (III.D1). The veto lets the President object; the two-thirds override and tacit approval keep the objection from becoming a permanent bar. Q.E.D.",
+  "parent": [
+   "III.P29",
+   "III.D1"
+  ],
+  "source": "e insistieren por los dos tercios de sus miembros presentes en la totalidad o parte del proyecto aprobado por ellas",
+  "narrative": []
+ },
+ {
+  "id": "III.P32",
+  "part": "III",
+  "kind": "proposition",
+  "number": 32,
+  "ref": "Art. 32 No. 1",
+  "statement": "The President is a co-legislator: the President takes part in forming the laws, sanctions and promulgates them, holds the purse by exclusive initiative, sets the legislative agenda through urgencies and may veto, while governing alone wherever the law does not reach.",
+  "proof": "The President rules residually by decree outside the domain of law (III.P4), alone initiates every law that spends or taxes (III.P27), decides which bills are urgent (III.P30), and can be overcome in the veto only by two-thirds (III.P31). Hence, in making the law, the President is not a mere executor but the dominant co-legislator. Q.E.D.",
+  "parent": [
+   "III.P4",
+   "III.P27",
+   "III.P30",
+   "III.P31"
+  ],
+  "source": "Concurrir a la formación de las leyes con arreglo a la Constitución, sancionarlas y promulgarlas",
+  "narrative": [],
+  "scholium": "This is the 'presidencialismo reforzado' that commentators attribute to the 1980 Constitution, which the 2005 reform moderated but did not dismantle."
+ },
+ {
+  "id": "III.P33",
+  "part": "III",
+  "kind": "proposition",
+  "number": 33,
+  "ref": "Art. 52 No. 1(b)",
+  "statement": "The Government answers to Congress by oversight, interpellation and accusation, never by a vote of confidence: Ministers can be questioned and, for unconstitutional acts, removed by impeachment, but their political tenure rests with the President alone.",
+  "proof": "Ministers serve at the President's confidence (III.P5). The Chamber may question them, but its oversight leaves political responsibility untouched (III.P18.C1). Only the accusation (III.P19), judged by the Senate (III.P20), removes them, and only for juridical, not political, faults. Q.E.D.",
+  "parent": [
+   "III.P5",
+   "III.P18.C1",
+   "III.P19",
+   "III.P20"
+  ],
+  "source": "Citar a un Ministro de Estado, a petición de a lo menos un tercio de los diputados en ejercicio",
+  "narrative": []
+ }
+]

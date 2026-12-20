@@ -1,0 +1,1066 @@
+{
+ "verdicts": {
+  "I.A1": {
+   "action": "relabel",
+   "from": "formal",
+   "to": "compatible",
+   "against": [
+    "CPR:III.P25",
+    "CPR:III.D7"
+   ],
+   "reason": "The premise is wrong. Art. 64 para. 5 itself authorizes the President to fix the 'texto refundido, coordinado y sistematizado de las leyes' and does so 'sin perjuicio de lo dispuesto en los incisos anteriores', so no delegating law is needed and the para. 2 bar on guarantees does not apply; the only limit is formal changes 'sin alterar, en caso alguno, su verdadero sentido y alcance', checked by the Comptroller's toma de razón (para. 6). The '/20.018' in the number is a filing convention, not a delegating law. Moreover, almost every provision of Parts I–II in force today was written by later laws that amend the DFL directly (margin notes: Laws 19.940, 20.402, 20.701, 20.936, 21.804…), so their source is Congress, not delegation. A residual question (did the 2006 refundido alter any substance?) has no textual indication and belongs in the scholium. Base gap: Art. 64 paras. 5–6 are not in the catalog (III.D7 and III.P25 model only delegation).",
+   "reason_es": "La premisa es errónea. El propio art. 64 inc. 5° autoriza al Presidente para fijar el 'texto refundido, coordinado y sistematizado de las leyes', y lo hace 'sin perjuicio de lo dispuesto en los incisos anteriores', de modo que no se requiere ley delegatoria y no rige la prohibición del inc. 2° sobre garantías; el único límite son los cambios de forma 'sin alterar, en caso alguno, su verdadero sentido y alcance', controlados por la toma de razón (inc. 6°). El '/20.018' del número es una convención de registro, no una ley delegatoria. Además, casi todas las disposiciones vigentes de las Partes I–II fueron escritas por leyes posteriores que modifican directamente el DFL (notas al margen: leyes 19.940, 20.402, 20.701, 20.936, 21.804…), cuya fuente es el Congreso. La pregunta residual (¿alteró el refundido de 2006 alguna sustancia?) no tiene indicio textual y va al escolio. Vacío de base: el art. 64 incs. 5° y 6° no está en el catálogo."
+  },
+  "I.A3": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P22"
+   ],
+   "reason": "Checked against lgse.txt and the constitutional text: the authority named holds and no catalog element cuts against it.",
+   "reason_es": "Contrastado con lgse.txt y el texto constitucional: la habilitación indicada se sostiene y ningún elemento del catálogo la contradice."
+  },
+  "I.A4": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P25",
+    "CPR:II.P29",
+    "CPR:II.D2"
+   ],
+   "reason": "The servitude-vs-deprivation question is real (Art. 19 No. 24 paras. 2–3) and is correctly left as tension; the statute's own pricing on expropriation-like terms is accurately described.",
+   "reason_es": "La cuestión servidumbre-versus-privación es real (art. 19 N° 24 incs. 2°–3°) y queda bien como tensión; la descripción del pago en términos casi expropiatorios es exacta."
+  },
+  "I.A5": {
+   "action": "relabel",
+   "from": "tension",
+   "to": "compatible",
+   "against": [
+    "CPR:II.D4",
+    "CPR:II.P25"
+   ],
+   "reason": "Art. 15 only says concessions are subject, 'en lo que ellas no prevean', to laws, regulations and ordinances present or future. A clause stating that future law applies adds no power: any future law that empties a concession is judged on its own against Art. 19 Nos. 24 and 26, and a future regulation can in any case only execute law (Art. 19 No. 24 para. 2 reserves property limits to law). Reading 2 attacks a hypothetical future law, not this provision.",
+   "reason_es": "El art. 15 sólo dice que las concesiones quedan sometidas, 'en lo que ellas no prevean', a las leyes, reglamentos y ordenanzas vigentes o futuras. Declarar que la ley futura se aplica no confiere ninguna potestad: una ley futura que vacíe la concesión se juzga por sí misma frente al art. 19 N°s 24 y 26, y un reglamento futuro sólo puede ejecutar la ley. La lectura 2 ataca una ley futura hipotética, no esta disposición."
+  },
+  "I.A6": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:III.P6",
+    "CPR:II.P9"
+   ],
+   "reason": "Checked against lgse.txt and the constitutional text: the authority named holds and no catalog element cuts against it.",
+   "reason_es": "Contrastado con lgse.txt y el texto constitucional: la habilitación indicada se sostiene y ningún elemento del catálogo la contradice."
+  },
+  "I.A7": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:III.P4"
+   ],
+   "reason": "SEC technical standards approved by the CNE under execution regulations are technical detail below the law; consistent with the cross-cutting delegation position (compatible where the law fixes the object and no essential element of a reserved matter is left to the norm).",
+   "reason_es": "Las normas técnicas de la SEC aprobadas por la CNE bajo reglamentos de ejecución son detalle técnico bajo la ley; coherente con la posición transversal sobre delegación."
+  },
+  "I.P1": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P24",
+    "CPR:II.P22"
+   ],
+   "reason": "Checked against lgse.txt and the constitutional text: the authority named holds and no catalog element cuts against it.",
+   "reason_es": "Contrastado con lgse.txt y el texto constitucional: la habilitación indicada se sostiene y ningún elemento del catálogo la contradice."
+  },
+  "I.P2": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P23"
+   ],
+   "reason": "Checked against lgse.txt and the constitutional text: the authority named holds and no catalog element cuts against it.",
+   "reason_es": "Contrastado con lgse.txt y el texto constitucional: la habilitación indicada se sostiene y ningún elemento del catálogo la contradice."
+  },
+  "I.P3": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P23",
+    "CPR:II.P21"
+   ],
+   "reason": "Checked against lgse.txt and the constitutional text: the authority named holds and no catalog element cuts against it.",
+   "reason_es": "Contrastado con lgse.txt y el texto constitucional: la habilitación indicada se sostiene y ningún elemento del catálogo la contradice."
+  },
+  "I.P4": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P22"
+   ],
+   "reason": "Checked against lgse.txt and the constitutional text: the authority named holds and no catalog element cuts against it.",
+   "reason_es": "Contrastado con lgse.txt y el texto constitucional: la habilitación indicada se sostiene y ningún elemento del catálogo la contradice."
+  },
+  "I.P7": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P22",
+    "CPR:II.P29"
+   ],
+   "reason": "Checked against lgse.txt and the constitutional text: the authority named holds and no catalog element cuts against it.",
+   "reason_es": "Contrastado con lgse.txt y el texto constitucional: la habilitación indicada se sostiene y ningún elemento del catálogo la contradice."
+  },
+  "I.P8": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:III.P4"
+   ],
+   "reason": "Checked against lgse.txt and the constitutional text: the authority named holds and no catalog element cuts against it.",
+   "reason_es": "Contrastado con lgse.txt y el texto constitucional: la habilitación indicada se sostiene y ningún elemento del catálogo la contradice."
+  },
+  "I.P11": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:I.P8"
+   ],
+   "reason": "Checked against lgse.txt and the constitutional text: the authority named holds and no catalog element cuts against it.",
+   "reason_es": "Contrastado con lgse.txt y el texto constitucional: la habilitación indicada se sostiene y ningún elemento del catálogo la contradice."
+  },
+  "I.P12": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P25",
+    "CPR:IV.A1"
+   ],
+   "reason": "Checked against lgse.txt and the constitutional text: the authority named holds and no catalog element cuts against it.",
+   "reason_es": "Contrastado con lgse.txt y el texto constitucional: la habilitación indicada se sostiene y ningún elemento del catálogo la contradice."
+  },
+  "I.P13": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:I.P8",
+    "CPR:II.D3"
+   ],
+   "reason": "Checked against lgse.txt and the constitutional text: the authority named holds and no catalog element cuts against it.",
+   "reason_es": "Contrastado con lgse.txt y el texto constitucional: la habilitación indicada se sostiene y ningún elemento del catálogo la contradice."
+  },
+  "I.P15": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:I.D4"
+   ],
+   "reason": "Checked against lgse.txt and the constitutional text: the authority named holds and no catalog element cuts against it.",
+   "reason_es": "Contrastado con lgse.txt y el texto constitucional: la habilitación indicada se sostiene y ningún elemento del catálogo la contradice."
+  },
+  "I.P18": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P24",
+    "CPR:V.D6",
+    "CPR:I.P8"
+   ],
+   "reason": "Checked against lgse.txt and the constitutional text: the authority named holds and no catalog element cuts against it.",
+   "reason_es": "Contrastado con lgse.txt y el texto constitucional: la habilitación indicada se sostiene y ningún elemento del catálogo la contradice."
+  },
+  "I.P19": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:I.P7"
+   ],
+   "reason": "Checked against lgse.txt and the constitutional text: the authority named holds and no catalog element cuts against it.",
+   "reason_es": "Contrastado con lgse.txt y el texto constitucional: la habilitación indicada se sostiene y ningún elemento del catálogo la contradice."
+  },
+  "I.P26": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P6",
+    "CPR:IV.A1"
+   ],
+   "reason": "Checked against lgse.txt and the constitutional text: the authority named holds and no catalog element cuts against it.",
+   "reason_es": "Contrastado con lgse.txt y el texto constitucional: la habilitación indicada se sostiene y ningún elemento del catálogo la contradice."
+  },
+  "I.P28": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P25",
+    "CPR:IV.A1"
+   ],
+   "reason": "Checked against lgse.txt and the constitutional text: the authority named holds and no catalog element cuts against it.",
+   "reason_es": "Contrastado con lgse.txt y el texto constitucional: la habilitación indicada se sostiene y ningún elemento del catálogo la contradice."
+  },
+  "I.P31": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P25",
+    "CPR:II.D3"
+   ],
+   "reason": "Checked against lgse.txt and the constitutional text: the authority named holds and no catalog element cuts against it.",
+   "reason_es": "Contrastado con lgse.txt y el texto constitucional: la habilitación indicada se sostiene y ningún elemento del catálogo la contradice."
+  },
+  "I.P33": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:IV.A1",
+    "CPR:III.P9",
+    "CPR:II.D3"
+   ],
+   "reason": "Checked against lgse.txt and the constitutional text: the authority named holds and no catalog element cuts against it.",
+   "reason_es": "Contrastado con lgse.txt y el texto constitucional: la habilitación indicada se sostiene y ningún elemento del catálogo la contradice."
+  },
+  "I.P36": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P23"
+   ],
+   "reason": "Checked against lgse.txt and the constitutional text: the authority named holds and no catalog element cuts against it.",
+   "reason_es": "Contrastado con lgse.txt y el texto constitucional: la habilitación indicada se sostiene y ningún elemento del catálogo la contradice."
+  },
+  "I.P21": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P25",
+    "CPR:II.P22"
+   ],
+   "reason": "Compatible on substance. Note the text's own defect (fact list): para. 4 gives the authorization despite efficiency losses to the 'Ministerio de Economía, Fomento y Reconstrucción' while para. 1 gives it to the Ministry of Energy; a competence slip (Art. 7) the statute should fix, not a constitutional conflict, since Law 20.402 plainly transferred the power.",
+   "reason_es": "Compatible en el fondo. Defecto del propio texto: el inc. 4° entrega la autorización con pérdida de eficiencia al 'Ministerio de Economía, Fomento y Reconstrucción', mientras el inc. 1° la da al Ministerio de Energía; es un desliz de competencia (art. 7) que debe corregirse, no un conflicto constitucional."
+  },
+  "I.P5": {
+   "action": "keep",
+   "from": "formal",
+   "to": "formal",
+   "against": [
+    "CPR:II.P24",
+    "CPR:III.P24"
+   ],
+   "reason": "Formal is right and Art. 19 No. 23 para. 2 is the rule (not in the base). One correction to the note: the caps did not originate in Law 20.936; the paragraph sits under the Law 19.940 (2004) margin note and was re-worded in 2016, so the historia of both laws would be needed to settle the quorum.",
+   "reason_es": "Formal es correcto y la regla es el art. 19 N° 23 inc. 2° (no está en la base). Corrección a la nota: los topes no nacen en la ley 20.936; el inciso está bajo la nota al margen de la ley 19.940 (2004) y fue reescrito en 2016, de modo que habría que revisar la historia de ambas leyes para zanjar el quórum."
+  },
+  "I.P6": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P25",
+    "CPR:II.P29"
+   ],
+   "reason": "Both readings are reasonable on the texts; the label (tension) and the against set are right.",
+   "reason_es": "Ambas lecturas son razonables según los textos; la etiqueta (tensión) y el conjunto against son correctos."
+  },
+  "I.P9": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P22",
+    "CPR:II.P3",
+    "CPR:II.P23"
+   ],
+   "reason": "Tension is right: Art. 13 requires 'ciudadanos chilenos' (not mere nationals) for natural persons, a distinction by nationality and age in economic matters with no stated ground.",
+   "reason_es": "Tensión correcta: el art. 13 exige 'ciudadanos chilenos' (no sólo nacionales) a las personas naturales, una distinción por nacionalidad y edad en materia económica sin fundamento expreso."
+  },
+  "I.P10": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P23",
+    "CPR:I.P7"
+   ],
+   "reason": "A weak but genuine tension: the 'licitación pública' supplies a criterion in practice, but Art. 26 leaves the award ('determinará a cuál o cuáles') open.",
+   "reason_es": "Tensión débil pero real: la 'licitación pública' aporta un criterio en la práctica, pero el art. 26 deja abierta la adjudicación ('determinará a cuál o cuáles')."
+  },
+  "I.P14": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.D3",
+    "CPR:II.P4"
+   ],
+   "reason": "Both readings are reasonable on the texts; the label (tension) and the against set are right.",
+   "reason_es": "Ambas lecturas son razonables según los textos; la etiqueta (tensión) y el conjunto against son correctos."
+  },
+  "I.P16": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P26.C1",
+    "CPR:II.P27"
+   ],
+   "reason": "Tension is right on the property limb (the 'no obstacle' clause and mining/water rights, II.P26.C1, II.P27). The Art. 76 limb is weak: an arbitrator of Art. 223 COT is a tribunal established by law (the Code of Courts itself), so compulsory arbitration does not take jurisdiction outside 'los tribunales establecidos por la ley'. Drop IV.A1 from against.",
+   "reason_es": "La tensión es correcta en lo patrimonial (cláusula de 'no obstáculo' y derechos mineros y de aguas). La vertiente del art. 76 es débil: un árbitro del art. 223 COT es un tribunal establecido por la ley, de modo que el arbitraje forzoso no saca la jurisdicción de 'los tribunales establecidos por la ley'. Se elimina IV.A1 de against."
+  },
+  "I.P17": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P3",
+    "CPR:IV.P2",
+    "CPR:IV.A1"
+   ],
+   "reason": "Both readings are reasonable on the texts; the label (tension) and the against set are right.",
+   "reason_es": "Ambas lecturas son razonables según los textos; la etiqueta (tensión) y el conjunto against son correctos."
+  },
+  "I.P20": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P25",
+    "CPR:II.D3"
+   ],
+   "reason": "Both readings are reasonable on the texts; the label (tension) and the against set are right.",
+   "reason_es": "Ambas lecturas son razonables según los textos; la etiqueta (tensión) y el conjunto against son correctos."
+  },
+  "I.P23": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P25",
+    "CPR:II.D2"
+   ],
+   "reason": "Tension right: Art. 52 imposes shared use of poles with no payment stated (Art. 61's paid pole servitude suggests payment is the system's logic, but Art. 52 itself is silent).",
+   "reason_es": "Tensión correcta: el art. 52 impone el uso compartido de postes sin pago expreso (la servidumbre de postación pagada del art. 61 sugiere esa lógica, pero el art. 52 calla)."
+  },
+  "I.P24": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P6",
+    "CPR:II.P29"
+   ],
+   "reason": "Checked against lgse.txt and the constitutional text: the authority named holds and no catalog element cuts against it.",
+   "reason_es": "Contrastado con lgse.txt y el texto constitucional: la habilitación indicada se sostiene y ningún elemento del catálogo la contradice."
+  },
+  "I.P25": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P25",
+    "CPR:II.P29",
+    "CPR:II.P6"
+   ],
+   "reason": "Tension right on property. CPR:II.P6 (inviolability of the home) is a stretch: Art. 19 No. 5 protects against entry and searches, not land-use burdens; the property limb carries the verdict.",
+   "reason_es": "Tensión correcta en lo patrimonial. II.P6 (inviolabilidad del hogar) es forzado: el art. 19 N° 5 protege contra allanamientos, no contra gravámenes de uso; la vertiente de propiedad sostiene el veredicto."
+  },
+  "I.P27": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:IV.A1",
+    "CPR:II.D3"
+   ],
+   "reason": "Both readings are reasonable on the texts; the label (tension) and the against set are right.",
+   "reason_es": "Ambas lecturas son razonables según los textos; la etiqueta (tensión) y el conjunto against son correctos."
+  },
+  "I.P29": {
+   "action": "relabel",
+   "from": "tension",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P25",
+    "CPR:IV.A1",
+    "CPR:III.P9"
+   ],
+   "reason": "Reading 2 says there is no specific judicial claim, but Art. 71 sends 'todas las dificultades o cuestiones posteriores de cualquier naturaleza a que dieren lugar las servidumbres establecidas en este Título' to the courts in summary proceedings; Art. 61's pole servitude is in that Título (Chapter V). The SEC's amount is thus provisional and judicially reviewable, as in the other servitudes, and the burden falls on line owners whose own lines ride on servitudes or public goods.",
+   "reason_es": "La lectura 2 afirma que no hay reclamo judicial específico, pero el art. 71 lleva 'todas las dificultades o cuestiones posteriores de cualquier naturaleza a que dieren lugar las servidumbres establecidas en este Título' al juicio sumario; la servidumbre de postación del art. 61 está en ese Título. El monto de la SEC es revisable judicialmente, como en las demás servidumbres."
+  },
+  "I.P32": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P25",
+    "CPR:IV.P3"
+   ],
+   "reason": "Compatible: payment or deposit of the commission's value plus 20% before possession mirrors Art. 19 No. 24 para. 3 (provisional valuation by experts, payment before the taking). The notice-by-deposit rule (scholium) is a due-process weakness worth recording but does not change the verdict.",
+   "reason_es": "Compatible: el pago o consignación del avalúo más 20% antes de la toma de posesión replica el art. 19 N° 24 inc. 3° (avalúo provisional por peritos, pago previo). La notificación por depósito en el predio (escolio) es una debilidad de debido proceso digna de registro, pero no cambia el veredicto."
+  },
+  "I.P34": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P25"
+   ],
+   "reason": "Both readings are reasonable on the texts; the label (tension) and the against set are right.",
+   "reason_es": "Ambas lecturas son razonables según los textos; la etiqueta (tensión) y el conjunto against son correctos."
+  },
+  "I.P35": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P25",
+    "CPR:II.P3"
+   ],
+   "reason": "Both readings are reasonable on the texts; the label (tension) and the against set are right.",
+   "reason_es": "Ambas lecturas son razonables según los textos; la etiqueta (tensión) y el conjunto against son correctos."
+  },
+  "I.P20.C1": {
+   "action": "add",
+   "from": "none",
+   "to": "tension",
+   "against": [
+    "CPR:I.P7",
+    "CPR:II.P25"
+   ],
+   "reason": "Unjudged, but the Constitution is at stake: Art. 46 lets the President, 'si lo estimare conveniente', sell a lapsed concession by tender, but only for 'la causal del N° 3 del artículo 39°', which no longer exists (Art. 39 has Nos. 1 and 2 since Law 21.582). Reading 1: the reference plainly means the old 'works not completed' cause, now No. 2. Reading 2: a power to dispose of another's concession must be expressly conferred (Art. 7) and only the law may regulate deprivation of property (Art. 19 No. 24); a power whose trigger no longer exists cannot be revived by analogy.",
+   "reason_es": "Sin veredicto, pero la Constitución está en juego: el art. 46 permite al Presidente, 'si lo estimare conveniente', enajenar en licitación una concesión caducada, sólo por 'la causal del N° 3 del artículo 39°', que ya no existe. Lectura 1: la remisión se refiere a la antigua causal de obras no terminadas, hoy N° 2. Lectura 2: la potestad de disponer de la concesión ajena debe ser expresa (art. 7) y sólo la ley regula la privación del dominio (art. 19 N° 24); una potestad cuyo supuesto desapareció no se revive por analogía."
+  },
+  "II.A2": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:III.D1",
+    "CPR:III.P9",
+    "CPR:I.P7",
+    "CPR:III.P27"
+   ],
+   "reason": "Tension is the right label and the Part's central question (see cross_cutting.coordinador). Two corrections to the note: (1) 'only the Constitution creates autonomous organs' is not in the text; IV.D2 is the catalog's definition of constitutional autonomous organs, not a prohibition, and Art. 65 para. 4 No. 2 itself contemplates laws creating 'servicios públicos … autónomos'. Drop IV.D2. (2) The Art. 65 limb (exclusive initiative) is formal and settled by the historia: Law 20.936 is believed to have begun as a Presidential message (general knowledge, unverified).",
+   "reason_es": "Tensión es la etiqueta correcta y la cuestión central de la Parte. Dos correcciones a la nota: (1) 'sólo la Constitución crea órganos autónomos' no está en el texto; IV.D2 define los órganos autónomos constitucionales, no prohíbe otros, y el propio art. 65 inc. 4° N° 2 prevé leyes que crean 'servicios públicos … autónomos'. Se elimina IV.D2. (2) La vertiente del art. 65 es formal y la resuelve la historia: la ley 20.936 habría nacido de un mensaje (conocimiento general, no verificado)."
+  },
+  "II.A4": {
+   "action": "keep",
+   "from": "formal",
+   "to": "formal",
+   "against": [
+    "CPR:III.P4",
+    "CPR:III.D4"
+   ],
+   "reason": "Formal is right: CNE exempt resolutions fix binding norms whose scope ('aspectos técnicos, de seguridad, coordinación, calidad, información y económicos') reaches economic aspects and feeds sanctions (II.P14–II.P15). But trim against: Art. 35 (III.P6) governs presidential decrees, not agency resolutions, and exemption from toma de razón (IV.D5) is itself lawful under Art. 99; neither is breached by this form. The question is the reserva legal (III.D4) versus the President's regulatory power (III.P4).",
+   "reason_es": "Formal es correcto: resoluciones exentas de la CNE fijan normas vinculantes cuyo alcance incluye aspectos económicos y sustenta sanciones. Pero se reduce against: el art. 35 rige los decretos presidenciales, no las resoluciones de un servicio, y la exención de toma de razón es lícita bajo el art. 99. La cuestión es la reserva legal frente a la potestad reglamentaria."
+  },
+  "II.P1": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P22"
+   ],
+   "reason": "Checked against lgse.txt and the constitutional text: the authority named holds and no catalog element cuts against it.",
+   "reason_es": "Contrastado con lgse.txt y el texto constitucional: la habilitación indicada se sostiene y ningún elemento del catálogo la contradice."
+  },
+  "II.P2": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P25"
+   ],
+   "reason": "Checked against lgse.txt and the constitutional text: the authority named holds and no catalog element cuts against it.",
+   "reason_es": "Contrastado con lgse.txt y el texto constitucional: la habilitación indicada se sostiene y ningún elemento del catálogo la contradice."
+  },
+  "II.P12": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:I.P8",
+    "CPR:II.P6"
+   ],
+   "reason": "Checked against lgse.txt and the constitutional text: the authority named holds and no catalog element cuts against it.",
+   "reason_es": "Contrastado con lgse.txt y el texto constitucional: la habilitación indicada se sostiene y ningún elemento del catálogo la contradice."
+  },
+  "II.P16": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:I.P7"
+   ],
+   "reason": "Checked against lgse.txt and the constitutional text: the authority named holds and no catalog element cuts against it.",
+   "reason_es": "Contrastado con lgse.txt y el texto constitucional: la habilitación indicada se sostiene y ningún elemento del catálogo la contradice."
+  },
+  "II.P22": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P25"
+   ],
+   "reason": "Checked against lgse.txt and the constitutional text: the authority named holds and no catalog element cuts against it.",
+   "reason_es": "Contrastado con lgse.txt y el texto constitucional: la habilitación indicada se sostiene y ningún elemento del catálogo la contradice."
+  },
+  "II.P24": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P23",
+    "CPR:I.P8"
+   ],
+   "reason": "Checked against lgse.txt and the constitutional text: the authority named holds and no catalog element cuts against it.",
+   "reason_es": "Contrastado con lgse.txt y el texto constitucional: la habilitación indicada se sostiene y ningún elemento del catálogo la contradice."
+  },
+  "II.P25": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P3"
+   ],
+   "reason": "Checked against lgse.txt and the constitutional text: the authority named holds and no catalog element cuts against it.",
+   "reason_es": "Contrastado con lgse.txt y el texto constitucional: la habilitación indicada se sostiene y ningún elemento del catálogo la contradice."
+  },
+  "II.P33": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P25",
+    "CPR:III.P9"
+   ],
+   "reason": "Checked against lgse.txt and the constitutional text: the authority named holds and no catalog element cuts against it.",
+   "reason_es": "Contrastado con lgse.txt y el texto constitucional: la habilitación indicada se sostiene y ningún elemento del catálogo la contradice."
+  },
+  "II.P36": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:IV.A1"
+   ],
+   "reason": "Checked against lgse.txt and the constitutional text: the authority named holds and no catalog element cuts against it.",
+   "reason_es": "Contrastado con lgse.txt y el texto constitucional: la habilitación indicada se sostiene y ningún elemento del catálogo la contradice."
+  },
+  "II.P40": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:I.D5"
+   ],
+   "reason": "Checked against lgse.txt and the constitutional text: the authority named holds and no catalog element cuts against it.",
+   "reason_es": "Contrastado con lgse.txt y el texto constitucional: la habilitación indicada se sostiene y ningún elemento del catálogo la contradice."
+  },
+  "II.P19": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P3"
+   ],
+   "reason": "Compatible holds: the 15x valuation of energy not supplied works as a statutory proxy for damage, capped by revenue. II.P25 (the payer's property) is a missing parent, and the weak flag on the fault assumption stands; neither changes the verdict.",
+   "reason_es": "Se mantiene compatible: la valorización de 15 veces la energía no suministrada opera como estimación legal del daño, con topes. Falta II.P25 como antecedente y sigue en pie la marca débil sobre la culpa; nada de ello cambia el veredicto."
+  },
+  "II.P26": {
+   "action": "keep",
+   "from": "compatible",
+   "to": "compatible",
+   "against": [
+    "CPR:II.P22",
+    "CPR:II.P23"
+   ],
+   "reason": "Compatible: a burden on the distribution sector set by law (Art. 19 No. 22). Fact confirmed: the rule was inserted by Law 21.806 into Art. 133, an article on tender requirements, where it does not belong.",
+   "reason_es": "Compatible: carga sobre el sector distribución fijada por ley. Hecho confirmado: la ley 21.806 la insertó en el art. 133, sobre exigencias de licitación, donde no corresponde sistemáticamente."
+  },
+  "II.P3": {
+   "action": "keep",
+   "from": "formal",
+   "to": "formal",
+   "against": [
+    "CPR:II.P23",
+    "CPR:III.P4"
+   ],
+   "reason": "Formal is right under the delegation position: the statute leaves to regulation or to the Coordinador an essential element (differentiated burdens, conditions to access the activity, the penalty, binding rules) of a matter reserved to law.",
+   "reason_es": "Formal es correcto según la posición sobre delegación: la ley deja al reglamento o al Coordinador un elemento esencial (cargas diferenciadas, condiciones de acceso a la actividad, la pena, normas vinculantes) de una materia de reserva legal."
+  },
+  "II.P7": {
+   "action": "keep",
+   "from": "formal",
+   "to": "formal",
+   "against": [
+    "CPR:III.P4",
+    "CPR:III.D4",
+    "CPR:III.P23"
+   ],
+   "reason": "Formal is right under the delegation position: the statute leaves to regulation or to the Coordinador an essential element (differentiated burdens, conditions to access the activity, the penalty, binding rules) of a matter reserved to law.",
+   "reason_es": "Formal es correcto según la posición sobre delegación: la ley deja al reglamento o al Coordinador un elemento esencial (cargas diferenciadas, condiciones de acceso a la actividad, la pena, normas vinculantes) de una materia de reserva legal."
+  },
+  "II.P17": {
+   "action": "keep",
+   "from": "formal",
+   "to": "formal",
+   "against": [
+    "CPR:II.P22",
+    "CPR:III.D4"
+   ],
+   "reason": "Formal is right under the delegation position: the statute leaves to regulation or to the Coordinador an essential element (differentiated burdens, conditions to access the activity, the penalty, binding rules) of a matter reserved to law.",
+   "reason_es": "Formal es correcto según la posición sobre delegación: la ley deja al reglamento o al Coordinador un elemento esencial (cargas diferenciadas, condiciones de acceso a la actividad, la pena, normas vinculantes) de una materia de reserva legal."
+  },
+  "II.P30": {
+   "action": "keep",
+   "from": "formal",
+   "to": "formal",
+   "against": [
+    "CPR:II.P5",
+    "CPR:III.P4",
+    "CPR:III.D4"
+   ],
+   "reason": "Formal is right under the delegation position: the statute leaves to regulation or to the Coordinador an essential element (differentiated burdens, conditions to access the activity, the penalty, binding rules) of a matter reserved to law.",
+   "reason_es": "Formal es correcto según la posición sobre delegación: la ley deja al reglamento o al Coordinador un elemento esencial (cargas diferenciadas, condiciones de acceso a la actividad, la pena, normas vinculantes) de una materia de reserva legal."
+  },
+  "II.P11": {
+   "action": "keep",
+   "from": "formal",
+   "to": "formal",
+   "against": [
+    "CPR:I.P8",
+    "CPR:III.D5",
+    "CPR:III.P24"
+   ],
+   "reason": "Formal is right under the reserved-acts position: a CNE act (an organ of the State), a ground Art. 8 admits (due fulfilment of its functions), temporary until opening; only the qualified quorum of Law 20.936 is open.",
+   "reason_es": "Formal correcto: acto de la CNE (órgano del Estado), causal admitida por el art. 8, reserva temporal hasta la apertura; sólo queda abierto el quórum calificado de la ley 20.936."
+  },
+  "II.P27": {
+   "action": "keep",
+   "from": "formal",
+   "to": "formal",
+   "against": [
+    "CPR:I.P8",
+    "CPR:III.D5",
+    "CPR:III.P24"
+   ],
+   "reason": "Same as II.P11 for Law 20.805 (2015), which rewrote Art. 135 after the 2005 reform of Art. 8, so the qualified quorum is genuinely required.",
+   "reason_es": "Igual que II.P11, para la ley 20.805 (2015), que reescribió el art. 135 después de la reforma de 2005 al art. 8, por lo que el quórum calificado sí es exigible."
+  },
+  "II.P5": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:I.P7",
+    "CPR:II.P25",
+    "CPR:III.P9",
+    "CPR:IV.P18"
+   ],
+   "reason": "Both readings are reasonable on the texts; the label (tension) and the against set are right.",
+   "reason_es": "Ambas lecturas son razonables según los textos; la etiqueta (tensión) y el conjunto against son correctos."
+  },
+  "II.P8": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P25",
+    "CPR:II.P29"
+   ],
+   "reason": "Both readings are reasonable on the texts; the label (tension) and the against set are right.",
+   "reason_es": "Ambas lecturas son razonables según los textos; la etiqueta (tensión) y el conjunto against son correctos."
+  },
+  "II.P9": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P22",
+    "CPR:II.P25",
+    "CPR:II.P29"
+   ],
+   "reason": "Both readings are reasonable on the texts; the label (tension) and the against set are right.",
+   "reason_es": "Ambas lecturas son razonables según los textos; la etiqueta (tensión) y el conjunto against son correctos."
+  },
+  "II.P13": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P25",
+    "CPR:II.P4",
+    "CPR:II.P5"
+   ],
+   "reason": "Both readings are reasonable on the texts; the label (tension) and the against set are right.",
+   "reason_es": "Ambas lecturas son razonables según los textos; la etiqueta (tensión) y el conjunto against son correctos."
+  },
+  "II.P15": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P5",
+    "CPR:II.D3",
+    "CPR:IV.A1"
+   ],
+   "reason": "Both readings are reasonable on the texts; the label (tension) and the against set are right.",
+   "reason_es": "Ambas lecturas son razonables según los textos; la etiqueta (tensión) y el conjunto against son correctos."
+  },
+  "II.P18": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P22",
+    "CPR:II.P25",
+    "CPR:II.P29"
+   ],
+   "reason": "Both readings are reasonable on the texts; the label (tension) and the against set are right.",
+   "reason_es": "Ambas lecturas son razonables según los textos; la etiqueta (tensión) y el conjunto against son correctos."
+  },
+  "II.P20": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:IV.A1",
+    "CPR:II.D3",
+    "CPR:II.P4"
+   ],
+   "reason": "Both readings are reasonable on the texts; the label (tension) and the against set are right.",
+   "reason_es": "Ambas lecturas son razonables según los textos; la etiqueta (tensión) y el conjunto against son correctos."
+  },
+  "II.P23": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P25",
+    "CPR:II.P21",
+    "CPR:IV.A1"
+   ],
+   "reason": "Both readings are reasonable on the texts; the label (tension) and the against set are right.",
+   "reason_es": "Ambas lecturas son razonables según los textos; la etiqueta (tensión) y el conjunto against son correctos."
+  },
+  "II.P28": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P22",
+    "CPR:II.P25",
+    "CPR:II.P29"
+   ],
+   "reason": "Both readings are reasonable on the texts; the label (tension) and the against set are right.",
+   "reason_es": "Ambas lecturas son razonables según los textos; la etiqueta (tensión) y el conjunto against son correctos."
+  },
+  "II.P29": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P25",
+    "CPR:II.P4"
+   ],
+   "reason": "Both readings are reasonable on the texts; the label (tension) and the against set are right.",
+   "reason_es": "Ambas lecturas son razonables según los textos; la etiqueta (tensión) y el conjunto against son correctos."
+  },
+  "II.P32": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.D3",
+    "CPR:IV.A1",
+    "CPR:II.P1"
+   ],
+   "reason": "Both readings are reasonable on the texts; the label (tension) and the against set are right.",
+   "reason_es": "Ambas lecturas son razonables según los textos; la etiqueta (tensión) y el conjunto against son correctos."
+  },
+  "II.P34": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P5"
+   ],
+   "reason": "Both readings are reasonable on the texts; the label (tension) and the against set are right.",
+   "reason_es": "Ambas lecturas son razonables según los textos; la etiqueta (tensión) y el conjunto against son correctos."
+  },
+  "II.P35": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P25",
+    "CPR:II.P29",
+    "CPR:III.D4"
+   ],
+   "reason": "Both readings are reasonable on the texts; the label (tension) and the against set are right.",
+   "reason_es": "Ambas lecturas son razonables según los textos; la etiqueta (tensión) y el conjunto against son correctos."
+  },
+  "II.P37": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P25",
+    "CPR:II.P29"
+   ],
+   "reason": "Both readings are reasonable on the texts; the label (tension) and the against set are right.",
+   "reason_es": "Ambas lecturas son razonables según los textos; la etiqueta (tensión) y el conjunto against son correctos."
+  },
+  "II.P41": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:III.P9"
+   ],
+   "reason": "Both readings are reasonable on the texts; the label (tension) and the against set are right.",
+   "reason_es": "Ambas lecturas son razonables según los textos; la etiqueta (tensión) y el conjunto against son correctos."
+  },
+  "II.P45": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P22",
+    "CPR:I.P1",
+    "CPR:I.P7",
+    "CPR:III.P9"
+   ],
+   "reason": "Both readings are reasonable on the texts; the label (tension) and the against set are right.",
+   "reason_es": "Ambas lecturas son razonables según los textos; la etiqueta (tensión) y el conjunto against son correctos."
+  },
+  "II.P10": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:IV.A1",
+    "CPR:II.P4",
+    "CPR:IV.P6",
+    "CPR:II.P30"
+   ],
+   "reason": "Tension right (see cross_cutting.panel). Art. 211 makes the dictamen binding with 'ninguna clase de recursos, jurisdiccionales o administrativos, de naturaleza ordinaria o extraordinaria'. The sharper problem is not Art. 76 (the Panel is established by law) but that a statute cannot remove the action of protection (Art. 20) or, if the Panel is a tribunal, the Supreme Court's superintendence (Art. 82). Add IV.P6 and II.P30 to against.",
+   "reason_es": "Tensión correcta. El art. 211 hace vinculante el dictamen sin 'ninguna clase de recursos, jurisdiccionales o administrativos, de naturaleza ordinaria o extraordinaria'. El problema más agudo no es el art. 76 (el Panel está establecido por ley) sino que una ley no puede suprimir la acción de protección (art. 20) ni, si el Panel es tribunal, la superintendencia de la Corte Suprema (art. 82). Se agregan IV.P6 y II.P30."
+  },
+  "II.P21": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:III.P10",
+    "CPR:III.P12",
+    "CPR:III.P14",
+    "CPR:II.P25"
+   ],
+   "reason": "Tension right. It could also be read as formal (a decree defining 'las medidas que la autoridad estime conducentes' over private installations is a property limit that Art. 19 No. 24 para. 2 reserves to law), but the competing substantive reading (state of exception, Art. 45 compensation) justifies tension. Note III.P10 is itself flagged in the Constitution.",
+   "reason_es": "Tensión correcta. Podría leerse también como formal (un decreto que define 'las medidas que la autoridad estime conducentes' sobre instalaciones privadas es una limitación al dominio reservada a la ley), pero la lectura sustantiva (estado de excepción, indemnización del art. 45) justifica tensión."
+  },
+  "II.P31": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P25",
+    "CPR:II.P29"
+   ],
+   "reason": "Tension right. Fact: Art. 139 bis (Law 21.076) has no transitional rule in the consolidated text; Law 21.076's own transitory articles, if any, are not compiled into lgse.txt and would have to be checked before reading 2 can be pressed or dismissed.",
+   "reason_es": "Tensión correcta. El art. 139 bis (ley 21.076) no tiene regla transitoria en el texto refundido; los artículos transitorios propios de la ley 21.076, si los hay, no se compilan en lgse.txt y deberían revisarse."
+  },
+  "II.P38": {
+   "action": "relabel",
+   "from": "formal",
+   "to": "compatible",
+   "against": [
+    "CPR:I.P8"
+   ],
+   "reason": "Under the coordinador position, Art. 8 para. 2 (qualified-quorum reserve) governs the acts of 'los órganos del Estado', and the statute expressly places the Coordinador outside the Administration. Art. 212°-2 does not create secrecy for State acts: it extends a transparency duty to a non-State body, with exceptions that copy the constitutional grounds, and the acts that carry public power (instructions, programmes, transfers) are made public by Art. 72°-8 (II.P12). Treating it as formal would be inconsistent with the compatible verdict on II.P12.",
+   "reason_es": "Según la posición sobre el Coordinador, el art. 8 inc. 2° rige los actos de 'los órganos del Estado', y la ley sitúa expresamente al Coordinador fuera de la Administración. El art. 212°-2 no crea secreto de actos estatales: extiende un deber de transparencia a un ente no estatal, con excepciones que copian las causales constitucionales, y los actos que portan potestad pública se publican por el art. 72°-8 (II.P12). Calificarlo de formal sería incoherente con II.P12."
+  },
+  "II.P43": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P21",
+    "CPR:III.D4"
+   ],
+   "reason": "Tension right (see cross_cutting.charges). The strongest tribute mark is that part of the charge funds a Subsecretaría's study (the corridor study), i.e. a State organ's expense financed by a compulsory earmarked payment; and the amount moves with budgets the CNE approves, not with a legal rate.",
+   "reason_es": "Tensión correcta. La señal tributaria más fuerte es que parte del cargo financia un estudio de la Subsecretaría (estudio de franja), un gasto de un órgano del Estado pagado con un cobro obligatorio afectado; y su monto depende de presupuestos que aprueba la CNE."
+  },
+  "II.P44": {
+   "action": "keep",
+   "from": "tension",
+   "to": "tension",
+   "against": [
+    "CPR:II.P21",
+    "CPR:III.P27",
+    "CPR:II.P3"
+   ],
+   "reason": "Tension right, and the closest case to conflict in the Part: a progressive, compulsory payment collected for a Treasury-administered fund that pays subsidies and public debts with companies. If it is a tribute, earmarking contradicts Art. 19 No. 20 on its face; the classification is what the text cannot settle, so tension, not conflict.",
+   "reason_es": "Tensión correcta, y el caso más cercano al conflicto de la Parte: un pago obligatorio y progresivo, recaudado para un fondo administrado por Tesorería que paga subsidios y deudas. Si es tributo, la afectación contradice el art. 19 N° 20; la calificación es lo que el texto no zanja, por eso tensión y no conflicto."
+  },
+  "II.P6": {
+   "action": "add",
+   "from": "none",
+   "to": "tension",
+   "against": [
+    "CPR:I.P7",
+    "CPR:II.P25",
+    "CPR:III.P9",
+    "CPR:IV.A1"
+   ],
+   "reason": "Unjudged but parallel to II.P5: the Coordinador, a body outside the Administration, determines binding payment obligations among private companies (marginal-cost, capacity, ancillary-service and transmission balances) and measures to secure the chain of payments. Reading 1: express legal conferral (Art. 7), applying prices the law and tariff decrees set, with disputes to the Expert Panel. Reading 2: a binding determination of patrimonial debts between private parties by a non-State body, outside Art. 38 review and with only the Panel (no ordinary recourse) to contest it.",
+   "reason_es": "Sin veredicto, pero paralela a II.P5: el Coordinador, fuera de la Administración, determina obligaciones de pago vinculantes entre empresas privadas y adopta medidas para la cadena de pagos. Lectura 1: atribución legal expresa (art. 7), aplicando precios fijados por ley y decretos tarifarios, con discrepancias ante el Panel. Lectura 2: determinación vinculante de deudas patrimoniales entre privados por un ente no estatal, fuera del control del art. 38 y sólo revisable ante el Panel, sin recurso ordinario."
+  }
+ },
+ "cross_cutting": {
+  "coordinador": "The Coordinador is a public-law corporation created by statute, organically outside the Administration (Art. 212°-1 says so expressly) but functionally a holder of public power conferred by law: binding instructions and programmes (72°-2), economic transfers (72°-3), authorization of connections (72°-5), procedures that bind third parties (72°-4/72°-14). The Constitution does not forbid this form: Art. 7 is satisfied by express conferral, Art. 6 binds 'toda persona, institución o grupo', and Art. 65 para. 4 No. 2 contemplates laws creating autonomous services (IV.D2 is a definition, not a ban). What the organic label cannot do is strip the function of the guarantees that attach to the exercise of public power over private rights: legality, due process, judicial review and liability. Hence: the label itself (II.A2) is tension, not conflict; the powers exercised through it (II.P5, II.P6 added, II.P8, II.P41, II.P45) are tension; Art. 8's qualified-quorum reserve, which speaks of 'órganos del Estado', does not reach it (II.P38 formal -> compatible, consistent with II.P12). The CNE's binding control of its budget (212°-11: observations 'necesariamente deberán ser incorporadas') confirms it is independent from the companies rather than from the Government, which supports reading 1 on organization and reading 2 on accountability.",
+  "panel": "The dictamen is jurisdiction in substance: it decides a dispute between parties over rights, is binding on them, and Art. 211 excludes 'ninguna clase de recursos, jurisdiccionales o administrativos, de naturaleza ordinaria o extraordinaria'. But the Panel is established by law, so Art. 76 ('tribunales establecidos por la ley') is not breached on its face. The real constitutional difficulty is the exclusion of every recourse: a statute cannot remove the action of protection (Art. 20), and if the Panel is a tribunal it falls under the Supreme Court's superintendence (Art. 82). Read in conformity (the exclusion reaches only legal recourses), it survives. Every verdict that sends a dispute to the Panel is therefore tension, never compatible and never conflict; against should include IV.A1, II.P4 and, where finality is at stake, IV.P6 and II.P30. Moves: II.P10 (against widened); II.P13 and II.P6 stay tension.",
+  "charges": "Both are compulsory payments imposed by law on all final users, but they differ in degree. The public-service charge (212°-13) is computed by a legal formula and finances bodies that serve the system, so it can be read as a tariff component; it carries tribute marks because it also funds a State organ's study and its amount follows CNE-approved budgets. The FET levy (212°-13/14) is progressive by consumption, collected for a Treasury-administered fund that pays subsidies and public debts with companies: much closer to an earmarked tribute contrary to Art. 19 No. 20 para. 3, and to Art. 65 para. 4 No. 1 initiative. Neither can be classified on the texts alone, so both are tension (never compatible); if a court classified the FET levy as a tribute, it would be conflict. II.P43 and II.P44 keep; Parts IV–V should match.",
+  "reserved_acts": "A reserve of a State organ's act is acceptable when (i) a law approved with qualified quorum declares it (Art. 8 para. 2, Art. 66), (ii) on a ground Art. 8 admits (here, the due fulfilment of the organ's functions in a tender), and (iii) it is temporary, ending at a defined moment (opening of offers). The CNE's reserved maximum values (II.P11, II.P27) meet (ii) and (iii), so only (i) is open: formal, settled by the historia of Laws 20.936 and 20.805, both after the 2005 reform of Art. 8. Bodies outside the State (Coordinador) are not under Art. 8 para. 2 (II.P38 -> compatible). A permanent reserve, or one on a ground Art. 8 does not list, would be tension or conflict.",
+  "delegation": "A regulation (Art. 32 No. 6) or an agency resolution may fill in technical detail under a law that fixes the object, criteria and procedure; Chilean doctrine accepts sectoral technical norms on that basis. It may not supply an essential element of a matter reserved to law: the core of sanctioned conduct (Art. 19 No. 3), the elements of a tribute (Arts. 19 No. 20, 63), conditions of access to an economic activity (No. 21), special burdens on a sector (No. 22), or limits on property ('sólo la ley', No. 24 para. 2). Where the statute leaves such an element open ('entre otros criterios', 'demás requisitos que establezca el reglamento', 'las multas que establezca el reglamento'), the verdict is formal (II.P3, II.P7, II.P17, II.P30, II.A4 keep); where the law fixes the core and the norm executes it, compatible (I.A7, I.P8 keep). A body outside the State issuing binding rules (II.P7) is the hardest case and stays formal."
+ },
+ "facts": [
+  {
+   "claim": "Art. 46 cites a No. 3 of Art. 39 that no longer exists.",
+   "where": "Art. 46° (I.P20.C1)",
+   "status": "confirmed",
+   "evidence": "Art. 46: 'causal del N° 3 del artículo 39°'; Art. 39 (as amended by Laws 20.701 and 21.582, D.O. 07.07.2023) lists only '1. Si no se iniciaren los trabajos…' and '2. Si no se hubiesen ejecutado por lo menos los dos tercios de las obras…'."
+  },
+  {
+   "claim": "Art. 47 names both the Ministry of Energy and the Ministerio de Economía.",
+   "where": "Art. 47° (I.P21)",
+   "status": "confirmed",
+   "evidence": "Para. 1: 'Sin la previa autorización del Ministerio de Energía'; para. 4: 'el Ministerio de Economía, Fomento y Reconstrucción podrá otorgar su autorización'."
+  },
+  {
+   "claim": "'El el Ministerio' appears twice.",
+   "where": "Art. 47° paras. 2 and 4",
+   "status": "confirmed",
+   "evidence": "'Comisión, que el el Ministerio de Energía deberá tener presente' and 'El el Ministerio de Energía deberá propender a que' (both beside the Ley 20402 margin note)."
+  },
+  {
+   "claim": "Law 21.806 was inserted into Art. 133.",
+   "where": "Art. 133° (II.P26)",
+   "status": "confirmed",
+   "evidence": "Margin 'Ley 21806 Artículo 101 N° 1 D.O. 05.02.2026' beside 'garantizar que la atención al cliente sea proporcionada por personal humano', inside Art. 133 (tender requirements)."
+  },
+  {
+   "claim": "The CNE's observations on the Coordinador's budget 'necesariamente deberán ser incorporadas'.",
+   "where": "Art. 212°-11 (II.P42)",
+   "status": "confirmed",
+   "evidence": "'La Comisión justificadamente podrá observar y solicitar modificaciones al presupuesto anual del Coordinador, las que necesariamente deberán ser incorporadas por dicho organismo.'"
+  },
+  {
+   "claim": "Art. 139 bis has no transitional rule for meters customers already owned.",
+   "where": "Art. 139 bis (II.P31)",
+   "status": "confirmed",
+   "evidence": "Art. 139 bis (Ley 21076, D.O. 27.02.2018) has one paragraph and the consolidated text has no related transitory rule; caveat: the amending law's own transitory articles are not compiled in lgse.txt and were not checked."
+  },
+  {
+   "claim": "The DFL needed a delegating law, 'cited in the number 4/20.018 but not in the text'.",
+   "where": "Vistos (I.A1 note)",
+   "status": "refuted",
+   "evidence": "Vistos: 'Lo dispuesto en los artículos 32º Nº 3 y 64º'; Art. 64 para. 5 CPR: 'el Presidente de la República queda autorizado para fijar el texto refundido, coordinado y sistematizado de las leyes'."
+  },
+  {
+   "claim": "The ownership caps of Art. 7 come from Law 20.936.",
+   "where": "Art. 7° (I.P5 note)",
+   "status": "unclear",
+   "evidence": "The caps paragraph follows the 'Ley Nº 19.940 Art. 4º Nº 3 D.O. 13.03.2004' margin note and precedes the 'Ley 20936 Art. 1 N° 1 c), d), e)' note; origin in 2004 with 2016 re-wording is likely."
+  },
+  {
+   "claim": "Art. 10-5 categorization and Art. 72°-1 operation clause were added by Law 21.804 (2026).",
+   "where": "Arts. 10-5, 72°-1 (I.P8, II.P2)",
+   "status": "confirmed",
+   "evidence": "Margin notes 'Ley 21804' beside 'De los sistemas eléctricos y su categorización' and beside Art. 72°-1 text."
+  },
+  {
+   "claim": "The electro-dependent exception was added by Law 21.304 (2021).",
+   "where": "Art. 141° (II.P32)",
+   "status": "confirmed",
+   "evidence": "'consumo del inmueble en que resida una persona electrodependiente' with margin 'Ley 21304 Art. único N° 1 D.O. 12.01.2021'."
+  },
+  {
+   "claim": "The Coordinador's organization and powers are governed 'by this law and its regulation'.",
+   "where": "Art. 212°-1 (II.A2 scholium)",
+   "status": "confirmed",
+   "evidence": "'Su organización, composición, funciones y atribuciones se regirán por la presente ley y su reglamento.'"
+  },
+  {
+   "claim": "Every later change to the text was made by ordinary law.",
+   "where": "I.A1 scholium",
+   "status": "unclear",
+   "evidence": "The margin notes show amendment by law, not by which quorum; some provisions (e.g. reserves, Art. 7 caps) may have needed qualified quorum. Say 'by law' instead of 'by ordinary law'."
+  }
+ ],
+ "base_gaps": [
+  {
+   "article": "Art. 64 paras. 5–6",
+   "status": "real",
+   "statement": "The President is authorized to fix the consolidated, coordinated and systematized text of laws, with formal changes only and without altering their true sense and scope; the Comptroller takes note of these DFLs and rejects those that exceed the authorization. (III.D7/III.P25 model only delegation.)"
+  },
+  {
+   "article": "Art. 19 No. 23 para. 2",
+   "status": "real",
+   "statement": "A qualified-quorum law, when the national interest so requires, may establish limitations or requirements for acquiring ownership of some goods. (II.P24 models only para. 1.)"
+  },
+  {
+   "article": "Art. 19 No. 24 paras. 3–5 (expropriation procedure)",
+   "status": "real",
+   "statement": "The expropriated party may challenge the legality of the act and claim the indemnity in court; failing agreement, the indemnity is paid in cash and material possession follows prior payment of the total, provisionally determined by experts. (II.P25 covers payment before the taking but not the provisional expert valuation or the judicial claim, which I.P31–I.P33 mirror.)"
+  },
+  {
+   "article": "Art. 65 para. 4 No. 2 (creation of autonomous services)",
+   "status": "covered_by CPR:III.P27",
+   "statement": "Exclusive presidential initiative to create public services, including autonomous ones; III.P27's 'creation of public services' covers it, though it omits the word 'autónomos' that answers the II.A2 note."
+  },
+  {
+   "article": "Art. 45 (compensation for requisitions)",
+   "status": "covered_by CPR:III.P14",
+   "statement": "Requisitions give a right to compensation."
+  },
+  {
+   "article": "Art. 82 (Supreme Court superintendence over all courts)",
+   "status": "covered_by CPR:IV.P6",
+   "statement": "Relevant to the Expert Panel's finality; drafters did not cite it."
+  }
+ ],
+ "other": [
+  "I.A1 note: rewrite. The DFL rests on Art. 64 para. 5 (refundido power), not on a delegation; '4/20.018' is not a delegating law. The 'formal' ring should go.",
+  "II.A2 note: delete 'only the Constitution creates autonomous organs'; IV.D2 is a definition, and Art. 65 para. 4 No. 2 contemplates autonomous services created by law.",
+  "II.A4 against: III.P6 (Art. 35) and IV.D5 (toma de razón) are not breached by an agency resolution; remove them.",
+  "I.P16 against: remove IV.A1; an Art. 223 COT arbitrator is a tribunal established by law.",
+  "I.P29 note reading 2 is contradicted by Art. 71 ('todas las dificultades o cuestiones posteriores de cualquier naturaleza'), which covers the pole servitude of Art. 61.",
+  "I.P5 note: the historia needed is that of Law 19.940 (2004) as well as Law 20.936; the caps' paragraph is under the 19.940 margin note.",
+  "I.P25: CPR:II.P6 (inviolability of the home) is a weak parent for a land-use burden; consider dropping it.",
+  "II.P19: CPR:II.P25 is a missing parent (compensation is paid from the owner's patrimony); flag already notes the fault gap.",
+  "II.P10 against should add CPR:IV.P6 and CPR:II.P30 (finality of the Panel's dictamen versus Art. 82 and Art. 20).",
+  "I.A1 scholium: 'by ordinary law' is not verifiable from the margin notes; say 'by law'.",
+  "I.P20.C1: no verdict, though the dangling reference bears on Art. 7 (powers must be expressly conferred); an 'add' is proposed."
+ ]
+}

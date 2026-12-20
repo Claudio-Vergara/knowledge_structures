@@ -1,0 +1,810 @@
+[
+ {
+  "id": "III.D1",
+  "part": "III",
+  "kind": "definition",
+  "number": 1,
+  "ref": "Art. 114 N° 1",
+  "statement": "By Chileans, I mean those born in the territory of Chile (save the children of foreigners in the service of their Government, who may opt for Chilean nationality), the children of a Chilean father or mother born abroad, and those who obtain a letter of nationalization or a special grace of nationalization by law.",
+  "proof": null,
+  "parent": null,
+  "source": "Hayan nacido en el territorio de Chile.",
+  "narrative": []
+ },
+ {
+  "id": "III.D2",
+  "part": "III",
+  "kind": "definition",
+  "number": 2,
+  "ref": "Art. 117 Nos. 1–2",
+  "statement": "By citizens, I mean the persons who have Chilean nationality, together with the foreigners who have resided in Chile for at least five years, who lose citizenship if that residence ceases.",
+  "proof": null,
+  "parent": null,
+  "source": "Las personas que tienen la nacionalidad chilena son ciudadanas y ciudadanos de Chile.",
+  "narrative": [],
+  "scholium": "No age appears in the definition. The current Art. 13 makes citizens only the Chileans who have turned eighteen and have not been sentenced to an afflictive penalty; here every national is a citizen from birth, and age matters only for the exercise of suffrage (III.P3). Foreigners also become citizens by residence alone, without the current letter of nationalization."
+ },
+ {
+  "id": "III.D3",
+  "part": "III",
+  "kind": "definition",
+  "number": 3,
+  "ref": "Art. 151 N° 1",
+  "statement": "By the democracy of Chile, I mean a democracy exercised in four forms: direct, participatory, communal and representative.",
+  "proof": null,
+  "parent": null,
+  "source": "la democracia se ejerce en forma directa, participativa, comunitaria y representativa",
+  "narrative": []
+ },
+ {
+  "id": "III.D4",
+  "part": "III",
+  "kind": "definition",
+  "number": 4,
+  "ref": "Art. 251",
+  "statement": "By the Legislative Power, I mean the Congress of Deputies and the Chamber of the Regions.",
+  "proof": null,
+  "parent": null,
+  "source": "El Poder Legislativo se compone del Congreso de Diputadas y Diputados y de la Cámara de las Regiones.",
+  "narrative": [],
+  "scholium": "The Senate disappears. The current Art. 46 calls Congress 'two branches' that both take part in making the laws; here the two organs are named separately and, as the following propositions show, are not co-equal."
+ },
+ {
+  "id": "III.D5",
+  "part": "III",
+  "kind": "definition",
+  "number": 5,
+  "ref": "Art. 162 N° 1",
+  "statement": "By reserved seats, I mean the seats that the collegiate organs of popular representation at national, regional and communal level set aside for the indigenous peoples and nations, where appropriate and in proportion to their population in the electoral territory.",
+  "proof": null,
+  "parent": null,
+  "source": "se establecen escaños reservados para los pueblos y naciones indígenas cuando corresponda y en proporción a su población",
+  "narrative": []
+ },
+ {
+  "id": "III.D6",
+  "part": "III",
+  "kind": "definition",
+  "number": 6,
+  "ref": "Art. 268 N° 1",
+  "statement": "By laws of regional agreement, I mean the closed list of laws in whose making the Chamber of the Regions must concur: constitutional reform, the organization of the Justice Systems, the Legislature and the autonomous organs, the states of exception, taxes, spending carried out by the territorial entities, the laws implementing the rights to health, education and housing, the Budget, regional statutes, territorial division and fiscal distribution, the environment, elections and political organizations, and the others the Constitution so qualifies.",
+  "proof": null,
+  "parent": null,
+  "source": "Solo son leyes de acuerdo regional",
+  "narrative": []
+ },
+ {
+  "id": "III.D7",
+  "part": "III",
+  "kind": "definition",
+  "number": 7,
+  "ref": "Art. 266",
+  "statement": "By laws of necessary presidential concurrence, I mean the laws that directly cause the State expense, concern its budgetary administration, alter the political or administrative division, impose, reduce or exempt taxes, commit the State's financial responsibility, or regulate the capacities of national defence and the movement of troops.",
+  "proof": null,
+  "parent": null,
+  "source": "Son leyes de concurrencia presidencial necesaria",
+  "narrative": []
+ },
+ {
+  "id": "III.D8",
+  "part": "III",
+  "kind": "definition",
+  "number": 8,
+  "ref": "Art. 279 N° 1",
+  "statement": "By the President of the Republic, I mean the person to whom the government and administration of the State belong, and who holds both the headship of State and the headship of Government.",
+  "proof": null,
+  "parent": null,
+  "source": "quien ejerce la jefatura de Estado y la jefatura de Gobierno",
+  "narrative": []
+ },
+ {
+  "id": "III.D9",
+  "part": "III",
+  "kind": "definition",
+  "number": 9,
+  "ref": "Art. 300 N° 1",
+  "statement": "By the situations of exception, I mean the only three situations in which the exercise of constitutional rights may be suspended or limited: international armed conflict, internal armed conflict as defined by international law, and public calamity.",
+  "proof": null,
+  "parent": null,
+  "source": "conflicto armado internacional, conflicto armado interno según establece el derecho internacional o calamidad pública",
+  "narrative": [],
+  "scholium": "The current Art. 39 also admits 'grave conmoción interior' and the state of emergency for grave disturbance of public order. Both disappear. Internal unrest short of an armed conflict recognized by international law no longer founds any state of exception."
+ },
+ {
+  "id": "III.A1",
+  "part": "III",
+  "kind": "axiom",
+  "number": 1,
+  "ref": "Art. 115 N° 1",
+  "statement": "Every person has the right to a nationality, in the form and conditions the Constitution sets.",
+  "proof": null,
+  "parent": null,
+  "source": "Toda persona tiene derecho a la nacionalidad en la forma y las condiciones que señala este artículo.",
+  "narrative": []
+ },
+ {
+  "id": "III.A2",
+  "part": "III",
+  "kind": "axiom",
+  "number": 2,
+  "ref": "Art. 118 N° 1",
+  "statement": "Chileans who are abroad form part of the political community of the country.",
+  "proof": null,
+  "parent": null,
+  "source": "Las personas chilenas que se encuentren en el exterior forman parte de la comunidad política del país.",
+  "narrative": []
+ },
+ {
+  "id": "III.P1",
+  "part": "III",
+  "kind": "proposition",
+  "number": 1,
+  "ref": "Arts. 114 N° 2, 116",
+  "statement": "Chilean nationality does not require renouncing a previous one, and it is lost only by voluntary renunciation, cancellation of the letter of nationalization or revocation by law of a nationality granted by grace, and never if the person would thereby become stateless.",
+  "proof": "If every person has a right to a nationality (III.A1), the State that grants its own (III.D1) cannot withdraw it so as to leave someone with none; and it need not demand that another be given up, since that demand serves no right. Q.E.D.",
+  "parent": [
+   "III.D1",
+   "III.A1"
+  ],
+  "source": "solo si con ello la persona no queda en condición de apátrida",
+  "narrative": [],
+  "scholium": "Letter b) of Art. 116 reads oddly: cancellation of the letter of nationalization is a ground of loss 'salvo que se haya obtenido por declaración falsa o por fraude', which on its face exempts precisely the fraudulent case. The sentence that follows ('Esto último no será aplicable a niñas, niños y adolescentes') suggests the intended sense was the reverse, that fraud allows cancellation even at the risk of statelessness, except for minors. Art. 114 N° 4 adds a duty of the law to restore nationality to those who lost it through exile."
+ },
+ {
+  "id": "III.P1.C1",
+  "part": "III",
+  "kind": "corollary",
+  "number": 1,
+  "ref": "Art. 117 N° 1",
+  "statement": "Hence whoever loses Chilean nationality also loses citizenship.",
+  "proof": "Follows from III.P1, since Chilean citizenship is defined by nationality (III.D2). Q.E.D.",
+  "parent": [
+   "III.P1",
+   "III.D2"
+  ],
+  "source": "Las que pierdan aquella, perderán también la ciudadanía.",
+  "narrative": []
+ },
+ {
+  "id": "III.P2",
+  "part": "III",
+  "kind": "proposition",
+  "number": 2,
+  "ref": "Art. 114 N° 3",
+  "statement": "Every person may require that any official identity document record, besides Chilean nationality, their membership of one of the indigenous peoples and nations of the country.",
+  "proof": "Nationality is one (III.D1), but the State is plurinational (I.D2) and recognizes peoples and nations that preexist it (I.A7). The official record of identity must therefore carry both bonds, the single nationality and the particular nation. Q.E.D.",
+  "parent": [
+   "III.D1",
+   "I.D2",
+   "I.A7"
+  ],
+  "source": "su pertenencia a alguno de los pueblos y naciones indígenas del país",
+  "narrative": [],
+  "scholium": "The text keeps a single nationality and records membership of a people as an addition to it. The 'nations' of I.D2 are thus not nationalities in the legal sense of Art. 114."
+ },
+ {
+  "id": "III.P3",
+  "part": "III",
+  "kind": "proposition",
+  "number": 3,
+  "ref": "Art. 160",
+  "statement": "Suffrage is universal, equal, free, direct, personal and secret; it is compulsory from eighteen and voluntary at sixteen and seventeen and for Chileans abroad, who may vote in national plebiscites and consultations and in presidential and deputies' elections through a special overseas district; foreigners resident for at least five years may vote in the cases and forms the Constitution and the law determine.",
+  "proof": "Sovereignty is exercised through representation as well as directly (I.P3), and it is the citizens (III.D2) who exercise it, among them the Chileans abroad, who remain part of the political community (III.A2). Q.E.D.",
+  "parent": [
+   "III.D2",
+   "III.A2",
+   "I.P3"
+  ],
+  "source": "Es obligatorio para quienes hayan cumplido dieciocho años y voluntario para las personas de dieciséis y diecisiete años",
+  "narrative": [],
+  "scholium": "Three tensions in the text. (1) Art. 118 N° 2 guarantees Chileans abroad the vote in 'elecciones … parlamentarias', while Art. 160 N° 4 lists only the election of deputies, leaving out the regional representatives. (2) Art. 117 N° 2 makes resident foreigners citizens outright, yet Art. 160 N° 5 leaves their suffrage to 'los casos y las formas' the law determines; citizenship and the vote come apart. (3) Since every national is a citizen (III.D2), a child is a citizen who cannot vote; age now governs only the exercise. Against the current Art. 13, voting at sixteen is new."
+ },
+ {
+  "id": "III.P4",
+  "part": "III",
+  "kind": "proposition",
+  "number": 4,
+  "ref": "Arts. 161, 163",
+  "statement": "The electoral system must follow substantive equality, parity and gender alternation: it guarantees the parity composition of collegiate organs, promotes parity in single-person candidacies, and every electoral list is headed by a woman; political organizations implement parity in their leadership and fund women's candidacies in proportion.",
+  "proof": "Democracy is parity democracy (I.D8), and every collegiate organ must be at least half women (I.P7), with parity promoted in all other spaces (I.P8). The organs are filled by suffrage (III.P3), so parity must be built into the rules that turn votes into seats and into the parties that present candidates. Q.E.D.",
+  "parent": [
+   "III.P3",
+   "I.D8",
+   "I.P7",
+   "I.P8"
+  ],
+  "source": "asegurará que las listas electorales sean encabezadas siempre por una mujer",
+  "narrative": [],
+  "scholium": "The rule that lists are 'siempre' headed by a woman is an absolute, not a parity rule: it holds even where women are already over-represented."
+ },
+ {
+  "id": "III.P5",
+  "part": "III",
+  "kind": "proposition",
+  "number": 5,
+  "ref": "Art. 162 Nos. 1–3",
+  "statement": "Only members of the indigenous peoples and nations entered in the Indigenous Electoral Register may vote for the reserved seats; the register is built from State records, the peoples' own records and self-identification, and a register of the Afro-descendant tribal people follows the same rules.",
+  "proof": "The State must secure the peoples' political representation in elected organs (I.P6). Reserved seats (III.D5) do this only if those who elect them are members of the peoples, so the general suffrage (III.P3) is channelled for these seats through a special register. Q.E.D.",
+  "parent": [
+   "III.D5",
+   "III.P3",
+   "I.P6"
+  ],
+  "source": "Podrán votar por estos escaños solo quienes pertenezcan a dichos pueblos",
+  "narrative": [],
+  "scholium": "The text says the Afro-descendant register is created 'bajo las mismas reglas del presente artículo', but does not say whether that people also receives reserved seats. Nor does it say whether a person on the Indigenous Register still votes for the general seats."
+ },
+ {
+  "id": "III.P6",
+  "part": "III",
+  "kind": "proposition",
+  "number": 6,
+  "ref": "Art. 152 Nos. 1–2",
+  "statement": "Citizens have the right to take part, in an influential or binding way, in matters of public interest, and every organ of the State must provide mechanisms to promote and secure influential participation and deliberation, including by digital means.",
+  "proof": "Sovereignty is exercised directly as well as through representation (I.P3), and democracy here is direct, participatory and communal besides representative (III.D3). These forms are empty unless each organ opens channels through which citizens' participation has effect. Q.E.D.",
+  "parent": [
+   "III.D3",
+   "I.P3"
+  ],
+  "source": "La ciudadanía tiene el derecho a participar de manera incidente o vinculante en los asuntos de interés público.",
+  "narrative": [],
+  "scholium": "Art. 153 adds a duty to secure the participation of historically excluded groups, with affirmative measures in the making of laws."
+ },
+ {
+  "id": "III.P7",
+  "part": "III",
+  "kind": "proposition",
+  "number": 7,
+  "ref": "Art. 157",
+  "statement": "A group of voters equal to three per cent of the last electoral roll may present a popular initiative of law, which, once it gathers support within 180 days, enters the legislative agenda with the urgency the law sets; it may not concern taxes or the budgetary administration of the State, nor limit fundamental rights.",
+  "proof": "The right to binding participation (III.P6) reaches the making of laws when the voters themselves (III.P3) may set a bill in motion. Taxes and the budget are excluded because they belong to the President's concurrence, and rights because sovereignty may not limit them. Q.E.D.",
+  "parent": [
+   "III.P6",
+   "III.P3"
+  ],
+  "source": "equivalente al tres por ciento del último padrón electoral",
+  "narrative": [],
+  "scholium": "The current Constitution has no popular initiative of law. The duty of the Legislature to report every six months on progress gives the initiative some force; nothing obliges Congress to vote it."
+ },
+ {
+  "id": "III.P8",
+  "part": "III",
+  "kind": "proposition",
+  "number": 8,
+  "ref": "Art. 158",
+  "statement": "A group of voters equal to five per cent of the last electoral roll may propose the total or partial repeal of one or more laws promulgated under this Constitution, to be voted in a national referendum; initiatives on taxes or the budgetary administration of the State are inadmissible.",
+  "proof": "If citizens may take part bindingly in public affairs (III.P6), they may also undo a law by their own vote (III.P3); the people that can initiate a law can also repeal one. Q.E.D.",
+  "parent": [
+   "III.P6",
+   "III.P3"
+  ],
+  "source": "podrá presentar una iniciativa de derogación total o parcial de una o más leyes promulgadas bajo la vigencia de esta Constitución",
+  "narrative": [],
+  "scholium": "Two points. (1) Art. 158 reaches only laws promulgated under the new Constitution, but the second transitional provision extends the initiative, for the four years following its entry into force, to laws promulgated before it; once that period ends, the earlier body of statute can no longer be repealed by referendum. (2) The article sets no turnout threshold and does not say that the result is binding, though a repeal by referendum can hardly be anything else. Unlike Art. 157, it does not bar initiatives that would limit rights."
+ },
+ {
+  "id": "III.P9",
+  "part": "III",
+  "kind": "proposition",
+  "number": 9,
+  "ref": "Art. 252",
+  "statement": "The Congress of Deputies is a deliberative, parity and plurinational organ that represents the people: it has no fewer than 155 members elected directly by districts under a criterion of proportionality, to whom are added the indigenous reserved seats, elected in a single national district in proportion to the indigenous population.",
+  "proof": "The Congress is one of the two legislative organs (III.D4). It represents the people in whom sovereignty resides (I.D6); being collegiate, it must be parity (I.P7); and as an organ of popular representation it carries the reserved seats (III.P5). Q.E.D.",
+  "parent": [
+   "III.D4",
+   "I.D6",
+   "I.P7",
+   "III.P5"
+  ],
+  "source": "El Congreso de Diputadas y Diputados es un órgano deliberativo, paritario y plurinacional que representa al pueblo.",
+  "narrative": []
+ },
+ {
+  "id": "III.P10",
+  "part": "III",
+  "kind": "proposition",
+  "number": 10,
+  "ref": "Art. 254 Nos. 1–4",
+  "statement": "The Chamber of the Regions is a deliberative, parity and plurinational organ of regional representation: each region elects the same number of representatives, never fewer than three, chosen with the regional and communal authorities three years after the presidential and congressional election, and they must report periodically to the regional assembly they represent.",
+  "proof": "The Chamber is the second legislative organ (III.D4). The State is regional (I.D4), so the regions as such need a voice, equal for each; being collegiate it must be parity (I.P7), and reserved seats apply to it as to every elected organ (III.P5). Q.E.D.",
+  "parent": [
+   "III.D4",
+   "I.D4",
+   "I.P7",
+   "III.P5"
+  ],
+  "source": "La Cámara de las Regiones es un órgano deliberativo, paritario y plurinacional de representación regional",
+  "narrative": [],
+  "scholium": "Unlike the Senate, the Chamber is elected at mid-term, together with regional and communal authorities. Its members answer to their regional assembly, a tie of mandate the senators do not have."
+ },
+ {
+  "id": "III.P11",
+  "part": "III",
+  "kind": "proposition",
+  "number": 11,
+  "ref": "Arts. 257–262",
+  "statement": "Deputies and regional representatives must be citizens with the right to vote, eighteen years old, and resident in their territory for two and four years respectively; their posts are incompatible with any other public or private post; they are inviolable for their opinions and votes; they are renewed entirely every four years and may be re-elected consecutively once; and every replacement must preserve the parity composition of the organ.",
+  "proof": "The members of both organs (III.P9, III.P10) represent citizens and must be citizens (III.D2). The parity those organs owe (I.P7) would be lost by vacancies unless replacement also observes it. Q.E.D.",
+  "parent": [
+   "III.P9",
+   "III.P10",
+   "III.D2",
+   "I.P7"
+  ],
+  "source": "Se asegurará a todo evento la composición paritaria del órgano.",
+  "narrative": [],
+  "scholium": "Re-election is cut to a single consecutive term, against two for deputies and one for senators today (current Art. 51). The eligibility rule ('ciudadana con derecho a sufragio') leaves open whether a resident foreigner, a citizen by Art. 117 N° 2, may sit in Congress: that depends on whether the law gives that foreigner the vote (III.P3)."
+ },
+ {
+  "id": "III.P12",
+  "part": "III",
+  "kind": "proposition",
+  "number": 12,
+  "ref": "Art. 263",
+  "statement": "The Congress and the Chamber meet in joint session to open the legislative year, take the President's oath, receive the annual public account, elect the President in a vacancy less than two years before the next election, authorize or extend states of exception, and decide the appointments the Constitution assigns them.",
+  "proof": "Some acts concern the whole Legislative Power rather than either organ (III.P9, III.P10): the President answers to both, and an exception touches the whole country and its regions. These are taken by both together. Q.E.D.",
+  "parent": [
+   "III.P9",
+   "III.P10"
+  ],
+  "source": "Autorizar o prorrogar los estados de excepción constitucional según corresponda.",
+  "narrative": []
+ },
+ {
+  "id": "III.P13",
+  "part": "III",
+  "kind": "proposition",
+  "number": 13,
+  "ref": "Art. 264",
+  "statement": "Only by a law may taxes be created, borrowing authorized, State property alienated, troops moved across the border, the political division altered, amnesties and general pardons granted (never for war crimes or crimes against humanity), public services created, the labour, union, strike and social-security regime established, and the other matters the Constitution reserves to law be regulated.",
+  "proof": "Organs act only within the competences the Constitution sets (I.P22); these matters touch property, liberty and the public purse, so the Constitution reserves them to the organ that represents the people, the Legislative Power (III.D4). Q.E.D.",
+  "parent": [
+   "III.D4",
+   "I.P22"
+  ],
+  "source": "Solo en virtud de una ley se puede",
+  "narrative": [],
+  "scholium": "The list is a minimum reserve, not a maximum domain. The current Art. 63 is closed ('Sólo son materias de ley'), and everything else falls to the President's autonomous regulatory power. Here the logic is reversed: law may reach any matter, and the regulatory power fills only what law has not taken (III.P27)."
+ },
+ {
+  "id": "III.P14",
+  "part": "III",
+  "kind": "proposition",
+  "number": 14,
+  "ref": "Arts. 266–267",
+  "statement": "Laws of necessary presidential concurrence may originate in a motion sponsored by one quarter to one third of members, with a technical-financial report, but they can be approved only if the President gives sponsorship before the committee's general vote; without it the bill is deemed rejected, and the President may always withdraw sponsorship and stop it.",
+  "proof": "These laws (III.D7) are matters of law (III.P13) that commit the treasury and the defence, which the President governs and administers (III.D8). Legislators may propose them, but the one who answers for the finances must consent. Q.E.D.",
+  "parent": [
+   "III.D7",
+   "III.D8",
+   "III.P13"
+  ],
+  "source": "Estas leyes solo podrán ser aprobadas si la Presidenta o el Presidente de la República entrega su patrocinio durante la tramitación del proyecto.",
+  "narrative": [],
+  "scholium": "This replaces the current exclusive initiative (Art. 65) with a sponsorship requirement. Legislators gain the right to start such bills; the President gains a power to kill them at any stage by withdrawing sponsorship, which is a veto exercised before the vote rather than after."
+ },
+ {
+  "id": "III.P15",
+  "part": "III",
+  "kind": "proposition",
+  "number": 15,
+  "ref": "Art. 269",
+  "statement": "Laws begin by message of the President, by motion of no fewer than ten and no more than fifteen per cent of deputies or regional representatives, by popular initiative or by indigenous initiative; regional assemblies may propose to the Chamber of the Regions, which may enter them as a motion; every bill, whatever its origin, begins in the Congress of Deputies, and amendments must relate directly to its central ideas.",
+  "proof": "The Congress represents the people (III.P9) and is therefore where every bill starts. Initiative is widened to the people (III.P7) and to the indigenous peoples, whose participation in the exercise of power the State must secure (I.P6). Q.E.D.",
+  "parent": [
+   "III.P7",
+   "III.P9",
+   "I.P6"
+  ],
+  "source": "Todos los proyectos de ley, cualquiera sea la forma de su iniciativa, comenzarán su tramitación en el Congreso de Diputadas y Diputados.",
+  "narrative": [],
+  "scholium": "A ceiling on sponsors (no more than fifteen per cent) is unusual and seems meant to prevent mass motions. The 'iniciativa indígena de ley' is named here and in Art. 383 but is not regulated in Chapters IV, VII or VIII: neither its threshold nor its procedure is given."
+ },
+ {
+  "id": "III.P16",
+  "part": "III",
+  "kind": "proposition",
+  "number": 16,
+  "ref": "Arts. 256, 270, 271",
+  "statement": "Laws are approved, amended or repealed by a majority of the members of the Congress of Deputies present, a third of members being the quorum to sit; but the laws on the Legislature and the Justice Systems, elections and plebiscites, the states of exception, political organizations and the autonomous organs need a majority of the members in office of both the Congress and the Chamber of the Regions.",
+  "proof": "Bills begin in the Congress (III.P15), and simple majority is the rule of a deliberative organ. The laws that shape the institutions themselves are all laws of regional agreement (III.D6) and are raised to an absolute majority in both organs, so that no passing majority of one can rewrite them. Q.E.D.",
+  "parent": [
+   "III.P15",
+   "III.D6"
+  ],
+  "source": "Las leyes deberán ser aprobadas, modificadas o derogadas por la mayoría de los miembros presentes en el Congreso de Diputadas y Diputados al momento de su votación.",
+  "narrative": [],
+  "scholium": "The current graded quorums (four-sevenths for interpretive laws, absolute majority in office for organic and qualified-quorum laws) disappear. Apart from constitutional reform (four-sevenths, Art. 383), Art. 271 is the only reinforced quorum left."
+ },
+ {
+  "id": "III.P17",
+  "part": "III",
+  "kind": "proposition",
+  "number": 17,
+  "ref": "Arts. 268 N° 2, 272",
+  "statement": "A law of regional agreement passed by the Congress goes to the Chamber of the Regions, which approves it or proposes amendments; if the Congress rejects any of them, a mixed commission of equal numbers proposes new amendments, voted by the Chamber and then by the Congress; and if the organs disagree on whether a matter is of regional agreement, the Chamber may claim it by majority and, if the Congress refuses, go to the Constitutional Court.",
+  "proof": "On the laws of regional agreement (III.D6) the Chamber, which represents the regions (III.P10), concurs fully: after passage by the Congress (III.P16) it can stop the bill until the two organs agree, and the mixed commission is the place of that agreement. Q.E.D.",
+  "parent": [
+   "III.D6",
+   "III.P16",
+   "III.P10"
+  ],
+  "source": "se convocará a una comisión mixta que propondrá nuevas enmiendas para resolver la discrepancia",
+  "narrative": [],
+  "scholium": "The text has a gap: Art. 272 N° 2 says that if all the mixed commission's amendments are approved the bill is dispatched, but not what happens if either organ rejects them. Read with Art. 272 N° 1, the bill then seems to stall, which gives the Chamber a true veto over regional-agreement laws."
+ },
+ {
+  "id": "III.P18",
+  "part": "III",
+  "kind": "proposition",
+  "number": 18,
+  "ref": "Arts. 254 N° 5, 273, 276",
+  "statement": "The Chamber of the Regions has a limited role: it may not oversee the acts of the Government; on laws that are not of regional agreement it may only ask, by majority, to review a bill, propose amendments within sixty days, and the Congress may then insist on its original text by simple majority; its own field is the laws of regional agreement, the regional statutes and the delegation of legislative powers to the regions.",
+  "proof": "The Chamber represents the regions (III.P10), not the people as a whole; it therefore concurs fully only where regional interest is at stake (III.P17), and elsewhere its review is suspensive. Oversight of the Government follows political representation of the people and stays with the Congress. Q.E.D.",
+  "parent": [
+   "III.P10",
+   "III.P17"
+  ],
+  "source": "La Cámara de las Regiones no podrá fiscalizar los actos del Gobierno ni la institucionalidad que de él dependan.",
+  "narrative": [],
+  "scholium": "This is the deepest change against the current Constitution, whose Senate is a co-equal chamber with full legislative power. Two tensions remain in the text: Art. 293 N° 2 obliges ministers to attend special sessions called by the Chamber 'para informarse' on matters of their portfolio, and Art. 305 seats regional representatives on the Commission that oversees measures under states of exception. Both come close to the oversight that Art. 254 N° 5 denies the Chamber."
+ },
+ {
+  "id": "III.P19",
+  "part": "III",
+  "kind": "proposition",
+  "number": 19,
+  "ref": "Art. 277",
+  "statement": "The President presents the Budget Bill at least three months in advance; it begins in a special committee of equal numbers of deputies and regional representatives, which cannot change the estimated revenues but may reduce spending not fixed by permanent law, and then proceeds as a law of regional agreement; if not dispatched within ninety days, the President's bill takes effect; no new expense may be approved without its source of funds, and the budget cannot create taxes.",
+  "proof": "The Budget is a law of necessary presidential concurrence (III.D7) and a law of regional agreement (III.D6), so both the President and the Chamber must concur, and it follows the regional procedure (III.P17). Because the State cannot be left without a budget, the President's bill prevails if the Legislature does not act in time. Q.E.D.",
+  "parent": [
+   "III.D6",
+   "III.D7",
+   "III.P17"
+  ],
+  "source": "Si el proyecto no fuera despachado dentro de los noventa días de presentado, regirá el proyecto inicialmente enviado por la Presidenta o el Presidente.",
+  "narrative": [],
+  "scholium": "The current Art. 67 gives Congress sixty days; here it has ninety. Art. 277 N° 8 adds that popular participation must be guaranteed in the budget process, without saying how."
+ },
+ {
+  "id": "III.P20",
+  "part": "III",
+  "kind": "proposition",
+  "number": 20,
+  "ref": "Art. 253 a)",
+  "statement": "Overseeing the acts of the Government belongs exclusively to the Congress of Deputies: it may adopt resolutions the President must answer within thirty days, request information with the support of a quarter of its members, to be answered within three days, and create investigative commissions at the request of two-fifths of its members.",
+  "proof": "The Government belongs to the President (III.D8), and the people whose sovereignty it exercises is represented in the Congress (III.P9). Oversight is the people's means, through its representatives, of calling the Government to account. Q.E.D.",
+  "parent": [
+   "III.P9",
+   "III.D8"
+  ],
+  "source": "Fiscalizar los actos del Gobierno.",
+  "narrative": []
+ },
+ {
+  "id": "III.P20.C1",
+  "part": "III",
+  "kind": "corollary",
+  "number": 1,
+  "ref": "Art. 253 a) 2)",
+  "statement": "Hence these acts of oversight never affect the political responsibility of the Ministers.",
+  "proof": "Follows from III.P20: oversight gathers information and demands answers; it does not withdraw confidence. Q.E.D.",
+  "parent": [
+   "III.P20"
+  ],
+  "source": "En ningún caso estos actos afectarán la responsabilidad política de las ministras y los ministros de Estado.",
+  "narrative": [],
+  "scholium": "The regime remains presidential: there is no vote of censure, as in the current Art. 52."
+ },
+ {
+  "id": "III.P21",
+  "part": "III",
+  "kind": "proposition",
+  "number": 21,
+  "ref": "Art. 253 c)",
+  "statement": "The Congress of Deputies declares whether there are grounds for the accusations brought by ten to twenty of its members against the President, Ministers, superior judges, the Comptroller, the heads of the Armed Forces and police, and regional governors; for the President or a governor the majority of deputies in office is required and the accused is not suspended; in the other cases the majority of those present suffices and the accused is suspended.",
+  "proof": "Every act beyond competence gives rise to responsibility (I.P24), and the Congress, which oversees the Government (III.P20), is the organ that can set that responsibility in motion against those whom ordinary justice cannot easily reach. Q.E.D.",
+  "parent": [
+   "III.P20",
+   "I.P24"
+  ],
+  "source": "Declarar si ha lugar o no respecto de las acusaciones que no menos de diez ni más de veinte de sus integrantes formulen en contra de",
+  "narrative": [],
+  "scholium": "Regional governors are added to the list, a consequence of the regional State."
+ },
+ {
+  "id": "III.P22",
+  "part": "III",
+  "kind": "proposition",
+  "number": 22,
+  "ref": "Art. 255",
+  "statement": "The Chamber of the Regions hears the accusations as a jury and only declares whether the accused is guilty: two-thirds of its members in office for the President or a governor, a majority in office otherwise; the guilty person is removed and may not hold a post of the President's exclusive confidence for the rest of the term nor run for the same elected post at the next election.",
+  "proof": "The Congress that accuses (III.P21) should not also judge, so the judgment falls to the other organ. The Chamber may not oversee the Government (III.P18), but judging an accusation is not oversight: it acts as a jury on a charge already brought. Q.E.D.",
+  "parent": [
+   "III.P21",
+   "III.P18"
+  ],
+  "source": "La Cámara de las Regiones resolverá como jurado y se limitará a declarar si la persona acusada es o no culpable.",
+  "narrative": [],
+  "scholium": "The sanction is much narrower than today. The current Art. 53 bars the guilty from any public function, elected or not, for five years; here the bar covers only posts of exclusive presidential confidence for the remaining term, or the same elected post at the next election."
+ },
+ {
+  "id": "III.P23",
+  "part": "III",
+  "kind": "proposition",
+  "number": 23,
+  "ref": "Arts. 280–281",
+  "statement": "To be President one must have Chilean nationality, be thirty years old, have resided effectively in Chile for the four previous years and present a programme; the President is elected by universal and direct suffrage by an absolute majority of the valid votes, with a runoff between the two highest if none obtains it.",
+  "proof": "The President heads both State and Government (III.D8); such an office can rest only on a majority of the whole electorate (III.P3), and only a national (III.D1) may hold it. Q.E.D.",
+  "parent": [
+   "III.D8",
+   "III.D1",
+   "III.P3"
+  ],
+  "source": "La Presidenta o el Presidente se elegirá mediante sufragio universal y directo, por la mayoría absoluta de los votos válidamente emitidos.",
+  "narrative": [],
+  "scholium": "Against the current Art. 25 the minimum age falls from thirty-five to thirty, and any Chilean national qualifies, including those nationalized; the current text requires nationality under Art. 10 Nos. 1 or 2. The duty to register a programme, which may be amended before the runoff, is new."
+ },
+ {
+  "id": "III.P24",
+  "part": "III",
+  "kind": "proposition",
+  "number": 24,
+  "ref": "Art. 284",
+  "statement": "The President serves four years and may be re-elected, immediately or later, only once; a President seeking immediate re-election may not, from registration, spend beyond mere administration or carry out public activities that amount to campaign propaganda.",
+  "proof": "The election by majority (III.P23) is renewed every four years. Immediate re-election lets the people confirm a President it approves, and the spending limits keep the office from being used for the campaign. Q.E.D.",
+  "parent": [
+   "III.P23"
+  ],
+  "source": "tras los cuales se podrá reelegir, de forma inmediata o posterior, solo una vez",
+  "narrative": [],
+  "scholium": "This reverses the current Art. 25, which forbids re-election for the following period but allows any number of non-consecutive terms. Here two terms are the lifetime limit."
+ },
+ {
+  "id": "III.P25",
+  "part": "III",
+  "kind": "proposition",
+  "number": 25,
+  "ref": "Arts. 283, 285–286",
+  "statement": "When the President cannot act, the Minister next in legal precedence substitutes as Vice-President; the office falls vacant by death, grave illness so qualified by the Electoral Court, resignation accepted by the Congress of Deputies, or removal on accusation; if the vacancy occurs less than two years before the next election the two organs in joint session elect the successor, a term then counted as complete for re-election; otherwise a new election is held.",
+  "proof": "The term is limited (III.P24), so a successor's period must count against the limit, or it would become a way round it. A short remnant does not justify a national election and is filled by the joint session (III.P12). Q.E.D.",
+  "parent": [
+   "III.P24",
+   "III.P12"
+  ],
+  "source": "Para efectos de su reelección, este período presidencial se considerará como uno completo.",
+  "narrative": [],
+  "scholium": "If the President-elect cannot take office, the order is the President of the Congress, then of the Chamber, then of the Supreme Court (Art. 283); for a sitting President the substitute is a Minister (Art. 285). The two orders differ."
+ },
+ {
+  "id": "III.P26",
+  "part": "III",
+  "kind": "proposition",
+  "number": 26,
+  "ref": "Arts. 287, 265",
+  "statement": "The President fulfils and enforces the Constitution, laws and treaties, directs the Administration, appoints and removes at will Ministers and under-secretaries, conducts foreign relations, declares states of exception, takes part in making laws and promulgates them, issues decrees with force of law on a delegation of up to one year (never on fundamental rights, nationality, citizenship, elections or the organization of the high organs), exercises the regulatory power, grants particular pardons (never for war crimes or crimes against humanity), calls referendums and presents the Budget.",
+  "proof": "The government and administration of the State belong to the President (III.D8), but every organ acts only within the competences the Constitution confers (I.P22). The powers are therefore listed, and each is exercised 'de acuerdo con' or 'conforme a' the Constitution. Q.E.D.",
+  "parent": [
+   "III.D8",
+   "I.P22"
+  ],
+  "source": "Dirigir la Administración del Estado.",
+  "narrative": [],
+  "scholium": "The bar on pardons for war crimes and crimes against humanity, here and for amnesties (Art. 264 h), is new. The DFL delegation is requested from the Congress of Deputies alone, unless it concerns matters of regional agreement (Art. 265 N° 7)."
+ },
+ {
+  "id": "III.P27",
+  "part": "III",
+  "kind": "proposition",
+  "number": 27,
+  "ref": "Art. 288",
+  "statement": "The President may issue the regulations, decrees and instructions needed to execute the laws and may exercise the regulatory power in all matters not reserved exclusively to law; where legal and regulatory rules both apply, law prevails, and the President reports monthly to Congress on autonomous regulations.",
+  "proof": "The regulatory power is one of the President's powers (III.P26). The reserve of law is a minimum (III.P13), so outside it the President may regulate, but since law may enter any matter, a regulation yields wherever law speaks. Q.E.D.",
+  "parent": [
+   "III.P26",
+   "III.P13"
+  ],
+  "source": "puede ejercer la potestad reglamentaria en todas aquellas materias que no estén reservadas exclusivamente a la ley",
+  "narrative": [],
+  "scholium": "The current Art. 32 No. 6 gives the President a regulatory power in matters 'que no sean propias del dominio legal', a domain that law cannot invade. Here law prevails in any conflict, so the autonomous regulatory power is residual and subordinate."
+ },
+ {
+  "id": "III.P28",
+  "part": "III",
+  "kind": "proposition",
+  "number": 28,
+  "ref": "Art. 289",
+  "statement": "The President negotiates, concludes and ratifies treaties; those on matters of law must be approved by the Legislative Power following, as far as relevant, the procedure of a law of regional agreement; the others are only reported; withdrawal from an approved treaty requires the Legislature's agreement; treaty acts are public; and residents and Chileans abroad over sixteen may petition the President to sign human rights treaties.",
+  "proof": "International relations express the sovereignty of the people (I.P17) and are conducted by the President (III.P26). Where a treaty touches matters of law it must pass the Legislature, and it does so as a law of regional agreement (III.D6), giving the regions a say. Q.E.D.",
+  "parent": [
+   "III.P26",
+   "III.D6",
+   "I.P17"
+  ],
+  "source": "El proceso de aprobación de un tratado internacional se someterá, en lo pertinente, a los trámites de una ley de acuerdo regional.",
+  "narrative": [],
+  "scholium": "Under the current Art. 54 treaties are submitted to Congress before ratification as a rule; here only treaties on matters of law require approval. The legislative agreement needed for withdrawal is new: today denunciation is an exclusive presidential power, exercised after asking the opinion of both Chambers."
+ },
+ {
+  "id": "III.P29",
+  "part": "III",
+  "kind": "proposition",
+  "number": 29,
+  "ref": "Arts. 290–293",
+  "statement": "Ministers are the President's direct and immediate collaborators, responsible for their portfolios, for the acts they sign and jointly for those they agree with other ministers; the President's regulations and decrees must be signed by the competent Minister and are not obeyed without that signature; Ministers may attend and speak in both organs and must attend special sessions called to inform them.",
+  "proof": "The President appoints and removes Ministers at will (III.P26). Requiring a Minister's signature makes some named person answer for each act, since the President alone cannot be called to account for every act of government. Q.E.D.",
+  "parent": [
+   "III.P26"
+  ],
+  "source": "deberán firmarse por la ministra o el ministro de Estado correspondiente y no serán obedecidos sin este requisito",
+  "narrative": []
+ },
+ {
+  "id": "III.P30",
+  "part": "III",
+  "kind": "proposition",
+  "number": 30,
+  "ref": "Art. 275",
+  "statement": "The order in which bills are heard is set by urgencies (simple, extreme, immediate discussion); the law specifies when the President and when the Congress may set them, and the cases of popular urgency, but only the President may declare immediate discussion.",
+  "proof": "Bills are passed in the Congress (III.P16) and the President takes part in forming them (III.P26). Whoever can set the order of the agenda shares in legislation; here that power is shared with the Congress and with the people (III.P7), but its strongest form stays with the President. Q.E.D.",
+  "parent": [
+   "III.P16",
+   "III.P26",
+   "III.P7"
+  ],
+  "source": "Solo quien ejerza la Presidencia de la República contará con la facultad de determinar la discusión inmediata de un proyecto de ley.",
+  "narrative": [],
+  "scholium": "The current Art. 74 makes urgencies a presidential power; the proposal shares them and leaves almost everything to the law."
+ },
+ {
+  "id": "III.P31",
+  "part": "III",
+  "kind": "proposition",
+  "number": 31,
+  "ref": "Art. 274",
+  "statement": "The President promulgates a bill dispatched by the Congress, or returns it within thirty days with observations or with total rejection; observations must relate to the bill's central ideas; partial observations are approved by majority and the Congress may insist on its original text by the same majority; a totally rejected bill falls unless the Congress insists by three-fifths of its members in office; silence for thirty days is approval.",
+  "proof": "The President takes part in forming laws (III.P26), and the last word belongs to the organ that represents the people (III.P16). The veto suspends; insistence overcomes it, with a higher bar when the whole bill is rejected. Q.E.D.",
+  "parent": [
+   "III.P16",
+   "III.P26"
+  ],
+  "source": "Si la Presidenta o el Presidente rechaza totalmente el proyecto, el Congreso deberá desecharlo, salvo que insista por tres quintos de sus integrantes en ejercicio.",
+  "narrative": [],
+  "scholium": "The current Art. 73 requires two-thirds of members present in both chambers to override any observation. Here a partial veto falls to a simple majority, and a total veto to three-fifths, which is still lower than two-thirds. The override is voted only by the Congress, even for laws of regional agreement; the Chamber of the Regions has no part in it."
+ },
+ {
+  "id": "III.P32",
+  "part": "III",
+  "kind": "proposition",
+  "number": 32,
+  "ref": "Arts. 287 f), 266–267, 274–275, 277",
+  "statement": "The President remains a co-legislator, but a weaker one than under the current order: the President initiates by message, controls spending bills through sponsorship, presents a budget that takes effect if the Legislature does not act, sets urgencies and alone declares immediate discussion, and may veto; but legislators may initiate spending bills, the people and the indigenous peoples may initiate laws, the regulatory power yields to law, and the Congress overrides a partial veto by simple majority.",
+  "proof": "The President's legislative tools are the sponsorship of concurrence laws (III.P14), the budget (III.P19), urgencies (III.P30) and the veto (III.P31), and the regulatory power stands beside them (III.P27). Each is narrower than its current counterpart: sponsorship replaces exclusive initiative, the veto is easier to override, and regulation yields to law. Q.E.D.",
+  "parent": [
+   "III.P14",
+   "III.P19",
+   "III.P27",
+   "III.P30",
+   "III.P31"
+  ],
+  "source": "Concurrir a la formación de las leyes y promulgarlas, conforme a lo que establece la Constitución.",
+  "narrative": []
+ },
+ {
+  "id": "III.P33",
+  "part": "III",
+  "kind": "proposition",
+  "number": 33,
+  "ref": "Art. 300",
+  "statement": "The exercise of constitutional rights may be suspended or limited only in the situations of exception, and only the rights the Constitution expressly names; every declaration and renewal must respect proportionality and necessity and be limited in duration, extent and means to what is strictly necessary to restore constitutional normality as soon as possible.",
+  "proof": "Human rights limit even sovereignty (I.P4), and no authority may claim powers on the pretext of extraordinary circumstances (I.P23). A suspension of rights is therefore lawful only in the situations the Constitution names (III.D9), for the rights it names, and no further than necessity demands. Q.E.D.",
+  "parent": [
+   "III.D9",
+   "I.P4",
+   "I.P23"
+  ],
+  "source": "No podrán restringirse o suspenderse sino los derechos y garantías expresamente señalados en la Constitución.",
+  "narrative": []
+ },
+ {
+  "id": "III.P34",
+  "part": "III",
+  "kind": "proposition",
+  "number": 34,
+  "ref": "Art. 301",
+  "statement": "The state of assembly (international armed conflict) and the state of siege (internal armed conflict) are declared by the President with the authorization of both organs in joint session, which must decide within twenty-four hours by a majority and may change only the territorial extent; in urgent necessity, with the signature of all Ministers, the President may apply them at once, restricting only the right of assembly meanwhile; a siege lasts at most fifteen days, and each extension needs four-sevenths, then three-fifths, then two-thirds of the members in office.",
+  "proof": "The President declares states of exception (III.P26), but the gravest ones, which may suspend several rights (III.P33), need the authorization of the Legislature meeting as a whole (III.P12). The rising quorums make each extension harder, so that the exception cannot quietly become the rule. Q.E.D.",
+  "parent": [
+   "III.P33",
+   "III.P12",
+   "III.P26"
+  ],
+  "source": "pudiendo el Congreso y la Cámara solamente introducir modificaciones respecto de su extensión territorial",
+  "narrative": [],
+  "scholium": "The current Art. 40 gives Congress five days and sets no escalating quorum for extensions. The quorums are counted over 'las diputadas, los diputados y representantes regionales en ejercicio', that is, over the two organs taken together, a mode of counting not used elsewhere in these chapters."
+ },
+ {
+  "id": "III.P35",
+  "part": "III",
+  "kind": "proposition",
+  "number": 35,
+  "ref": "Art. 302",
+  "statement": "The state of catastrophe (public calamity) is declared by the President alone, for at most thirty days, with an obligation to inform the Congress of the measures; the affected zones depend on a civilian head of the state of exception; the President may restrict movement and assembly, requisition goods, limit property and adopt all extraordinary legal and administrative measures necessary to restore normality; extension needs the Legislature's agreement.",
+  "proof": "A calamity calls for immediate action by the one who governs (III.P26), and the restrictions it permits are milder (III.P33), so no prior authorization is needed; its brevity and the Legislature's control of extension keep it exceptional. Q.E.D.",
+  "parent": [
+   "III.P33",
+   "III.P26"
+  ],
+  "source": "deberá ser una autoridad civil designada por quien ejerza la Presidencia",
+  "narrative": [],
+  "scholium": "Two problems in the text. (1) Art. 302 N° 1 says extension beyond thirty days needs the agreement 'del Congreso de Diputadas y Diputados', processed as in Art. 301 N° 2 (a joint session); N° 4 says extension needs the majority in office of both organs in joint session. The organ and the quorum differ. (2) The open clause 'todas las medidas extraordinarias de carácter legal y administrativo' sits uneasily with Art. 300 N° 1, under which only the rights expressly named may be restricted. Against the current Art. 41, the head of the zone is a civil authority, not a 'Jefe de la Defensa Nacional'."
+ },
+ {
+  "id": "III.P36",
+  "part": "III",
+  "kind": "proposition",
+  "number": 36,
+  "ref": "Art. 303",
+  "statement": "Every act based on a state of exception must name the rights it suspends or restricts; the measures must be proportional to the declared aims and may never excessively limit or entirely prevent the exercise of any constitutional right; they may never outlast the declaration; and the President may exercise competences ordinarily reserved to the regional or communal level when restoring normality so requires.",
+  "proof": "The suspension is limited to the rights named and to what necessity demands (III.P33), so every measure must say which right it touches and stay proportionate. Territorial autonomy preserves the unity of the State (I.P9), and may yield for a time when that unity is at stake. Q.E.D.",
+  "parent": [
+   "III.P33",
+   "I.P9"
+  ],
+  "source": "no limitar excesivamente o impedir de manera total el legítimo ejercicio de cualquier derecho establecido en esta Constitución",
+  "narrative": [],
+  "scholium": "'Suspender' in Art. 300 and the ban on preventing 'de manera total' the exercise of any right in Art. 303 are hard to reconcile: a suspended right is one whose exercise is entirely prevented."
+ },
+ {
+  "id": "III.P37",
+  "part": "III",
+  "kind": "proposition",
+  "number": 37,
+  "ref": "Arts. 304–306",
+  "statement": "The President must give the Congress of Deputies a detailed, truthful and timely account of the measures adopted, and omitting it is an infringement of the Constitution; a parity and plurinational Commission of Oversight, made up of deputies, regional representatives and members of the Ombudsman's Office, reports periodically on proportionality and human rights; and the courts may review the measures on their merits as well as their form.",
+  "proof": "Measures bound by proportionality (III.P36) must be checked by someone. The Congress, which oversees the Government (III.P20), receives the account and leads the Commission; the courts judge whether each measure was proportionate. Q.E.D.",
+  "parent": [
+   "III.P36",
+   "III.P20"
+  ],
+  "source": "tanto en su mérito como en su forma",
+  "narrative": [],
+  "scholium": "This reverses the current Art. 45, under which courts may not assess the grounds or the facts invoked by the authority. Making the omission of the account an 'infracción a la Constitución' opens the way to a constitutional accusation (III.P21). Art. 124 N° 3 adds that the Ombudsman's Office keeps its full powers during states of exception."
+ },
+ {
+  "id": "III.P38",
+  "part": "III",
+  "kind": "proposition",
+  "number": 38,
+  "ref": "Arts. 300–306",
+  "statement": "Under the proposal, no emergency creates power outside the Constitution: exceptions arise only from armed conflict or calamity, the gravest need the Legislature's prior authorization and harder majorities for each extension, the measures must name the rights they touch and remain proportionate, and they are overseen by a dedicated commission and reviewed by the courts on the merits.",
+  "proof": "No authority may claim powers on the pretext of extraordinary circumstances (I.P23). The Constitution itself sets the extraordinary powers and binds them: by legislative authorization (III.P34), by the brevity of catastrophe (III.P35), and by accountability and judicial review (III.P37). Q.E.D.",
+  "parent": [
+   "III.P34",
+   "III.P35",
+   "III.P37",
+   "I.P23"
+  ],
+  "source": "a lo que sea estrictamente necesario para la más pronta restauración de la normalidad constitucional",
+  "narrative": []
+ },
+ {
+  "id": "III.P39",
+  "part": "III",
+  "kind": "proposition",
+  "number": 39,
+  "ref": "Arts. 151–158, 252–255, 287",
+  "statement": "Sovereignty flows through three channels that check one another: the people acts directly by initiative and repeal; it is represented by a parity and plurinational Congress of Deputies that legislates, oversees and accuses, beside a Chamber of the Regions confined to the regional interest and to judging accusations; and it elects a President who governs and co-legislates, but under the Congress's oversight.",
+  "proof": "Direct democracy reaches the making and unmaking of laws (III.P8). Representation is parity and includes the indigenous peoples (III.P5), and it is centred on the Congress, since the Chamber concurs only where regions are at stake (III.P18) and otherwise judges accusations (III.P22). The President co-legislates, but with tools the Congress can overcome (III.P32). Q.E.D.",
+  "parent": [
+   "III.P5",
+   "III.P8",
+   "III.P18",
+   "III.P22",
+   "III.P32"
+  ],
+  "source": "la participación efectiva de toda la sociedad en el proceso político",
+  "narrative": [],
+  "scholium": "The result is neither the current symmetric bicameralism nor a unicameral system: it is a strongly asymmetric bicameralism in which the second chamber's veto is confined to a long but closed list (III.D6)."
+ }
+]

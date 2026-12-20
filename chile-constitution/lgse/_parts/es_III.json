@@ -1,0 +1,230 @@
+{
+ "III.D1": {
+  "statement": "Por sistema de transmisión entiendo el conjunto de líneas y subestaciones eléctricas que forman parte de un sistema eléctrico y que no están destinadas a prestar el servicio público de distribución. En él se distinguen los segmentos nacional, para polos de desarrollo, zonal y dedicado, y forman parte también de él los sistemas de interconexión internacionales.",
+  "proof": null,
+  "scholium": "El 'sistema eléctrico' lo define el art. 225 letra a), que corresponde a la Parte I."
+ },
+ "III.D2": {
+  "statement": "Por sistema de transmisión nacional entiendo aquel que permite la conformación de un mercado eléctrico común, interconectando los demás segmentos de la transmisión, y que posibilita el abastecimiento de la totalidad de la demanda frente a diferentes escenarios de disponibilidad de la generación, incluidas las contingencias y fallas.",
+  "proof": null
+ },
+ "III.D3": {
+  "statement": "Por sistema de transmisión zonal entiendo las líneas y subestaciones dispuestas esencialmente para el abastecimiento actual o futuro de clientes regulados territorialmente identificables, sin perjuicio de su uso por clientes libres, medios de generación o sistemas de almacenamiento.",
+  "proof": null
+ },
+ "III.D4": {
+  "statement": "Por sistema de transmisión dedicado entiendo las líneas y subestaciones radiales que, interconectadas al sistema, están dispuestas esencialmente para el suministro a usuarios no sometidos a regulación de precios o para inyectar la producción de centrales generadoras; el transporte por ellas se rige por los contratos de transporte entre usuarios y propietarios.",
+  "proof": null
+ },
+ "III.D5": {
+  "statement": "Por polo de desarrollo entiendo la zona territorialmente identificable del país donde existen recursos para la producción de energía eléctrica proveniente de energías renovables, cuyo aprovechamiento mediante un único sistema de transmisión resulta de interés público por ser eficiente económicamente para el suministro, con sujeción a la legislación ambiental y de ordenamiento territorial.",
+  "proof": null
+ },
+ "III.D6": {
+  "statement": "Por sistema de transmisión para polos de desarrollo entiendo las líneas y subestaciones destinadas a transportar la energía producida por medios de generación ubicados en un mismo polo de desarrollo hacia el sistema de transmisión, haciendo un uso eficiente del territorio nacional.",
+  "proof": null
+ },
+ "III.D7": {
+  "statement": "Por sistema de interconexión internacional entiendo las líneas y subestaciones destinadas a transportar la energía eléctrica para posibilitar su exportación o importación. Son de servicio público las que facilitan la conformación de un mercado eléctrico internacional y complementan el abastecimiento nacional; las demás son de interés privado y se rigen por sus contratos.",
+  "proof": null
+ },
+ "III.D8": {
+  "statement": "Por obras de expansión entiendo las obras nuevas (líneas o subestaciones que no existen y que se disponen para aumentar la capacidad o la seguridad y calidad de servicio del sistema) y las obras de ampliación (las que aumentan la capacidad o la seguridad y calidad de servicio de líneas y subestaciones existentes), pero no las inversiones necesarias para mantener el desempeño de las instalaciones.",
+  "proof": null
+ },
+ "III.D9": {
+  "statement": "Por valor anual de la transmisión por tramo (V.A.T.T.) entiendo la anualidad del valor de inversión (A.V.I.) más los costos anuales de operación, mantenimiento y administración (C.O.M.A.), ajustados por los efectos de impuestos a la renta; el valor de inversión (V.I.) es la suma de los costos eficientes de adquisición e instalación de sus componentes, de acuerdo con valores de mercado.",
+  "proof": null
+ },
+ "III.D10": {
+  "statement": "Por Estudio de Franja entiendo el procedimiento que conduce el Ministerio de Energía para las obras nuevas que el decreto de expansión señala, que evalúa franjas alternativas según criterios técnicos, económicos, ambientales y de desarrollo sustentable y concluye con un decreto que fija la franja preliminar.",
+  "proof": null
+ },
+ "III.A1": {
+  "statement": "Las instalaciones de los sistemas de transmisión están sometidas a un régimen de acceso abierto: pueden ser utilizadas por terceros bajo condiciones técnicas y económicas no discriminatorias entre todos los usuarios, mediante el pago de la remuneración que corresponda según este Título.",
+  "proof": null
+ },
+ "III.A2": {
+  "statement": "Anualmente la Comisión lleva a cabo un proceso de planificación de la transmisión, con un horizonte de al menos veinte años, que abarca las obras de expansión de los sistemas nacional, para polos de desarrollo y zonal, y de los dedicados utilizados para el suministro de clientes regulados.",
+  "proof": null
+ },
+ "III.A3": {
+  "statement": "Cada cinco años el Ministerio de Energía desarrolla un proceso de planificación energética de largo plazo, en un horizonte de al menos treinta años, que define escenarios de expansión de la generación y del consumo.",
+  "proof": null
+ },
+ "III.A4": {
+  "statement": "Las licitaciones de obras de expansión deben cumplir los principios de no discriminación arbitraria, transparencia y estricta sujeción a las bases, y su resultado debe ser de dominio público por medio electrónico.",
+  "proof": "El Estado y sus organismos no pueden discriminar arbitrariamente en materia económica (CPR:II.P23), y los actos de los órganos del Estado y sus fundamentos son públicos (CPR:I.P8). Una licitación que adjudica derechos para construir y explotar obras de servicio público es un acto económico de esa clase, de modo que la ley la sujeta a ambos principios. Q.E.D."
+ },
+ "III.A5": {
+  "statement": "Las empresas propietarias de instalaciones existentes de los sistemas nacional, zonal y para polos de desarrollo perciben anualmente el V.A.T.T. de cada tramo, y ese valor constituye el total de su remuneración anual.",
+  "proof": null
+ },
+ "III.A6": {
+  "statement": "El pago de los sistemas de transmisión nacional, zonal y dedicada utilizada por usuarios regulados es de cargo de los consumidores finales libres y regulados, mediante cargos únicos por uso.",
+  "proof": null
+ },
+ "III.A7": {
+  "statement": "Cada línea y subestación eléctrica sólo puede pertenecer a un segmento del sistema de transmisión.",
+  "proof": null
+ },
+ "III.P1": {
+  "statement": "Quienes sean propietarios o exploten a cualquier título instalaciones de transmisión no dedicadas no pueden negar el acceso a ningún interesado por motivos de capacidad técnica; sólo el Coordinador, en la operación coordinada, puede limitar inyecciones o retiros, y sin discriminar. La Superintendencia fiscaliza el cumplimiento.",
+  "proof": "El acceso abierto significa uso por terceros sin discriminación (III.A1). En los segmentos no dedicados del sistema de transmisión (III.D1) la capacidad se planifica para todos, de modo que su falta no es motivo para que el propietario niegue el acceso; todo límite debe provenir de la operación coordinada y recaer sobre todos los usuarios por igual. Q.E.D.",
+  "scholium": "Las facultades de coordinación del Coordinador (art. 72°-1) están en la Parte II."
+ },
+ "III.P2": {
+  "statement": "Los propietarios de instalaciones de transmisión deben permitir la conexión a quien lo solicite, sin discriminaciones de ninguna especie u origen, y deben efectuar las ampliaciones, adecuaciones, modificaciones y refuerzos que sean necesarios para dicha conexión.",
+  "proof": "Si no se puede negar el acceso (III.P1), tampoco la conexión, y cuando la instalación no admite al nuevo usuario tal como está, el deber de adecuarla recae en el propietario. Sólo la ley puede establecer las limitaciones a la propiedad que deriven de su función social (CPR:II.P25), y la actividad económica se ejerce respetando las normas legales que la regulen (CPR:II.P22); ésta es una de esas leyes. Si el deber de invertir en el propio bien en beneficio de un tercero deja intacto el derecho en su esencia (CPR:II.P29) es la cuestión abierta. Q.E.D.",
+  "scholium": "El texto no dice quién soporta el costo de las obras que el propietario debe ejecutar para una conexión a una instalación de acceso abierto; el inciso cuarto del art. 79 sólo encarga al Coordinador establecer los pagos por conexión a partir de las tarifas que fije el Ministerio. Para los sistemas dedicados el art. 80 dice expresamente que el costo es de cargo del solicitante."
+ },
+ "III.P3": {
+  "statement": "El Coordinador aprueba cada conexión previa verificación de que permite cumplir los criterios de operación óptima y acceso abierto, y establece los pagos por conexión y uso aplicando las tarifas que determine el Ministerio de Energía; el propietario y el solicitante participan en el proceso, el Coordinador acepta o rechaza fundadamente sus observaciones y las discrepancias pueden presentarse ante el Panel de Expertos.",
+  "proof": "El deber de conectar (III.P2) requiere que alguien decida cuándo nace y cuánto cuesta, y la ley lo encarga al Coordinador bajo tarifas ministeriales. Como la decisión afecta derechos del propietario, la ley da a ambas partes audiencia, respuesta fundada y revisión, que es el procedimiento racional y justo que exige la Constitución (CPR:II.P4). Q.E.D."
+ },
+ "III.P4": {
+  "statement": "Los propietarios de sistemas dedicados no pueden negar el servicio a ningún interesado cuando exista capacidad técnica disponible, sin perjuicio de la capacidad contratada o de los proyectos propios contemplados al momento de la solicitud; el costo de las obras es de cargo del solicitante, a precios de mercado en procesos abiertos y competitivos.",
+  "proof": "Los sistemas dedicados son bienes privados construidos para el propio suministro o inyección de su dueño (III.D4), pero también están sometidos al acceso abierto (III.A1). La ley concilia ambas cosas abriendo sólo la capacidad disponible, resguardando los contratos y los proyectos propios y cargando las obras al solicitante. Es una limitación que deriva de la función social de la propiedad (CPR:II.D2), impuesta por ley como exige la Constitución (CPR:II.P25), y deja íntegro el uso propio del dueño. Q.E.D."
+ },
+ "III.P4.C1": {
+  "statement": "Por tanto, el uso de un sistema dedicado por terceros es transitorio: el propietario puede recuperar la capacidad para sus proyectos o derechos contratados dando aviso con una antelación no inferior a cuatro años y demostrando fundadamente que se llevarán a cabo.",
+  "proof": "Como sólo se abre la capacidad no reservada para contratos o proyectos propios (III.P4), el uso del tercero dura sólo hasta que esos proyectos o derechos se ejerzan. Q.E.D."
+ },
+ "III.P5": {
+  "statement": "La exportación e importación de energía y demás servicios eléctricos requiere autorización previa del Ministerio de Energía, otorgada por decreto supremo, y el decreto define los aspectos regulatorios, las condiciones de operación, las condiciones de suspensión del intercambio y las causales de caducidad del permiso.",
+  "proof": "El intercambio internacional se realiza por los sistemas de interconexión (III.D7). La actividad económica es libre respetando las normas legales que la regulen (CPR:II.P22); aquí la ley la sujeta a un permiso. Pero las condiciones, la suspensión y las causales de caducidad quedan entregadas a cada decreto, y la potestad reglamentaria del Presidente alcanza sólo las materias que no son de dominio legal (CPR:III.P4), mientras que las bases esenciales de un ordenamiento corresponden a la ley (CPR:III.P23). Q.E.D."
+ },
+ "III.P6": {
+  "statement": "La planificación energética de largo plazo debe considerar los planes estratégicos de energía de las regiones, que el Ministerio dicta para cada región con enfoque territorial y sujetos a evaluación ambiental estratégica, e incluir un registro de participación ciudadana e instancias de consulta pública.",
+  "proof": "La planificación energética corresponde al Ministerio (III.A3). Los órganos del Estado deben promover la regionalización y el desarrollo equitativo entre las regiones (CPR:I.P11), de modo que la planificación nacional debe considerar los planes propios de las regiones; y la finalidad del Estado es el bien común, que requiere condiciones de participación para todos (CPR:I.P1), de ahí el registro y la consulta. Q.E.D."
+ },
+ "III.P7": {
+  "statement": "Dentro de la planificación de largo plazo, el Ministerio identifica las áreas donde pueden existir polos de desarrollo, previa evaluación ambiental estratégica en cada provincia respectiva, y fija los escenarios energéticos con sus polos mediante decreto exento 'por orden del Presidente de la República'.",
+  "proof": "Un polo de desarrollo es una zona cuyos recursos renovables es de interés público aprovechar mediante un único sistema de transmisión (III.D5), y su identificación forma parte de la planificación del Ministerio (III.A3). La identificación ordena la transmisión, no la generación: ningún generador queda obligado a instalarse en un polo ni impedido de hacerlo en otra parte, de modo que la libertad económica queda intacta (CPR:II.P22). La evaluación ambiental estratégica responde al deber del Estado de tutelar el medio ambiente (CPR:II.P9). Q.E.D.",
+  "scholium": "Aquí el Estado orienta dónde se ubica la generación decidiendo dónde se construirá transmisión compartida, en parte pagada por los consumidores (véase III.P29), no mediante órdenes. La identificación debe considerar además la obligación de energías renovables del art. 150° bis (Parte IV)."
+ },
+ "III.P8": {
+  "statement": "La planificación de la transmisión debe considerar la planificación energética del Ministerio y atender a la minimización de los riesgos de abastecimiento, la creación de condiciones que promuevan la oferta y faciliten la competencia hacia un mercado común a mínimo costo, instalaciones económicamente eficientes y la modificación eficiente de las existentes; el Estado decide qué obras se necesitan, pero las obras se adjudican a empresas por licitación.",
+  "proof": "La Comisión planifica la transmisión cada año (III.A2) sobre la base de la planificación energética del Ministerio (III.P6). La transmisión es una red compartida, y decidir su expansión sirve al bien común (CPR:I.P1). La planificación no construye ni es dueña: ordena obras que empresas privadas ejecutan y explotan tras una licitación, de modo que la actividad económica queda en manos de particulares bajo la ley que la regula (CPR:II.P22), y el Estado no desarrolla actividad empresarial, que requeriría ley de quórum calificado (CPR:II.P22.C1). Q.E.D.",
+  "scholium": "Es la versión que la ley da de la subsidiariedad: el Estado planifica y tarifica un monopolio natural, mientras los particulares son dueños de él y lo operan. La Constitución no tiene un elemento expreso de subsidiariedad; la lectura descansa en el art. 1 y en el inciso segundo del art. 19 N° 21 (CPR:II.P22.C1, marcado a su vez como débil)."
+ },
+ "III.P9": {
+  "statement": "La planificación puede considerar la expansión de instalaciones dedicadas para conectar obras de expansión, sin degradar su desempeño y considerando los costos y daños para su titular; las instalaciones dedicadas así intervenidas cambian su calificación y pasan a integrar el segmento nacional, zonal o para polos desde la publicación del decreto de expansión.",
+  "proof": "La planificación busca la modificación eficiente de las instalaciones existentes (III.P8), y las líneas dedicadas pueden servir a ese fin. Pero un sistema dedicado es un bien privado regido por sus contratos (III.D4); una vez intervenido, pasa por decreto a un segmento de uso abierto cuyo ingreso es el V.A.T.T. regulado. La ley puede regular el uso y goce de la propiedad y sus limitaciones (CPR:II.P25), pero un cambio de régimen que sustituye el ingreso contractual por uno regulado puede tocar un atributo esencial del derecho (CPR:II.P29). Q.E.D."
+ },
+ "III.P10": {
+  "statement": "Si por problemas de coordinación entre propietarios no relacionados de proyectos de generación la capacidad de un polo no pudiere materializarse, la Comisión puede incluir sistemas de transmisión para polos en el plan anual, e incorporar líneas dedicadas, nuevas o existentes, modificando su trazado, nivel de tensión o capacidad; la solución debe justificarse por la generación esperada, con al menos un 25% de la capacidad utilizada el primer año (caucionado), ser económicamente eficiente y coherente con los instrumentos de ordenamiento territorial.",
+  "proof": "Los polos se identifican en la planificación (III.P7) y se sirven mediante sistemas de transmisión para polos (III.D6). Cuando propietarios privados descoordinados no construirían la línea compartida, el planificador puede, como con toda instalación dedicada que interviene (III.P9), llevar una línea dedicada al segmento de polos y ampliarla. Q.E.D."
+ },
+ "III.P11": {
+  "statement": "La planificación es participativa y pública: la Comisión lleva un registro de participantes y usuarios e instituciones interesadas cuyos requisitos no pueden representar discriminación de ninguna especie, publica la propuesta del Coordinador, los proyectos de los promotores y sus informes preliminar y final, y acepta o rechaza fundadamente cada observación.",
+  "proof": "La planificación es un acto de la Comisión (III.A2). Los actos de los órganos del Estado y sus fundamentos son públicos (CPR:I.P8); un procedimiento administrativo que decide sobre derechos ajenos debe ser racional y justo, lo que exige audiencia y fundamentación (CPR:II.P4); y ni la ley ni autoridad alguna pueden establecer diferencias arbitrarias (CPR:II.P3), de modo que el registro sólo puede pedir representación, interés e identificación. Q.E.D."
+ },
+ "III.P12": {
+  "statement": "En cada etapa de este Título (conexión, acceso a sistemas dedicados, planificación, obras urgentes, calificación, vida útil, bases y resultados de la valorización, peajes de distribución) las discrepancias de las partes con la Comisión o el Coordinador se someten al Panel de Expertos, cuyo dictamen la Comisión debe incorporar.",
+  "proof": "El procedimiento participativo (III.P11) termina en controversias que la ley no deja sólo a la Comisión sino que entrega al Panel, cuyo dictamen debe incorporarse al informe definitivo. La facultad de conocer y resolver las causas pertenece exclusivamente a los tribunales establecidos por la ley (CPR:IV.A1). Según una lectura, el Panel resuelve discrepancias técnicas dentro de un procedimiento administrativo, y los tribunales siguen abiertos a quien sea lesionado por la Administración (CPR:III.P9) y mediante la protección (CPR:II.P30); según otra, la resolución vinculante de controversias entre partes es jurisdicción ejercida fuera de los tribunales. Q.E.D.",
+  "scholium": "La integración del Panel, la fuerza obligatoria de su dictamen y los recursos en su contra están en los arts. 208 a 211 (Parte V). La cuestión constitucional es la misma en todos los procedimientos de este Título, por lo que se registra una sola vez aquí."
+ },
+ "III.P13": {
+  "statement": "El Ministerio puede disponer por decreto exento la ejecución de obras de expansión excluidas de la planificación por ser necesarias y urgentes, previa propuesta fundada de la Comisión, informe favorable del Coordinador y observaciones públicas; su valor total en un año calendario no puede superar el 10% del promedio de los últimos cinco procesos de planificación (5% para obras nuevas).",
+  "proof": "Las obras de expansión (III.D8) entran normalmente por la planificación anual (III.A2). La excepción no queda a discreción del Ejecutivo: la ley misma fija la causal (necesidad y urgencia), el procedimiento y un límite numérico, de modo que el decreto ejecuta la ley (CPR:III.P4) y la autoridad actúa dentro de las atribuciones que se le han conferido expresamente (CPR:I.P7). Q.E.D."
+ },
+ "III.P14": {
+  "statement": "Sobre la base del informe técnico definitivo de la Comisión, el Ministro de Energía fija por decreto exento 'por orden del Presidente de la República' las obras de ampliación y las obras nuevas que deben licitarse (o someterse a estudio de franja) en los doce meses siguientes; los obligados a ejecutarlas cuentan con la calidad de concesionarios de servicios eléctricos cuando otras leyes lo requieran.",
+  "proof": "El plan que resulta del procedimiento participativo (III.P11) se vuelve obligatorio al fijar qué obras de expansión (III.D8) se licitan. El decreto lleva la firma del Ministro, como exige la Constitución para todo decreto (CPR:III.P6), y está exento del trámite de toma de razón, que alcanza sólo a los decretos que la ley somete a él (CPR:IV.D5). Q.E.D.",
+  "scholium": "La fórmula 'por orden del Presidente de la República', con la sola firma del Ministro, descansa en el inciso segundo del art. 35 de la Constitución, que la base no modela. Que los obligados a construir 'cuenten con la calidad de concesionarios' remite al régimen de concesiones de la Parte I."
+ },
+ "III.P15": {
+  "statement": "El estudio de franja se somete a evaluación ambiental estratégica y, cuando el Convenio 169 de la OIT lo determine, a consulta indígena; lo licita, adjudica y supervisa el Ministerio, con la Superintendencia como organismo técnico asesor, y debe individualizar las propiedades fiscales, municipales y particulares que se atravesarán y a sus dueños.",
+  "proof": "El decreto de expansión señala qué obras nuevas requieren estudio de franja (III.P14), y el estudio pondera franjas alternativas (III.D10). Los órganos del Estado deben respetar los derechos garantizados por los tratados ratificados y vigentes (CPR:I.P5), entre ellos el Convenio 169 de la OIT, de ahí la consulta; y el Estado debe tutelar el medio ambiente y la preservación de la naturaleza (CPR:II.P9), de ahí la evaluación estratégica. Q.E.D."
+ },
+ "III.P16": {
+  "statement": "Para el desarrollo del estudio de franja el Ministerio puede ingresar a todas las propiedades fiscales, municipales y particulares en que sea necesario, comunicándolo previamente y obteniendo la autorización de los propietarios; si hay oposición o los predios están sin moradores, puede solicitar el auxilio de la fuerza pública conforme al inciso segundo del art. 67.",
+  "proof": "El estudio debe levantar información del terreno que atravesará (III.P15). Ingresar a él es una limitación temporal del uso del dueño, no una privación, y la ley puede imponer esas limitaciones por utilidad pública, que forma parte de la función social de la propiedad (CPR:II.D2, CPR:II.P25). La fuerza sólo se emplea mediante el procedimiento del art. 67, en que la decreta un juez previa notificación al dueño, lo que satisface el debido proceso (CPR:II.P4). Q.E.D.",
+  "scholium": "El artículo no contiene norma sobre indemnización de los daños que cause el ingreso; se aplicaría la responsabilidad general de la Administración. El art. 67 está en la Parte I."
+ },
+ "III.P17": {
+  "statement": "Con el acuerdo del Consejo de Ministros para la Sustentabilidad, el Ministerio fija por decreto exento una franja preliminar que, por causa de utilidad pública, puede ser gravada con servidumbres eléctricas; publicado el decreto, los propietarios comprendidos en ella se entienden notificados del eventual gravamen, que se extingue cinco años después de su dictación, prorrogable por una sola vez hasta por dos años.",
+  "proof": "El estudio de franja concluye en una franja (III.P15). Fijarla anuncia a cada propietario comprendido en ella una servidumbre que podrá imponerse después, y lo hace por publicación y no por notificación personal. La ley puede establecer limitaciones derivadas de la función social de la propiedad (CPR:II.P25), y el anuncio en sí no priva de nada. Pero durante hasta siete años el predio soporta un gravamen declarado y no indemnizado, que puede reducir su valor y su comerciabilidad, y la notificación por publicación debe igualmente satisfacer un procedimiento racional y justo (CPR:II.P4). Si ese gravamen anunciado afecta el derecho en su esencia (CPR:II.P29) es una cuestión de proporcionalidad. Q.E.D.",
+  "scholium": "Las servidumbres sólo se imponen efectivamente después de que el adjudicatario define el trazado y obtiene la calificación ambiental (III.P22)."
+ },
+ "III.P18": {
+  "statement": "Corresponde al Coordinador elaborar las bases y efectuar una licitación pública internacional de las obras nuevas fijadas en el decreto de expansión, pudiendo agruparlas; la licitación declarada desierta se repite, y tras una segunda licitación desierta la Comisión resuelve si persistir con la obra o modificarla.",
+  "proof": "El decreto de expansión fija las obras nuevas que deben licitarse (III.P14), y la licitación debe ser no discriminatoria, transparente y sujeta a sus bases (III.A4); la licitación pública internacional a cargo del Coordinador es la forma que la ley le da. Q.E.D."
+ },
+ "III.P19": {
+  "statement": "La Comisión puede fijar el valor máximo de las ofertas en un acto administrativo separado de carácter reservado, que permanece oculto hasta la apertura de las ofertas económicas, momento en que pierde ese carácter.",
+  "proof": "Un techo conocido anclaría las ofertas, de modo que mantenerlo oculto sirve a la licitación competitiva (III.A4). Pero los actos de los órganos del Estado son públicos, y sólo una ley de quórum calificado puede declararlos reservados, por las causales que la Constitución señala (CPR:I.P8); las leyes de quórum calificado requieren la mayoría absoluta de los miembros en ejercicio (CPR:III.P24). Si esta norma se aprobó con ese quórum no se ve en el texto. Q.E.D.",
+  "scholium": "La reserva es temporal y sirve al debido cumplimiento de las funciones de la Comisión, que es una de las causales constitucionales. La norma fue introducida por la Ley 21.721 (D.O. 27.12.2024, según la nota al margen). Su quórum tendría que verificarse en la historia de la ley."
+ },
+ "III.P20": {
+  "statement": "Las obras de ampliación son licitadas y adjudicadas por el propietario de la obra objeto de ampliación, quien elabora las bases, supervisa la obra hasta su entrada en operación, paga al adjudicatario el V.I. ofertado, responde de la ejecución si el contrato termina anticipadamente y percibe el V.A.T.T. regulado de la obra.",
+  "proof": "Las obras de ampliación agrandan una instalación existente (III.D8), por lo que no pueden adjudicarse a un tercero como una obra nueva (III.P18); la ley obliga al propietario a licitarlas. El propietario queda así obligado a invertir en su propio bien, en una obra que no eligió, con un contratista elegido por licitación y con una rentabilidad regulada. La ley puede regular la actividad económica (CPR:II.P22) y el uso de la propiedad (CPR:II.P25), pero un deber de inversión impuesto es un límite cuya proporcionalidad el texto no resuelve. Q.E.D."
+ },
+ "III.P21": {
+  "statement": "La obra nueva se adjudica a la empresa de transmisión que oferte el menor valor anual de la transmisión por tramo; luego un decreto supremo fija los derechos y condiciones de ejecución y explotación del adjudicatario, y el V.A.T.T. adjudicado, con su fórmula de indexación, es su remuneración durante cinco períodos tarifarios, transcurridos los cuales se revisa en el proceso tarifario ordinario.",
+  "proof": "La licitación (III.P18) se resuelve según una sola variable objetiva, el V.A.T.T. ofertado (III.D9), lo que no deja espacio a preferencias arbitrarias entre oferentes (CPR:II.P23). El decreto que fija los derechos del adjudicatario por cinco períodos tarifarios crea derechos incorporales, que son propiedad (CPR:II.D4). Q.E.D."
+ },
+ "III.P21.C1": {
+  "statement": "Por tanto, el adjudicatario puede dar en garantía sus derechos de ejecución y explotación para financiar la obra, mediante prenda civil, cesión condicional o mandato irrevocable para percibir las tarifas; quien los adquiera debe reunir los mismos requisitos que el adjudicatario, o la adquisición se resuelve de pleno derecho.",
+  "proof": "Los derechos fijados por decreto son propiedad del adjudicatario (III.P21), y toda persona tiene libertad para adquirir el dominio de toda clase de bienes (CPR:II.P24), de modo que pueden prendarse y transferirse; pero como llevan consigo obligaciones de servicio público, el adquirente debe calificar como lo hizo el adjudicatario original. Q.E.D."
+ },
+ "III.P22": {
+  "statement": "El adjudicatario de una obra nueva sujeta a estudio de franja somete el proyecto a evaluación ambiental, determinando el trazado dentro de la franja preliminar; obtenida la calificación, un decreto exento del Ministerio fija el trazado definitivo y la franja de seguridad, sobre la cual se constituye servidumbre eléctrica por el solo ministerio de la ley. El titular debe iniciar dentro de treinta días las gestiones para hacer efectivas las servidumbres conforme a los arts. 62 y siguientes; toda modificación posterior del trazado requiere aprobación del Ministerio y nueva evaluación.",
+  "proof": "La franja preliminar anunció el gravamen (III.P17); el adjudicatario, titular de los derechos para construir (III.P21) y considerado concesionario (III.P14), define ahora el trazado, y el decreto convierte el anuncio en servidumbre. La ley puede imponer a la propiedad las limitaciones que exige su función social, entre ellas la utilidad pública (CPR:II.D2, CPR:II.P25). Según una lectura, una servidumbre legal es una de esas limitaciones, indemnizada mediante el procedimiento de los arts. 62 y siguientes; según otra, priva al dueño de un atributo esencial del dominio, lo que la Constitución sólo permite por expropiación con indemnización pagada antes de la toma de posesión, y aquí la servidumbre nace del decreto mismo antes de que se fije indemnización alguna (CPR:II.P29). Q.E.D.",
+  "scholium": "El art. 67 (Parte I) condiciona la posesión material de los terrenos al pago o consignación del valor fijado por la comisión tasadora, lo que reduce la distancia entre la constitución y la indemnización. El régimen de servidumbres de los arts. 50 y siguientes y 62 y siguientes está en la Parte I."
+ },
+ "III.P23": {
+  "statement": "El Ministerio puede disponer, por decreto supremo y sobre una propuesta de la Comisión conforme a la política energética nacional o a acuerdos internacionales, la ejecución de obras de interconexión internacional de servicio público; su V.A.T.T. constituye su remuneración durante veinte años (salvo que un tratado disponga otra cosa), de cargo de los clientes finales mediante el cargo nacional, descontada la proporción que deben pagar los exportadores por su uso. Las interconexiones de interés privado requieren autorización ministerial previa.",
+  "proof": "Las interconexiones de servicio público complementan el abastecimiento nacional (III.D7), por lo que, como el resto de la red, las pagan los consumidores finales (III.A6). El Presidente conduce las relaciones exteriores y los tratados (CPR:III.P7), y la ley permite que esos instrumentos configuren la obra y su remuneración. Cobrar a los exportadores su proporción de uso evita que los consumidores subsidien sin razón a un sector determinado (CPR:II.P23). Q.E.D."
+ },
+ "III.P24": {
+  "statement": "Cada cuatro años la Comisión, mediante resolución exenta y tras un procedimiento participativo, determina las líneas y subestaciones de cada segmento, puede agrupar áreas para conformar sistemas zonales por tres períodos tarifarios, y define la desconexión de las líneas y subestaciones que no sean necesarias para el sistema.",
+  "proof": "Cada instalación pertenece a un solo segmento (III.A7), y los segmentos los define la ley (III.D1); la calificación aplica esas definiciones mediante el procedimiento participativo (III.P11). Pero el segmento decide el régimen del bien: acceso abierto o contrato, V.A.T.T. regulado o ingreso contractual, e incluso su desconexión. Sólo la ley puede regular el uso y goce de la propiedad y sus limitaciones (CPR:II.P25), y las bases esenciales de un ordenamiento son materia de ley (CPR:III.P23). Según una lectura, la resolución sólo aplica criterios fijados por la ley; según otra, ordenar la desconexión de un bien privado por resolución exenta va más allá de aplicarlos. Q.E.D."
+ },
+ "III.P25": {
+  "statement": "Cada cuatro años la Comisión determina el valor anual de las instalaciones nacionales, zonales y para polos sobre la base de su valorización: el V.I. de las instalaciones existentes a precios de mercado vigentes de acuerdo a un principio de adquisición eficiente, y el C.O.M.A. como el de una única empresa eficiente; sólo los derechos de uso de suelo y las indemnizaciones de servidumbres se consideran por el valor efectivamente pagado, indexado según el IPC.",
+  "proof": "La remuneración total de los propietarios es el V.A.T.T. (III.A5), formado por V.I. y C.O.M.A. (III.D9), de las instalaciones que la calificación asigna a cada segmento (III.P24). La ley no las valora por lo que el dueño gastó sino por lo que gastaría hoy una empresa eficiente. Regular el precio de un servicio monopólico es regular por ley una actividad económica (CPR:II.P22) y el goce de la propiedad (CPR:II.P25). Si un valor de empresa modelo inferior a la inversión real afecta en su esencia el derecho del dueño a los frutos de su bien (CPR:II.P29) depende de cuánto se aleje el modelo de la realidad, lo que el texto no puede mostrar. Q.E.D.",
+  "scholium": "El piso del 7% para la tasa de descuento (III.P31) y la regla del costo efectivo para las servidumbres limitan cuánto puede caer el modelo bajo la inversión."
+ },
+ "III.P26": {
+  "statement": "La valorización sigue un procedimiento público: las vidas útiles y las bases del estudio se fijan tras observaciones y revisión del Panel; el estudio se licita internacionalmente y lo supervisa un comité del Ministerio, la Comisión, el Coordinador, los segmentos de transmisión y los clientes libres; el consultor lo expone en audiencia pública; y el Ministro fija los valores anuales por decreto sobre la base del informe técnico definitivo de la Comisión.",
+  "proof": "La valorización (III.P25) decide los ingresos de propietarios privados y los cargos de todos los consumidores, por lo que sigue el mismo patrón participativo de la planificación (III.P11): documentos publicados, audiencia pública (CPR:I.P8), observaciones respondidas fundadamente y revisión de las discrepancias, que es un procedimiento racional y justo (CPR:II.P4). Q.E.D.",
+  "scholium": "Cinco de los siete integrantes del comité del estudio (art. 108) no son funcionarios del Ministerio ni de la Comisión; dos representan a los segmentos de transmisión regulados."
+ },
+ "III.P27": {
+  "statement": "Vencido el decreto tarifario, sus valores siguen rigiendo, reajustables por IPC, mientras no se dicte el siguiente; los nuevos valores entran en vigencia desde el vencimiento del cuatrienio anterior, y las diferencias entre lo facturado y lo que en definitiva corresponda se abonan o cargan a los usuarios, reajustadas por IPC.",
+  "proof": "El procedimiento (III.P26) puede exceder el cuatrienio. La ley cierra la brecha de antemano: los propietarios siguen percibiendo los valores anteriores y después ambas partes quedan compensadas. Sólo la ley puede regular el uso y goce de la propiedad (CPR:II.P25), y es la ley, no el decreto posterior, la que fija el efecto retroactivo, de modo que ningún derecho adquirido bajo los valores anteriores es tomado por sorpresa. Q.E.D.",
+  "scholium": "La irretroactividad constitucional sólo está garantizada expresamente en materia penal (art. 19 N° 3)."
+ },
+ "III.P28": {
+  "statement": "Dentro de cada sistema nacional y zonal, un cargo único por uso complementa los ingresos tarifarios reales para recaudar el V.A.T.T. de cada tramo; los cargos los calcula semestralmente la Comisión y se fijan por resolución exenta. El costo de las expansiones zonales que además permitan el servicio de medios de generación y sistemas de almacenamiento conectados en redes de distribución es de cargo de sus propietarios y de los clientes en la proporción que determine el reglamento, y no puede significar costos adicionales a los demás clientes.",
+  "proof": "El V.A.T.T. debe recaudarse (III.A5), y lo soportan los consumidores (III.A6). La ley fija la fórmula para los consumidores, pero deja al reglamento la proporción de las expansiones zonales que soportan la generación distribuida y el almacenamiento. Sólo en virtud de una ley se pueden establecer gravámenes especiales que afecten a un sector o actividad (CPR:II.P23), y las bases esenciales de un ordenamiento son materia de ley (CPR:III.P23); el reglamento puede ejecutar la ley (CPR:III.P4), pero aquí fija la proporción entre dos clases de obligados al pago dentro de criterios que la ley sólo enuncia en términos generales (uso, requerimientos, capacidad instalada). Q.E.D."
+ },
+ "III.P29": {
+  "statement": "La proporción de un sistema para polos de desarrollo no utilizada por la generación existente la pagan los consumidores finales mediante un cargo único, y el resto los generadores que inyectan en el polo a prorrata de su capacidad instalada y ubicación; si transcurridos cinco períodos tarifarios no se ha utilizado la capacidad prevista, el régimen puede extenderse hasta por dos períodos adicionales, y desde entonces sólo se valoriza y remunera la capacidad de la generación existente.",
+  "proof": "La línea de un polo se construye mayor de lo que necesita la generación presente (III.P10), en una zona que el Ministerio identificó (III.P7). La capacidad ociosa, que espera a generadores que no han llegado, la pagan los consumidores finales (III.A6) hasta por siete períodos tarifarios. Es un beneficio para futuros generadores de una zona determinada, que la ley sólo puede otorgar sin discriminación arbitraria (CPR:II.P23, CPR:II.P3). Según una lectura, el interés público en un desarrollo renovable eficiente es un fundamento razonable; según otra, los consumidores pagan una capacidad que nadie usa, en una zona elegida por decreto exento y no por ley. Q.E.D."
+ },
+ "III.P30": {
+  "statement": "El Coordinador reparte los cargos e ingresos tarifarios de cada sistema entre los propietarios a prorrata de su V.A.T.T., traspasa las diferencias al período siguiente y debe resguardar que ningún tramo recaude más que su valorización anual; los ingresos por congestión originados en retrasos o indisponibilidad de obras nuevas se reasignan a los generadores afectados.",
+  "proof": "El V.A.T.T. es la remuneración total de cada propietario (III.A5) y los cargos están diseñados para recaudar exactamente eso (III.P28); por eso la recaudación se reparte en proporción a él y queda limitada por él, y las ganancias extraordinarias causadas por un retraso pertenecen a quienes lo sufrieron, no al propietario. Q.E.D."
+ },
+ "III.P31": {
+  "statement": "La tasa de descuento para la anualidad del valor de inversión la calcula la Comisión cada cuatro años, previo estudio licitado, como la tasa libre de riesgo más el premio por riesgo multiplicado por el riesgo sistemático, después de impuestos, y en ningún caso puede ser inferior al siete ni superior al diez por ciento.",
+  "proof": "La anualidad del V.I. convierte el valor de la empresa eficiente en ingreso anual (III.P25), y su tasa decide la rentabilidad del capital. Un piso fijado en la propia ley impide que la rentabilidad regulada caiga a un nivel que vaciaría de contenido económico el derecho del dueño (CPR:II.P29). Q.E.D."
+ },
+ "III.P32": {
+  "statement": "Los concesionarios de servicio público de distribución están obligados a prestar el servicio de transporte, permitiendo el acceso de terceros a sus instalaciones de distribución para que den suministro a usuarios libres ubicados en su zona de concesión, contra el pago de un peaje igual al valor agregado de distribución vigente, ajustado para que el precio final iguale la tarifa regulada; el Ministerio fija los peajes previo informe de la Comisión.",
+  "proof": "El principio de acceso abierto (III.A1) se extiende a las redes de distribución en beneficio de los clientes libres. La red del concesionario es de su propiedad, pero sirve a una concesión pública, y la ley puede imponer a la propiedad las obligaciones que exige su función social (CPR:II.D2, CPR:II.P25), aquí contra un peaje regulado. Q.E.D.",
+  "scholium": "El valor agregado de distribución y el art. 225 letra q) están en las Partes IV y I."
+ },
+ "III.P33": {
+  "statement": "Las facturas emitidas por las empresas de transmisión para el cobro de la remuneración del sistema de transmisión tienen mérito ejecutivo, y la mora entre empresas coordinadas devenga el interés máximo convencional.",
+  "proof": "El V.A.T.T. se debe por ley (III.A5), por lo que la ley permite al propietario cobrarlo en juicio ejecutivo. Ello abrevia el proceso pero no lo suprime: el deudor conserva las excepciones del juicio ejecutivo ante un tribunal, lo que preserva el debido proceso (CPR:II.P4). Q.E.D."
+ },
+ "III.P34": {
+  "statement": "La transmisión en la LGSE es un transporte común de propiedad privada que el Estado planifica y tarifica: los propietarios deben abrir sus líneas a todos y ampliarlas cuando se les pide, el Estado decide qué obras se construyen y las adjudica por licitación, la remuneración es un valor de empresa eficiente fijado por la autoridad, y el suelo que necesita se grava por decreto.",
+  "proof": "El acceso abierto con deber de ampliar (III.P2), la planificación central ejecutada por particulares (III.P8), la adjudicación por licitación competitiva (III.P21), la remuneración regulada de empresa eficiente (III.P25) y las servidumbres constituidas por decreto (III.P22) hacen en conjunto de la transmisión una propiedad privada sujeta a un régimen de servicio público. Q.E.D.",
+  "scholium": "Cada una de las cinco piezas lleva su propia cuestión constitucional (la propiedad y su contenido esencial en III.P2, III.P22 y III.P25; la subsidiariedad en III.P8; la no discriminación en III.P21). La síntesis no añade ninguna."
+ }
+}

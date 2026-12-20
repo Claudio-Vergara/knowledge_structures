@@ -1,0 +1,395 @@
+{
+ "II.P1": {
+  "verdict": "compatible",
+  "note": "Art. 19 No. 21 allows economic activity to be regulated by law; submission to coordination is a legal regulation of the activity, not a prohibition.",
+  "note_es": "El art. 19 N° 21 permite regular por ley la actividad económica; la sujeción a la coordinación es una regulación legal de la actividad, no una prohibición.",
+  "against": [
+   "CPR:II.P22"
+  ]
+ },
+ "II.P2": {
+  "verdict": "compatible",
+  "note": "The rule keeps the owner in possession and limits the Coordinador to instructions, consistent with Art. 19 No. 24.",
+  "note_es": "La regla mantiene al dueño en la operación de sus bienes y limita al Coordinador a instruir, en armonía con el art. 19 N° 24.",
+  "against": [
+   "CPR:II.P25"
+  ]
+ },
+ "II.P3": {
+  "verdict": "formal",
+  "note": "Art. 19 No. 22 reserves special burdens on a sector or activity to law. Reading 1: the law sets the criteria (capacity, technology, availability, systemic impact) and the regulation only executes them. Reading 2: 'entre otros criterios técnicos' leaves the differentiation open, so the burden is in substance set by decree.",
+  "note_es": "El art. 19 N° 22 reserva a la ley los gravámenes especiales a un sector o actividad. Lectura 1: la ley fija los criterios (capacidad, tecnología, disponibilidad, impacto sistémico) y el reglamento sólo los ejecuta. Lectura 2: 'entre otros criterios técnicos' deja abierta la diferenciación, de modo que el gravamen lo fija en sustancia el decreto.",
+  "against": [
+   "CPR:II.P23",
+   "CPR:III.P4"
+  ]
+ },
+ "II.P5": {
+  "verdict": "tension",
+  "note": "Reading 1: the power is expressly conferred by law (Art. 7) and bounded by law, regulation and technical norms, so it is valid. Reading 2: binding orders on the use of private property are public authority, and vesting it in a body outside the Administration removes the controls Art. 38 and Art. 98 attach to such authority (judicial claim against the Administration, Comptroller review).",
+  "note_es": "Lectura 1: la potestad está conferida expresamente por ley (art. 7) y acotada por la ley, el reglamento y las normas técnicas, de modo que es válida. Lectura 2: las órdenes vinculantes sobre el uso de bienes privados son autoridad pública, y radicarla en un organismo ajeno a la Administración la sustrae de los controles que los arts. 38 y 98 atan a esa autoridad (reclamo judicial contra la Administración, control de Contraloría).",
+  "against": [
+   "CPR:I.P7",
+   "CPR:II.P25",
+   "CPR:III.P9",
+   "CPR:IV.P18"
+  ]
+ },
+ "II.P7": {
+  "verdict": "formal",
+  "note": "Art. 72°-14 makes the coordinados answerable for these procedures, so they bind third parties. Reading 1: they are mere detail under law, regulation and technical norm. Reading 2: a non-State body issuing generally binding rules exercises a normative power the Constitution gives only to the legislator and the President (Arts. 63 and 32 No. 6).",
+  "note_es": "El art. 72°-14 hace responsables a los coordinados del cumplimiento de estos procedimientos, que por tanto obligan a terceros. Lectura 1: son mero detalle bajo la ley, el reglamento y la norma técnica. Lectura 2: un organismo no estatal que dicta reglas de obligatoriedad general ejerce una potestad normativa que la Constitución sólo da al legislador y al Presidente (arts. 63 y 32 N° 6).",
+  "against": [
+   "CPR:III.P4",
+   "CPR:III.D4",
+   "CPR:III.P23"
+  ]
+ },
+ "II.P8": {
+  "verdict": "tension",
+  "note": "Reading 1: opening spare capacity of a dedicated line is a limitation from the social function of property, imposed by law and remunerated, and leaves the owner's own use intact. Reading 2: it compels the owner to let competitors use its goods, at a capacity set by a third body, which may reach the faculty of exclusive use that is of the essence of dominion.",
+  "note_es": "Lectura 1: abrir la capacidad disponible de una línea dedicada es una limitación derivada de la función social de la propiedad, impuesta por ley y remunerada, que deja intacto el uso propio del dueño. Lectura 2: obliga al dueño a dejar que sus competidores usen sus bienes, en una capacidad fijada por un tercero, lo que puede alcanzar la facultad de uso exclusivo que es esencial al dominio.",
+  "against": [
+   "CPR:II.P25",
+   "CPR:II.P29"
+  ]
+ },
+ "II.P9": {
+  "verdict": "tension",
+  "note": "Reading 1: a remunerated obligation to provide or install resources, imposed by law and used only when tenders fail, regulates economic activity (No. 21) without depriving property. Reading 2: an order to invest in infrastructure the owner did not choose to build, at a value set by a cost study, compels economic activity and may affect the essence of the freedom to undertake (No. 26).",
+  "note_es": "Lectura 1: una obligación remunerada de prestar o instalar recursos, impuesta por ley y usada sólo cuando fallan las licitaciones, regula la actividad económica (N° 21) sin privar de la propiedad. Lectura 2: una orden de invertir en infraestructura que el dueño no eligió construir, a un valor fijado por un estudio de costos, impone una actividad económica y puede afectar la esencia de la libertad de emprender (N° 26).",
+  "against": [
+   "CPR:II.P22",
+   "CPR:II.P25",
+   "CPR:II.P29"
+  ]
+ },
+ "II.P10": {
+  "verdict": "tension",
+  "note": "Reading 1: the Expert Panel is a technical body established by law, a 'tribunal' in the broad sense of Art. 19 No. 3, and its opinions leave the constitutional actions open. Reading 2: its opinions are final and binding (Art. 211°, Part V) on disputes over patrimonial rights, which is jurisdiction in substance. Since the Panel is established by law, the sharper problem is not Art. 76 but that Art. 211 excludes 'ninguna clase de recursos, jurisdiccionales o administrativos, de naturaleza ordinaria o extraordinaria': a statute cannot remove the action of protection (Art. 20) nor, if the Panel is a tribunal, the Supreme Court's superintendence (Art. 82).",
+  "note_es": "Lectura 1: el Panel de Expertos es un órgano técnico establecido por ley, un 'tribunal' en el sentido amplio del art. 19 N° 3, y sus dictámenes dejan abiertas las acciones constitucionales. Lectura 2: sus dictámenes son vinculantes e inapelables (art. 211°, Parte V) sobre controversias de derechos patrimoniales, lo que es jurisdicción en sustancia. Como el Panel está establecido por ley, el problema más agudo no es el art. 76 sino que el art. 211 excluye 'ninguna clase de recursos, jurisdiccionales o administrativos, de naturaleza ordinaria o extraordinaria': una ley no puede suprimir el recurso de protección (art. 20) ni, si el Panel es tribunal, la superintendencia de la Corte Suprema (art. 82).",
+  "against": [
+   "CPR:IV.A1",
+   "CPR:II.P4",
+   "CPR:IV.P6",
+   "CPR:II.P30"
+  ]
+ },
+ "II.P11": {
+  "verdict": "formal",
+  "note": "Art. 8 lets only a qualified-quorum law declare an act of a State organ reserved, on grounds such as the due fulfilment of the organ's functions. The ground fits; the question is form: the historia de la ley of Law 20.936 would have to show that this clause was approved with the absolute majority of members in office (Art. 66).",
+  "note_es": "El art. 8 sólo permite que una ley de quórum calificado declare reservado un acto de un órgano del Estado, por causales como el debido cumplimiento de sus funciones. La causal calza; la pregunta es de forma: la historia de la Ley 20.936 tendría que mostrar que esta cláusula se aprobó con la mayoría absoluta de los miembros en ejercicio (art. 66).",
+  "against": [
+   "CPR:I.P8",
+   "CPR:III.D5",
+   "CPR:III.P24"
+  ]
+ },
+ "II.P12": {
+  "verdict": "compatible",
+  "note": "Art. 8 binds State organs and does not forbid a law from extending publicity to a non-State body; the exclusion of commercial terms answers the privacy concern of Art. 19 No. 4.",
+  "note_es": "El art. 8 obliga a los órganos del Estado y no impide que una ley extienda la publicidad a un organismo no estatal; la exclusión de los términos comerciales responde a la preocupación de privacidad del art. 19 N° 4.",
+  "against": [
+   "CPR:I.P8",
+   "CPR:II.P6"
+  ]
+ },
+ "II.P13": {
+  "verdict": "tension",
+  "note": "Reading 1: exclusion is a tariff consequence of unreliable data, not a penalty, and the Expert Panel reviews it. Reading 2: excluding real assets entirely, plus clawing back five periods, is punitive, is imposed outside the SEC's sanctioning procedure, and its proportionality (and, with the SEC fine of Law 21.833, ne bis in idem) is open.",
+  "note_es": "Lectura 1: la exclusión es una consecuencia tarifaria de datos no fidedignos, no una pena, y el Panel de Expertos la revisa. Lectura 2: excluir íntegramente activos reales, más recuperar cinco períodos, es punitivo, se impone fuera del procedimiento sancionador de la Superintendencia, y su proporcionalidad (y, con la multa de la Ley 21.833, el non bis in idem) queda abierta.",
+  "against": [
+   "CPR:II.P25",
+   "CPR:II.P4",
+   "CPR:II.P5"
+  ]
+ },
+ "II.P15": {
+  "verdict": "tension",
+  "note": "Reading 1: administrative sanctions by a superintendency, under a law and subject to judicial review, are a recognized form of the State's ius puniendi. Reading 2: 'el incumplimiento a lo dispuesto en el presente artículo' and the breach of instructions of a non-State body make the sanctioned conduct depend on infralegal and even private norms, which strains the requirement that the conduct be expressly described in law.",
+  "note_es": "Lectura 1: las sanciones administrativas de una superintendencia, conforme a una ley y sujetas a revisión judicial, son una forma reconocida del ius puniendi estatal. Lectura 2: 'el incumplimiento a lo dispuesto en el presente artículo' y la infracción de instrucciones de un organismo no estatal hacen depender la conducta sancionada de normas infralegales e incluso privadas, lo que tensiona la exigencia de que la conducta esté expresamente descrita en la ley.",
+  "against": [
+   "CPR:II.P5",
+   "CPR:II.D3",
+   "CPR:IV.A1"
+  ]
+ },
+ "II.P16": {
+  "verdict": "compatible",
+  "note": "An express legal conferral (Art. 7) of supervisory and corrective powers on a superintendency over the body that exercises delegated public powers.",
+  "note_es": "Una atribución legal expresa (art. 7) de potestades de fiscalización y corrección a una superintendencia sobre el organismo que ejerce potestades públicas delegadas.",
+  "against": [
+   "CPR:I.P7"
+  ]
+ },
+ "II.P17": {
+  "verdict": "formal",
+  "note": "Art. 19 No. 21 admits regulation 'by the laws'. Reading 1: the law sets the core requirements (permits, purchase orders, schedule) and the regulation only completes them. Reading 2: 'y demás requisitos que establezca el reglamento' and revocation 'según se establezca en el reglamento' let a decree set conditions of access to an economic activity, which the reserva legal of No. 21 forbids.",
+  "note_es": "El art. 19 N° 21 admite la regulación 'por las normas legales'. Lectura 1: la ley fija los requisitos centrales (permisos, órdenes de compra, cronograma) y el reglamento sólo los completa. Lectura 2: 'y demás requisitos que establezca el reglamento' y la revocación 'según se establezca en el reglamento' dejan que un decreto fije condiciones de acceso a una actividad económica, lo que la reserva legal del N° 21 impide.",
+  "against": [
+   "CPR:II.P22",
+   "CPR:III.D4"
+  ]
+ },
+ "II.P18": {
+  "verdict": "tension",
+  "note": "Reading 1: notice periods and, for regulated transmission, an authorization grounded on public service are limits from the social function of property, and the installation keeps being remunerated by the tariff. Reading 2: the power to forbid an owner to stop an activity, with no term and no compensation stated, may reach the essence of the freedom to carry on (and to cease) an economic activity (No. 21) and of dominion (No. 24).",
+  "note_es": "Lectura 1: los plazos de aviso y, en la transmisión regulada, una autorización fundada en el servicio público son limitaciones de la función social de la propiedad, y la instalación sigue remunerada por la tarifa. Lectura 2: la facultad de prohibir a un dueño cesar una actividad, sin plazo ni compensación expresos, puede alcanzar la esencia de la libertad de desarrollar (y de abandonar) una actividad económica (N° 21) y del dominio (N° 24).",
+  "against": [
+   "CPR:II.P22",
+   "CPR:II.P25",
+   "CPR:II.P29"
+  ]
+ },
+ "II.P19": {
+  "verdict": "compatible",
+  "note": "The distinctions (regulated vs free users, caps proportional to revenue) have a reasonable ground and are set by law, so they are not arbitrary differences under Art. 19 No. 2.",
+  "note_es": "Las distinciones (usuarios regulados y libres, topes proporcionales a los ingresos) tienen un fundamento razonable y están fijadas por ley, de modo que no son diferencias arbitrarias bajo el art. 19 N° 2.",
+  "against": [
+   "CPR:II.P3"
+  ]
+ },
+ "II.P20": {
+  "verdict": "tension",
+  "note": "Reading 1: the SEC's decision is administrative, provisional and open to the courts, and the users' quick payment justifies it. Reading 2: the owner must pay 'total e inmediato' before it may even claim (solve et repete), on a finding of causation made by a technical body and an agency, which burdens access to justice and the right to a rational and just procedure.",
+  "note_es": "Lectura 1: la decisión de la Superintendencia es administrativa, provisional y abierta a los tribunales, y el pago rápido a los usuarios la justifica. Lectura 2: el dueño debe pagar 'total e inmediato' antes siquiera de reclamar (solve et repete), sobre una determinación de causalidad hecha por un organismo técnico y un servicio, lo que grava el acceso a la justicia y el derecho a un procedimiento racional y justo.",
+  "against": [
+   "CPR:IV.A1",
+   "CPR:II.D3",
+   "CPR:II.P4"
+  ]
+ },
+ "II.P21": {
+  "verdict": "tension",
+  "note": "Reading 1: the law itself authorizes the measures, ties them to a natural catastrophe, strict necessity and the emergency's duration, and they mostly relax obligations rather than restrict rights. Reading 2: 'las medidas que la autoridad estime conducentes' and 'el mejor uso de cualquier instalación coordinada' let a decree dispose of private installations outside any constitutional state of exception (Art. 39) and without the compensation Art. 45 grants for requisitions.",
+  "note_es": "Lectura 1: la propia ley autoriza las medidas, las ata a una catástrofe natural, a la estricta necesidad y a la duración de la emergencia, y mayormente relajan obligaciones en vez de restringir derechos. Lectura 2: 'las medidas que la autoridad estime conducentes' y 'el mejor uso de cualquier instalación coordinada' permiten que un decreto disponga de instalaciones privadas fuera de todo estado de excepción constitucional (art. 39) y sin la indemnización que el art. 45 concede por las requisiciones.",
+  "against": [
+   "CPR:III.P10",
+   "CPR:III.P12",
+   "CPR:III.P14",
+   "CPR:II.P25"
+  ]
+ },
+ "II.P22": {
+  "verdict": "compatible",
+  "note": "The burden on the concessionaire's property is imposed by law and its cost falls on the authority that orders it, consistent with Art. 19 No. 24.",
+  "note_es": "El gravamen sobre la propiedad del concesionario lo impone la ley y su costo recae en la autoridad que lo dispone, en armonía con el art. 19 N° 24.",
+  "against": [
+   "CPR:II.P25"
+  ]
+ },
+ "II.P23": {
+  "verdict": "tension",
+  "note": "Reading 1: a compulsory loan, repaid with adjustment and interest, with the contributor's veto over non-real repayments, keeps the user's property intact. Reading 2: the private company itself fixes the maximum amounts, chooses the repayment form (including its own shares, with no term), and the SEC, not a court, settles disputes, so a burden on users' property is set and administered by the creditor.",
+  "note_es": "Lectura 1: un préstamo forzoso, devuelto con reajuste e intereses, con veto del aportante a devoluciones no reales, mantiene intacta la propiedad del usuario. Lectura 2: la propia empresa privada fija los montos máximos, elige la forma de devolución (incluso en sus acciones, sin plazo), y la Superintendencia, no un tribunal, resuelve las disputas, de modo que una carga sobre la propiedad de los usuarios la fija y administra el acreedor.",
+  "against": [
+   "CPR:II.P25",
+   "CPR:II.P21",
+   "CPR:IV.A1"
+  ]
+ },
+ "II.P24": {
+  "verdict": "compatible",
+  "note": "The law itself imposes non-arbitrary discrimination and transparency on tenders run under a State organ, applying Art. 19 No. 22 and Art. 8.",
+  "note_es": "La propia ley impone no discriminación arbitraria y transparencia a licitaciones conducidas bajo un órgano del Estado, aplicando el art. 19 N° 22 y el art. 8.",
+  "against": [
+   "CPR:II.P23",
+   "CPR:I.P8"
+  ]
+ },
+ "II.P25": {
+  "verdict": "compatible",
+  "note": "Homogeneous requirements and the ban on side benefits implement equality among offerors (Art. 19 No. 2).",
+  "note_es": "Las exigencias homogéneas y la prohibición de beneficios adicionales concretan la igualdad entre oferentes (art. 19 N° 2).",
+  "against": [
+   "CPR:II.P3"
+  ]
+ },
+ "II.P26": {
+  "verdict": "compatible",
+  "note": "A non-arbitrary burden imposed by law on a public-service sector (Art. 19 Nos. 21 and 22).",
+  "note_es": "Un gravamen no arbitrario impuesto por ley a un sector de servicio público (art. 19 N°s 21 y 22).",
+  "against": [
+   "CPR:II.P22",
+   "CPR:II.P23"
+  ]
+ },
+ "II.P27": {
+  "verdict": "formal",
+  "note": "As in II.P11: the reserve has a plausible Art. 8 ground (the due fulfilment of the CNE's functions) and ends at opening, but the historia de la ley of Law 20.805 (2015) would have to show qualified-quorum approval of the clause.",
+  "note_es": "Como en II.P11: la reserva tiene una causal plausible del art. 8 (el debido cumplimiento de las funciones de la Comisión) y termina con la apertura, pero la historia de la Ley 20.805 (2015) tendría que mostrar que la cláusula se aprobó con quórum calificado.",
+  "against": [
+   "CPR:I.P8",
+   "CPR:III.D5",
+   "CPR:III.P24"
+  ]
+ },
+ "II.P28": {
+  "verdict": "tension",
+  "note": "Reading 1: the obligation falls on all generators proportionally, is paid at no less than variable cost, and is temporary by design, so it regulates rather than suppresses free contracting. Reading 2: a sale without contract, at a price set by law that need not cover capital costs, imposes an involuntary economic activity on generators that may reach the essence of contractual freedom.",
+  "note_es": "Lectura 1: la obligación recae proporcionalmente en todos los generadores, se paga a no menos del costo variable y es temporal por diseño, de modo que regula y no suprime la libre contratación. Lectura 2: una venta sin contrato, a un precio fijado por ley que no necesita cubrir los costos de capital, impone a los generadores una actividad económica involuntaria que puede alcanzar la esencia de la libertad contractual.",
+  "against": [
+   "CPR:II.P22",
+   "CPR:II.P25",
+   "CPR:II.P29"
+  ]
+ },
+ "II.P29": {
+  "verdict": "tension",
+  "note": "Reading 1: forfeiture is a condition inherent in the concession, triggered by the holder's breach, so it is not a deprivation requiring expropriation. Reading 2: the President extinguishes a property right by decree, without a court and without compensation, and Art. 136° names no procedure or appeal for the holder.",
+  "note_es": "Lectura 1: la caducidad es una condición inherente a la concesión, gatillada por el incumplimiento del titular, de modo que no es una privación que requiera expropiación. Lectura 2: el Presidente extingue un derecho de propiedad por decreto, sin tribunal y sin indemnización, y el art. 136° no señala procedimiento ni recurso para el titular.",
+  "against": [
+   "CPR:II.P25",
+   "CPR:II.P4"
+  ]
+ },
+ "II.P30": {
+  "verdict": "formal",
+  "note": "The fine is left to the regulation. Reading 1: Law 18.410 now fixes the range of SEC fines by law, so the regulation only grades them. Reading 2: read on its own terms, the clause delegates the penalty to a decree, contrary to the legality of penalties (Art. 19 No. 3) applied to administrative sanctions and to the domain of law (Art. 63).",
+  "note_es": "La multa queda entregada al reglamento. Lectura 1: la ley 18.410 fija hoy por ley el rango de las multas de la Superintendencia, de modo que el reglamento sólo las gradúa. Lectura 2: leída en sus propios términos, la cláusula delega la pena a un decreto, contra la legalidad de las penas (art. 19 N° 3) aplicada a las sanciones administrativas y contra el dominio legal (art. 63).",
+  "against": [
+   "CPR:II.P5",
+   "CPR:III.P4",
+   "CPR:III.D4"
+  ]
+ },
+ "II.P31": {
+  "verdict": "tension",
+  "note": "Reading 1: the rule is prospective and allocates responsibility for network equipment, remunerated by the tariff, so customers lose a burden rather than a right. Reading 2: read as transferring by force of law meters and connections that customers already owned, without compensation, it deprives them of property outside Art. 19 No. 24.",
+  "note_es": "Lectura 1: la regla es prospectiva y asigna la responsabilidad del equipamiento de la red, remunerado por la tarifa, de modo que el cliente pierde una carga y no un derecho. Lectura 2: leída como transferencia por el solo ministerio de la ley de empalmes y medidores que los clientes ya poseían, sin indemnización, los priva de su propiedad fuera del art. 19 N° 24.",
+  "against": [
+   "CPR:II.P25",
+   "CPR:II.P29"
+  ]
+ },
+ "II.P32": {
+  "verdict": "tension",
+  "note": "The protection of the electro-dependent applies Art. 19 No. 1. The tension is procedural. Reading 1: the deposit to complain and an executive title from the creditor's own sworn statement are reasonable in a mass service, and the debtor keeps the defences of the executive trial. Reading 2: a title created by the creditor's unilateral declaration, and a complaint conditioned on paying the disputed sum, burden the debtor's right to a rational and just procedure.",
+  "note_es": "La protección de los electrodependientes aplica el art. 19 N° 1. La tensión es procesal. Lectura 1: el depósito para reclamar y un título ejecutivo fundado en la declaración jurada del acreedor son razonables en un servicio masivo, y el deudor conserva las excepciones del juicio ejecutivo. Lectura 2: un título creado por la declaración unilateral del acreedor, y un reclamo condicionado a pagar la suma disputada, gravan el derecho del deudor a un procedimiento racional y justo.",
+  "against": [
+   "CPR:II.D3",
+   "CPR:IV.A1",
+   "CPR:II.P1"
+  ]
+ },
+ "II.P33": {
+  "verdict": "compatible",
+  "note": "The rule protects consumers' property against the concessionaire's unilateral change (Art. 19 No. 24), and the SEC's decision remains reviewable under Art. 38.",
+  "note_es": "La regla protege la propiedad de los consumidores frente al cambio unilateral del concesionario (art. 19 N° 24), y lo que resuelva la Superintendencia sigue siendo revisable conforme al art. 38.",
+  "against": [
+   "CPR:II.P25",
+   "CPR:III.P9"
+  ]
+ },
+ "II.P34": {
+  "verdict": "tension",
+  "note": "Reading 1: 'reiteradamente deficiente' is measured against the standards of the regulation and technical norms (Art. 130°), which gives the conduct a sufficient core. Reading 2: an open standard defined only by its result, filled in by infralegal norms and survey results, does not describe the sanctioned conduct as Art. 19 No. 3 requires.",
+  "note_es": "Lectura 1: 'reiteradamente deficiente' se mide contra los estándares del reglamento y las normas técnicas (art. 130°), lo que da a la conducta un núcleo suficiente. Lectura 2: un estándar abierto, definido sólo por su resultado y llenado por normas infralegales y encuestas, no describe la conducta sancionada como exige el art. 19 N° 3.",
+  "against": [
+   "CPR:II.P5"
+  ]
+ },
+ "II.P35": {
+  "verdict": "tension",
+  "note": "Reading 1: a temporary administrative intervention, authorized by law, to keep a public service running is a limit from the social function of property. Reading 2: the trigger ('en extremo deficiente') is defined by regulations, the takeover deprives the owner of administering its goods without a court, and it leads to forfeiture without compensation; its proportionality is open.",
+  "note_es": "Lectura 1: una intervención administrativa temporal, autorizada por ley, para mantener un servicio público es una limitación de la función social de la propiedad. Lectura 2: el supuesto ('en extremo deficiente') lo definen los reglamentos, la intervención priva al dueño de la administración de sus bienes sin tribunal, y conduce a la caducidad sin indemnización; su proporcionalidad queda abierta.",
+  "against": [
+   "CPR:II.P25",
+   "CPR:II.P29",
+   "CPR:III.D4"
+  ]
+ },
+ "II.P36": {
+  "verdict": "compatible",
+  "note": "The courts keep jurisdiction (Art. 76); the agencies intervene as parties, not as deciders.",
+  "note_es": "Los tribunales conservan la jurisdicción (art. 76); los organismos intervienen como partes, no como decisores.",
+  "against": [
+   "CPR:IV.A1"
+  ]
+ },
+ "II.P37": {
+  "verdict": "tension",
+  "note": "Reading 1: the suspension is temporary (eighteen months), decided by a court, and the creditors keep their preference over the price of the unit sold. Reading 2: forcing secured creditors to wait and to be paid from a unit sale at a price that may fall to two-thirds affects the essential attribute of a mortgage or pledge, and its proportionality is open.",
+  "note_es": "Lectura 1: la suspensión es temporal (dieciocho meses), la decide un tribunal, y los acreedores conservan su preferencia sobre el precio de la unidad vendida. Lectura 2: obligar a los acreedores garantizados a esperar y a pagarse con una venta en bloque cuyo precio puede rebajarse a dos tercios afecta el atributo esencial de la hipoteca o la prenda, y su proporcionalidad queda abierta.",
+  "against": [
+   "CPR:II.P25",
+   "CPR:II.P29"
+  ]
+ },
+ "II.P38": {
+  "verdict": "formal",
+  "note": "The grounds of reserve copy those of Art. 8 (due fulfilment of functions, rights of persons). If the Coordinador's acts are treated as public acts, Art. 8 requires those grounds to be set by a qualified-quorum law; the historia de la ley of Law 20.936 would have to show the quorum. If they are not, the clause is an ordinary legal regime and raises no constitutional issue.",
+  "note_es": "Las causales de reserva copian las del art. 8 (debido cumplimiento de las funciones, derechos de las personas). Si los actos del Coordinador se tratan como actos públicos, el art. 8 exige que esas causales las fije una ley de quórum calificado; la historia de la Ley 20.936 tendría que mostrar el quórum. Si no, la cláusula es un régimen legal ordinario y no plantea cuestión constitucional.",
+  "against": [
+   "CPR:I.P8",
+   "CPR:III.D5",
+   "CPR:III.P24"
+  ]
+ },
+ "II.P40": {
+  "verdict": "compatible",
+  "note": "The law extends the probity principle of Art. 8 to the holders of a public function outside the State, with sanctions set by law.",
+  "note_es": "La ley extiende el principio de probidad del art. 8 a los titulares de una función pública fuera del Estado, con sanciones fijadas por ley.",
+  "against": [
+   "CPR:I.D5"
+  ]
+ },
+ "II.P41": {
+  "verdict": "tension",
+  "note": "Reading 1: the Coordinador is not the Administration, so the State-liability regime of Art. 38 does not apply and civil liability under the general rules is enough. Reading 2: it exercises public power over private property by legal delegation, and the State cannot avoid Art. 38 by placing that power outside the Administration; the injured party then has no claim against the State and only a fault-based claim against a non-profit corporation financed by users.",
+  "note_es": "Lectura 1: el Coordinador no es la Administración, de modo que no se le aplica el régimen de responsabilidad del Estado del art. 38 y basta la responsabilidad civil según las reglas generales. Lectura 2: ejerce poder público sobre la propiedad privada por delegación legal, y el Estado no puede eludir el art. 38 situando ese poder fuera de la Administración; el lesionado queda sin acción contra el Estado y sólo con una acción por culpa contra una corporación sin fines de lucro financiada por los usuarios.",
+  "against": [
+   "CPR:III.P9"
+  ]
+ },
+ "II.P43": {
+  "verdict": "tension",
+  "note": "Reading 1: the charge is a price for a service that users receive (the coordination of their supply), a component of the tariff, not a tax; its formula is set by law and the CNE only computes it. Reading 2: it is a compulsory payment imposed by law on all users, earmarked for named bodies (and the Expert Panel, which serves the companies' disputes), whose amount is fixed by resolution, so it has the marks of a tax that Art. 19 No. 20 forbids to earmark and Art. 63 reserves to law.",
+  "note_es": "Lectura 1: el cargo es el precio de un servicio que reciben los usuarios (la coordinación de su suministro), un componente de la tarifa, no un tributo; su fórmula la fija la ley y la Comisión sólo la calcula. Lectura 2: es un pago obligatorio impuesto por ley a todos los usuarios, afectado a organismos determinados (incluido el Panel de Expertos, que sirve a las controversias de las empresas), cuyo monto fija una resolución, de modo que tiene los rasgos de un tributo que el art. 19 N° 20 prohíbe afectar y que el art. 63 reserva a la ley.",
+  "against": [
+   "CPR:II.P21",
+   "CPR:III.D4"
+  ]
+ },
+ "II.P44": {
+  "verdict": "tension",
+  "note": "Reading 1: the additional payment is a temporary tariff component that returns to the same users as stabilized tariffs, so it is a price and not a tax, and its tranches are a reasonable distinction. Reading 2: it is a compulsory, progressive levy collected for a Treasury-run fund that pays subsidies and debts, i.e. an earmarked tax contrary to Art. 19 No. 20, valid in form only if the bills came by Presidential message (Art. 65); the historia de la ley of Laws 21.472 and 21.667 would show the initiative.",
+  "note_es": "Lectura 1: el pago adicional es un componente tarifario temporal que vuelve a los mismos usuarios como tarifas estabilizadas, de modo que es precio y no tributo, y sus tramos son una distinción razonable. Lectura 2: es un gravamen obligatorio y progresivo recaudado para un fondo de la Tesorería que paga subsidios y deudas, es decir, un tributo de afectación contrario al art. 19 N° 20, válido en la forma sólo si los proyectos fueron por mensaje presidencial (art. 65); la historia de las leyes 21.472 y 21.667 mostraría la iniciativa.",
+  "against": [
+   "CPR:II.P21",
+   "CPR:III.P27",
+   "CPR:II.P3"
+  ]
+ },
+ "II.P45": {
+  "verdict": "tension",
+  "note": "The Part's central question. Reading 1: the model is regulation of a free economic activity by law (No. 21), for the common good (Art. 1), with public powers expressly conferred (Art. 7). Reading 2: by placing public authority in a body outside the Administration, financed by users, the law removes it from the constitutional controls on the Administration (Art. 38, Comptroller, State liability) while keeping its force over private property.",
+  "note_es": "La pregunta central de la Parte. Lectura 1: el modelo es la regulación por ley de una actividad económica libre (N° 21), para el bien común (art. 1), con potestades públicas conferidas expresamente (art. 7). Lectura 2: al situar autoridad pública en un organismo fuera de la Administración, financiado por los usuarios, la ley la sustrae de los controles constitucionales sobre la Administración (art. 38, Contraloría, responsabilidad del Estado) y conserva su fuerza sobre la propiedad privada.",
+  "against": [
+   "CPR:II.P22",
+   "CPR:I.P1",
+   "CPR:I.P7",
+   "CPR:III.P9"
+  ]
+ },
+ "II.A2": {
+  "verdict": "tension",
+  "note": "Reading 1: the Constitution does not forbid a law from creating a public-law corporation outside the Administration and conferring powers on it expressly (Art. 7). Reading 2: the government and administration of the State belong to the President (Art. 24), the basic organization of the Administration is a matter for a constitutional organic law (Art. 38), and creating public services is of the President's exclusive initiative (Art. 65); a body exercising binding public powers yet declared outside the Administration escapes the first two. The Constitution does not reserve to itself the creation of autonomous bodies: Art. 65 para. 4 No. 2 contemplates laws creating autonomous public services. The Art. 65 limb is formal and turns on the historia de la Ley 20.936, which is believed to have begun as a Presidential message (general knowledge, unverified).",
+  "note_es": "Lectura 1: la Constitución no impide que una ley cree una corporación de derecho público fuera de la Administración y le confiera potestades expresamente (art. 7). Lectura 2: el gobierno y la administración del Estado corresponden al Presidente (art. 24), la organización básica de la Administración es materia de ley orgánica constitucional (art. 38), y la creación de servicios públicos es de iniciativa exclusiva del Presidente (art. 65); un organismo que ejerce potestades públicas vinculantes y se declara fuera de la Administración escapa de las dos primeras. La Constitución no se reserva la creación de organismos autónomos: el art. 65 inc. 4° N° 2 contempla leyes que crean servicios públicos autónomos. La vertiente del art. 65 es formal y depende de la historia de la Ley 20.936, que se cree se inició por mensaje presidencial (conocimiento general, no verificado).",
+  "against": [
+   "CPR:III.D1",
+   "CPR:III.P9",
+   "CPR:I.P7",
+   "CPR:III.P27"
+  ]
+ },
+ "II.A4": {
+  "verdict": "formal",
+  "note": "Technical norms binding on every coordinado are fixed by exempt resolution of the CNE. Reading 1: they execute a law that sets their object and a participatory procedure, and their technical content fits below the regulation. Reading 2: general binding norms that reach economic aspects and are the basis of sanctions belong to law (reserva legal, Art. 63) or, at most, to the President's regulatory power (Art. 32 No. 6); an exempt resolution of a service is neither. The form itself breaches nothing else: Art. 35 governs presidential decrees, not agency resolutions, and exemption from toma de razón is lawful under Art. 99.",
+  "note_es": "Normas técnicas obligatorias para todo coordinado se fijan por resolución exenta de la Comisión. Lectura 1: ejecutan una ley que fija su objeto y un procedimiento participativo, y su contenido técnico cabe bajo el reglamento. Lectura 2: normas generales obligatorias que alcanzan aspectos económicos y fundan sanciones pertenecen a la ley (reserva legal, art. 63) o, a lo más, a la potestad reglamentaria del Presidente (art. 32 N° 6); una resolución exenta de un servicio no es ninguna de ellas. La forma en sí no infringe otra cosa: el art. 35 rige los decretos presidenciales, no las resoluciones de un servicio, y la exención de toma de razón es lícita conforme al art. 99.",
+  "against": [
+   "CPR:III.P4",
+   "CPR:III.D4"
+  ]
+ }
+}

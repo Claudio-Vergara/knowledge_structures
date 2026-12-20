@@ -1,0 +1,180 @@
+{
+ "IV.D1": {
+  "statement": "Por función jurisdiccional entiendo la de conocer y resolver los asuntos, causas y conflictos de relevancia jurídica y hacer ejecutar lo juzgado, que radica exclusivamente en los tribunales independientes e imparciales establecidos por la ley.",
+  "proof": null
+ },
+ "IV.D2": {
+  "statement": "Por gobernanza judicial entiendo los tres órganos con autonomía legal, que funcionan separadamente y de forma coordinada, encargados respectivamente de los nombramientos de los integrantes del Poder Judicial, de la formación y el perfeccionamiento de jueces y funcionarios, y de la gestión y administración del Poder Judicial.",
+  "proof": null
+ },
+ "IV.D3": {
+  "statement": "Por Tribunal Constitucional entiendo el órgano jurisdiccional y autónomo cuya función es garantizar la supremacía de la Constitución.",
+  "proof": null
+ },
+ "IV.D4": {
+  "statement": "Por inaplicabilidad entiendo la declaración de que un precepto legal no puede aplicarse en una gestión pendiente que se siga ante un tribunal ordinario o especial, porque su aplicación en ella resultaría contraria a la Constitución.",
+  "proof": null
+ },
+ "IV.D5": {
+  "statement": "Por Servicio Nacional de Acceso a la Justicia entiendo el organismo dotado de personalidad jurídica, descentralizado funcionalmente y vinculado con el Presidente de la República a través del ministerio que tenga a su cargo las relaciones con el Poder Judicial, cuyo objeto es garantizar el derecho de acceso a la justicia.",
+  "proof": null
+ },
+ "IV.D6": {
+  "statement": "Por Ministerio Público entiendo el organismo autónomo y jerarquizado que dirige la investigación de los hechos constitutivos de delito y ejerce la acción penal pública.",
+  "proof": null
+ },
+ "IV.D7": {
+  "statement": "Por toma de razón entiendo el examen que hace el Contralor General de los decretos y resoluciones que, conforme a la ley y a una resolución dictada por él, deben tramitarse por la Contraloría: o toma razón de ellos, o representa la ilegalidad de que puedan adolecer.",
+  "proof": null
+ },
+ "IV.D8": {
+  "statement": "Por Banco Central entiendo el organismo autónomo, con patrimonio propio, de carácter técnico, que tiene por objeto velar por la estabilidad de los precios y el normal funcionamiento de los pagos internos y externos.",
+  "proof": null
+ },
+ "IV.A1": {
+  "statement": "Los jueces resuelven los asuntos que conocen sin considerar influencias o presiones internas o externas.",
+  "proof": null
+ },
+ "IV.A2": {
+  "statement": "Los jueces se sujetan a la Constitución y a la ley, y no pueden en caso alguno ejercer potestades de otros poderes públicos.",
+  "proof": null
+ },
+ "IV.P1": {
+  "statement": "Ningún órgano del Estado, ninguna autoridad o comisión especial, puede en caso alguno conocer causas pendientes, revisar los fundamentos o contenido de las resoluciones judiciales o reabrir procesos concluidos.",
+  "proof": "La función jurisdiccional radica exclusivamente en los tribunales (IV.D1), y los jueces resuelven sin considerar presiones internas o externas (IV.A1); la república, además, descansa en la separación de poderes (I.A5). Un órgano que conociera causas pendientes, revisara los fundamentos de las sentencias o reabriera procesos concluidos ejercería la jurisdicción reservada a los tribunales y presionaría sus decisiones. Luego ningún órgano puede hacerlo. Q.E.D."
+ },
+ "IV.P2": {
+  "statement": "Para hacer ejecutar sus resoluciones, los tribunales que integran el Poder Judicial pueden impartir órdenes directas a la fuerza pública, y la autoridad requerida debe cumplir sin más trámite el mandato judicial, sin calificar su fundamento u oportunidad, ni la justicia o legalidad de la resolución que se trata de ejecutar.",
+  "proof": "La función jurisdiccional comprende hacer ejecutar lo juzgado (IV.D1). Los órganos del Estado deben someter su acción a la Constitución (I.P12), y esta pone la ejecución en manos de los tribunales. La autoridad que ponderara la sentencia antes de obedecerla se haría su juez. Luego debe cumplirla sin calificarla. Q.E.D."
+ },
+ "IV.P3": {
+  "statement": "Los tribunales de justicia no pueden, en caso alguno, dejar de aplicar un precepto legal por causa de inconstitucionalidad sin una sentencia de inaplicabilidad del Tribunal Constitucional que así lo haya resuelto.",
+  "proof": "La Constitución es la norma suprema (I.A9), pero los jueces se sujetan tanto a la Constitución como a la ley (IV.A2). El conflicto entre ambas en un caso concreto se resuelve mediante una declaración específica, la inaplicabilidad (IV.D4), que corresponde a otro órgano. Luego el juez que por sí mismo dejara de aplicar una ley decidiría lo que está reservado a esa declaración. Q.E.D.",
+  "scholium": "La Constitución vigente llega al mismo resultado solo por implicancia, a partir del monopolio de la inaplicabilidad en el Tribunal Constitucional (art. 93 N° 6). La propuesta lo dice expresamente y excluye todo control difuso de las leyes por los tribunales ordinarios."
+ },
+ "IV.P4": {
+  "statement": "Las sentencias judiciales no tienen fuerza obligatoria sino respecto de las partes e intervinientes y en las causas en que actualmente se pronunciaren, salvo los casos de excepción que la ley expresamente determine; la extensión de sus efectos vinculantes a personas distintas es inoponible.",
+  "proof": "Los tribunales resuelven asuntos y conflictos concretos (IV.D1); se sujetan a la ley y no pueden ejercer potestades de otros poderes públicos (IV.A2), entre ellas la de dictar normas generales que corresponde al legislador. Una sentencia que obligara más allá de la causa obraría como norma general. Luego su fuerza se limita a las partes. Q.E.D.",
+  "scholium": "La Constitución vigente no contiene esta cláusula, y la frase final (\"será inoponible\") es nueva. Encaja mal con las sentencias que por su naturaleza alcanzan a terceros, y deja que los efectos generales de las sentencias del Tribunal Constitucional (art. 173) descansen en su propia base constitucional, fuera de los \"casos de excepción que la ley determine\"."
+ },
+ "IV.P5": {
+  "statement": "Los jueces son personalmente responsables por cohecho, falta de observancia en materia sustancial de las leyes que reglan el procedimiento, denegación y torcida administración de justicia y toda prevaricación; no pueden ser aprehendidos sin orden del tribunal competente, salvo delito flagrante; permanecen en sus cargos durante su buen comportamiento y cesan a los setenta y cinco años.",
+  "proof": "La independencia (IV.A1) exige que el juez no tema perder su cargo por el contenido de sus decisiones; de ahí la inamovilidad durante el buen comportamiento y la protección frente a la aprehensión arbitraria. El ejercicio de funciones públicas obliga a la probidad y a la rendición de cuentas (I.P16); de ahí la responsabilidad personal por los abusos de la función judicial. Q.E.D.",
+  "scholium": "La disciplina se reorganiza (art. 165). Los fiscales judiciales investigan las faltas disciplinarias y a la probidad, y resuelve un Tribunal de Conducta de tres jueces sorteados, contra cuyas resoluciones solo cabe recurso de nulidad ante otro tribunal igual. No procede abrir proceso disciplinario por decisiones contenidas en resoluciones judiciales, lo que protege IV.A1 también por el lado disciplinario."
+ },
+ "IV.P5.C1": {
+  "statement": "De ahí que el ministro de la Corte Suprema cese en el cargo al cumplir veinte años en él, cualquiera sea su comportamiento; solo el Presidente de la Corte puede seguir después de los setenta y cinco años, hasta el término de su período.",
+  "proof": "Se sigue de IV.P5: la permanencia que esta concede durante el buen comportamiento y hasta los setenta y cinco años queda acotada, para la Corte Suprema, por un límite fijo en el cargo. Q.E.D.",
+  "scholium": "El límite de veinte años es nuevo; la Constitución vigente solo fija el límite de edad de setenta y cinco años (art. 80)."
+ },
+ "IV.P6": {
+  "statement": "La Corte Suprema, compuesta por veintiún ministros, es el máximo órgano jurisdiccional del Poder Judicial y representa a los tribunales frente a los demás poderes del Estado. Le corresponde velar por la uniforme interpretación y aplicación del ordenamiento jurídico y garantizar la efectiva vigencia de los derechos constitucionales en las materias de su competencia, en todos los tribunales de la Nación salvo el Tribunal Constitucional y los tribunales electorales. Sus autos acordados en ningún caso pueden referirse a materias propias de ley.",
+  "proof": "La función jurisdiccional se reparte entre muchos tribunales (IV.D1), sujetos todos a la misma Constitución y a las mismas leyes (IV.A2); alguien debe velar por que se apliquen uniformemente, y esa es la Corte Suprema. Como los nombramientos, la formación y la administración corresponden a órganos separados (IV.D2), su papel es jurisdiccional y no de gestión. Como los jueces no pueden ejercer otras potestades (IV.A2), sus autos acordados no pueden legislar. Q.E.D.",
+  "scholium": "Es un cambio de fondo. El actual art. 82 entrega a la Corte Suprema la superintendencia directiva, correccional y económica de todos los tribunales. La propuesta suprime esa fórmula para la Corte; la conserva solo para el Tribunal Calificador de Elecciones (art. 190) y para el Fiscal Nacional (art. 181). Sus funciones de gobierno pasan a los tres órganos de IV.D2, y el art. 161 solo le deja velar por el debido funcionamiento y la coordinación con ellos."
+ },
+ "IV.P7": {
+  "statement": "Un órgano de nombramientos judiciales designa o nomina a los ministros, fiscales judiciales y jueces previo concurso público y transparente, con base en factores objetivos: la capacidad profesional, el mérito, la probidad y la experiencia. Lo integran una persona designada por el Presidente de la República, dos designadas por el Senado por tres quintos y cuatro jueces sorteados, que no ejercen funciones judiciales mientras desempeñan el cargo. Realiza además la calificación del desempeño, cuyos resultados son públicos.",
+  "proof": "Los nombramientos corresponden a uno de los órganos autónomos de gobernanza (IV.D2). Si dependieran de la jerarquía de los propios tribunales o del favor político, el juez debería su cargo a alguien y no podría resolver libre de presiones (IV.A1). Luego los nombramientos se basan en el mérito objetivo y la probidad (I.D7), y el órgano combina miembros de origen político con jueces sorteados. Q.E.D.",
+  "scholium": "Los jueces integrantes se eligen por sorteo (art. 167) entre jueces con al menos diez años en el cargo y sin sanciones; los no sorteados forman la nómina del Tribunal de Conducta. El órgano de nombramientos es la principal novedad institucional del capítulo: en la Constitución vigente son los propios tribunales quienes forman las nóminas (art. 78)."
+ },
+ "IV.P8": {
+  "statement": "Los ministros y fiscales judiciales de la Corte Suprema son nombrados por el Presidente de la República de una nómina de cinco personas que propone el órgano de nombramientos, con acuerdo del Senado por tres quintos de sus miembros en ejercicio; si el Senado rechaza, el órgano propone un nuevo nombre en sustitución del rechazado y el procedimiento se repite. Cinco miembros de la Corte deben ser abogados extraños a la administración de justicia.",
+  "proof": "La Corte Suprema es el máximo órgano del Poder Judicial (IV.P6), y los nombramientos se hacen por mérito a través del órgano de nombramientos (IV.P7). En un régimen presidencial con separación de poderes (I.A5), proveer la corte más alta compromete también al Ejecutivo y al Senado. Luego el órgano propone, el Presidente elige y el Senado presta su acuerdo. Q.E.D.",
+  "scholium": "Frente a la Constitución vigente (art. 78), la quina ya no la forma la propia Corte Suprema sino el órgano de nombramientos, y el quorum del Senado baja de dos tercios a tres quintos."
+ },
+ "IV.P9": {
+  "statement": "El Tribunal Constitucional tiene once miembros. Para cada cargo, la Corte Suprema confecciona una quina fundada previo concurso público, el Presidente de la República remite al Senado un binomio y el Senado escoge a uno por tres quintos; si fracasa dos veces, la Corte Suprema sortea entre los cuatro candidatos propuestos. Sus miembros duran once años, se renuevan de a uno cada año, son inamovibles, no pueden ser reelegidos y cesan a los setenta y cinco años.",
+  "proof": "El Tribunal es autónomo (IV.D3), de modo que ningún poder por sí solo puede integrarlo. Por eso cada cargo pasa por la Corte Suprema (IV.P6), el Presidente y el Senado, como exige la separación de poderes (I.A5); los períodos escalonados de once años impiden que un solo gobierno nombre una mayoría. Q.E.D.",
+  "scholium": "Frente a la Constitución vigente (art. 92): hoy son diez miembros, elegidos por tres vías separadas (tres por el Presidente, cuatro por el Congreso y tres por la Corte Suprema), por nueve años. La propuesta hace pasar cada cargo por los tres órganos sucesivamente y resuelve el empate por sorteo. Prevé además dos suplentes."
+ },
+ "IV.P10": {
+  "statement": "El Tribunal Constitucional resuelve, por las tres quintas partes de sus integrantes en ejercicio, las cuestiones de constitucionalidad que se susciten durante la tramitación de proyectos de ley y de tratados sometidos al Congreso, a requerimiento del Presidente de la República, de cualquiera de las Cámaras o de una tercera parte de sus miembros, dentro de los diez días siguientes al despacho del proyecto; mientras tanto, la parte impugnada no puede publicarse.",
+  "proof": "El Tribunal garantiza la supremacía de la Constitución (IV.D3), que es la norma suprema (I.A9). Un proyecto contrario a ella se detiene mejor antes de que llegue a ser ley. Luego hay control de los proyectos a requerimiento de los órganos políticos. Q.E.D.",
+  "scholium": "Hay dos cambios. Primero, el control preventivo es solo a requerimiento: la propuesta no contempla control obligatorio de las leyes institucionales, a diferencia del actual art. 93 N° 1. Segundo, el art. 173 N° 5 le da un efecto extraño. Acogida la cuestión, el proyecto vuelve al Congreso para subsanar el vicio en sesenta días; si no lo hace, se publica la sentencia y \"el precepto legal declarado inconstitucional se entenderá derogado\". Como el requerimiento puede presentarse aun después de publicada la ley (art. 172 a)), \"derogado\" calza con una ley ya publicada; para un proyecto aún no publicado choca con el art. 173 N° 2, que dice que tales preceptos \"no podrán convertirse en ley\"."
+ },
+ "IV.P11": {
+  "statement": "El Tribunal Constitucional resuelve la inaplicabilidad por la mayoría de sus integrantes en ejercicio. Una sala declara sin ulterior recurso la admisibilidad, verificando que exista una gestión pendiente, que la aplicación del precepto pueda resultar decisiva y que la impugnación esté fundada razonablemente. El Tribunal acoge la acción solo si, en las circunstancias concretas del caso, existe un vicio de inconstitucionalidad subsanable mediante la declaración de inaplicabilidad; pueden plantearla las partes o el juez.",
+  "proof": "La inaplicabilidad versa sobre la aplicación de un precepto en una gestión concreta y pendiente (IV.D4), y su fin es garantizar allí la supremacía de la Constitución (IV.D3). Luego el examen debe atender a las circunstancias concretas, y una sala puede descartar las cuestiones que no sean decisivas o no estén fundadas. Q.E.D."
+ },
+ "IV.P11.C1": {
+  "statement": "De ahí que la sentencia estimatoria o desestimatoria de inaplicabilidad sea obligatoria para el tribunal en cuya gestión haya de producir efectos, y que este deba considerarla expresamente en los fundamentos de su decisión.",
+  "proof": "Se sigue de IV.P11: una declaración hecha para una gestión concreta y pendiente sería ociosa si el tribunal de esa gestión pudiera desatenderla. Q.E.D."
+ },
+ "IV.P12": {
+  "statement": "Un precepto ya declarado inaplicable puede ser declarado inconstitucional por las tres cuartas partes de los integrantes en ejercicio, por acción pública o de oficio; el Tribunal solo puede acoger esta acción si todas las posibles aplicaciones del precepto cuestionado son inconstitucionales.",
+  "proof": "Un precepto declarado inaplicable en un caso (IV.P11) puede seguir siendo válido en otros. Solo si toda aplicación contraría la norma suprema (I.A9) el vicio está en el precepto mismo y no en su uso, y solo entonces puede eliminarse para todos. El alto quorum respeta la obra del legislador. Q.E.D.",
+  "scholium": "Frente a la Constitución vigente (art. 93 N° 7), el quorum baja de cuatro quintos a tres cuartos, y la exigencia de que \"todas las posibles aplicaciones\" sean inconstitucionales es nueva. Las reglas sobre efectos parecen mal enlazadas. El art. 173 N° 3 da por derogado desde su publicación el precepto declarado inconstitucional según \"los literales g), h) y l)\" (decreto con fuerza de ley, reclamo de promulgación, plebiscito), y nunca menciona el literal f), que es la acción abstracta misma. El mismo inciso refiere al \"literal k)\" el decreto supremo que queda sin efecto, pero el literal k) trata de los autos acordados; los decretos supremos están en el literal j). Las remisiones parecen haberse renumerado sin corregirse."
+ },
+ "IV.P13": {
+  "statement": "El Tribunal Constitucional declara la inconstitucionalidad de los partidos políticos, movimientos u otras formas de organización cuyos objetivos, actos o conductas no respeten los principios básicos del régimen democrático, que hagan uso de la violencia, la propugnen o inciten a ella, o que ejecuten o se adjudiquen actos terroristas; puede apreciar en conciencia los hechos.",
+  "proof": "El orden constitucional supone el uso de métodos pacíficos de acción política (I.A10), y el terrorismo es contrario a los derechos humanos y a la seguridad de la Nación (I.A11). Una organización que los rechaza ataca la Constitución misma, cuya supremacía garantiza el Tribunal (IV.D3). Q.E.D.",
+  "scholium": "Es la atribución general que sirve de base a I.P27, que obliga al Tribunal a declarar inconstitucionales los grupos a que pertenecían los condenados por conductas terroristas."
+ },
+ "IV.P14": {
+  "statement": "Las resoluciones del Tribunal Constitucional no admiten prevenciones, sino solo votos en contra; contra ellas no procede acción o recurso alguno, sin perjuicio de que el mismo Tribunal pueda rectificar los errores de hecho en que hubiere incurrido.",
+  "proof": "La función del Tribunal es garantizar la supremacía de la Constitución (IV.D3), que es la norma suprema (I.A9). Si otro órgano pudiera revisar sus resoluciones, ese órgano sería el garante último y el Tribunal no lo sería. Luego sus resoluciones son definitivas. Q.E.D."
+ },
+ "IV.P14.C1": {
+  "statement": "De ahí que las disposiciones del proyecto de ley o del decreto con fuerza de ley que el Tribunal Constitucional declare inconstitucionales no puedan convertirse en ley.",
+  "proof": "Se sigue de IV.P14: una resolución contra la cual no procede recurso alguno debe prevalecer sobre la tramitación del texto que condena. Q.E.D."
+ },
+ "IV.P15": {
+  "statement": "El Servicio Nacional de Acceso a la Justicia entrega orientación, asesoría y representación jurídica y apoyo integral psicológico y social, y promueve los medios alternativos de resolución de conflictos, gratuitamente en los casos que la ley determine. Dentro de él, una Defensoría de las Víctimas procura que las personas naturales víctimas de delitos sean debidamente asistidas. Les da representación jurídica en la persecución penal y en las acciones de reparación, acompañamiento psicológico y social y atención especializada que evite la revictimización, y elabora políticas para el oportuno ejercicio de sus derechos.",
+  "proof": "El objeto del Servicio es el acceso a la justicia (IV.D5). El respeto y la protección de la dignidad humana es el primer deber de la comunidad política (I.P1), y la víctima de un delito es la persona cuya dignidad ha sido lesionada y que debe además enfrentar el proceso penal. Luego hay, dentro del Servicio, una defensoría especializada que asiste a las víctimas. Q.E.D.",
+  "scholium": "La Defensoría de las Víctimas es nueva en el plano constitucional; el actual art. 19 N° 3 solo encarga a la ley proveer asesoría y defensa jurídica gratuitas a las víctimas. No es un órgano autónomo: forma parte de un servicio descentralizado funcionalmente, vinculado al Presidente a través de un ministerio (art. 174 N° 1). Su contraparte para los imputados, la Defensoría Penal Pública, figura en otro lugar (art. 16). La posición de la víctima se completa con el art. 177 N° 3, según el cual el ofendido por el delito puede ejercer igualmente la acción penal."
+ },
+ "IV.P16": {
+  "statement": "El Ministerio Público dirige en forma exclusiva la investigación de los hechos constitutivos de delito, de los que determinen la participación punible, de los que permitan agravar o atenuar la responsabilidad penal y de los que acrediten la inocencia del imputado. Ejerce la acción penal pública en representación de la sociedad y adopta medidas para proteger a víctimas y testigos. En caso alguno puede ejercer funciones jurisdiccionales, y actúa con objetividad e independencia, apegado de manera irrestricta al debido proceso.",
+  "proof": "El Ministerio Público es el organismo autónomo que dirige la investigación (IV.D6), y juzgar corresponde exclusivamente a los tribunales (IV.D1). Si se juntaran investigación y juicio, quien acusa decidiría. Luego el Ministerio Público dirige solo la investigación y nunca juzga, y su deber de objetividad alcanza también a lo que acredita la inocencia. Q.E.D."
+ },
+ "IV.P17": {
+  "statement": "El Ministerio Público puede impartir órdenes directas a las Fuerzas de Orden y Seguridad Pública durante la investigación, y estas deben cumplirlas sin calificarlas; pero las actuaciones que priven al imputado o a terceros del ejercicio de los derechos que la Constitución asegura, o lo restrinjan o perturben, requieren aprobación judicial previa.",
+  "proof": "El Ministerio Público dirige la investigación (IV.P16), de modo que la policía debe obedecerle. Pero el ejercicio del poder tiene como límite los derechos esenciales (I.P10), y el fiscal, que no juzga (IV.P16), no puede ser quien autorice su restricción. Luego se requiere aprobación judicial previa. Q.E.D."
+ },
+ "IV.P18": {
+  "statement": "El Fiscal Nacional es designado a propuesta del Presidente de la República, sobre la base de una quina que elabora la Corte Suprema previas audiencias públicas, con acuerdo de tres quintos del Senado; dura ocho años y no puede ser designado nuevamente. Junto con el Fiscal Supraterritorial y los fiscales regionales, solo puede ser removido por la Corte Suprema en pleno, por mayoría, a requerimiento del Presidente, de la Cámara o de diez diputados, por incumplimiento injustificado de sus deberes, injerencia indebida en la tramitación de investigaciones, incapacidad o mala conducta.",
+  "proof": "El Ministerio Público debe dirigir las investigaciones con independencia (IV.P16), de modo que su jefe no puede depender enteramente de un solo poder. Por eso la designación combina a la Corte Suprema (IV.P6), al Presidente y al Senado (I.A5), y la remoción se encomienda a la Corte por causales determinadas. Q.E.D.",
+  "scholium": "Frente a la Constitución vigente (arts. 85 y 89), el quorum del Senado baja de dos tercios a tres quintos, la quina de la Corte se forma a partir de un concurso público y de audiencias públicas, y la \"injerencia indebida en la tramitación de investigaciones\" pasa a ser causal expresa de remoción."
+ },
+ "IV.P19": {
+  "statement": "Una Fiscalía Supraterritorial, con competencia nacional, ejerce las funciones del Ministerio Público en los delitos de crimen organizado y en los de alta complejidad. Su organización y los delitos que persigue los determina el Fiscal Nacional, quien resuelve además las contiendas de competencia con las fiscalías regionales. La ley puede dar competencia nacional a tribunales penales para juzgar sus causas.",
+  "proof": "El Ministerio Público dirige toda la investigación penal (IV.P16), y el Fiscal Nacional lo encabeza jerárquicamente (IV.P18). El crimen organizado entre regiones escaparía a una estructura solo regional. Luego hay una fiscalía nacional bajo la dirección del Fiscal Nacional. Q.E.D.",
+  "scholium": "El art. 183 está en tensión consigo mismo. Su N° 3 da al Fiscal Supraterritorial un período fijo de ocho años, mientras su N° 4 dispone que \"permanecerá en el cargo mientras cuente con la confianza del Fiscal Nacional\". Un cargo de confianza no tiene en verdad período fijo, y esto choca con el art. 188, que solo permite la remoción por la Corte Suprema y por causales."
+ },
+ "IV.P20": {
+  "statement": "Un tribunal especial, el Tribunal Calificador de Elecciones, guarda el registro fidedigno de la expresión de la voluntad popular manifestada por sufragio. Conoce del escrutinio general y de la calificación de las elecciones de Presidente, senadores, diputados y gobernadores regionales y de los plebiscitos, resuelve las reclamaciones, proclama a los electos y se pronuncia sobre las inhabilidades parlamentarias. Tiene la superintendencia de los tribunales electorales regionales y lo integran cuatro ministros de la Corte Suprema sorteados y un ex presidente o vicepresidente de una Cámara. Aprecia los hechos como jurado y sentencia con arreglo a derecho.",
+  "proof": "La soberanía se ejerce por el pueblo mediante elecciones y plebiscitos (I.P8), de modo que su resultado debe constar fielmente y las controversias sobre él deben resolverse. Resolver conflictos de relevancia jurídica es función jurisdiccional (IV.D1). Luego hay un tribunal especial para lo electoral. Q.E.D.",
+  "scholium": "La justicia electoral está expresamente exceptuada del papel de la Corte Suprema (art. 159 N° 2)."
+ },
+ "IV.P21": {
+  "statement": "Un organismo autónomo, el Servicio Electoral, ejerce la administración, supervigilancia y fiscalización de las elecciones y plebiscitos, del gasto electoral y de las normas sobre partidos políticos. Su Consejo Directivo tiene cinco consejeros designados por el Presidente con acuerdo de tres quintos del Senado, por diez años y sin nuevo período, que solo pueden ser removidos por la Corte Suprema. Sus actos definitivos que recaen sobre los derechos de electores, candidatos o partidos son reclamables ante la justicia electoral.",
+  "proof": "Las elecciones son el modo en que el pueblo ejerce la soberanía (I.P8), de modo que quien las administra debe ser autónomo del gobierno y rendir cuenta de sus actos (I.P16). Como sus decisiones tocan derechos electorales, quedan sometidas a la justicia electoral (IV.P20). Q.E.D."
+ },
+ "IV.P22": {
+  "statement": "Un organismo autónomo, la Contraloría General de la República, ejerce el control de la legalidad de los actos de la Administración del Estado y de la administración regional y local, así como de la probidad en la función administrativa. Fiscaliza el ingreso, el gasto y la inversión de los fondos públicos, también respecto de los privados que los usan, y examina las cuentas. El Contralor es designado por el Presidente con acuerdo de tres quintos del Senado, por ocho años sin reelección inmediata, y es inamovible.",
+  "proof": "Los órganos actúan válidamente solo dentro de su competencia y en la forma que prescribe la ley (I.D6), y los actos que contravienen esto son nulos (I.P13.C1); la probidad obliga a toda función pública (I.D7). Alguien debe verificarlo respecto de toda la Administración, y no puede ser la Administración misma. Luego hay un contralor autónomo de la legalidad y la probidad. Q.E.D."
+ },
+ "IV.P23": {
+  "statement": "El Contralor debe dar curso a los decretos y resoluciones representados por ilegalidad cuando el Presidente de la República insista con la firma de todos sus ministros, y debe enviar copia a la Cámara de Diputadas y Diputados. Pero en ningún caso da curso a los decretos de gastos que excedan el límite constitucional, ni toma razón de los que aprueben desembolsos no autorizados por la Ley de Presupuestos o por leyes especiales.",
+  "proof": "La toma de razón es un control de legalidad (IV.D7, IV.P22), no un veto sobre el gobierno. En un régimen presidencial (I.A5) el Presidente puede superarla, pero solo comprometiendo a todo su gabinete ante la Cámara. El límite constitucional del gasto no es una cuestión de legalidad que el gobierno pueda superar, de modo que la insistencia no lo alcanza. Q.E.D."
+ },
+ "IV.P24": {
+  "statement": "Si la representación recae sobre un decreto con fuerza de ley, sobre un decreto promulgatorio de una ley o de una reforma constitucional que se aparta del texto aprobado, o sobre un decreto o resolución contrario a la Constitución, el Presidente no tiene la facultad de insistir; solo puede remitir los antecedentes al Tribunal Constitucional dentro de diez días.",
+  "proof": "La insistencia permite al gobierno superar un juicio de mera legalidad (IV.P23). Donde está en juego la Constitución misma, la norma suprema (I.A9) no puede ceder a la voluntad del gobierno, y su garantía corresponde al Tribunal Constitucional (IV.D3). Luego no hay insistencia, sino solo recurso al Tribunal. Q.E.D."
+ },
+ "IV.P25": {
+  "statement": "El Contralor interpreta en forma obligatoria y vinculante para la Administración la legislación administrativa, pero sus actuaciones son impugnables judicialmente, y con motivo del control de legalidad o de las auditorías no puede evaluar los aspectos de mérito o de conveniencia de las decisiones políticas o administrativas.",
+  "proof": "La Contraloría controla la legalidad y la probidad (IV.P22), no la política. Juzgar el mérito de las decisiones sería asumir el gobierno que la separación de poderes asigna a otros (I.A5). Luego su control se limita a la legalidad, y sus propios actos pueden impugnarse ante los tribunales. Q.E.D.",
+  "scholium": "La prohibición expresa de evaluar el mérito y la impugnabilidad judicial expresa de las actuaciones del Contralor son nuevas; los actuales arts. 98 y 99 no contienen ninguna de las dos."
+ },
+ "IV.P26": {
+  "statement": "El Banco Central solo puede efectuar operaciones con instituciones financieras, públicas o privadas; de manera alguna puede otorgarles su garantía ni adquirir documentos emitidos por el Estado, sus organismos o empresas; ningún gasto público o préstamo puede financiarse con créditos directos o indirectos del Banco; y no puede discriminar entre quienes realicen operaciones de la misma naturaleza.",
+  "proof": "El Banco existe para velar por la estabilidad de los precios y el normal funcionamiento de los pagos (IV.D8), y el Estado está sujeto al principio de responsabilidad fiscal (I.P6). Emitir dinero para financiar al Estado haría del déficit fiscal la causa de la inflación y subordinaría el objeto del Banco a las necesidades del Fisco. Luego la prohibición. Q.E.D.",
+  "scholium": "El art. 200 N° 2 admite una excepción: en situaciones excepcionales y transitorias, mediante acuerdo fundado de al menos cuatro consejeros, el Banco puede comprar y vender en el mercado secundario abierto instrumentos de deuda del Fisco. El actual art. 109 ya contiene esa misma excepción, de modo que la prohibición se mantiene y no se altera."
+ },
+ "IV.P27": {
+  "statement": "La dirección del Banco Central corresponde a un Consejo de cinco consejeros designados por el Presidente con acuerdo de tres quintos del Senado, por diez años y renovados de a uno cada dos años. El Banco busca la estabilidad de precios y de pagos, y puede considerar también los efectos de la política monetaria en la actividad económica y el empleo. El Consejo tiene presente la orientación general de la política económica del Gobierno, y el Banco rinde cuenta anual al Presidente y al Senado. Los consejeros solo pueden ser removidos, con tres quintos del Senado, por un incumplimiento grave que haya sido la causa principal y directa de un daño significativo a la economía.",
+  "proof": "El Banco es autónomo y técnico (IV.D8), de modo que su dirección no puede depender del gobierno de turno; los períodos largos y escalonados y la remoción solo por causa grave con acuerdo del Senado lo aseguran. Pero en una república democrática (I.A5) un órgano autónomo no puede ignorar al gobierno elegido ni sustraerse a la rendición de cuentas. Luego tiene presente la orientación general del Gobierno y rinde cuenta al Presidente y al Senado. Q.E.D.",
+  "scholium": "La Constitución vigente deja el Consejo, sus períodos y su remoción a la ley orgánica (art. 108); la propuesta los eleva a rango constitucional. Añade además la actividad y el empleo como consideraciones legítimas de la política monetaria, subordinadas al objeto principal (art. 199 N° 3)."
+ }
+}

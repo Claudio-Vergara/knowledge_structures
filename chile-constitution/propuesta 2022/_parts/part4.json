@@ -1,0 +1,719 @@
+[
+ {
+  "id": "IV.D1",
+  "part": "IV",
+  "kind": "definition",
+  "number": 1,
+  "ref": "Art. 166 N° 1",
+  "statement": "By probity, I mean the principle of observing responsible and irreproachable official conduct, discharging one's office loyally, honestly, objectively and impartially, without discrimination of any kind, with the general interest prevailing over the particular.",
+  "proof": null,
+  "parent": null,
+  "source": "El principio de probidad consiste en observar una conducta funcionaria responsable e intachable",
+  "narrative": [],
+  "scholium": "The current Constitution (Art. 8) imposes probity on every holder of a public function but leaves the principle undefined. The proposal gives it a content, and that content includes non-discrimination and the primacy of the general interest."
+ },
+ {
+  "id": "IV.D2",
+  "part": "IV",
+  "kind": "definition",
+  "number": 2,
+  "ref": "Art. 167 N° 2",
+  "statement": "By public information, I mean the information produced with public funds and every other piece of information held or kept by the State, whatever its format, medium, date, origin, classification or processing.",
+  "proof": null,
+  "parent": null,
+  "source": "Es pública la información elaborada con presupuesto público y toda otra información que obre en poder o custodia del Estado",
+  "narrative": []
+ },
+ {
+  "id": "IV.D3",
+  "part": "IV",
+  "kind": "definition",
+  "number": 3,
+  "ref": "Art. 307 N° 1",
+  "statement": "By jurisdiction, I mean the public function, exercised in the name of the peoples, of hearing and judging conflicts of legal relevance through due process and having what is resolved carried out, according to the Constitution, the laws and the human rights treaties to which Chile is party.",
+  "proof": null,
+  "parent": null,
+  "source": "consiste en conocer y juzgar, por medio de un debido proceso, los conflictos de relevancia jurídica y hacer ejecutar lo resuelto",
+  "narrative": [],
+  "scholium": "The current Constitution (Art. 76) speaks of the power to hear \"civil and criminal cases\" and vests it in the courts. Here jurisdiction is exercised \"in the name of the peoples\", in the plural, and the expression \"Poder Judicial\" gives way to \"Sistemas de justicia\"."
+ },
+ {
+  "id": "IV.D4",
+  "part": "IV",
+  "kind": "definition",
+  "number": 4,
+  "ref": "Art. 327",
+  "statement": "By the National Justice System, I mean the whole formed by the neighbourhood justice, the trial courts, the courts of appeals and the Supreme Court.",
+  "proof": null,
+  "parent": null,
+  "source": "El Sistema Nacional de Justicia está integrado por la justicia vecinal, los tribunales de instancia, las cortes de apelaciones y la Corte Suprema.",
+  "narrative": []
+ },
+ {
+  "id": "IV.D5",
+  "part": "IV",
+  "kind": "definition",
+  "number": 5,
+  "ref": "Art. 342 N° 1",
+  "statement": "By the Council of Justice, I mean the autonomous, technical, parity-based and plurinational organ, with its own legal personality and assets, whose end is to strengthen judicial independence and which is charged with appointments, government, management, training and discipline in the National Justice System.",
+  "proof": null,
+  "parent": null,
+  "source": "Está encargado de los nombramientos, gobierno, gestión, formación y disciplina en el Sistema Nacional de Justicia.",
+  "narrative": []
+ },
+ {
+  "id": "IV.D6",
+  "part": "IV",
+  "kind": "definition",
+  "number": 6,
+  "ref": "Art. 377",
+  "statement": "By the Constitutional Court, I mean the autonomous, technical and professional organ charged with exercising constitutional justice in order to guarantee the supremacy of the Constitution, whose decisions rest only on reasons of law.",
+  "proof": null,
+  "parent": null,
+  "source": "encargado de ejercer la justicia constitucional para garantizar la supremacía de la Constitución",
+  "narrative": []
+ },
+ {
+  "id": "IV.D7",
+  "part": "IV",
+  "kind": "definition",
+  "number": 7,
+  "ref": "Art. 357 N° 1",
+  "statement": "By the Central Bank, I mean the autonomous organ of technical character, with its own legal personality and assets, charged with formulating and conducting monetary policy.",
+  "proof": null,
+  "parent": null,
+  "source": "de carácter técnico, encargado de formular y conducir la política monetaria",
+  "narrative": []
+ },
+ {
+  "id": "IV.A1",
+  "part": "IV",
+  "kind": "axiom",
+  "number": 1,
+  "ref": "Art. 170 N° 1",
+  "statement": "Corruption is contrary to the common good and attacks the democratic system.",
+  "proof": null,
+  "parent": null,
+  "source": "La corrupción es contraria al bien común y atenta contra el sistema democrático.",
+  "narrative": []
+ },
+ {
+  "id": "IV.A2",
+  "part": "IV",
+  "kind": "axiom",
+  "number": 2,
+  "ref": "Art. 175 N° 1",
+  "statement": "The public Administration exists to satisfy the needs of persons and communities.",
+  "proof": null,
+  "parent": null,
+  "source": "La Administración pública tiene por objeto satisfacer necesidades de las personas y las comunidades.",
+  "narrative": []
+ },
+ {
+  "id": "IV.P1",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 1,
+  "ref": "Art. 165",
+  "statement": "The exercise of public functions binds its holders to the principles of probity, transparency and accountability in all their acts, and also to efficiency, efficacy, responsibility, publicity, good faith, interculturality, the gender approach, inclusion, non-discrimination and sustainability; it must be delivered with territorial, cultural and linguistic relevance.",
+  "proof": "Every organ and its holders act only within the Constitution and its norms (I.P22), and the first norm of the office is probity (IV.D1). The exercise of public functions must also recognize ethnic and cultural diversity (I.P14), whence interculturality and cultural and linguistic relevance join the list. Q.E.D.",
+  "parent": [
+   "IV.D1",
+   "I.P22",
+   "I.P14"
+  ],
+  "source": "obliga a sus titulares a dar cumplimiento a los principios de probidad, transparencia y rendición de cuentas en todas sus actuaciones",
+  "narrative": [],
+  "scholium": "Art. 166 N° 2 adds the instrument: elected and other authorities declare their interests and assets publicly, and the law regulates the cases in which they must hand over to third parties the management of goods that give rise to a conflict of interest."
+ },
+ {
+  "id": "IV.P2",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 2,
+  "ref": "Arts. 167 N° 1, 167 N° 4",
+  "statement": "The Constitution assures to all persons access to public information, in a comprehensible, timely, proactive form and in open formats; only the law may establish its reserve or secrecy, and only for the security of the State or the national interest, the protection of persons' rights or personal data, or the due performance of the institution's functions.",
+  "proof": "Transparency is one of the principles binding every public function (IV.P1), and what it opens is the whole of the information held by the State (IV.D2). In a democratic State whose power comes from the people (I.D1), what the State holds is held for the people, and only the people's law may withhold it. Q.E.D.",
+  "parent": [
+   "IV.D2",
+   "IV.P1",
+   "I.D1"
+  ],
+  "source": "Solo la ley puede establecer la reserva o el secreto de dicha información",
+  "narrative": [],
+  "scholium": "The current Art. 8 also confines secrecy to law, but to a qualified-quorum law. Art. 167 N° 4 says only \"la ley\", and it makes transparency a right assured to all persons, not only a rule of conduct for organs."
+ },
+ {
+  "id": "IV.P3",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 3,
+  "ref": "Art. 168",
+  "statement": "The organs of the State and those who exercise a public function must render account and assume responsibility for the exercise of their office, in the form the law sets.",
+  "proof": "Accountability is among the principles binding all public functions (IV.P1). Since sovereignty is exercised by the people, in part through those it entrusts with power (I.P3), whoever exercises that power answers to the people for it. Q.E.D.",
+  "parent": [
+   "IV.P1",
+   "I.P3"
+  ],
+  "source": "deben rendir cuenta y asumir la responsabilidad en el ejercicio de su cargo",
+  "narrative": []
+ },
+ {
+  "id": "IV.P4",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 4,
+  "ref": "Art. 170 N° 2",
+  "statement": "It is the duty of the State to promote the integrity of the public function and to eradicate corruption in all its forms, in the public and in the private sector alike, through effective measures of study, prevention, investigation, prosecution and sanction.",
+  "proof": "Corruption is contrary to the common good and attacks democracy (IV.A1); it is the very negation of probity, which puts the general interest above the particular (IV.D1). The State cannot be indifferent to it wherever it arises. Q.E.D.",
+  "parent": [
+   "IV.A1",
+   "IV.D1"
+  ],
+  "source": "erradicar la corrupción en todas sus formas, tanto en el sector público como en el privado",
+  "narrative": [],
+  "scholium": "The duty extends to the private sector. The proposal gives it instruments elsewhere in Ch. V and X: protection of whistleblowers (Art. 171); ineligibility for public office of persons convicted of crimes against humanity, sexual and domestic-violence crimes, and corruption offences such as fraud on the treasury, money laundering and bribery (Art. 172); stricter standards for high authorities (Art. 173); and the power of the Ministerio Público to prosecute offences against probity even where an administrative body holds the exclusive right to file the complaint (Art. 365 N° 3)."
+ },
+ {
+  "id": "IV.P5",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 5,
+  "ref": "Art. 175 N° 3",
+  "statement": "The law may confer on organs of the Administration normative, supervisory, investigative, interpretive and sanctioning powers, but in no case do these powers involve the exercise of jurisdiction.",
+  "proof": "The Administration exists to satisfy needs through public services (IV.A2) and acts only within the competences conferred on it (I.P22). Judging conflicts through due process is jurisdiction (IV.D3), a function of another kind. Hence administrative powers, however wide, never amount to it. Q.E.D.",
+  "parent": [
+   "IV.A2",
+   "I.P22",
+   "IV.D3"
+  ],
+  "source": "En ningún caso estas potestades implican ejercicio de jurisdicción.",
+  "narrative": []
+ },
+ {
+  "id": "IV.P6",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 6,
+  "ref": "Arts. 179 N° 2, 180",
+  "statement": "Entry to the Civil Service takes place through an open, transparent, impartial and agile system that favours merit, specialization and suitability for the post; an autonomous Directorate of the Civil Service conducts the selection processes, including those of the Senior Public Management system.",
+  "proof": "The Administration serves persons and communities (IV.A2), so its posts must go to those best able to serve, not to the favoured. Transparency, objectivity and non-discrimination bind every public function (IV.P1), including the act of filling it. Q.E.D.",
+  "parent": [
+   "IV.A2",
+   "IV.P1"
+  ],
+  "source": "mediante un sistema abierto, transparente, imparcial, ágil y que privilegie el mérito, la especialidad e idoneidad para el cargo",
+  "narrative": [],
+  "scholium": "Art. 177 N° 3 adds a ban on nepotism: spouses, civil partners and relatives up to the fourth degree of consanguinity and second of affinity of the authorities and senior officials of a body may not be appointed to it, save under merit-based career rules."
+ },
+ {
+  "id": "IV.P7",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 7,
+  "ref": "Art. 307 N° 2",
+  "statement": "Jurisdiction is exercised exclusively by the courts of justice and by the authorities of the indigenous peoples and nations recognized by the Constitution or by the laws issued under it.",
+  "proof": "Jurisdiction is exercised in the name of the peoples (IV.D3), and the State must guarantee the self-determination of the indigenous peoples and nations (I.P5), of which judging their own conflicts is a part. Hence their authorities share in jurisdiction alongside the courts. Q.E.D.",
+  "parent": [
+   "IV.D3",
+   "I.P5"
+  ],
+  "source": "Se ejerce exclusivamente por los tribunales de justicia y las autoridades de los pueblos y naciones indígenas",
+  "narrative": [],
+  "scholium": "Inconsistency: Art. 310 N° 2 says that the jurisdictional function is exercised \"exclusivamente\" by the courts established by law and that no other person or group may exercise it. Read literally, this excludes the indigenous authorities that Art. 307 N° 2 includes. The two can be reconciled only by reading Art. 310 as speaking of the National Justice System alone."
+ },
+ {
+  "id": "IV.P8",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 8,
+  "ref": "Art. 307 N° 3",
+  "statement": "The exercise of jurisdiction must safeguard and promote human rights and the rights of nature, the democratic system and the principle of juridicity.",
+  "proof": "Jurisdiction applies the Constitution and the human rights treaties (IV.D3). The State's foundation is the guarantee of human rights (I.P1), and its action must keep the balance with nature (I.P11). The judge, as an organ of that State, is bound to both. Q.E.D.",
+  "parent": [
+   "IV.D3",
+   "I.P1",
+   "I.P11"
+  ],
+  "source": "El ejercicio de la jurisdicción debe velar por la tutela y promoción de los derechos humanos y de la naturaleza, del sistema democrático y el principio de juridicidad.",
+  "narrative": []
+ },
+ {
+  "id": "IV.P9",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 9,
+  "ref": "Art. 309",
+  "statement": "The State recognizes the legal systems of the indigenous peoples and nations, which by virtue of their right to self-determination coexist, coordinated and on an equal footing, with the National Justice System; they must respect the fundamental rights of the Constitution and of the human rights treaties, and the law sets the mechanisms of coordination, cooperation and resolution of conflicts of competence between them.",
+  "proof": "Indigenous authorities share in jurisdiction (IV.P7), so their systems stand beside the National Justice System (IV.D4), not beneath it. But every exercise of power, even that of the sovereign, is limited by human rights (I.P4); so these systems too must respect fundamental rights, and their meeting with the national system must be coordinated by law. Q.E.D.",
+  "parent": [
+   "IV.P7",
+   "IV.D4",
+   "I.P4"
+  ],
+  "source": "coexisten coordinados en un plano de igualdad con el Sistema Nacional de Justicia",
+  "narrative": [],
+  "scholium": "The equal footing is qualified by Art. 329: challenges against the decisions of indigenous jurisdiction are heard by the Supreme Court, in a specialized chamber assisted by experts in the culture and law of the people concerned (see IV.P16)."
+ },
+ {
+  "id": "IV.P10",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 10,
+  "ref": "Art. 310 N° 1",
+  "statement": "The judges who exercise jurisdiction are independent of one another and of every other power or authority, and must act and decide impartially; in their decisions they are subject only to the rule of law.",
+  "proof": "Jurisdiction judges conflicts according to the Constitution and the laws (IV.D3). In a State under the rule of law (I.D1), the law must decide the case, not the will of whoever holds power; the judge must therefore be independent of every power, including other judges. Q.E.D.",
+  "parent": [
+   "IV.D3",
+   "I.D1"
+  ],
+  "source": "Las juezas y jueces que ejercen jurisdicción son independientes entre sí y de todo otro poder o autoridad",
+  "narrative": [],
+  "scholium": "\"Independientes entre sí\" is new: it underlies the abolition of hierarchy among judges (IV.P15) and the transfer of their government from the Supreme Court to the Council of Justice (IV.P17.C1)."
+ },
+ {
+  "id": "IV.P10.C1",
+  "part": "IV",
+  "kind": "corollary",
+  "number": 1,
+  "ref": "Art. 310 N° 2",
+  "statement": "Hence no other organ of the State, person or group may exercise the jurisdictional function, hear pending cases, modify the grounds or content of judicial decisions or reopen concluded proceedings.",
+  "proof": "Follows from IV.P10: a judge whose case another power could take over or whose ruling it could rewrite would not be independent. Q.E.D.",
+  "parent": [
+   "IV.P10"
+  ],
+  "source": "Ningún otro órgano del Estado, persona o grupo de personas, podrán ejercer la función jurisdiccional",
+  "narrative": []
+ },
+ {
+  "id": "IV.P11",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 11,
+  "ref": "Arts. 310 N° 3–5, 314, 316",
+  "statement": "Judges exercise only the jurisdictional function, with no other office save academic activity, no administrative or legislative function, and no membership in political parties; they are irremovable, and may be suspended, transferred or removed only on the grounds and by the procedures the Constitution and the laws establish; they cease at seventy years of age.",
+  "proof": "Independence (IV.P10) is protected from two sides. Judges who held other offices or party loyalties would have masters besides the law; judges who could be moved at will would decide in fear of it. Hence exclusivity and irremovability. Q.E.D.",
+  "parent": [
+   "IV.P10"
+  ],
+  "source": "Las juezas y los jueces son inamovibles.",
+  "narrative": [],
+  "scholium": "The current Constitution (Art. 80) sets the age limit at seventy-five; the proposal lowers it to seventy. Judges remain personally liable for bribery, prevarication and denial or twisted administration of justice (Art. 315), as under the current Art. 79."
+ },
+ {
+  "id": "IV.P12",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 12,
+  "ref": "Art. 318 N° 2",
+  "statement": "Judgments against the State of Chile by international human rights courts whose jurisdiction Chile has recognized are complied with by the courts according to the procedure the law establishes, even if they contravene a final judgment of those courts.",
+  "proof": "Human rights treaties have constitutional rank (I.P19), and the State must fully repair the violations it commits (I.P20). Where an international court so finds, the repair may require undoing what a Chilean court has decided. Q.E.D.",
+  "parent": [
+   "I.P19",
+   "I.P20"
+  ],
+  "source": "aun si aquellas contravienen una sentencia firme pronunciada por estos",
+  "narrative": [],
+  "scholium": "Tension with IV.P10.C1, which forbids any \"other organ\" to reopen concluded proceedings. The text resolves it by having the national courts themselves carry out the international ruling, so the reopening is formally judicial."
+ },
+ {
+  "id": "IV.P13",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 13,
+  "ref": "Art. 312",
+  "statement": "The jurisdictional function is governed by the principles of parity and the gender perspective: appointments throughout the National Justice System, including the presidencies, must respect parity; every court must decide with a gender approach; and the justice systems must prevent, punish and eradicate violence against women and sexual and gender diversities and dissidences.",
+  "proof": "The organs of the State must have a parity composition (I.P7), and the State must promote parity and substantive equality in all its institutions (I.P8). Courts are organs of the State and their rulings are acts of it. Hence parity in their composition and a gender approach in their decisions. Q.E.D.",
+  "parent": [
+   "I.P7",
+   "I.P8"
+  ],
+  "source": "los nombramientos en el Sistema Nacional de Justicia respeten el principio de paridad en todos los órganos de la jurisdicción",
+  "narrative": [],
+  "scholium": "Art. 311 adds an intersectional approach, and Art. 322 requires the courts to take an intercultural perspective when the parties are indigenous persons."
+ },
+ {
+  "id": "IV.P14",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 14,
+  "ref": "Arts. 319–321",
+  "statement": "Judgments must always be reasoned and written in clear and inclusive language; all stages of proceedings and all judicial decisions are public, save reserve or secrecy set by law in qualified cases; access to the jurisdictional function is free of charge; arbitration is always voluntary; and justice rests on the principles of open justice: transparency, participation and collaboration.",
+  "proof": "Judicial decisions are public information like any other the State holds, and only the law may keep them secret (IV.P2). And the State must secure the equal enjoyment of rights (I.P2), which access to justice cannot be if it depends on means or on an arbitration imposed by law. Q.E.D.",
+  "parent": [
+   "IV.P2",
+   "I.P2"
+  ],
+  "source": "Todas las etapas de los procedimientos y las resoluciones judiciales son públicas.",
+  "narrative": []
+ },
+ {
+  "id": "IV.P15",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 15,
+  "ref": "Arts. 308, 324 N° 1, 325",
+  "statement": "The courts are structured on the principle of jurisdictional unity, under one statute; there is no hierarchy among those who exercise jurisdiction, who differ only in the function they perform and receive no honorific treatment; and the National Justice System enjoys financial autonomy.",
+  "proof": "Judges are independent of one another (IV.P10). If some judges commanded others, the lower would decide with an eye to the higher, so rank must give way to function. The courts make up a single system (IV.D4), and its independence requires its own funds. Q.E.D.",
+  "parent": [
+   "IV.D4",
+   "IV.P10"
+  ],
+  "source": "No existirá jerarquía entre quienes ejercen jurisdicción y solo se diferenciarán por la función que desempeñen.",
+  "narrative": [],
+  "scholium": "Inconsistency of emphasis: the courts of appeals and the Supreme Court still resolve challenges against lower decisions (Arts. 328, 330), so a hierarchy of review remains; what disappears is a hierarchy of persons and of government."
+ },
+ {
+  "id": "IV.P16",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 16,
+  "ref": "Arts. 328, 329",
+  "statement": "The Supreme Court is a collegiate organ with jurisdiction over the whole country, whose function is to ensure the correct application of the law and unify its interpretation; it has twenty-one judges who serve for at most fourteen years without re-election and elect a president among themselves for two years; it also hears, in a specialized chamber with expert counsel, the challenges against decisions of indigenous jurisdiction.",
+  "proof": "The Supreme Court heads the National Justice System (IV.D4) only by function, not by rank (IV.P15): its function is to unify the law the courts apply. Where the indigenous systems meet the national one (IV.P9), it is the point at which their decisions can be challenged, with the cultural expertise the meeting requires. Q.E.D.",
+  "parent": [
+   "IV.D4",
+   "IV.P15",
+   "IV.P9"
+  ],
+  "source": "tiene como función velar por la correcta aplicación del derecho y uniformar su interpretación",
+  "narrative": [],
+  "scholium": "Under the current Constitution (Art. 78) the Supreme Court's members are appointed for life (until seventy-five) by the President from a list of five proposed by the Court itself, with two thirds of the Senate. Under the proposal they are appointed, like every judge, by the Council of Justice through public competition (IV.P17), with twenty years of professional practice (Art. 348), and serve fixed terms."
+ },
+ {
+  "id": "IV.P17",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 17,
+  "ref": "Art. 343",
+  "statement": "The Council of Justice appoints, after public competition and by reasoned resolution, all judges and officials of the National Justice System; it disciplines and removes them; it evaluates their performance; it decides promotions and transfers; it manages the system's budget; it directs the Judicial Academy and the training required for appointment; and it reviews the management of every court at least every five years.",
+  "proof": "Judges must be independent of every power and of one another (IV.P10), yet someone must appoint, discipline and fund them. The Council of Justice is created for that end, to strengthen judicial independence (IV.D5); so every act of government over the judges falls to it. Q.E.D.",
+  "parent": [
+   "IV.D5",
+   "IV.P10"
+  ],
+  "source": "Nombrar, previo concurso público y por resolución motivada, a todas las juezas, los jueces, las funcionarias y los funcionarios del Sistema Nacional de Justicia.",
+  "narrative": [],
+  "scholium": "Art. 348 requires public competitions with public hearings, the Judicial Academy's qualifying course, and three, five or twenty years of practice for trial courts, courts of appeals and the Supreme Court respectively."
+ },
+ {
+  "id": "IV.P17.C1",
+  "part": "IV",
+  "kind": "corollary",
+  "number": 1,
+  "ref": "Art. 343 c)",
+  "statement": "Hence the government of the courts is separated from jurisdiction: the Supreme Court no longer governs the other courts, and the Council's review of the courts never extends to their judicial decisions.",
+  "proof": "Follows from IV.P17: if every act of government over judges falls to the Council, none remains with the Supreme Court; and since the Council exists to protect independence, its government cannot reach the content of what judges decide. Q.E.D.",
+  "parent": [
+   "IV.P17"
+  ],
+  "source": "Esta revisión, en ningún caso, incluirá las resoluciones judiciales.",
+  "narrative": [],
+  "scholium": "This is the proposal's largest change in the judiciary. Under the current Art. 82, the Supreme Court has \"directive, correctional and economic superintendence\" over almost all the courts of the nation, and it takes part in appointing judges through its lists. The proposal transfers appointment, discipline, evaluation and budget to an external organ in which judges are only eight of seventeen members (IV.P18)."
+ },
+ {
+  "id": "IV.P18",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 18,
+  "ref": "Art. 344",
+  "statement": "The Council of Justice has seventeen members: eight judges elected by their peers; two officials or professionals of the National Justice System elected by their peers; two members elected by the indigenous peoples and nations; and five elected by the Congress of Deputies and the Chamber of the Regions in joint session from lists drawn up by public competition. They serve six years without re-election, are renewed by halves every three years, and are chosen under criteria of gender parity, plurinationality and territorial equity.",
+  "proof": "The Council is plurinational and parity-based by definition (IV.D5). The indigenous peoples must take part in the structure of the State (I.P6), whence their two seats; collegiate organs must have a parity composition (I.P7), whence the criterion of parity. Judges are a minority, so that the government of the judiciary is not the judiciary governing itself. Q.E.D.",
+  "parent": [
+   "IV.D5",
+   "I.P6",
+   "I.P7"
+  ],
+  "source": "El Consejo de la Justicia se compone de diecisiete integrantes",
+  "narrative": []
+ },
+ {
+  "id": "IV.P19",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 19,
+  "ref": "Arts. 339, 340, 341",
+  "statement": "The Electoral Qualifying Court hears the general count and qualification of national elections and of national plebiscites and proclaims those elected; regional electoral courts do the same at regional and communal level, appealable to it. Their judges are appointed by the Council of Justice after application, for six years, and the Council holds their administrative management and superintendence.",
+  "proof": "Sovereignty is exercised by the people through elections and plebiscites (I.P3), so someone independent must judge whether they were properly conducted. The Council of Justice already appoints and governs the judges of the National Justice System (IV.P17); the electoral judges are placed under the same regime. Q.E.D.",
+  "parent": [
+   "IV.P17",
+   "I.P3"
+  ],
+  "source": "designados por el Consejo de la Justicia, quienes deberán postular en la forma y oportunidad que determine la ley respectiva",
+  "narrative": [],
+  "scholium": "Under the current Art. 95, four of the five members of the Electoral Qualifying Court are ministers of the Supreme Court chosen by lot. The proposal removes the Supreme Court from the electoral courts altogether. The Electoral Service, which administers elections, is regulated in Ch. IV, outside this Part."
+ },
+ {
+  "id": "IV.P20",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 20,
+  "ref": "Art. 351",
+  "statement": "The Comptroller General of the Republic is a technical and autonomous organ, charged with ensuring compliance with probity in the public function, controlling the constitutionality and legality of the acts of the Administration, including regional and communal governments, and auditing public revenue, investment and spending; it may not assess the merit or expediency of political or administrative decisions.",
+  "proof": "Every organ must act within the Constitution and the law (I.P22) and with probity (IV.D1), and must render account (IV.P3). Someone outside the Administration must check this, or the Administration would judge itself. But the check concerns legality, not merit, since merit is for those who answer politically. Q.E.D.",
+  "parent": [
+   "IV.D1",
+   "I.P22",
+   "IV.P3"
+  ],
+  "source": "encargada de velar por el cumplimiento del principio de probidad en la función pública",
+  "narrative": [],
+  "scholium": "Art. 350 subjects all the autonomous organs of this chapter to parity, with at least fifty per cent women. The Comptroller is appointed by the President with the agreement of both chambers in joint session for eight years (Art. 353), and a Council of the Comptroller's Office approves the yearly audit programme."
+ },
+ {
+  "id": "IV.P21",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 21,
+  "ref": "Art. 352",
+  "statement": "The Comptroller takes note of decrees and resolutions or represents their illegality, but must let them proceed if the President insists with the signature of all the ministers; it never lets through spending decrees exceeding the limit set by the Constitution or the law; and where it represents a decree as unconstitutional, insistence is not available and its ruling may be challenged before the Constitutional Court.",
+  "proof": "The Comptroller controls legality and constitutionality (IV.P20). Political responsibility can override a finding of mere illegality, since the whole cabinet then answers for it; it cannot override the Constitution, whose guardian is the Constitutional Court (IV.D6). Hence the dispute goes there, not to insistence. Q.E.D.",
+  "parent": [
+   "IV.P20",
+   "IV.D6"
+  ],
+  "source": "Tratándose de la representación por inconstitucionalidad no procederá la insistencia",
+  "narrative": [],
+  "scholium": "This keeps the structure of the current Art. 99, where unconstitutional decrees also go to the Constitutional Court. The proposal's change is that copies of insisted decrees go to the Congress of Deputies and, for territorial entities, to the regional assembly."
+ },
+ {
+  "id": "IV.P22",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 22,
+  "ref": "Art. 358",
+  "statement": "It falls to the Central Bank, in order to contribute to the welfare of the population, to ensure the stability of prices and the normal functioning of internal and external payments; in doing so it must consider financial stability, exchange-rate volatility, the protection of employment, the care of the environment and the natural heritage, and bear in mind the general orientation of the Government's economic policy.",
+  "proof": "The Central Bank conducts monetary policy (IV.D7), whose proper object is the value of money and of payments. But every organ of the State must keep the balance with nature (I.P11) and serve the conditions of a dignified life (I.P2), whence employment and the environment among the factors it must weigh. Q.E.D.",
+  "parent": [
+   "IV.D7",
+   "I.P11",
+   "I.P2"
+  ],
+  "source": "velar por la estabilidad de los precios y el normal funcionamiento de los pagos internos y externos",
+  "narrative": [],
+  "scholium": "The current Constitution (Art. 108) leaves the Bank's functions to a constitutional organic law. The proposal raises its mandate to the Constitution and widens the factors it must consider. The duty to \"bear in mind\" the Government's policy is a consideration, not a subordination: Art. 357 keeps the Bank autonomous."
+ },
+ {
+  "id": "IV.P23",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 23,
+  "ref": "Art. 360 N° 1",
+  "statement": "The Central Bank may deal only with financial institutions, public or private; in no way may it give them its guarantee or acquire instruments issued by the State, its organs or its companies.",
+  "proof": "A Bank that lent to the State would print money to pay for its spending, and price stability (IV.P22) would yield to the budget. Its autonomy (IV.D7) is only real if its balance sheet is closed to the Treasury. Q.E.D.",
+  "parent": [
+   "IV.D7",
+   "IV.P22"
+  ],
+  "source": "De ninguna manera podrá otorgarles su garantía ni adquirir documentos emitidos por el Estado, sus órganos o empresas.",
+  "narrative": [],
+  "scholium": "Art. 360 N° 3 keeps one exception: in exceptional and transitory situations, to preserve the normal functioning of payments, the Bank may buy and sell Treasury debt on the open secondary market, as the law provides. The current Art. 109 contains the same rule and the same exception."
+ },
+ {
+  "id": "IV.P23.C1",
+  "part": "IV",
+  "kind": "corollary",
+  "number": 1,
+  "ref": "Art. 360 N° 2",
+  "statement": "Hence no public spending or loan may be financed with direct or indirect credit from the Central Bank.",
+  "proof": "Follows from IV.P23: if the Bank may neither guarantee nor buy the State's paper, no public spending can be funded with its credit. Q.E.D.",
+  "parent": [
+   "IV.P23"
+  ],
+  "source": "Ningún gasto público o préstamo podrá financiarse con créditos directos e indirectos del Banco Central.",
+  "narrative": [],
+  "scholium": "The Bank's council has seven members appointed by the President with both chambers for ten years (Art. 362). They may be removed by the plenary of the Supreme Court, among other grounds for voting for decisions that gravely harm the Bank's objective (Art. 363)."
+ },
+ {
+  "id": "IV.P24",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 24,
+  "ref": "Art. 365",
+  "statement": "The Ministerio Público is an autonomous and hierarchical body that directs, exclusively, the investigation of facts that may constitute a crime, and exercises public criminal action on behalf of society, protecting victims and witnesses; in no case may it exercise jurisdictional functions; and any action that threatens, deprives or disturbs the accused or third parties in the exercise of constitutional rights requires prior and reasoned judicial authorization.",
+  "proof": "No organ other than the courts may exercise jurisdiction (IV.P10.C1), so the body that investigates and accuses may not also judge. Since the State is founded on the guarantee of rights (I.P1), every measure of investigation that touches them must pass first through a judge. Q.E.D.",
+  "parent": [
+   "IV.P10.C1",
+   "I.P1"
+  ],
+  "source": "En caso alguno podrá ejercer funciones jurisdiccionales.",
+  "narrative": []
+ },
+ {
+  "id": "IV.P25",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 25,
+  "ref": "Arts. 368, 371, 372",
+  "statement": "The Fiscal Nacional directs the Ministerio Público for six years without re-election; it is appointed by the Congress of Deputies and the Chamber of the Regions in joint session from a list of three proposed by the President; it renders public account yearly before both chambers, as regional prosecutors do before their regional assemblies; and it and the regional prosecutors may be removed by the Supreme Court, in a specially convened plenary, for incapacity, grave breach of probity or manifest negligence.",
+  "proof": "The Ministerio Público holds public criminal action on behalf of society (IV.P24), so its head must owe the post to the representatives of society and answer to them (IV.P3). Its removal, however, must lie with a judicial body, so that political disagreement with its prosecutions cannot unseat it. Q.E.D.",
+  "parent": [
+   "IV.P24",
+   "IV.P3"
+  ],
+  "source": "Quien ejerza como fiscal nacional y los fiscales regionales serán removidos por la Corte Suprema",
+  "narrative": [],
+  "scholium": "Under the current Art. 85, the Fiscal Nacional is appointed by the President from a list of five drawn up by the Supreme Court, with two thirds of the Senate, for eight years. The proposal removes the Supreme Court from the appointment but keeps it as the organ of removal. A Committee of regional prosecutors now fixes the criminal prosecution policy (Art. 369)."
+ },
+ {
+  "id": "IV.P26",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 26,
+  "ref": "Arts. 373, 374",
+  "statement": "The Public Criminal Defence Office is an autonomous organ that provides defence to persons accused of an offence who lack a lawyer, from the first act of investigation until the full execution of the sentence; it may appear before international human rights bodies, and its services may not be tendered or delegated to private lawyers save in exceptional cases set by law.",
+  "proof": "The Ministerio Público accuses with the power of the State (IV.P24). The accused keep the rights that derive from their dignity (I.D7), and a trial between a public prosecutor and an undefended person would not be due process. Hence a public defence, autonomous of the prosecutor and of the Government. Q.E.D.",
+  "parent": [
+   "IV.P24",
+   "I.D7"
+  ],
+  "source": "no podrán ser licitados o delegados en abogados particulares",
+  "narrative": [],
+  "scholium": "The current Constitution does not establish the Defensoría Penal Pública as a constitutional organ. The proposal does, and it bars the tendering model."
+ },
+ {
+  "id": "IV.P27",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 27,
+  "ref": "Art. 377",
+  "statement": "The Constitutional Court guarantees the supremacy of the Constitution according to the principles of deference to the legislative organ, presumption of the constitutionality of the law, and the search for an interpretation in conformity with the Constitution.",
+  "proof": "The State is founded on constitutional supremacy (I.P21), and the Constitutional Court is the organ that guarantees it (IV.D6). But the law is the act of the people's representatives; so the Court must presume it valid and strike it down only when it cannot be read in conformity. Q.E.D.",
+  "parent": [
+   "IV.D6",
+   "I.P21"
+  ],
+  "source": "de acuerdo con los principios de deferencia al órgano legislativo, presunción de constitucionalidad de la ley y búsqueda de una interpretación conforme con la Constitución",
+  "narrative": [],
+  "scholium": "The proposal gives the Court no preventive control of bills. The current Art. 93 N° 1 requires the Constitutional Court to review interpretive and organic laws before promulgation; Art. 381 has no equivalent, and all review of statutes happens after enactment."
+ },
+ {
+  "id": "IV.P28",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 28,
+  "ref": "Arts. 378, 379",
+  "statement": "The Constitutional Court has eleven members, appointed on technical and professional-merit criteria: four by the two chambers in joint session, three by the President, and four by the Council of Justice through public competition. They serve nine years without re-election, are renewed by thirds every three years, are independent of every other power, and are irremovable.",
+  "proof": "The Court is technical and autonomous (IV.D6). Its members are drawn from the political organs and from the Council of Justice, which selects judicial personnel by merit (IV.D5), so that no single power names the Court that will judge its acts. It judges, so its members share the independence and irremovability of judges (IV.P10). Q.E.D.",
+  "parent": [
+   "IV.D6",
+   "IV.D5",
+   "IV.P10"
+  ],
+  "source": "La Corte Constitucional estará conformada por once integrantes",
+  "narrative": [],
+  "scholium": "The current Constitutional Court (Art. 92) has ten members, three of them elected by the Supreme Court. The proposal has eleven, which avoids ties, and replaces the Supreme Court's share with the Council of Justice."
+ },
+ {
+  "id": "IV.P29",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 29,
+  "ref": "Art. 381 a)",
+  "statement": "The Constitutional Court decides, by the majority of its members, on the inapplicability of a statutory provision whose effects are contrary to the Constitution; the question is raised by the court hearing a pending case, of its own motion or at a party's request, as to a provision decisive for that case; it may not be raised while the case is before the Supreme Court.",
+  "proof": "The supremacy the Court guarantees (IV.P27) must reach the concrete case, where a law valid in general may produce unconstitutional effects. Since the Court presumes the law's validity, the question arises only through the judge of the case, about a provision that decides it. Q.E.D.",
+  "parent": [
+   "IV.P27"
+  ],
+  "source": "No procederá esta solicitud si el asunto está sometido al conocimiento de la Corte Suprema.",
+  "narrative": [],
+  "scholium": "Under the current Art. 93 N° 6, any party can bring the question directly to the Constitutional Court, at any stage. The proposal channels it through the judge of the case and closes it entirely when the case is before the Supreme Court, which thus becomes the one court whose application of law cannot be referred for inapplicability."
+ },
+ {
+  "id": "IV.P30",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 30,
+  "ref": "Art. 381 b)",
+  "statement": "The Constitutional Court decides on the unconstitutionality of a statutory provision: after two or more declarations of inapplicability there is public action to request it, and the Court may also declare it of its own motion, by three fifths of its members in office; after a single declaration, it may declare it at the request of the President, a third of either chamber, a regional governor or half a regional assembly, by four fifths.",
+  "proof": "A provision found inapplicable more than once (IV.P29) shows that its unconstitutional effects are not accidental to one case but belong to the provision. At that point anyone may ask for its removal, and the bar falls from four fifths to three fifths. Q.E.D.",
+  "parent": [
+   "IV.P29"
+  ],
+  "source": "habrá acción pública para requerir a la Corte la declaración de inconstitucionalidad",
+  "narrative": [],
+  "scholium": "The current Art. 93 N° 7 always requires four fifths. The proposal lowers the quorum to three fifths after a second inapplicability."
+ },
+ {
+  "id": "IV.P31",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 31,
+  "ref": "Art. 382 N° 2",
+  "statement": "The Constitutional Court may uphold the unconstitutionality or inapplicability of a provision only when it is not possible to interpret it so as to avoid unconstitutional effects.",
+  "proof": "Follows from the principles of presumption of constitutionality and of conforming interpretation (IV.P27): annulment is the last resort, available only when no reading saves the law. Q.E.D.",
+  "parent": [
+   "IV.P27"
+  ],
+  "source": "cuando no sea posible interpretarlo de modo de evitar efectos inconstitucionales",
+  "narrative": []
+ },
+ {
+  "id": "IV.P32",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 32,
+  "ref": "Art. 382 Nos. 3–4",
+  "statement": "A provision declared inapplicable may not be applied in the case that raised the question; a provision declared unconstitutional is invalidated and excluded from the legal order from the day after the ruling's publication in the Diario Oficial; the ruling binds every institution, person or group, and no appeal lies against it.",
+  "proof": "Inapplicability concerns one case (IV.P29), so its effect stays within it; unconstitutionality concerns the provision itself (IV.P30), so its effect is general. Because the Constitution binds every person and authority (I.P21.C1), the ruling that applies it does too, and nothing stands above it to appeal to. Q.E.D.",
+  "parent": [
+   "IV.P29",
+   "IV.P30",
+   "I.P21.C1"
+  ],
+  "source": "excluyéndolo del ordenamiento jurídico a partir del día siguiente de la publicación de la sentencia en el Diario Oficial",
+  "narrative": []
+ },
+ {
+  "id": "IV.P33",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 33,
+  "ref": "Art. 381 g)–i)",
+  "statement": "The Constitutional Court resolves the conflicts of competence or of powers between organs of the State, between territorial entities, or between these and any other organ; between political or administrative authorities and the courts; and between the two chambers or between them and the President.",
+  "proof": "Each organ acts only within its competence, and the boundaries are set by the Constitution, whose guardian is the Court (IV.P27). The territorial entities are autonomous yet within one State (I.P9), so their disputes need a common arbiter. And since no political organ may intrude on jurisdiction (IV.P10.C1), the conflict between them and the courts cannot be settled by either side. Q.E.D.",
+  "parent": [
+   "IV.P27",
+   "I.P9",
+   "IV.P10.C1"
+  ],
+  "source": "Resolver los conflictos de competencia o de atribuciones que se susciten entre órganos del Estado",
+  "narrative": [],
+  "scholium": "Under the current Art. 53 N° 3, the Senate decides competence disputes between political or administrative authorities and the higher courts. The proposal moves them to the Constitutional Court, removing a judicial function from a chamber that the proposal in any case abolishes."
+ },
+ {
+  "id": "IV.P34",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 34,
+  "ref": "Art. 349",
+  "statement": "Disciplinary proceedings against judges are decided by a commission of five Council members chosen by lot, reviewable by the plenary; the Council's final resolution may be challenged only before the Constitutional Court, and before no organ of the National Justice System.",
+  "proof": "Discipline belongs to the Council (IV.P17); were it reviewable by the Supreme Court, the government of the courts would return to it by the back door. Yet a judge sanctioned must have recourse, so the review goes to the organ that guards the Constitution (IV.P27), outside the National Justice System. Q.E.D.",
+  "parent": [
+   "IV.P17",
+   "IV.P27"
+  ],
+  "source": "La resolución del Consejo que ponga término al procedimiento será impugnable ante la Corte Constitucional.",
+  "narrative": [],
+  "scholium": "Art. 381 does not list this among the Constitutional Court's powers; it enters only through letter j) (\"las demás previstas en esta Constitución\")."
+ },
+ {
+  "id": "IV.P35",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 35,
+  "ref": "Arts. 168, 343, 351, 377",
+  "statement": "No public power is the judge of its own legality: the Administration is controlled by the Comptroller, the courts are governed by a Council of Justice that cannot touch their rulings, the law is reviewed by a Constitutional Court that defers to it, and every holder of public office answers to the people, who are called to take part in the oversight.",
+  "proof": "Every holder of public office must render account (IV.P3), and the State must eradicate corruption wherever it arises (IV.P4). Accountability requires a controller distinct from the controlled. The Administration's acts are checked by the Comptroller (IV.P20); the courts are governed by a Council separate from jurisdiction (IV.P17.C1); the law yields to the Constitutional Court's ruling, which binds everyone (IV.P32); and every act beyond competence is null (I.P24). The people, in whose name all these powers are exercised, are invited into the oversight. Q.E.D.",
+  "parent": [
+   "IV.P3",
+   "IV.P4",
+   "IV.P17.C1",
+   "IV.P20",
+   "IV.P32",
+   "I.P24"
+  ],
+  "source": "El Estado promoverá la participación activa de las personas y la sociedad civil en la fiscalización del cumplimiento de este deber.",
+  "narrative": []
+ }
+]

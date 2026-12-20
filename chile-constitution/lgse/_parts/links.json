@@ -1,0 +1,232 @@
+{
+ "II.P1": [
+  [
+   "I.D9"
+  ],
+  "The body is the Coordinador the general provisions already name (I.D9).",
+  "El organismo es el Coordinador que las disposiciones generales ya nombran (I.D9)."
+ ],
+ "II.P8": [
+  [
+   "I.P4"
+  ],
+  "Transport over the transmission systems is itself an electric public service (I.P4).",
+  "El transporte por los sistemas de transmisión es él mismo servicio público eléctrico (I.P4)."
+ ],
+ "II.P9": [
+  [
+   "I.D17"
+  ],
+  "The resources are those of the complementary services the statute defines (I.D17).",
+  "Los recursos son los de los servicios complementarios que la ley define (I.D17)."
+ ],
+ "II.P19": [
+  [
+   "I.D7",
+   "I.D16"
+  ],
+  "Those protected are final users (I.D7), and what failed is security of service (I.D16).",
+  "Los protegidos son los usuarios finales (I.D7), y lo que falló es la seguridad de servicio (I.D16)."
+ ],
+ "II.P24": [
+  [
+   "I.D4"
+  ],
+  "The supply secured is the electric public service (I.D4).",
+  "El suministro asegurado es el servicio público eléctrico (I.D4)."
+ ],
+ "II.P32": [
+  [
+   "I.P35"
+  ],
+  "The debt follows the served property, whoever occupies it (I.P35).",
+  "La deuda sigue al inmueble servido, quienquiera que lo ocupe (I.P35)."
+ ],
+ "II.P35": [
+  [
+   "I.P20"
+  ],
+  "It is the operating counterpart of the lapse of a distribution concession by supreme decree (I.P20).",
+  "Es la contrapartida operativa de la caducidad de una concesión de distribución por decreto supremo (I.P20)."
+ ],
+ "II.P37": [
+  [
+   "I.D15"
+  ],
+  "What is protected is the system's sufficiency, part of its reliability (I.D15).",
+  "Lo que se protege es la suficiencia del sistema, parte de su confiabilidad (I.D15)."
+ ],
+ "III.P1": [
+  [
+   "I.P4"
+  ],
+  "Transport over these systems is an electric public service (I.P4).",
+  "El transporte por estos sistemas es servicio público eléctrico (I.P4)."
+ ],
+ "III.P3": [
+  [
+   "II.P8"
+  ],
+  "It is the Coordinador's open-access authority applied to each connection (II.P8).",
+  "Es la potestad del Coordinador sobre el acceso abierto, aplicada a cada conexión (II.P8)."
+ ],
+ "III.P7": [
+  [
+   "I.D18"
+  ],
+  "The resources are non-conventional renewable energies (I.D18).",
+  "Los recursos son energías renovables no convencionales (I.D18)."
+ ],
+ "III.P22": [
+  [
+   "I.A4"
+  ],
+  "The servitudes are those that electric concessions give the right to impose (I.A4).",
+  "Las servidumbres son las que las concesiones eléctricas dan derecho a imponer (I.A4)."
+ ],
+ "III.P30": [
+  [
+   "II.P6"
+  ],
+  "It applies the Coordinador's power to determine economic transfers among those it coordinates (II.P6).",
+  "Aplica la potestad del Coordinador de determinar las transferencias económicas entre los coordinados (II.P6)."
+ ],
+ "III.P32": [
+  [
+   "I.D8"
+  ],
+  "The beneficiaries are users in the statutory sense (I.D8).",
+  "Los beneficiarios son usuarios en el sentido legal (I.D8)."
+ ],
+ "IV.P1": [
+  [
+   "I.D7"
+  ],
+  "The supplies concerned are to final users (I.D7).",
+  "Los suministros de que se trata son a usuarios finales (I.D7)."
+ ],
+ "IV.P3": [
+  [
+   "III.A1"
+  ],
+  "The right to sell presupposes open access to transmission (III.A1).",
+  "El derecho a vender supone el acceso abierto a la transmisión (III.A1)."
+ ],
+ "IV.P4": [
+  [
+   "I.D18",
+   "I.D19"
+  ],
+  "Its objects are non-conventional renewable generation (I.D18) and storage (I.D19).",
+  "Sus objetos son la generación renovable no convencional (I.D18) y el almacenamiento (I.D19)."
+ ],
+ "IV.P7": [
+  [
+   "I.D18"
+  ],
+  "The quota is measured in non-conventional renewable energy (I.D18).",
+  "La cuota se mide en energía renovable no convencional (I.D18)."
+ ],
+ "IV.P11": [
+  [
+   "I.A2"
+  ],
+  "The tariff regime is among the matters the statute declares it regulates (I.A2).",
+  "El régimen tarifario está entre las materias que la ley declara regular (I.A2)."
+ ],
+ "IV.P14": [
+  [
+   "I.D11",
+   "I.D13"
+  ],
+  "The computation rests on the marginal cost of supply (I.D11) and on peak power (I.D13).",
+  "El cálculo descansa en el costo marginal de suministro (I.D11) y en la potencia de punta (I.D13)."
+ ],
+ "IV.P16": [
+  [
+   "II.P24"
+  ],
+  "The prices passed through are those of the supply contracts distributors must hold (II.P24).",
+  "Los precios traspasados son los de los contratos de suministro que las distribuidoras deben tener (II.P24)."
+ ],
+ "IV.P31": [
+  [
+   "I.D12",
+   "I.D22"
+  ],
+  "The efficient firm is the economically adapted installation (I.D12), studied per typical distribution area (I.D22).",
+  "La empresa eficiente es la instalación económicamente adaptada (I.D12), estudiada por área típica de distribución (I.D22)."
+ ],
+ "V.P9": [
+  [
+   "II.D5"
+  ],
+  "The vehicle is the public-service charge (II.D5).",
+  "El vehículo es el cargo por servicio público (II.D5)."
+ ],
+ "V.P10": [
+  [
+   "II.P10",
+   "III.P12",
+   "IV.P35"
+  ],
+  "The disputes it ends are those the earlier Titles send to it: ancillary-service valuation (II.P10), every stage of transmission (III.P12), and the distributors' VNR (IV.P35).",
+  "Las controversias que zanja son las que los Títulos anteriores le envían: la valorización de servicios complementarios (II.P10), cada etapa de la transmisión (III.P12) y el VNR de las distribuidoras (IV.P35)."
+ ],
+ "V.P15": [
+  [
+   "I.D10"
+  ],
+  "The fining authority is the Superintendency (I.D10).",
+  "La autoridad que multa es la Superintendencia (I.D10)."
+ ],
+ "V.P16": [
+  [
+   "I.A7"
+  ],
+  "The norms are those the regulations charge the Superintendency to issue (I.A7).",
+  "Las normas son las que los reglamentos encargan dictar a la Superintendencia (I.A7)."
+ ],
+ "V.P23": [
+  [
+   "I.P1"
+  ],
+  "The zone is that of a public distribution concession (I.P1).",
+  "La zona es la de una concesión de servicio público de distribución (I.P1)."
+ ],
+ "V.P29": [
+  [
+   "III.P28"
+  ],
+  "The regime that replaced the old tolls is the single use charge (III.P28).",
+  "El régimen que reemplazó a los antiguos peajes es el cargo único por uso (III.P28)."
+ ],
+ "V.P30": [
+  [
+   "III.D8"
+  ],
+  "The works are expansion works in the statutory sense (III.D8).",
+  "Las obras son obras de ampliación en el sentido legal (III.D8)."
+ ],
+ "V.P31": [
+  [
+   "III.A6"
+  ],
+  "It departs, for a time, from the rule on who bears transmission payments (III.A6).",
+  "Se aparta, por un tiempo, de la regla sobre quién soporta los pagos de transmisión (III.A6)."
+ ],
+ "V.P32": [
+  [
+   "II.P24"
+  ],
+  "The tenders are those that secure distributors' supply (II.P24).",
+  "Las licitaciones son las que aseguran el suministro de las distribuidoras (II.P24)."
+ ],
+ "V.P33": [
+  [
+   "IV.D4"
+  ],
+  "The rule concerns the new replacement value (IV.D4).",
+  "La regla versa sobre el valor nuevo de reemplazo (IV.D4)."
+ ]
+}

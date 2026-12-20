@@ -1,0 +1,263 @@
+{
+ "IV.D1": {
+  "statement": "Por suministros sujetos a fijación de precios entiendo los que la ley somete a ella: los suministros a usuarios finales de potencia conectada inferior o igual a 5.000 kilowatts ubicados en zonas de concesión de distribución o conectados a las instalaciones de la concesionaria; los de igual potencia efectuados desde instalaciones de generación o transporte en el sistema eléctrico nacional y en los sistemas medianos; los suministros a empresas eléctricas sin generación propia, en la proporción en que éstas a su vez efectúen suministros sometidos a fijación de precios; y los servicios no consistentes en suministros de energía que el Tribunal de Defensa de la Libre Competencia califique expresamente como sujetos a fijación de precios.",
+  "proof": null,
+  "scholium": "'Usuario final' y 'potencia conectada' son términos del Art. 225 (Parte I). No puede existir más de un empalme por usuario final cuando sus instalaciones interiores están interconectadas, de modo que el límite de 5.000 kW no se elude fraccionando el suministro. El Art. 148 permite a los generadores ofrecer a los usuarios regulados reducciones o aumentos temporales de consumo, en términos transparentes y no discriminatorios, aceptados tácitamente por el cambio de consumo y sin cláusulas que graven o multen al consumidor."
+ },
+ "IV.D2": {
+  "statement": "Por precios de nudo entiendo los precios fijados a nivel de generación-transporte para todas las subestaciones desde las cuales se efectúa el suministro; tienen dos componentes, el precio de la energía y el precio de la potencia de punta.",
+  "proof": null
+ },
+ "IV.D3": {
+  "statement": "Por precios a nivel de distribución entiendo los que se determinan sobre la base de la suma del precio de nudo en el punto de conexión con las instalaciones de distribución, de un valor agregado por concepto de costos de distribución (el VAD) y de los cargos de transmisión y de servicio público de los artículos 115, 116 y 212-13.",
+  "proof": null,
+  "scholium": "A los suministros de los números 1 y 2 del Art. 147 se aplican los precios a nivel de distribución. A los del número 3 (a distribuidoras sin generación) se aplican el precio de nudo y los cargos de transmisión, o los precios de distribución si el suministro se hace desde instalaciones de distribución de quien vende."
+ },
+ "IV.D4": {
+  "statement": "Por Valor Nuevo de Reemplazo (VNR) de las instalaciones de distribución de una concesionaria entiendo el costo de renovar todas las obras, instalaciones y bienes físicos destinados a dar el servicio de distribución, dentro o fuera de la zona de concesión, incluidos los intereses intercalarios, los derechos, las indemnizaciones por servidumbres, los bienes intangibles y el capital de explotación. Entre los derechos no se pueden incluir los que haya concedido el Estado a título gratuito ni los pagos realizados por concesiones obtenidas mediante licitación; y los derechos concedidos a título gratuito no consideran las instalaciones de electrificación rural construidas por las distribuidoras y financiadas a través del Fondo Nacional de Desarrollo Regional (FNDR).",
+  "proof": null,
+  "scholium": "La última frase, sobre la electrificación rural financiada por el FNDR, la agregó la ley 21.647 (art. 88 N° 1, D.O. 23.12.2023, según las notas al margen); su art. 30° transitorio la aplica al proceso 2024–2028 (V.P33)."
+ },
+ "IV.D5": {
+  "statement": "Por tasa de rentabilidad económica entiendo la tasa de actualización que iguala, para el conjunto de todas las concesionarias de distribución, los márgenes anuales después de impuestos actualizados en treinta años con los VNR de sus instalaciones de distribución, incluidas las aportadas por terceros.",
+  "proof": null
+ },
+ "IV.D6": {
+  "statement": "Por costo de racionamiento entiendo el costo por kilowatthora incurrido, en promedio, por los usuarios al no disponer de energía y tener que generarla con generadores de emergencia, si así conviniera; se calcula como valor único, representativo de los déficit más frecuentes.",
+  "proof": null
+ },
+ "IV.D7": {
+  "statement": "Por precios de nudo de largo plazo entiendo los precios de energía y potencia obtenidos en las licitaciones de suministro del artículo 131 y siguientes, que, con sus fórmulas de indexación, se incluyen en el decreto del artículo 171 que se dicte después del término de cada licitación.",
+  "proof": null
+ },
+ "IV.D8": {
+  "statement": "Por persona electrodependiente entiendo aquella que, para el tratamiento de la patología que padece, se encuentra en hospitalización domiciliaria y necesita permanecer conectada físicamente, de forma continua o transitoria, a un dispositivo de uso médico que requiere suministro eléctrico, sin el cual estaría en riesgo vital o de secuela funcional severa grave.",
+  "proof": null
+ },
+ "IV.A1": {
+  "statement": "Los suministros de energía eléctrica no indicados en el artículo 147 no están afectos a ninguna de las regulaciones del Título de las tarifas.",
+  "proof": null
+ },
+ "IV.A2": {
+  "statement": "Las transferencias de energía entre empresas que poseen medios de generación, almacenamiento u otras instalaciones que inyectan energía, operadas en sincronismo y resultantes de la coordinación de la operación, se valorizan a los costos marginales instantáneos del sistema, que calcula el Coordinador; las de potencia, al precio de nudo de la potencia.",
+  "proof": null
+ },
+ "IV.A3": {
+  "statement": "Los precios máximos del Título son calculados por la Comisión Nacional de Energía según los procedimientos de la ley y fijados mediante decreto del Ministerio de Energía, expedido bajo la fórmula 'por orden del Presidente de la República'.",
+  "proof": null
+ },
+ "IV.A4": {
+  "statement": "Las empresas de generación y de transporte que efectúan ventas sometidas a fijación de precios tienen siempre derecho a que la tarifa fijada sea como mínimo la que resulta de los procedimientos del artículo 155 y siguientes.",
+  "proof": null
+ },
+ "IV.A5": {
+  "statement": "Los precios a nivel de distribución combinan los precios de nudo, los cargos de transmisión y de servicio público y el VAD de tal modo que el precio resultante corresponda al costo de la utilización, por el usuario, de los recursos de producción, transporte y distribución empleados.",
+  "proof": null
+ },
+ "IV.A6": {
+  "statement": "En el sistema eléctrico nacional, los precios de nudo deben reflejar un promedio en el tiempo de los costos marginales de suministro a nivel de generación-transporte para usuarios permanentes de muy bajo riesgo, y por eso fluctúan con la hidrología, la demanda y los precios de los combustibles.",
+  "proof": null
+ },
+ "IV.A7": {
+  "statement": "El estudio de costos de distribución se basa en un supuesto de eficiencia en la política de inversiones y en la gestión de una empresa distribuidora operando en el país (la empresa modelo), que considera las restricciones de la empresa real de referencia: la localización y demanda de sus clientes, la normativa técnica, el trazado de calles, la velocidad de penetración de nuevas tecnologías, los cambios normativos, la vegetación y sus planes de inversión aprobados en operación.",
+  "proof": null
+ },
+ "IV.P1": {
+  "statement": "Los suministros de los números 1 y 2 pueden, no obstante, contratarse a precios libres cuando el servicio sea por menos de doce meses, se trate de calidades especiales de servicio, el momento de carga supere 20 megawatts-kilómetro o la potencia conectada del usuario final sea superior a 500 kilowatts; en este último caso el usuario opta entre tarifa regulada y precio libre, con permanencia mínima de cuatro años en cada régimen y aviso de doce meses.",
+  "proof": "La regulación sólo alcanza los suministros enumerados (IV.D1), y lo demás es libre (IV.A1). La fijación de precios limita la libertad de desarrollar una actividad económica, que la Constitución admite sólo a través de las leyes que la regulan (CPR:II.P22), y un límite se justifica hasta donde llega su razón: el cliente grande, de corto plazo o de calidad especial puede negociar, y la ley lo devuelve al mercado. Q.E.D."
+ },
+ "IV.P1.C1": {
+  "statement": "Por tanto, el Ministerio de Energía puede rebajar el límite de 500 kilowatts, previo informe del Tribunal de Defensa de la Libre Competencia, ampliando el conjunto de usuarios que pueden optar por precio libre.",
+  "proof": "El límite de 500 kW es la línea en que IV.P1 presume poder de negociación; la ley permite al Ministerio bajar esa línea con informe del Tribunal. Q.E.D.",
+  "scholium": "La nota de la BCN al artículo consigna que la Resolución Exenta 58 (Energía), publicada el 09.12.2024, rebajó el límite a 300 kW por empalme. La cifra viene de esa nota, no de la ley."
+ },
+ "IV.P2": {
+  "statement": "Los servicios no consistentes en suministro de energía quedan sujetos a fijación de precios sólo cuando el Tribunal de Defensa de la Libre Competencia, a solicitud de la Superintendencia o de cualquier interesado, los califica expresamente como tales por no ser suficientes las condiciones del mercado para garantizar un régimen de libertad tarifaria; sus precios se calculan entonces sobre estudios de costos y criterios de eficiencia, fuera del VAD, y el Ministerio formaliza por decreto su descalificación cuando el Tribunal así lo determine.",
+  "proof": "Estos servicios quedan regulados sólo por la calificación del Tribunal (IV.D1). La regulación de precios es un límite a la libertad económica admisible sólo por ley (CPR:II.P22); por eso la ley señala el criterio (competencia insuficiente) y el órgano que lo aplica, un tribunal establecido por la ley (CPR:IV.A1). Calificados, se tarifican con el mismo supuesto de eficiencia que la distribución (IV.A7). Q.E.D.",
+  "scholium": "Son servicios como empalmes, arriendo de medidores, corte y reposición; el Art. 184 permite que el proceso tarifario de distribución incorpore algunos al VAD. Las discrepancias sobre sus precios pueden ir al Panel de Expertos."
+ },
+ "IV.P3": {
+  "statement": "Todo propietario de medios de generación o de almacenamiento sincronizados al sistema tiene derecho a vender la energía que inyecta al costo marginal instantáneo y sus excedentes de potencia al precio de nudo de la potencia, y debe participar en las transferencias entre generadores.",
+  "proof": "Las transferencias se valorizan a costo marginal (IV.A2); reconocer a todo propietario sincronizado el derecho a vender a ese valor abre el mercado mayorista a quienes pueden desarrollar la actividad respetando las leyes que la regulan (CPR:II.P22). Q.E.D.",
+  "scholium": "El mismo artículo obliga a las distribuidoras, y a toda empresa cuyas líneas de distribución usen bienes nacionales de uso público, a permitir la conexión de generación o almacenamiento de hasta 9.000 kW; las obras adicionales las pagan sus propietarios (descontados los ahorros que generan en el resto de la red) y no integran el VNR de la distribuidora. Ese deber limita la propiedad del dueño de la red; la Parte III, que trata el acceso, es el lugar para ponderarlo."
+ },
+ "IV.P4": {
+  "statement": "Los usuarios finales sujetos a fijación de precios que dispongan de generación renovable no convencional, almacenamiento (incluido el de un vehículo eléctrico) o cogeneración eficiente propios, individual o colectivamente, tienen derecho a inyectar esa energía a la red de distribución; las inyecciones se valorizan al precio que la distribuidora traspasa a sus clientes regulados, más las pérdidas que evitan, y se descuentan de sus facturas, reajustándose los remanentes según el IPC; las obras necesarias las paga el propietario y no pueden significar costos adicionales a los demás clientes.",
+  "proof": "Sólo los usuarios con precio regulado (IV.D1) reciben este derecho. Fomentar su generación renovable propia sirve al derecho a vivir en un medio ambiente libre de contaminación (CPR:II.P9). Valorizar las inyecciones al mismo precio que paga el usuario mantiene el precio ligado al costo de los recursos empleados (IV.A5), y cargar las obras de conexión al propietario, no a los demás clientes, evita una diferencia arbitraria entre ellos (CPR:II.P3). Q.E.D.",
+  "scholium": "La capacidad instalada no puede superar 300 kW por inmueble. La concesionaria no puede exigir condiciones distintas de las reglamentarias, y la Superintendencia resuelve los reclamos. El Art. 149 quáter permite imputar las inyecciones certificadas a la cuota renovable del Art. 150 bis. 'Renovable no convencional', 'sistema de almacenamiento' y 'cogeneración eficiente' son términos del Art. 225 (Parte I)."
+ },
+ "IV.P5": {
+  "statement": "Los remanentes de inyecciones que no hayan podido descontarse en el plazo del contrato pueden, a voluntad del cliente, descontarse de las facturas de otros inmuebles suyos conectados a la misma concesionaria, o (para clientes residenciales pequeños, personas jurídicas sin fines de lucro y equipos bien dimensionados) pagarse en dinero; los remanentes que cinco años después del año en que se generaron aún no se hayan descontado ni pagado se informan y se utilizan en la comuna donde se emplaza el equipamiento para determinar los cargos y descuentos del artículo 157.",
+  "proof": "El remanente es un crédito valorizado conforme a IV.P4 y, por tanto, un bien incorporal del cliente (CPR:II.D4). Sólo la ley puede regular el modo de adquirir, usar y disponer de la propiedad, y nadie puede ser privado de ella sino por expropiación (CPR:II.P25). La ley agota primero las vías de honrar el crédito (imputación a otros inmuebles, pago) y sólo después lo redestina, que es la razón para leer la redestinación como una regla sobre un crédito inactivo y no como una privación. Q.E.D.",
+  "scholium": "En los sistemas medianos, los remanentes de cinco años se incorporan en cambio a las tarifas traspasables a cliente final."
+ },
+ "IV.P6": {
+  "statement": "Los pagos, compensaciones o ingresos que perciben los clientes finales por la facturación neta no constituyen renta para ningún efecto legal, y las operaciones no están afectas a IVA, salvo para los contribuyentes de primera categoría obligados a declarar renta efectiva según contabilidad completa (distintos de los acogidos a los artículos 14 bis y 14 ter de la Ley sobre Impuesto a la Renta).",
+  "proof": "La facturación neta (IV.P4) genera pagos que las leyes tributarias generales alcanzarían. Los tributos se reparten en la forma que fija la ley (CPR:II.P21), y las exenciones son de iniciativa exclusiva del Presidente (CPR:III.P27), mientras que un proyecto sobre tributos sólo puede tener origen en la Cámara de Diputados (art. 65 inc. 1°); la ley concede ésta, y su excepción para los contribuyentes con contabilidad completa deja el beneficio en los hogares y las empresas pequeñas. Q.E.D.",
+  "scholium": "El Servicio de Impuestos Internos fija por resolución la forma en que las concesionarias emiten las facturas de las inyecciones exentas."
+ },
+ "IV.P7": {
+  "statement": "Toda empresa que efectúa retiros de energía desde el sistema eléctrico nacional para comercializarla con distribuidoras o clientes finales, regulados o no, debe acreditar ante el Coordinador que una cantidad de energía equivalente al 20% de sus retiros de cada año calendario fue inyectada por medios de generación renovables no convencionales, propios o contratados; los excedentes pueden traspasarse a otras empresas, pueden imputarse inyecciones no acreditadas del año anterior, y las centrales hidroeléctricas de hasta 40 MW cuentan con un factor reductor.",
+  "proof": "La ley puede restringir otros derechos para proteger el medio ambiente (CPR:II.P9), y la actividad económica se desarrolla respetando las leyes que la regulan (CPR:II.P22). La cuota es un gravamen a una actividad entera, establecido por ley y aplicado por igual a toda empresa que retira, que es la forma que la Constitución exige a los gravámenes especiales a un sector (CPR:II.P23). Q.E.D.",
+  "scholium": "Hasta el 50% de la obligación de un año puede postergarse un año, comunicándolo a la Superintendencia. El Coordinador lleva un registro público único de obligaciones, inyecciones, traspasos y certificados."
+ },
+ "IV.P8": {
+  "statement": "La empresa que no acredite el cumplimiento al 1 de marzo del año siguiente paga un cargo de 0,4 UTM por cada megawatt-hora de déficit (0,6 UTM si reincide dentro de tres años); el Coordinador calcula los cargos y los destina a los clientes finales y clientes de distribuidoras cuyos suministradores cumplieron, a prorrata de su energía, y el Panel de Expertos conoce de las controversias sobre el cálculo.",
+  "proof": "El cargo sigue al incumplimiento de la cuota (IV.P7). Si es una carga pública, debe repartirse con igualdad y no puede tener destino específico (CPR:II.P21); si es una sanción, debe resultar de un procedimiento racional y justo (CPR:II.P4). La ley fija su monto y lo paga a los clientes de suministradores cumplidores, lo que se lee como una compensación dentro del mercado regulado. Q.E.D."
+ },
+ "IV.P9": {
+  "statement": "Para cubrir parte de la cuota, el Ministerio de Energía debe efectuar licitaciones públicas anuales de bloques de energía renovable no convencional, adjudicadas a los menores precios bajo un precio máximo igual al costo medio de desarrollo de largo plazo de una expansión eficiente (más hasta un 10%), por diez años; el Coordinador liquida mensualmente la diferencia entre el costo marginal promedio en el punto de inyección y el precio adjudicado, que las empresas que efectúan retiros reciben o pagan a prorrata de sus retiros, hasta 0,4 UTM por MWh.",
+  "proof": "Las licitaciones existen para cumplir la cuota (IV.P7). Liquidar contra el costo marginal (IV.A2) significa que, dentro del tope, el adjudicatario recibe su precio ofertado y las empresas que retiran absorben la diferencia a prorrata; es un gravamen a un sector, fijado por ley y repartido uniformemente (CPR:II.P23). Q.E.D.",
+  "scholium": "Los proponentes deben acreditar calificación ambiental, un 20% de capital comprometido, derechos sobre los terrenos y rendir cauciones; pueden participar proyectos aún no interconectados. La energía licitada se asigna mensualmente a todas las empresas que retiran, a prorrata, para la cuota."
+ },
+ "IV.P10": {
+  "statement": "Si en un período de seis meses o menos las tarifas residenciales registran un incremento real acumulado igual o superior a 5%, el Presidente puede, mediante decreto supremo fundado expedido por el Ministerio de Energía y suscrito además por el Ministro de Hacienda, establecer un subsidio transitorio para usuarios residenciales de escasos recursos que estén al día en sus cuentas; el decreto fija su monto mensual, duración, beneficiarios y procedimiento; las distribuidoras lo descuentan en la boleta, indicándolo separadamente, y la Tesorería les reembolsa sobre resolución de la Superintendencia.",
+  "proof": "Las tarifas se fijan por decreto (IV.A3), y un alza brusca recae sobre todo en los hogares con menos capacidad de pago. Un beneficio a un sector sólo puede concederlo la ley (CPR:II.P23), y son materias de ley las que la Constitución enumera (CPR:III.P23); la ley da la autorización y su condición, y deja lo demás al decreto. Q.E.D."
+ },
+ "IV.P11": {
+  "statement": "Toda tarifa del Título (precios de nudo de corto plazo, precios promedio que traspasan las distribuidoras, fórmulas de distribución, tarifas de sistemas medianos y aislados) se fija por decreto del Ministro de Energía 'por orden del Presidente de la República', en un plazo breve tras el informe técnico de la Comisión, según un procedimiento que la ley regula en detalle.",
+  "proof": "Los precios se fijan por decreto (IV.A3). El Presidente puede dictar los reglamentos necesarios para la ejecución de las leyes (CPR:III.P4), y los decretos deben llevar la firma del Ministro respectivo (CPR:III.P6), lo que la fórmula 'por orden del Presidente' satisface con la sola firma del Ministro. Como un precio fijado por la autoridad limita la actividad de empresas privadas (CPR:II.P22), la ley misma fija el método y el decreto sólo lo aplica, de modo que las materias reservadas a la ley (Art. 63) quedan en la ley. Q.E.D."
+ },
+ "IV.P12": {
+  "statement": "Las concesionarias de servicio público de distribución del sistema eléctrico nacional y de los sistemas medianos tienen siempre derecho a obtener con la tarifa fijada una rentabilidad económica mínima, para el conjunto de todas ellas, igual a la tasa de actualización del VAD menos cinco puntos, calculada según el artículo 193 y con un VNR que excluye los aportes de terceros.",
+  "proof": "El piso de los generadores (IV.A4) tiene su contraparte en la distribución: una rentabilidad mínima medida por la tasa de rentabilidad económica (IV.D5). Un precio fijado que no dejara nada sobre el costo vaciaría el uso y goce de la propiedad invertida (CPR:II.P25), y una ley que limita una garantía no puede afectarla en su esencia (CPR:II.P29). El piso es el resguardo de la ley contra ello. Q.E.D.",
+  "scholium": "Compárese con los sistemas medianos, donde el nivel tarifario debe cubrir todo el costo de largo plazo al 10% (IV.P25), y con la banda de rentabilidad de distribución de +2/−3 puntos (IV.P33)."
+ },
+ "IV.P13": {
+  "statement": "Las empresas que consideren que las tarifas fijadas por la autoridad causan perjuicio a sus legítimos derechos o intereses pueden recurrir ante la justicia ordinaria reclamando la indemnización correspondiente, conforme a las reglas generales.",
+  "proof": "Las tarifas son actos de la Administración (IV.A3); toda persona lesionada en sus derechos por la Administración puede reclamar ante los tribunales (CPR:III.P9), y el perjuicio recae aquí sobre la propiedad de la empresa (CPR:II.P25). Q.E.D.",
+  "scholium": "El artículo concede indemnización, no la anulación del decreto; el recurso de protección (Art. 20) queda disponible."
+ },
+ "IV.P14": {
+  "statement": "Los precios de nudo de corto plazo se calculan cada semestre: sobre una previsión de demanda a diez años se determina el programa de obras de generación y transmisión que minimiza el costo total actualizado de abastecimiento; con él, la operación que minimiza el costo actualizado de operación y racionamiento da los costos marginales de energía de 24 a 48 meses, promediados en precios básicos de la energía para cada barra; el precio básico de la potencia de punta es el costo marginal anual de agregar las unidades de punta más económicas, incrementado en el margen de reserva teórico, y factores de penalización lo llevan a cada barra; la tasa de actualización es 10% real anual.",
+  "proof": "Los precios de nudo deben reflejar el promedio en el tiempo de los costos marginales (IV.A6) en sus dos componentes (IV.D2). El modelo de operación requiere un precio para la energía no suministrada, que es el costo de racionamiento (IV.D6). Q.E.D.",
+  "scholium": "Mecánica resumida. El informe de la Comisión debe explicitar la previsión, el programa de obras, los costos de combustibles y de racionamiento, la tasa y la fórmula de indexación (Art. 165); las empresas lo observan (Art. 166); el Ministro fija los precios dentro de diez días (Art. 171). 'Costo marginal de suministro', 'potencia de punta' y 'margen de reserva teórico' son términos del Art. 225 (Parte I). El Art. 170 incorpora a los precios de nudo una proporción de los mayores costos de los planes de seguridad de abastecimiento que el Ministerio exige al Coordinador por resolución exenta, evitando dobles pagos."
+ },
+ "IV.P15": {
+  "statement": "Los precios de nudo definitivos deben ser tales que el Precio Medio Teórico (los suministros a clientes libres y distribuidoras valorizados a precios de nudo) quede dentro de una banda en torno al Precio Medio de Mercado efectivamente facturado; la banda es 5%, dos quintos de la diferencia menos 2%, o 30%, según cuánto se aleje el Precio Medio Básico del de mercado; si no, la componente de energía de todos los precios de nudo se multiplica por un coeficiente único hasta el límite más próximo.",
+  "proof": "Los precios calculados (IV.P14) son un modelo; los precios libremente pactados fuera de la regulación (IV.A1) son un hecho de mercado. Atar los primeros a una banda en torno a los segundos mantiene a los clientes regulados cerca de lo que pagan los clientes libres. Q.E.D."
+ },
+ "IV.P16": {
+  "statement": "Las concesionarias de distribución deben traspasar a sus clientes regulados el promedio, ponderado por energía, de los precios de sus contratos de suministro (o del decreto del sistema mediano), fijado semestralmente por decreto previo informe de la Comisión, con los precios de contrato indexados según sus fórmulas; las distribuidoras pagan a sus suministradores los precios de contrato considerados en el decreto vigente.",
+  "proof": "Los precios de nudo de largo plazo provienen de las licitaciones (IV.D7); traspasar su promedio sin cambios hace que el cliente regulado pague el costo de la energía efectivamente comprada para él (IV.A5). Q.E.D.",
+  "scholium": "Las licitaciones de suministro del artículo 131 y siguientes están fuera de esta Parte (vínculo deseado). Los precios de contrato rigen desde el inicio del suministro pero se aplican una vez dictado el decreto semestral, y las diferencias se liquidan en el semestre siguiente con intereses (Art. 158). Un precio de nudo de largo plazo que varía más de 10% entre fijaciones se reajusta de inmediato (Art. 161)."
+ },
+ "IV.P17": {
+  "statement": "Si el precio promedio de energía de una concesionaria, para toda su zona de concesión, sobrepasa en más de 5% el promedio ponderado de todas las concesionarias del sistema eléctrico nacional y de los sistemas medianos, su precio se ajusta para suprimir el exceso, que absorben los demás concesionarios del sistema eléctrico nacional a prorrata de su energía regulada; las reliquidaciones entre ellos, calculadas por el Coordinador, no afectan la obligación de cada uno de pagar a su suministrador el precio íntegro.",
+  "proof": "El traspaso (IV.P16) dejaría a los clientes de una zona con contratos caros pagando mucho más por el mismo bien. Un beneficio a una zona sólo puede establecerse por ley y sin discriminación arbitraria (CPR:II.P23), y los órganos del Estado deben promover un desarrollo equitativo y solidario entre regiones y comunas (CPR:I.P11); la ley lo hace por ley y con una regla uniforme. Q.E.D.",
+  "scholium": "La comparación incluye los sistemas medianos, pero el exceso sólo lo absorben las concesionarias del sistema eléctrico nacional: un desajuste del texto."
+ },
+ "IV.P18": {
+  "statement": "En las comunas intensivas en generación (según su Factor de Intensidad), los suministros regulados reciben un descuento en la componente de energía del precio de nudo, y uno adicional donde las centrales allí emplazadas generan más del 5% de la energía del sistema eléctrico nacional; los descuentos los absorben los suministros regulados de las comunas no intensivas mediante un cargo en la misma componente.",
+  "proof": "El descuento se aplica sobre el traspaso (IV.P16) como un beneficio a las zonas que albergan las centrales; sólo la ley puede concederlo, y sin discriminación arbitraria (CPR:II.P23), y ninguna ley puede establecer diferencias arbitrarias (CPR:II.P3). Su costo recae en otros clientes regulados, no en los dueños de las centrales ni en los clientes libres, lo que se mide contra la igual repartición de las cargas públicas (Art. 19 N° 20). Q.E.D.",
+  "scholium": "'Factor de Intensidad' y 'comuna intensiva en generación' son términos del Art. 225 (Parte I). Las centrales hidráulicas que abarcan varias comunas cuentan en cada una según su aporte. Una comuna que baja del 5% mantiene un descuento de 7,5% hasta la siguiente fijación semestral."
+ },
+ "IV.P19": {
+  "statement": "En el sistema eléctrico nacional y en los sistemas medianos, la tarifa residencial máxima, calculada sobre un consumo tipo, no puede superar el promedio simple de las tarifas residenciales incrementado en 10%; por sobre ello se ajusta la componente de inversión del VAD, y las diferencias las absorben los demás suministros regulados, salvo los no residenciales de las comunas beneficiadas abastecidos por la misma distribuidora y los usuarios residenciales con consumo de 200 kWh mensuales o menos (con una gradualidad hasta 240 kWh), de modo que no varíe la recaudación total; ninguna tarifa residencial que absorba puede superar el promedio.",
+  "proof": "La regla se aparta de la tarificación según costo (IV.A5) para limitar las cuentas residenciales donde la red es cara. Un beneficio a una zona requiere ley y no puede discriminar arbitrariamente (CPR:II.P23), y la carga que traslada no puede establecer diferencias arbitrarias entre quienes la soportan (CPR:II.P3), ni apartarse de la igual repartición de las cargas públicas (Art. 19 N° 20). Q.E.D.",
+  "scholium": "Los ajustes se fijan en el decreto semestral del Art. 158; el Coordinador calcula las transferencias entre distribuidoras y la Comisión fija el mecanismo de reliquidación por resolución exenta. El Art. 191 bis da a los operadores de servicios sanitarios rurales un descuento igual a su cargo por potencia de punta, recuperado en la fijación semestral: otro beneficio sectorial por ley."
+ },
+ "IV.P20": {
+  "statement": "Entre fijaciones, las tarifas se mueven automáticamente según sus fórmulas de indexación: las tarifas máximas de distribución aplican las variaciones de los índices de precios de las fórmulas (los del INE directamente, otros informados por la Comisión), previa comunicación a la Comisión y a la Superintendencia y publicación en un diario de circulación nacional; los precios de nudo de corto plazo se recalculan dentro de quince días cuando la indexación acumula más de 10%, y las empresas los publican y reliquidan en la primera factura.",
+  "proof": "El decreto (IV.A3) fija una fórmula y no un número, para que el precio calculado (IV.P14) mantenga su valor real durante el período. Q.E.D."
+ },
+ "IV.P21": {
+  "statement": "Vencido cualquier decreto tarifario, sus precios y fórmulas de indexación siguen rigiendo mientras no se fijen los nuevos.",
+  "proof": "Los precios existen sólo en cuanto fijados por decreto (IV.A3); un vacío entre decretos dejaría el suministro sin precio legal, por lo que el anterior sobrevive hasta ser reemplazado. Q.E.D."
+ },
+ "IV.P21.C1": {
+  "statement": "Por tanto, fijadas las nuevas tarifas, las diferencias entre lo facturado y lo que corresponde según ellas, por todo el período desde el vencimiento, se abonan o cargan a los usuarios (y entre suministradores y distribuidoras), reajustadas según el interés corriente, entendiéndose que las nuevas tarifas de distribución y de sistemas medianos rigen desde el vencimiento de las anteriores.",
+  "proof": "Los precios anteriores sobreviven sólo provisionalmente (IV.P21), por lo que la ley liquida el intervalo hacia atrás. Una cuenta pagada es un derecho patrimonial sobre un bien incorporal (CPR:II.D4), amparado por la garantía de propiedad (CPR:II.P25); la respuesta de la ley es que, como la regla estaba en la ley antes del suministro, nunca se adquirió derecho al precio anterior para ese intervalo. Q.E.D.",
+  "scholium": "Algunos decretos tarifarios se han dictado con años de atraso (conocimiento general, no verificado con una fuente), de modo que las reliquidaciones pueden ir muy atrás."
+ },
+ "IV.P22": {
+  "statement": "Para los precios de nudo de corto plazo, la ley misma fija hasta dónde alcanza hacia atrás la reliquidación de diferencias: todo el período transcurrido entre el día de término del semestre respectivo y la publicación del nuevo decreto; la fecha desde la cual rigen los nuevos precios, que la ley deja al reglamento, debe caer dentro de ese lapso legal.",
+  "proof": "La reliquidación de IV.P21.C1 requiere un lapso; para los precios de nudo de corto plazo el art. 171 inc. 3° lo fija por ley, de modo que el alcance de la reliquidación sobre el patrimonio de las partes (Art. 19 N° 24), materia de ley (Art. 63), queda en la ley. La remisión final de la fecha de vigencia al reglamento, instrumento de la potestad reglamentaria del Presidente (CPR:III.P4), sólo sitúa esa fecha dentro del lapso legal. Q.E.D."
+ },
+ "IV.P23": {
+  "statement": "El Ministerio de Energía, previo informe de la Comisión, puede dictar un decreto de racionamiento cuando se produce o se proyecta fundadamente un déficit de generación (fallas prolongadas de centrales, sequía u otra insuficiencia); el decreto dispone las medidas que, dentro de sus facultades, la autoridad estime conducentes para evitar, manejar o superar el déficit, orientadas principalmente a reducir su impacto en los usuarios, incentivar nueva capacidad, premiar el ahorro voluntario y aminorar su costo económico.",
+  "proof": "Un déficit hace del costo de racionamiento (IV.D6) el precio de cada kilowatt-hora no servido; el Estado, cuya finalidad es el bien común (CPR:I.P1), debe entonces actuar para reducir ese daño. Q.E.D.",
+  "scholium": "En los sistemas medianos el reglamento establece las disposiciones y condiciones del racionamiento."
+ },
+ "IV.P24": {
+  "statement": "Bajo un decreto de racionamiento en el sistema eléctrico nacional, el déficit se distribuye proporcionalmente y sin discriminación entre todas las generadoras, sobre la globalidad de sus compromisos; cada una paga a sus clientes regulados, por cada kWh de déficit medido contra su consumo normal, la diferencia entre el costo de racionamiento y el precio básico de la energía; la sequía, las fallas de centrales y las restricciones de gas importado nunca son fuerza mayor, el déficit a pagar no se limita al primer año seco, y las acciones judiciales no obstan al pago.",
+  "proof": "Bajo un decreto de racionamiento (IV.P23) el costo de la energía no servida se mide contra el precio básico de la energía del cálculo de precios de nudo (IV.P14). Se hace al generador soportarlo como asegurador del suministro, cualquiera sea la causa. Una responsabilidad por causas fuera de su control, pagadera antes de toda sentencia, toca las garantías del debido proceso (CPR:II.P4) y de la propiedad (CPR:II.P25), y se mide contra la prohibición de afectar los derechos en su esencia (Art. 19 N° 26); la ley la impone como precio de vender a precios regulados a usuarios permanentes de muy bajo riesgo. Q.E.D.",
+  "scholium": "En los casos no previstos, la Superintendencia puede declarar la fuerza mayor, con impugnación judicial conforme al artículo 19 de la Ley 18.410. El costo de racionamiento utilizado no puede superar, en UF, el promedio de las últimas seis fijaciones. Las transferencias de energía durante el racionamiento se valorizan al costo de falla."
+ },
+ "IV.P24.C1": {
+  "statement": "Por tanto, todo cliente sometido a regulación de precios tiene derecho a las compensaciones, independientemente del origen de la obligación de las generadoras de abastecer a su concesionaria.",
+  "proof": "La compensación de IV.P24 se debe a los clientes regulados (IV.D1); la ley agrega que el origen del deber de suministro, por contrato licitado o de otro modo, es indiferente. Q.E.D."
+ },
+ "IV.P25": {
+  "statement": "En cada sistema mediano, los planes de expansión de generación, almacenamiento y transmisión y los precios de nudo de energía y potencia se determinan conjuntamente cada cuatro años, mediante un estudio dirigido por la Comisión y un decreto; los precios se calculan sobre el costo incremental de desarrollo y el costo total de largo plazo de sistemas eficientemente dimensionados; la estructura tarifaria sigue el costo incremental y el nivel tarifario debe cubrir el costo total de largo plazo (global, para una empresa verticalmente integrada que posee más de la mitad de las instalaciones), con una tasa de 10% real.",
+  "proof": "Los precios deben reflejar el costo de los recursos empleados (IV.A5) y se fijan por decreto (IV.A3). En sistemas pequeños sin mercado, la ley fija el nivel para cubrir todo el costo de largo plazo a una tasa fija, de modo que el límite al precio nunca alcance el contenido esencial de los derechos del inversionista (CPR:II.P29). Q.E.D.",
+  "scholium": "Mecánica resumida: los planes priorizan las renovables (Art. 174 bis); registro de proyectos (176 bis); la Comisión proyecta la demanda (176 ter); registro de participación ciudadana (176 quáter); bases, observaciones y Panel de Expertos (177); estudio de un consultor supervisado por un comité con representantes de las empresas y de los promotores, pagado por las empresas a prorrata de su capacidad de generación (177 bis–ter); audiencia pública, informes preliminar y final, Panel (177 quáter–quinquies); decreto dentro de treinta días (178); actualización interperíodos ante desviaciones relevantes (180). Los Arts. 180-1 a 180-6 regulan el acceso abierto y las interconexiones en estos sistemas; la Parte III, de transmisión, es su lugar natural."
+ },
+ "IV.P26": {
+  "statement": "Los planes de expansión del decreto del sistema mediano, y las modificaciones, refuerzos o adecuaciones de redes que incluye, son obligatorios y deben ejecutarse conforme al tipo, dimensionamiento y plazos que defina el decreto, por los responsables que designe; las inversiones renovables y de almacenamiento se remuneran en el costo de largo plazo del proceso en curso y de los tres siguientes si se ejecutan o están en plazo.",
+  "proof": "Planes y precios se fijan conjuntamente (IV.P25), de modo que el precio supone que las obras se construyen; la ley las hace obligatorias. Una obligación de invertir es una regulación de la actividad económica, admisible sólo por ley (CPR:II.P22), de modo que el decreto que la individualiza debe mantenerse dentro de las materias de ley que la ley ya resolvió (Art. 63). Q.E.D.",
+  "scholium": "Las empresas pueden adelantar o atrasar las inversiones con autorización de la Comisión, sin efecto en las tarifas (Art. 180)."
+ },
+ "IV.P27": {
+  "statement": "Los sistemas para procesos productivos (redes privadas al servicio de procesos industriales) están sometidos a un régimen de acceso abierto: terceros pueden solicitar la conexión en condiciones técnicas y económicas no discriminatorias, el Coordinador otorga los permisos de conexión, los límites, la tarificación y demás aspectos quedan al reglamento, y las discrepancias van al Panel de Expertos.",
+  "proof": "Sólo la ley puede establecer las limitaciones que derivan de la función social de la propiedad (CPR:II.P25), cuyo contenido comprende los intereses generales de la Nación y la utilidad pública (CPR:II.D2). Abrir una red industrial privada a terceros es una de esas limitaciones; la ley la declara y deja su medida al reglamento, lo que se mide contra el dominio legal (Art. 63) y, si la tarificación es inadecuada, contra la prohibición de afectar el derecho en su esencia (Art. 19 N° 26). Q.E.D.",
+  "scholium": "El propio texto de la ley dice 'el Coordinador deberáI otorgar permiso de conexión', una errata que se suma a los demás defectos textuales de la LGSE."
+ },
+ "IV.P28": {
+  "statement": "La Comisión puede considerar licitaciones públicas, transparentes y no discriminatorias de suministro para los sistemas medianos; las distribuidoras las adjudican a las ofertas más económicas, según bases con contratos tipo de hasta veinte años aprobados por la Comisión; el precio medio adjudicado se agrega al precio de nudo como 'precio de nudo promedio del sistema mediano', y las nuevas plantas se incorporan a los planes de expansión y de reposición para evitar el doble pago.",
+  "proof": "Las licitaciones complementan la planificación y tarificación conjuntas de IV.P25, y su precio llega a los clientes por traspaso, como en el sistema nacional (IV.P16). Q.E.D."
+ },
+ "IV.P29": {
+  "statement": "El valor máximo de las ofertas de energía de cada bloque lo fija la Comisión en un acto administrativo separado de carácter reservado, que permanece en secreto hasta la apertura de las ofertas; debe ser fundado y definirse según el bloque licitado.",
+  "proof": "Un tope conocido de antemano se convertiría en el piso de las ofertas y frustraría la licitación (IV.P28). Los actos de los órganos del Estado son públicos y sólo una ley de quórum calificado puede declararlos secretos, por causales determinadas (CPR:I.P8); la ley misma declara reservado el acto y limita el secreto al tiempo anterior a la apertura. Q.E.D."
+ },
+ "IV.P30": {
+  "statement": "Dentro de los treinta días siguientes a cada decreto tarifario de distribución, la Comisión debe publicar por medios electrónicos los contenidos básicos de sus estudios de costos y los de las empresas y todos los antecedentes relevantes, que quedan de acceso público; los procesos tarifarios tienen registros públicos de participantes, abiertos a toda persona, cuyos requisitos de admisión no pueden discriminar.",
+  "proof": "Las tarifas son actos de órganos del Estado (IV.A3), y los actos de los órganos del Estado, sus fundamentos y procedimientos son públicos (CPR:I.P8); la ley lo extiende a los estudios que los fundan. Q.E.D.",
+  "scholium": "Los participantes registrados pueden observar las bases y los estudios y llevar discrepancias al Panel, pero no pueden participar en la elaboración del estudio de costos (Art. 183 bis)."
+ },
+ "IV.P31": {
+  "statement": "El VAD considera los costos fijos de administración, facturación y atención del usuario; las pérdidas medias de distribución en potencia y energía; y los costos estándares de inversión, mantención y operación por unidad de potencia suministrada, calculándose el costo anual de inversión sobre el VNR de instalaciones adaptadas a la demanda, su vida útil y la tasa de actualización; las componentes se calculan para áreas típicas de distribución sobre un estudio de costos que una consultora hace para la Comisión.",
+  "proof": "El valor agregado de los precios de distribución (IV.D3) se mide sobre la empresa modelo (IV.A7), y su costo de capital sobre el valor de reemplazo de la red (IV.D4). Q.E.D.",
+  "scholium": "Mecánica resumida (Art. 183 bis): registro de participantes; bases preliminares, observaciones, Panel; el estudio se licita conforme a la Ley 19.886, lo supervisa un comité de empresas, Ministerio y Comisión, lo paga la Comisión y dura a lo más ocho meses; informe preliminar, observaciones, informe corregido, Panel, que sólo puede optar entre valores finales por categoría; informe definitivo y fórmulas propuestas. 'Áreas típicas de distribución' es término del Art. 225 (Parte I). El Art. 183 ter permite al Ministerio convocar planes de inversión en calidad (cada uno hasta 5% del VNR, 20% en total), aprobados por decreto exento y remunerados por veinte años con componentes tarifarias ligadas a metas de calidad, sin doble pago."
+ },
+ "IV.P32": {
+  "statement": "La tasa de actualización de las inversiones de distribución la calcula la Comisión cada cuatro años, después de impuestos, como la tasa libre de riesgo más el premio por riesgo de mercado multiplicado por el riesgo sistemático, sobre un estudio licitado, observable por los participantes y sometido al Panel; no puede ser inferior a 6% ni superior a 8%.",
+  "proof": "El costo de capital del VAD (IV.P31) necesita una tasa; la ley la hace de mercado pero acotada. Q.E.D."
+ },
+ "IV.P33": {
+  "statement": "Las tarifas básicas preliminares se estructuran por empresa y sector de distribución de modo que reflejen los costos del VAD, y se someten a observaciones; si permiten al conjunto de las distribuidoras una rentabilidad económica después de impuestos que no difiera en más de dos puntos al alza y tres a la baja de la tasa de actualización, los VAD se aceptan; si no, se ajustan proporcionalmente hasta el límite más próximo.",
+  "proof": "El VAD (IV.P31) se contrasta con la tasa (IV.P32) midiendo la tasa de rentabilidad económica (IV.D5) de la industria como si fuera una sola empresa, en treinta años y con valor residual cero. Q.E.D.",
+  "scholium": "Una empresa con más de la mitad de los ingresos agregados se pondera al 50%. El Art. 185 aún remite a la tasa 'definida en el artículo 182', que desde la Ley 21.194 (2019) está en el Art. 182 bis; el Art. 152 hace lo mismo."
+ },
+ "IV.P34": {
+  "statement": "Los VAD aceptados se corrigen para cada empresa según la proporción del VNR de instalaciones aportadas por terceros, más la anualidad para renovarlas; la Comisión estructura luego fórmulas indexadas por empresa y sector, con validez de cuatro años, salvo que el IPC acumule más de 100% o la rentabilidad de la industria se aleje más de cinco puntos de la tasa, lo que obliga a un nuevo estudio (o a un ajuste unánime).",
+  "proof": "Las instalaciones pagadas por terceros no son inversión de la empresa, por lo que su proporción del VNR (IV.D4) se descuenta del VAD aceptado según IV.P33, dejando sólo su renovación. Q.E.D.",
+  "scholium": "El Art. 186 remite al procedimiento de 'los artículos 182°, 183° y 186°', citándose a sí mismo; evidentemente se refiere al 185."
+ },
+ "IV.P35": {
+  "statement": "La Superintendencia fija cada cuatro años el VNR de cada distribuidora sobre su valor auditado, que puede aceptar o modificar en tres meses; si no hay acuerdo, lo determina el Panel de Expertos antes del 31 de diciembre; entre fijaciones varía con el IPC; la Superintendencia puede rechazar incorporaciones innecesarias o excesivas, y el VNR excluye los derechos concedidos gratuitamente por el Estado y los pagos por concesiones obtenidas por licitación.",
+  "proof": "El VNR (IV.D4) es la base del capital remunerado de la empresa, de modo que su monto es una cuestión patrimonial para ella. La jurisdicción pertenece exclusivamente a los tribunales establecidos por la ley (CPR:IV.A1), y toda sentencia exige un debido proceso (CPR:II.P4); la ley entrega la última palabra en esta controversia a un panel técnico. Q.E.D.",
+  "scholium": "El VNR, los ingresos y los costos de explotación sirven sólo al estudio tarifario y no tienen efecto tributario (Art. 196). Los intangibles no pueden superar el 2% de los bienes físicos; el capital de explotación es un doceavo de las entradas; los costos de explotación excluyen depreciaciones y costos financieros (Art. 193). Las concesionarias sociedades anónimas cerradas se rigen por las normas de las abiertas y la fiscalización del regulador de valores (Art. 197). Los consumos regulados se facturan mensual o bimestralmente (Art. 198)."
+ },
+ "IV.P36": {
+  "statement": "En los sistemas aislados para pequeños consumidores sólo se fijan los precios de los suministros del número 1 del artículo 147; sus precios máximos, reajustabilidad, calidad de servicio y horas diarias se acuerdan entre el Alcalde de la comuna y la concesionaria de distribución por al menos cuatro años, y los fija el Ministerio mediante publicación en el Diario Oficial; si seis meses después del vencimiento no hay nuevo acuerdo, la Comisión recomienda, y tres meses después calcula, oyendo a las partes, las tarifas que el Ministerio fija por cuatro años.",
+  "proof": "Allí sólo se regula la primera clase de suministro regulado (IV.D1). El precio se sigue fijando por decreto (IV.A3), pero su contenido se busca primero por acuerdo con la municipalidad, la corporación cuya finalidad es satisfacer las necesidades de la comunidad local (CPR:V.D6). Q.E.D."
+ },
+ "IV.P37": {
+  "statement": "Los gobiernos regionales pueden destinar recursos a subsidios de operación que permitan la continuidad del suministro en los sistemas aislados para pequeños consumidores, usando como referencia la menor tarifa regulada BT1 de la comuna, provincia o región (o la tarifa acordada), y las transferencias se hacen conforme a las leyes de presupuestos del sector público.",
+  "proof": "Los sistemas aislados se tarifican localmente (IV.P36), a menudo por sobre lo que pagan usuarios de otras zonas. El gobierno regional, con patrimonio propio, existe para el desarrollo social y económico de la región (CPR:V.D4), y su gasto pasa por la Ley de Presupuestos (CPR:III.P28). Q.E.D."
+ },
+ "IV.P38": {
+  "statement": "Las concesionarias de distribución deben entregar a cada persona electrodependiente registrada, sin costo, un sistema de respaldo capaz de abastecer todos los equipos de soporte vital mientras dure cualquier interrupción, instalar medición remota del suministro, y descontar de la cuenta del domicilio la energía que consumen los dispositivos médicos, medida por un medidor de costo de la empresa; los costos del respaldo pueden reconocerse como costos de explotación en los chequeos de rentabilidad anual, previa auditoría.",
+  "proof": "La vida de la persona electrodependiente depende del suministro (IV.D8), y el derecho a la vida y a la integridad física (CPR:II.P1) funda un deber de cuidado. El deber recae sobre la propiedad de la empresa (CPR:II.P25), que la ley puede gravar con cargas derivadas de su función social; la energía gratuita, cuyo reconocimiento tarifario el texto no dice, se mide contra la igual repartición de las cargas públicas (Art. 19 N° 20) y la prohibición de afectar los derechos en su esencia (Art. 19 N° 26). Q.E.D."
+ },
+ "IV.P38.C1": {
+  "statement": "Por tanto, las concesionarias deben priorizar el restablecimiento del servicio donde residan personas electrodependientes, avisarles con al menos cinco días hábiles las interrupciones programadas y, cuando una familia pierde el beneficio con deuda pendiente, ofrecer reprogramarla en 24 cuotas mensuales, período en que no puede suspenderse el suministro si las cuentas están al día.",
+  "proof": "El mismo deber de cuidado hacia una vida que depende del suministro (IV.P38) ordena la secuencia de restablecimiento y limita los cortes. Q.E.D."
+ },
+ "IV.P39": {
+  "statement": "Las concesionarias de distribución deben llevar, actualizar y reportar quincenalmente un registro de personas electrodependientes de su zona, inscritas sobre certificado del médico tratante comunicado a través de la Superintendencia; la información del registro es dato sensible, accesible sólo al Ministerio de Salud y a la Superintendencia para sus funciones; no llevarlo es infracción gravísima.",
+  "proof": "Los derechos se atribuyen a quienes cumplen la definición (IV.D8), por lo que deben identificarse; pero los datos de salud pertenecen a la vida privada, cuya protección, incluidos los datos personales, la Constitución asegura (CPR:II.P6). Q.E.D."
+ }
+}

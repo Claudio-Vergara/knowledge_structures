@@ -1,0 +1,599 @@
+[
+ {
+  "id": "IV.D1",
+  "part": "IV",
+  "kind": "definition",
+  "number": 1,
+  "ref": "Art. 155 N° 1",
+  "statement": "By jurisdiction, I mean the function of hearing and deciding matters, cases and conflicts of legal relevance, and of having what is judged carried out, which lies exclusively with the independent and impartial courts established by law.",
+  "proof": null,
+  "parent": null,
+  "source": "La función jurisdiccional de conocer y resolver los asuntos, causas y conflictos de relevancia jurídica y hacer ejecutar lo juzgado radica exclusivamente en los tribunales independientes e imparciales establecidos por la ley.",
+  "narrative": []
+ },
+ {
+  "id": "IV.D2",
+  "part": "IV",
+  "kind": "definition",
+  "number": 2,
+  "ref": "Art. 160 N° 1",
+  "statement": "By judicial governance, I mean the three organs with legal autonomy, working separately and in coordination, that are in charge respectively of appointing the members of the Judiciary, of training and improving judges and staff, and of managing and administering the Judiciary.",
+  "proof": null,
+  "parent": null,
+  "source": "existirán órganos con autonomía legal encargados de los nombramientos de sus integrantes",
+  "narrative": []
+ },
+ {
+  "id": "IV.D3",
+  "part": "IV",
+  "kind": "definition",
+  "number": 3,
+  "ref": "Art. 168 N° 1",
+  "statement": "By the Constitutional Court, I mean the jurisdictional and autonomous organ whose function is to guarantee the supremacy of the Constitution.",
+  "proof": null,
+  "parent": null,
+  "source": "El Tribunal Constitucional es un órgano jurisdiccional y autónomo, cuya función es garantizar la supremacía de la Constitución.",
+  "narrative": []
+ },
+ {
+  "id": "IV.D4",
+  "part": "IV",
+  "kind": "definition",
+  "number": 4,
+  "ref": "Art. 172 lit. e)",
+  "statement": "By inapplicability, I mean the declaration that a statutory provision may not be applied in a matter pending before an ordinary or special court, because its application there would be contrary to the Constitution.",
+  "proof": null,
+  "parent": null,
+  "source": "la inaplicabilidad de un precepto legal cuya aplicación en una gestión pendiente que se siga ante un tribunal ordinario o especial resulte contraria a la Constitución",
+  "narrative": []
+ },
+ {
+  "id": "IV.D5",
+  "part": "IV",
+  "kind": "definition",
+  "number": 5,
+  "ref": "Art. 174",
+  "statement": "By the National Service for Access to Justice, I mean the functionally decentralized body, with legal personality, linked to the President through the ministry in charge of relations with the Judiciary, whose object is to guarantee the right of access to justice.",
+  "proof": null,
+  "parent": null,
+  "source": "Su objeto será garantizar el derecho de acceso a la justicia.",
+  "narrative": []
+ },
+ {
+  "id": "IV.D6",
+  "part": "IV",
+  "kind": "definition",
+  "number": 6,
+  "ref": "Art. 177 N° 1",
+  "statement": "By the Ministerio Público, I mean the autonomous and hierarchical body that directs the investigation of crime and exercises the public penal action.",
+  "proof": null,
+  "parent": null,
+  "source": "El Ministerio Público es un organismo autónomo, jerarquizado",
+  "narrative": []
+ },
+ {
+  "id": "IV.D7",
+  "part": "IV",
+  "kind": "definition",
+  "number": 7,
+  "ref": "Art. 195 N° 1",
+  "statement": "By toma de razón, I mean the Comptroller General's review of the decrees and resolutions that the law and the Comptroller's own resolution submit to it: the Comptroller either takes note of them or represents the illegality they may contain.",
+  "proof": null,
+  "parent": null,
+  "source": "El Contralor General tomará razón de los decretos y resoluciones que, en conformidad con la ley y mediante una resolución dictada por este, deben tramitarse por la Contraloría General de la República o representará la ilegalidad de que puedan adolecer.",
+  "narrative": []
+ },
+ {
+  "id": "IV.D8",
+  "part": "IV",
+  "kind": "definition",
+  "number": 8,
+  "ref": "Arts. 198–199",
+  "statement": "By the Central Bank, I mean the autonomous, technical organ with its own assets, whose object is to safeguard the stability of prices and the normal functioning of internal and external payments.",
+  "proof": null,
+  "parent": null,
+  "source": "El Banco Central es un organismo autónomo, con patrimonio propio, de carácter técnico",
+  "narrative": []
+ },
+ {
+  "id": "IV.A1",
+  "part": "IV",
+  "kind": "axiom",
+  "number": 1,
+  "ref": "Art. 156 lit. a)",
+  "statement": "Judges decide the matters before them without regard to internal or external influences or pressures.",
+  "proof": null,
+  "parent": null,
+  "source": "Los jueces resolverán los asuntos que conozcan sin considerar influencias o presiones internas o externas.",
+  "narrative": []
+ },
+ {
+  "id": "IV.A2",
+  "part": "IV",
+  "kind": "axiom",
+  "number": 2,
+  "ref": "Art. 155 N° 5",
+  "statement": "Judges are subject to the Constitution and the law, and may in no case exercise the powers of other public powers.",
+  "proof": null,
+  "parent": null,
+  "source": "Los jueces se sujetarán a la Constitución y a la ley y no podrán en caso alguno ejercer potestades de otros poderes públicos.",
+  "narrative": []
+ },
+ {
+  "id": "IV.P1",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 1,
+  "ref": "Art. 155 N° 2",
+  "statement": "No organ of the State, no authority and no special commission may in any case hear pending cases, review the grounds or content of judicial decisions, or reopen concluded proceedings.",
+  "proof": "Jurisdiction lies exclusively with the courts (IV.D1), and judges decide free of internal or external pressure (IV.A1); the Republic, moreover, is built on the separation of powers (I.A5). An organ that took up pending cases, revised the grounds of judgments or reopened closed proceedings would both exercise the jurisdiction reserved to the courts and press on their decisions. Therefore no organ may do so. Q.E.D.",
+  "parent": [
+   "IV.D1",
+   "IV.A1",
+   "I.A5"
+  ],
+  "source": "Ningún órgano del Estado, ninguna autoridad o comisión especial, podrá en caso alguno conocer causas pendientes, revisar los fundamentos o contenido de las resoluciones judiciales o reabrir procesos concluidos.",
+  "narrative": []
+ },
+ {
+  "id": "IV.P2",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 2,
+  "ref": "Art. 155 N° 4",
+  "statement": "To enforce their decisions, the courts of the Judiciary may give direct orders to the public force, and the authority so required must comply without further formality, without assessing the grounds, timeliness, justice or legality of the decision to be executed.",
+  "proof": "Jurisdiction includes having what is judged carried out (IV.D1). The organs of the State must submit their action to the Constitution (I.P12), and the Constitution places execution in the courts. An authority that weighed the judgment before obeying would make itself its judge. Hence it must comply without assessing it. Q.E.D.",
+  "parent": [
+   "IV.D1",
+   "I.P12"
+  ],
+  "source": "La autoridad requerida deberá cumplir sin más trámite el mandato judicial y no podrá calificar su fundamento u oportunidad, ni la justicia o legalidad de la resolución que se trata de ejecutar.",
+  "narrative": []
+ },
+ {
+  "id": "IV.P3",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 3,
+  "ref": "Art. 155 N° 6",
+  "statement": "The courts may in no case refuse to apply a statutory provision on grounds of unconstitutionality unless the Constitutional Court has so resolved in a ruling of inapplicability.",
+  "proof": "The Constitution is the supreme norm (I.A9), yet judges are bound to the Constitution and to the law alike (IV.A2). The conflict between the two in a concrete case is resolved by a specific declaration, inapplicability (IV.D4), which belongs to another organ. So a judge who set a statute aside on their own authority would decide what is reserved to that declaration. Q.E.D.",
+  "parent": [
+   "IV.A2",
+   "IV.D4",
+   "I.A9"
+  ],
+  "source": "Los tribunales de justicia no podrán, en caso alguno, dejar de aplicar un precepto legal por causa de inconstitucionalidad, sin una sentencia de inaplicabilidad del Tribunal Constitucional que así lo haya resuelto.",
+  "narrative": [],
+  "scholium": "The current Constitution reaches the same result only by implication, from the Constitutional Court's monopoly of inapplicability (Art. 93 No. 6). The proposal states it expressly, ruling out any diffuse review of statutes by the ordinary courts."
+ },
+ {
+  "id": "IV.P4",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 4,
+  "ref": "Art. 155 N° 10",
+  "statement": "Judgments bind only the parties and intervenors, and only in the cases in which they are delivered, save the exceptions the law expressly determines; any extension of their binding effects to other persons cannot be enforced against them.",
+  "proof": "The courts decide concrete matters and conflicts (IV.D1); they are subject to the law and may not exercise the powers of other public powers (IV.A2), among them the general rule-making of the legislator. A judgment binding persons beyond the case would act as a general norm. Hence its force is confined to the parties. Q.E.D.",
+  "parent": [
+   "IV.D1",
+   "IV.A2"
+  ],
+  "source": "Las sentencias judiciales no tienen fuerza obligatoria sino respecto de las partes e intervinientes y en las causas en que actualmente se pronunciaren",
+  "narrative": [],
+  "scholium": "The current Constitution has no such clause. The final sentence (\"será inoponible\") is new. It sits uneasily with judgments that by their nature reach third parties, and it leaves the general effects of the Constitutional Court's rulings (Art. 173) to rest on their own constitutional basis, outside the \"exceptions the law determines\"."
+ },
+ {
+  "id": "IV.P5",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 5,
+  "ref": "Arts. 156–157",
+  "statement": "Judges are personally responsible for bribery, grave breach of the laws of procedure, denial or twisted administration of justice and every prevarication; they may not be arrested without a court order save in flagrante; they hold office during good behaviour and cease at seventy-five.",
+  "proof": "Independence (IV.A1) requires that a judge not fear removal for the content of their decisions; hence tenure during good behaviour and protection from arbitrary arrest. Public office obliges probity and accountability (I.P16); hence personal responsibility for the abuses of the judicial office. Q.E.D.",
+  "parent": [
+   "IV.A1",
+   "I.P16"
+  ],
+  "source": "Los jueces permanecerán en sus cargos durante su buen comportamiento.",
+  "narrative": [],
+  "scholium": "Discipline is reorganized (Art. 165): the judicial prosecutors investigate breaches of discipline and probity, and a Tribunal de Conducta of three judges drawn by lot decides, with only an appeal for nullity to another such tribunal. No disciplinary proceeding may be opened for decisions contained in judicial rulings, which protects IV.A1 from the disciplinary side."
+ },
+ {
+  "id": "IV.P5.C1",
+  "part": "IV",
+  "kind": "corollary",
+  "number": 1,
+  "ref": "Art. 157 N° 2",
+  "statement": "Hence a justice of the Supreme Court ceases after twenty years in office, whatever their conduct; only the President of the Court may remain past seventy-five, until the end of their term.",
+  "proof": "Follows from IV.P5: the tenure it grants during good behaviour and up to seventy-five is bounded, for the Supreme Court, by a fixed limit in office. Q.E.D.",
+  "parent": [
+   "IV.P5"
+  ],
+  "source": "Con todo, cesará en el cargo el ministro de la Corte Suprema que haya cumplido veinte años en el cargo.",
+  "narrative": [],
+  "scholium": "The twenty-year limit is new; the current Constitution only sets the age limit of seventy-five (Art. 80)."
+ },
+ {
+  "id": "IV.P6",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 6,
+  "ref": "Art. 159",
+  "statement": "The Supreme Court, of twenty-one justices, is the highest jurisdictional organ of the Judiciary and represents the courts before the other powers; it ensures the uniform interpretation and application of the legal order and the effective force of constitutional rights in its matters, in all the courts of the Nation except the Constitutional Court and the electoral courts. Its general instructions (autos acordados) may never touch matters reserved to law.",
+  "proof": "Jurisdiction is spread over many courts (IV.D1), all subject to the same Constitution and laws (IV.A2); someone must keep their application uniform, and that is the Supreme Court. Because the appointment, training and administration of the Judiciary belong to separate organs (IV.D2), the Court's role is jurisdictional, not managerial. Because judges may not exercise other powers (IV.A2), its autos acordados cannot legislate. Q.E.D.",
+  "parent": [
+   "IV.D1",
+   "IV.A2",
+   "IV.D2"
+  ],
+  "source": "velar por la uniforme interpretación y aplicación del ordenamiento jurídico",
+  "narrative": [],
+  "scholium": "This is a real change. The current Art. 82 gives the Supreme Court directive, correctional and economic superintendence over all the courts. The proposal drops that phrase for the Supreme Court; it keeps it only for the Electoral Qualifying Court (Art. 190) and the Fiscal Nacional (Art. 181). Its governance functions pass to the three organs of IV.D2, and Art. 161 leaves the Court only to 'ensure the proper functioning and coordination' with them."
+ },
+ {
+  "id": "IV.P7",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 7,
+  "ref": "Art. 162",
+  "statement": "An organ of judicial appointments designates or nominates the justices, judicial prosecutors and judges by public and transparent competition, on objective factors (professional capacity, merit, probity and experience). It is composed of one person named by the President, two named by the Senate by three fifths, and four judges drawn by lot, who do not judge while they serve; it also evaluates performance publicly.",
+  "proof": "Appointments belong to one of the autonomous governance organs (IV.D2). If they depended on the courts' own hierarchy or on political favour, the judge would owe the post to someone and could not decide free of pressure (IV.A1). Hence appointments rest on objective merit and probity (I.D7), and the organ mixes political and judicial members chosen by lot. Q.E.D.",
+  "parent": [
+   "IV.D2",
+   "IV.A1",
+   "I.D7"
+  ],
+  "source": "Las designaciones y nominaciones se basarán en factores objetivos, especialmente la capacidad profesional, el mérito, la probidad y la experiencia.",
+  "narrative": [],
+  "scholium": "The judicial members are drawn by lot (Art. 167) from judges with at least ten years in post and no sanctions; those not drawn form the pool for the Tribunal de Conducta. The appointments organ is the main institutional novelty of the chapter; under the current Constitution the courts themselves form the lists (Art. 78)."
+ },
+ {
+  "id": "IV.P8",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 8,
+  "ref": "Art. 162 N° 2–3",
+  "statement": "The justices and judicial prosecutors of the Supreme Court are appointed by the President from a list of five proposed by the appointments organ, with the agreement of three fifths of the Senate; if the Senate rejects, the organ replaces the rejected name and the procedure repeats. Five justices must be lawyers from outside the judiciary.",
+  "proof": "The Supreme Court is the highest organ of the Judiciary (IV.P6), and appointments are made on merit by the appointments organ (IV.P7). In a presidential regime with separation of powers (I.A5), filling the highest court involves the executive and the Senate too. Hence the organ proposes, the President chooses and the Senate agrees. Q.E.D.",
+  "parent": [
+   "IV.P6",
+   "IV.P7",
+   "I.A5"
+  ],
+  "source": "quien los elegirá de una nómina de cinco personas que, en cada caso, propondrá el órgano referido en el inciso 1",
+  "narrative": [],
+  "scholium": "Against the current Constitution (Art. 78): the list of five is no longer formed by the Supreme Court itself but by the appointments organ, and the Senate quorum falls from two thirds to three fifths."
+ },
+ {
+  "id": "IV.P9",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 9,
+  "ref": "Arts. 169–170",
+  "statement": "The Constitutional Court has eleven members: for each seat the Supreme Court forms a reasoned list of five after public competition, the President sends two of them to the Senate, and the Senate picks one by three fifths; if it fails twice, the Supreme Court draws lots among the four candidates proposed. Members serve eleven years, one renewed each year, are irremovable, cannot be re-elected and cease at seventy-five.",
+  "proof": "The Court is autonomous (IV.D3), so no single power may fill it. Each seat therefore passes through the Supreme Court (IV.P6), the President and the Senate, as the separation of powers requires (I.A5); staggered eleven-year terms keep any one government from naming a majority. Q.E.D.",
+  "parent": [
+   "IV.D3",
+   "IV.P6",
+   "I.A5"
+  ],
+  "source": "El Tribunal Constitucional estará integrado por once miembros que serán designados de la siguiente forma:",
+  "narrative": [],
+  "scholium": "Against the current Constitution (Art. 92): ten members, chosen through three separate channels (three by the President, four by Congress, three by the Supreme Court), for nine years. The proposal makes every seat go through all three organs in sequence, and ends deadlock by lot. It also provides two substitute members."
+ },
+ {
+  "id": "IV.P10",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 10,
+  "ref": "Art. 172 lit. a)",
+  "statement": "The Constitutional Court resolves, by three fifths of its members in office, questions of constitutionality raised during the passage of bills and of treaties submitted to Congress, at the request of the President, of either Chamber or of a third of its members, within ten days of the bill's dispatch; the challenged part may not be published meanwhile.",
+  "proof": "The Court guarantees the supremacy of the Constitution (IV.D3), which is the supreme norm (I.A9). A bill contrary to it is best stopped before it becomes law. Hence review of bills at the request of the political organs. Q.E.D.",
+  "parent": [
+   "IV.D3",
+   "I.A9"
+  ],
+  "source": "por las tres quintas partes de sus integrantes en ejercicio, las cuestiones de constitucionalidad que se susciten durante la tramitación de proyectos de ley",
+  "narrative": [],
+  "scholium": "Two changes. First, preventive review is only on request: the proposal has no mandatory review of institutional laws, unlike the current Art. 93 No. 1. Second, Art. 173 N° 5 makes the effect odd. When the question is upheld, the bill returns to Congress to cure the defect within sixty days; failing that, the ruling is published and 'the statutory provision declared unconstitutional shall be deemed repealed'. Since a request may be filed even after publication (Art. 172 a)), 'repealed' fits a law already published; for a bill not yet published it clashes with Art. 173 N° 2, which says such provisions 'cannot become law'."
+ },
+ {
+  "id": "IV.P11",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 11,
+  "ref": "Art. 172 lit. e)",
+  "statement": "The Constitutional Court resolves inapplicability by the majority of its members in office. A chamber decides admissibility without appeal, checking that a matter is pending, that the provision may be decisive and that the challenge is reasonably founded. The action is upheld only if, in the concrete circumstances of the case, there is a defect of unconstitutionality curable by declaring inapplicability; the parties or the judge may raise it.",
+  "proof": "Inapplicability concerns a provision's application in a concrete pending case (IV.D4), and its purpose is to guarantee constitutional supremacy (IV.D3) there. So the test must look at the concrete circumstances, and a chamber can filter out questions that are not decisive or not founded. Q.E.D.",
+  "parent": [
+   "IV.D4",
+   "IV.D3"
+  ],
+  "source": "El Tribunal acogerá la acción si, en las circunstancias concretas del caso, existe un vicio de inconstitucionalidad que sea subsanable mediante la declaración de inaplicabilidad.",
+  "narrative": []
+ },
+ {
+  "id": "IV.P11.C1",
+  "part": "IV",
+  "kind": "corollary",
+  "number": 1,
+  "ref": "Art. 173 N° 4",
+  "statement": "Hence a ruling on inapplicability, whether it upholds or rejects the action, binds the court in whose case it takes effect, which must consider it expressly in the grounds of its decision.",
+  "proof": "Follows from IV.P11: a declaration made for a concrete pending case would be idle if the court of that case could disregard it. Q.E.D.",
+  "parent": [
+   "IV.P11"
+  ],
+  "source": "será obligatoria para el tribunal en cuya gestión haya de producir efectos y deberá ser expresamente considerada en los fundamentos de su decisión",
+  "narrative": []
+ },
+ {
+  "id": "IV.P12",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 12,
+  "ref": "Art. 172 lit. f)",
+  "statement": "A provision already declared inapplicable may be declared unconstitutional by three quarters of the members in office, on public action or on the Court's own motion; the Court may uphold the action only if every possible application of the provision is unconstitutional.",
+  "proof": "A provision found inapplicable in one case (IV.P11) may still be valid in others. Only if every application offends the supreme norm (I.A9) is the defect in the provision itself and not in its use, and only then may it be removed for all. The high quorum respects the legislator's work. Q.E.D.",
+  "parent": [
+   "IV.P11",
+   "I.A9"
+  ],
+  "source": "El Tribunal Constitucional solo podrá acoger esta acción si todas las posibles aplicaciones del precepto cuestionado son inconstitucionales.",
+  "narrative": [],
+  "scholium": "Against the current Constitution (Art. 93 No. 7): the quorum falls from four fifths to three quarters, and the 'all possible applications' test is new. The rules on effects look miswired. Art. 173 N° 3 gives repeal from publication for provisions declared unconstitutional under 'literals g), h) and l)' (the decree with force of law, the promulgation claim, the plebiscite), and never names literal f), the abstract action itself. The same paragraph attaches the nullity of a supreme decree to 'literal k)', which concerns autos acordados; supreme decrees are literal j). The cross-references seem to have been renumbered without being corrected."
+ },
+ {
+  "id": "IV.P13",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 13,
+  "ref": "Art. 172 lit. n)",
+  "statement": "The Constitutional Court declares unconstitutional the political parties, movements and other organizations whose aims, acts or conduct do not respect the basic principles of the democratic regime, that use, advocate or incite violence, or that carry out or claim terrorist acts; it may weigh the facts in conscience.",
+  "proof": "The constitutional order presupposes peaceful methods of political action (I.A10), and terrorism is contrary to human rights and to the security of the Nation (I.A11). An organization that rejects these attacks the Constitution itself, whose supremacy the Court guarantees (IV.D3). Q.E.D.",
+  "parent": [
+   "IV.D3",
+   "I.A10",
+   "I.A11"
+  ],
+  "source": "Declarar la inconstitucionalidad de los partidos políticos, de los movimientos u otras formas de organización cuyos objetivos, actos o conductas no respeten los principios básicos del régimen democrático",
+  "narrative": [],
+  "scholium": "This is the general power behind I.P27, which obliges the Court to declare unconstitutional the groups behind a terrorist conviction."
+ },
+ {
+  "id": "IV.P14",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 14,
+  "ref": "Art. 173 N° 1",
+  "statement": "The rulings of the Constitutional Court admit no concurring reservations, only dissenting votes; no action or appeal lies against them, though the Court may correct its own errors of fact.",
+  "proof": "The Court's function is to guarantee the supremacy of the Constitution (IV.D3), which is the supreme norm (I.A9). If another organ could review its rulings, that organ would become the final guarantor and the Court would not be. Hence its rulings are final. Q.E.D.",
+  "parent": [
+   "IV.D3",
+   "I.A9"
+  ],
+  "source": "Contra ellas no procederá acción o recurso alguno",
+  "narrative": []
+ },
+ {
+  "id": "IV.P14.C1",
+  "part": "IV",
+  "kind": "corollary",
+  "number": 1,
+  "ref": "Art. 173 N° 2",
+  "statement": "Hence the provisions of a bill or of a decree with force of law that the Constitutional Court declares unconstitutional cannot become law.",
+  "proof": "Follows from IV.P14: a ruling against which there is no recourse must prevail over the passage of the text it condemns. Q.E.D.",
+  "parent": [
+   "IV.P14"
+  ],
+  "source": "Las disposiciones del proyecto de ley o del decreto con fuerza de ley que el Tribunal Constitucional declare inconstitucionales, no podrán convertirse en ley.",
+  "narrative": []
+ },
+ {
+  "id": "IV.P15",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 15,
+  "ref": "Arts. 174, 176",
+  "statement": "The Service for Access to Justice gives legal guidance, advice and representation, integral psychological and social support and promotes alternative dispute resolution, free of charge in the cases the law sets. Within it, a Victims' Defender Office (Defensoría de las Víctimas) ensures that natural persons who are victims of crime are duly assisted: legal representation in prosecution and in claims for reparation, psychological and social support, specialized care that avoids revictimization, and policies for the timely exercise of victims' rights.",
+  "proof": "Access to justice is the Service's object (IV.D5). Respect for human dignity is the first duty of the political community (I.P1), and the victim of a crime is the person whose dignity has been injured and who must then face the penal process. Hence a specialized office to assist victims within the Service. Q.E.D.",
+  "parent": [
+   "IV.D5",
+   "I.P1"
+  ],
+  "source": "procurar que las personas naturales víctimas de delitos sean debidamente asistidas",
+  "narrative": [],
+  "scholium": "The Defensoría de las Víctimas is new at constitutional level. The current Art. 19 No. 3 only leaves it to the law to provide free legal advice to victims. It is not an autonomous organ: it is part of a functionally decentralized service linked to the President through a ministry (Art. 174 N° 1). The accused's counterpart, the Defensoría Penal Pública, appears elsewhere (in Art. 16). The victim's standing is completed by Art. 177 N° 3, under which the person offended by the crime may also bring the penal action."
+ },
+ {
+  "id": "IV.P16",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 16,
+  "ref": "Art. 177 N° 1–2",
+  "statement": "The Ministerio Público directs exclusively the investigation of the facts that constitute a crime, determine punishable participation, aggravate or mitigate liability or prove the innocence of the accused; it brings the public penal action on behalf of society and protects victims and witnesses. It may in no case exercise jurisdictional functions, and it acts with objectivity and independence, strictly bound to due process.",
+  "proof": "The Ministerio Público is the autonomous body that directs investigation (IV.D6); judging belongs exclusively to the courts (IV.D1). If investigation and judgment were joined, the one who accuses would decide. Hence the Ministerio Público directs investigation alone and never judges, and its duty of objectivity covers the evidence of innocence too. Q.E.D.",
+  "parent": [
+   "IV.D6",
+   "IV.D1"
+  ],
+  "source": "dirigirá en forma exclusiva la investigación de los hechos constitutivos de delito",
+  "narrative": []
+ },
+ {
+  "id": "IV.P17",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 17,
+  "ref": "Art. 177 N° 4",
+  "statement": "The Ministerio Público may give direct orders to the police during an investigation, and they must comply without assessing them; but any action that deprives the accused or third parties of the exercise of constitutional rights, or restricts or disturbs it, requires prior judicial approval.",
+  "proof": "The Ministerio Público directs investigation (IV.P16), so the police must obey it. But the exercise of power is limited by essential rights (I.P10), and the prosecutor, who does not judge (IV.P16), cannot be the one who authorizes their restriction. Hence prior judicial approval. Q.E.D.",
+  "parent": [
+   "IV.P16",
+   "I.P10"
+  ],
+  "source": "las actuaciones que priven al imputado o a terceros del ejercicio de los derechos que esta Constitución asegura, o lo restrinjan o perturben, requerirán aprobación judicial previa.",
+  "narrative": []
+ },
+ {
+  "id": "IV.P18",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 18,
+  "ref": "Arts. 181, 188",
+  "statement": "The Fiscal Nacional is appointed on the President's proposal, from a list of five formed by the Supreme Court after public hearings, with three fifths of the Senate, for eight years without reappointment. Together with the Supraterritorial and regional prosecutors, the Fiscal Nacional may be removed only by the Supreme Court in plenary, by majority, at the request of the President, of the Chamber or of ten deputies, for unjustified breach of duty, undue interference in investigations, incapacity or misconduct.",
+  "proof": "The Ministerio Público must be independent in directing investigations (IV.P16), so its head may depend wholly on no single power. The appointment therefore combines the Supreme Court (IV.P6), the President and the Senate (I.A5), and removal is entrusted to the Court for defined causes. Q.E.D.",
+  "parent": [
+   "IV.P16",
+   "IV.P6",
+   "I.A5"
+  ],
+  "source": "El Fiscal Nacional será designado a propuesta del Presidente de la República, con acuerdo del Senado adoptado por tres quintos de sus miembros en ejercicio",
+  "narrative": [],
+  "scholium": "Against the current Constitution (Arts. 85, 89): the Senate quorum falls from two thirds to three fifths, the Supreme Court's list is formed from a public competition and public hearings, and 'undue interference in investigations' becomes an express ground of removal."
+ },
+ {
+  "id": "IV.P19",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 19,
+  "ref": "Arts. 158, 183",
+  "statement": "A Supraterritorial Prosecutor's Office, with national competence, exercises the functions of the Ministerio Público in organized crime and highly complex crimes; its organization and the crimes it pursues are set by the Fiscal Nacional, who also resolves competence disputes with the regional offices. The law may give criminal courts national competence to try its cases.",
+  "proof": "The Ministerio Público directs all criminal investigation (IV.P16), and the Fiscal Nacional heads it hierarchically (IV.P18). Crime organized across regions would escape a purely regional structure. Hence a national office under the Fiscal Nacional's direction. Q.E.D.",
+  "parent": [
+   "IV.P16",
+   "IV.P18"
+  ],
+  "source": "le corresponderá el ejercicio de las funciones y atribuciones del Ministerio Público en los delitos de crimen organizado y aquellos de alta complejidad",
+  "narrative": [],
+  "scholium": "Art. 183 is internally strained. N° 3 gives the Supraterritorial Prosecutor a fixed eight-year term, while N° 4 says the prosecutor 'shall remain in office while enjoying the confidence of the Fiscal Nacional'. A post held at pleasure has no real fixed term, and this jars with Art. 188, which allows removal only by the Supreme Court for cause."
+ },
+ {
+  "id": "IV.P20",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 20,
+  "ref": "Arts. 190–191",
+  "statement": "A special court, the Electoral Qualifying Court, keeps the faithful record of the popular will expressed by vote. It counts and qualifies the elections of President, senators, deputies and regional governors and the plebiscites, decides claims, proclaims those elected and rules on parliamentary disqualifications. It has superintendence over the regional electoral courts and is composed of four Supreme Court justices drawn by lot and one former president or vice-president of a Chamber. It weighs facts as a jury and rules according to law.",
+  "proof": "Sovereignty is exercised by the people through elections and plebiscites (I.P8), so the result must be faithfully established and disputes about it decided. Deciding conflicts of legal relevance is jurisdiction (IV.D1). Hence a special court for electoral matters. Q.E.D.",
+  "parent": [
+   "IV.D1",
+   "I.P8"
+  ],
+  "source": "tendrá como función guardar el registro fidedigno de la expresión de la voluntad popular manifestada por sufragio en las elecciones y plebiscitos que esta Constitución establece",
+  "narrative": [],
+  "scholium": "Electoral justice is expressly excepted from the Supreme Court's role (Art. 159 N° 2)."
+ },
+ {
+  "id": "IV.P21",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 21,
+  "ref": "Art. 192",
+  "statement": "An autonomous Electoral Service administers, supervises and audits elections and plebiscites, electoral spending and the rules on parties. Its council has five members appointed by the President with three fifths of the Senate, for ten years without reappointment, removable only by the Supreme Court. Its final acts on the rights of voters, candidates or parties may be challenged before the electoral courts.",
+  "proof": "Elections are how the people exercise sovereignty (I.P8), so whoever administers them must be autonomous of the government and must account for what it does (I.P16). Because its decisions touch electoral rights, they fall under the electoral courts (IV.P20). Q.E.D.",
+  "parent": [
+   "IV.P20",
+   "I.P8",
+   "I.P16"
+  ],
+  "source": "Las resoluciones, dictámenes y actos administrativos definitivos del Servicio Electoral que recaigan sobre los derechos de los electores, candidatos o de los partidos políticos son reclamables ante la justicia electoral",
+  "narrative": []
+ },
+ {
+  "id": "IV.P22",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 22,
+  "ref": "Arts. 193–194",
+  "statement": "An autonomous Comptroller General controls the legality of the acts of the Administration of the State and of regional and local administration, and probity in administrative functions; audits public revenue and spending, including private use of public funds; and examines accounts. The Comptroller is appointed by the President with three fifths of the Senate, for eight years without reappointment, and is irremovable.",
+  "proof": "Organs act validly only within their competence and in the form the law prescribes (I.D6), and acts in contravention are null (I.P13.C1); probity binds every public function (I.D7). Someone must check this for the Administration as a whole, and it cannot be the Administration itself. Hence an autonomous comptroller of legality and probity. Q.E.D.",
+  "parent": [
+   "I.D6",
+   "I.P13.C1",
+   "I.D7"
+  ],
+  "source": "ejercerá el control de la legalidad de los actos de la Administración del Estado y de la administración regional y local, así como de la probidad en el ejercicio de la función administrativa",
+  "narrative": []
+ },
+ {
+  "id": "IV.P23",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 23,
+  "ref": "Art. 195 N° 2, 5",
+  "statement": "The Comptroller must give course to a decree or resolution represented for illegality if the President insists with the signature of all ministers, and must then send it to the Chamber of Deputies. But no decree of spending beyond the constitutional limit may be given course, and no decree committing State funds may be taken note of unless the Budget Law or a special law authorizes the spending.",
+  "proof": "Toma de razón is a review of legality (IV.D7, IV.P22), not a veto over government. In a presidential regime (I.A5) the President may overrule it, but only by engaging the whole cabinet's responsibility before the Chamber. The constitutional limit on spending is not a question of legality the government can overrule, so insistence does not reach it. Q.E.D.",
+  "parent": [
+   "IV.D7",
+   "IV.P22",
+   "I.A5"
+  ],
+  "source": "el Presidente de la República insista con la firma de todos sus ministros",
+  "narrative": []
+ },
+ {
+  "id": "IV.P24",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 24,
+  "ref": "Art. 195 N° 4",
+  "statement": "When the representation concerns a decree with force of law, a decree promulgating a law or constitutional reform that departs from the approved text, or a decree or resolution contrary to the Constitution, the President has no power to insist, and may only take the controversy to the Constitutional Court within ten days.",
+  "proof": "Insistence lets the government overrule a judgment of mere legality (IV.P23). Where the Constitution itself is at stake, the supreme norm (I.A9) cannot yield to the will of the government, and its guarantee belongs to the Constitutional Court (IV.D3). Hence there is no insistence, only recourse to the Court. Q.E.D.",
+  "parent": [
+   "IV.P23",
+   "IV.D3",
+   "I.A9"
+  ],
+  "source": "el Presidente de la República no tendrá la facultad de insistir",
+  "narrative": []
+ },
+ {
+  "id": "IV.P25",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 25,
+  "ref": "Art. 195 N° 6–7",
+  "statement": "The Comptroller's interpretation of administrative legislation binds the Administration, but its actions may be challenged in the courts, and in reviewing legality or auditing it may not assess the merit or expediency of political or administrative decisions.",
+  "proof": "The Comptroller controls legality and probity (IV.P22), not policy. Judging the merit of decisions would take over the government that the separation of powers assigns elsewhere (I.A5). Hence the limit to legality, and judicial challenge of the Comptroller's own acts. Q.E.D.",
+  "parent": [
+   "IV.P22",
+   "I.A5"
+  ],
+  "source": "no podrá evaluar los aspectos de mérito o de conveniencia de las decisiones políticas o administrativas",
+  "narrative": [],
+  "scholium": "Both the express ban on merit review and the express judicial challenge of the Comptroller's acts are new; the current Arts. 98–99 contain neither."
+ },
+ {
+  "id": "IV.P26",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 26,
+  "ref": "Art. 200",
+  "statement": "The Central Bank may deal only with financial institutions, public or private; it may not guarantee them or acquire paper issued by the State, its organs or companies; no public spending or loan may be financed by direct or indirect credit from it; and it may not discriminate among those who carry out operations of the same nature.",
+  "proof": "The Bank exists to keep prices stable and payments normal (IV.D8), and the State is bound to fiscal responsibility (I.P6). Issuing money to finance the State would make fiscal deficits the cause of inflation and subordinate the Bank's object to the Treasury's needs. Hence the ban. Q.E.D.",
+  "parent": [
+   "IV.D8",
+   "I.P6"
+  ],
+  "source": "Ningún gasto público o préstamo podrá financiarse con créditos directos o indirectos del Banco Central.",
+  "narrative": [],
+  "scholium": "Art. 200 N° 2 allows one exception: in exceptional and transitory situations, by a reasoned agreement of at least four councillors, the Bank may buy and sell Treasury debt on the open secondary market. The current Art. 109 already contains the same exception, so the ban is carried over, not changed."
+ },
+ {
+  "id": "IV.P27",
+  "part": "IV",
+  "kind": "proposition",
+  "number": 27,
+  "ref": "Arts. 199, 201–205",
+  "statement": "The Central Bank is directed by a council of five, appointed by the President with three fifths of the Senate, for ten-year terms renewed one every two years. It pursues price and payments stability and may also consider the effects of monetary policy on activity and employment. It bears in mind the general orientation of the government's economic policy and reports annually to the President and the Senate. Councillors may be removed only for grave breach that was the main and direct cause of significant damage to the economy, with three fifths of the Senate.",
+  "proof": "The Bank is autonomous and technical (IV.D8), so its direction cannot depend on the government of the day. Long staggered terms and removal only for grave cause with the Senate's consent secure this. Yet in a democratic republic (I.A5) an autonomous organ must not ignore the elected government or escape accountability. Hence it bears in mind the government's general orientation and reports to the President and the Senate. Q.E.D.",
+  "parent": [
+   "IV.D8",
+   "I.A5"
+  ],
+  "source": "El Consejo, al adoptar sus acuerdos, deberá tener presente la orientación general de la política económica del Gobierno.",
+  "narrative": [],
+  "scholium": "The current Constitution leaves the council, its terms and removal to the organic law (Art. 108). The proposal raises them to constitutional rank. It also adds employment and activity as legitimate considerations of monetary policy, subordinate to the main object (Art. 199 N° 3)."
+ }
+]

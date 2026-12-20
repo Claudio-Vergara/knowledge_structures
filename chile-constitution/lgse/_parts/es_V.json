@@ -1,0 +1,204 @@
+{
+ "V.D1": {
+  "statement": "Por Panel de Expertos entiendo el órgano creado por esta ley a cuyo dictamen se someten las discrepancias que la ley señala.",
+  "proof": null
+ },
+ "V.D2": {
+  "statement": "Por discrepancia entiendo el desacuerdo sobre una materia que las leyes del sector energético someten expresamente al Panel, o entre el Coordinador y las empresas sujetas a su coordinación respecto de sus procedimientos internos, instrucciones y demás actos de coordinación.",
+  "proof": null
+ },
+ "V.D3": {
+  "statement": "Por dictamen entiendo la decisión fundada del Panel sobre una discrepancia; todos los antecedentes recibidos son públicos desde su notificación.",
+  "proof": null
+ },
+ "V.D4": {
+  "statement": "Por secretario abogado entiendo el abogado, designado por concurso público como los integrantes, que recibe y certifica las presentaciones y efectúa su examen de admisibilidad formal, referido exclusivamente a los plazos y a si la materia es de aquellas que las leyes del sector entregan al Panel.",
+  "proof": null
+ },
+ "V.A1": {
+  "statement": "Serán sometidas al dictamen del Panel las discrepancias sobre las materias que esta ley y otras leyes en materia energética señalen expresamente, y las que se susciten entre el Coordinador y las empresas coordinadas respecto de sus actos.",
+  "proof": null
+ },
+ "V.A2": {
+  "statement": "Las empresas eléctricas podrán además someter de común acuerdo al Panel las discrepancias que tengan entre sí con motivo de la aplicación técnica o económica de la normativa del sector.",
+  "proof": null
+ },
+ "V.A3": {
+  "statement": "El Panel se integra por siete profesionales, cinco ingenieros o licenciados en ciencias económicas y dos abogados, de amplia trayectoria en el sector energético, designados por el Tribunal de Defensa de la Libre Competencia mediante concurso público fundado en condiciones objetivas, transparentes y no discriminatorias, nombrados por resolución del Ministerio de Energía, por seis años y con renovación parcial cada tres; sesiona con cinco y acuerda por simple mayoría.",
+  "proof": null,
+  "scholium": "El artículo 24° transitorio escalonó los primeros nombramientos (tres integrantes por tres años, uno de ellos abogado, y los demás por seis) para iniciar la renovación parcial."
+ },
+ "V.A4": {
+  "statement": "La función de integrante del Panel es incompatible con la condición de funcionario público y con todo cargo en empresas eléctricas o de gas, o la propiedad de acciones o derechos en ellas o en sus matrices, filiales o coligadas, hasta un año después del término del período; los integrantes deben inhabilitarse por las causales del artículo 12 de la ley 19.880, y las partes pueden pedir su inhabilitación.",
+  "proof": null
+ },
+ "V.P1": {
+  "statement": "El Panel es un órgano permanente cuyos integrantes se eligen antes de cualquier discrepancia e independientemente de ella, por períodos fijos, con incompatibilidades y causales de inhabilitación: no es una comisión creada para el caso.",
+  "proof": "El Panel es creado por la ley (V.D1); sus integrantes se eligen por concurso público por períodos fijos y escalonados (V.A3), de modo que su composición antecede a las discrepancias que conocerá; las incompatibilidades e inhabilidades (V.A4) lo separan de los intereses en disputa. La Constitución prohíbe el juzgamiento por comisiones especiales y exige el tribunal que señale la ley (CPR:II.P4); cualquiera sea la naturaleza del Panel, no es una comisión especial. Q.E.D."
+ },
+ "V.P2": {
+  "statement": "El procedimiento es contradictorio y público: la discrepancia se presenta por escrito sobre los antecedentes existentes al surgir; dentro de tercero día el Panel la notifica a las partes, a la Comisión y a la Superintendencia y la publica en su sitio web; se celebra una audiencia pública con las partes y los interesados no antes de diez días desde la notificación; y el dictamen fundado se evacúa dentro de treinta días desde la audiencia.",
+  "proof": "La discrepancia (V.D2), superado el examen de admisibilidad formal del secretario abogado (V.D4), se notifica, se oye en audiencia pública y se resuelve por un dictamen fundado cuyos antecedentes se hacen públicos (V.D3). El debido proceso exige al legislador asegurar un procedimiento racional y justo (CPR:II.D3): notificación, audiencia y fundamentación son su núcleo. Los actos de los órganos del Estado y sus fundamentos son públicos (CPR:I.P8), y lo son el expediente y la audiencia del Panel. Q.E.D.",
+  "scholium": "La regla de que los antecedentes no pueden adicionarse, rectificarse ni enmendarse después de surgida la discrepancia estrecha la defensa de las partes al expediente previo; es el precio de un dictamen en treinta días."
+ },
+ "V.P3": {
+  "statement": "El dictamen se pronuncia exclusivamente sobre los aspectos en discrepancia y debe optar por una u otra de las alternativas en discusión, sin adoptar valores intermedios.",
+  "proof": "El dictamen es una decisión fundada sobre una discrepancia (V.D3), adoptada sobre los antecedentes cerrados de un procedimiento que fija la posición de cada parte antes de la audiencia (V.P2). Fijadas las posiciones, la decisión es una elección entre ellas. Q.E.D.",
+  "scholium": "Es un arbitraje de oferta final («béisbol»): empuja a cada parte a una posición razonable, pues una extrema probablemente pierda por completo."
+ },
+ "V.P4": {
+  "statement": "El dictamen es vinculante para todos los que participen como partes en el procedimiento legal en que se originó la discrepancia; con todo, no altera la aplicación y el alcance general de los instrumentos sobre los que se pronuncia.",
+  "proof": "La competencia del Panel es obligatoria en las materias que la ley señala (V.A1), y decide optando por la posición de una de las partes (V.P3); una elección vinculante entre partes es lo que pone fin a la controversia. La jurisdicción es la facultad de conocer de las causas, resolverlas y hacer ejecutar lo juzgado (CPR:IV.D1), y pertenece exclusivamente a los tribunales establecidos por la ley (CPR:IV.A1). O el dictamen vinculante es jurisdicción, y entonces el Panel debe contarse entre los tribunales establecidos por la ley, o no lo es, y su fuerza obligatoria es la de un acto administrativo. Q.E.D.",
+  "scholium": "El art. 76 habla de «causas civiles y criminales». Una lectura sostiene que las discrepancias regulatorias entre empresas y el Coordinador o la Comisión no son causas civiles, de modo que el Panel es un órgano técnico administrativo. Otra sostiene que un órgano que resuelve con efecto vinculante una controversia entre partes ejerce jurisdicción en el sentido amplio del art. 19 N° 3 («órgano que ejerza jurisdicción»), de modo que es un tribunal especial. La doctrina y los tribunales se han dividido (conocimiento general, no verificado contra una fuente)."
+ },
+ "V.P4.C1": {
+  "statement": "Por tanto, contra el dictamen no procede ninguna clase de recursos, jurisdiccionales o administrativos, de naturaleza ordinaria o extraordinaria.",
+  "proof": "Un dictamen que obliga a las partes (V.P4) y no admite revisión queda firme desde su notificación. Pero la acción de protección permite a quien sufre privación, perturbación o amenaza en una garantía por un acto arbitrario o ilegal ocurrir a la Corte de Apelaciones (CPR:II.P30), y una ley no puede suprimir un remedio que da la Constitución. La exclusión alcanza, entonces, a los recursos legales, y debe leerse dejando en pie la acción constitucional. Q.E.D.",
+  "scholium": "Las palabras «ninguna clase de recursos … extraordinaria» son lo bastante amplias para alcanzar el recurso de queja y, leídas literalmente, el recurso de protección. La protección es una «acción» constitucional, y la práctica la ha admitido contra dictámenes en algunos casos (conocimiento general, no verificado contra una fuente)."
+ },
+ "V.P5": {
+  "statement": "Los integrantes, el secretario abogado y el personal auxiliar del Panel no tienen el carácter de personal de la Administración del Estado, pero les son aplicables las normas sobre responsabilidad administrativa y probidad del DFL 1/19.653 y los delitos de los empleados públicos del Título V del Código Penal, correspondiendo la acción a la Subsecretaría de Energía o al Ministerio Público.",
+  "proof": "Las incompatibilidades ya separan a los integrantes de los intereses regulados (V.A4). La probidad obliga a todo el que ejerce una función pública (CPR:I.D5), y el Panel ejerce una, forme o no parte de la Administración; por eso la ley extiende la probidad y los delitos funcionarios a quienes no son funcionarios. Q.E.D."
+ },
+ "V.P6": {
+  "statement": "El Panel está fuera tanto del Poder Judicial como de la Administración: lo designa el Tribunal de Defensa de la Libre Competencia, lo nombra una resolución ministerial, su personal no es funcionario público y la ley no da cauce alguno, jerárquico ni disciplinario, hacia la Corte Suprema.",
+  "proof": "Los integrantes son designados por el tribunal de la libre competencia y nombrados por el Ministerio (V.A3); no son personal de la Administración (V.P5); y el dictamen obliga a las partes sin recurso alguno (V.P4). La Corte Suprema tiene la superintendencia directiva, correccional y económica de todos los tribunales de la nación, con tres excepciones enumeradas (CPR:IV.P6). Si el Panel es un tribunal, queda bajo esa superintendencia, que la ley no puede excluir; si no lo es, la superintendencia no lo alcanza, y nada del Poder Judicial lo hace. Q.E.D."
+ },
+ "V.P7": {
+  "statement": "Dentro de diez días desde la notificación, el Ministro de Energía puede, por resolución fundada sujeta a toma de razón, declarar inaplicable un dictamen que se refiera a materias ajenas a las del artículo 208°.",
+  "proof": "La competencia del Panel se limita a las materias del artículo 208° (V.A1), y su dictamen obliga sin recurso (V.P4). El acto que excede la competencia conferida es nulo (CPR:I.P7), y la toma de razón de la Contraloría (CPR:IV.D5) controla la resolución del Ministro. Pero el Ministro es colaborador del Presidente (CPR:III.D2), y el Presidente no puede revisar resoluciones judiciales ni hacer revivir procesos fenecidos (CPR:IV.P1). Si el dictamen es jurisdiccional, un veto del Ejecutivo sobre él revisa una resolución judicial; si es administrativo, el veto es un control de competencia. Q.E.D.",
+  "scholium": "IV.P1 está a su vez marcado como en tensión dentro de la Constitución (art. 76 frente a las funciones del Senado del art. 53). La potestad del Ministro se limita a la competencia («materias ajenas»), no al fondo."
+ },
+ "V.P8": {
+  "statement": "Parte del procedimiento del Panel queda entregada al reglamento: el plazo de treinta días cede ante otro que fije la «normativa legal o reglamentaria», el secretario tiene «las demás que señale el reglamento», y un decreto supremo del Ministerio de Energía desarrolla los procedimientos necesarios para ejecutar el Título.",
+  "proof": "Las garantías del procedimiento son las de V.P2. La Constitución entrega al legislador las garantías de un procedimiento racional y justo (CPR:II.D3), y el procedimiento es materia de ley (CPR:III.D4); la potestad del Presidente de dictar reglamentos de ejecución (CPR:III.P4) cubre el detalle, no las garantías mismas. El plazo de treinta días es un plazo para el órgano más que una garantía de las partes, y la ley ya limita el examen de admisibilidad del secretario «exclusivamente» a los plazos y las materias; de modo que un reglamento que cambie el plazo alcanza una garantía sólo si el Panel es jurisdiccional, caso en que el procedimiento ante él corresponde al legislador. Q.E.D."
+ },
+ "V.P9": {
+  "statement": "El Panel se financia con un presupuesto anual aprobado previamente por la Subsecretaría de Energía y pagado mediante el cargo por servicio público del artículo 212°-13, que soportan todos los usuarios finales; los honorarios de los integrantes son fijados por la ley en 320 UTM mensuales y los del secretario en 120 UTM, y el procedimiento de recaudación lo fija el reglamento.",
+  "proof": "El Panel (V.D1) no se paga con rentas generales sino con un cargo en la cuenta de cada usuario final afecto a su presupuesto. Las cargas públicas deben repartirse con igualdad y los tributos no pueden afectarse a un destino determinado (CPR:II.P21). Si el cargo es el precio de un servicio, la regla no se aplica; si es una exacción obligatoria para financiar una función pública, es un tributo con destino fijo. Q.E.D.",
+  "scholium": "Que el presupuesto requiera la aprobación previa de la Subsecretaría, órgano del Ejecutivo cuyos actos el Panel revisa, es un cauce de dependencia que la ley no permite en lo demás."
+ },
+ "V.P10": {
+  "statement": "El Panel es la manera en que la ley pone término a las controversias regulatorias sin los tribunales ordinarios: un órgano permanente, experto e independiente, creado por ley, cuyo dictamen fundado y público obliga a las partes sin recurso, mientras los instrumentos generales sobre los que se pronuncia conservan su alcance general.",
+  "proof": "El Panel es permanente e independiente (V.P1), decide tras un procedimiento público y contradictorio (V.P2), su dictamen obliga a las partes (V.P4), y no responde ni al Poder Judicial ni a la Administración (V.P6). Q.E.D."
+ },
+ "V.A5": {
+  "statement": "El que maliciosamente realice un acto que interrumpa el servicio eléctrico, no contemplado en los artículos 443 o 447 bis del Código Penal, será castigado con reclusión menor en su grado mínimo.",
+  "proof": null,
+  "scholium": "La nota al margen de la ley 21.833 (art. 1 N° 8 c)) junto al epígrafe del Título VII corresponde a las modificaciones del art. 212°-14, el artículo del FET que lo precede, que lleva también las letras a) y b) del N° 8; no anota el epígrafe. El texto del art. 213 está anotado a la ley 20.273 (2008)."
+ },
+ "V.P11": {
+  "statement": "La pena aumenta con el resultado: reclusión menor en su grado medio si hay daños materiales o lesiones leves o menos graves, en su grado máximo por las lesiones graves del número 2° del artículo 397 del Código Penal, y reclusión mayor en su grado mínimo por las lesiones del número 1° de ese artículo o la muerte de una persona.",
+  "proof": "El delito base es la interrupción maliciosa (V.A5); la ley agrega penas mayores según los resultados que la interrupción cause. Ninguna ley puede presumir de derecho la responsabilidad penal (CPR:II.P5). Si la agravación exige al menos culpa respecto del resultado, es un delito calificado; si se aplica a cualquier resultado causalmente vinculado al acto, la responsabilidad por la muerte se presume a partir de la malicia contra el servicio. Q.E.D."
+ },
+ "V.P12": {
+  "statement": "El delito no se aplica a las suspensiones de suministro efectuadas por agentes de las empresas distribuidoras que excedan el máximo permitido por la ley y los reglamentos, las que se sancionan administrativamente; tampoco si el hecho constituye otro delito con pena mayor.",
+  "proof": "El delito castiga una interrupción maliciosa (V.A5). Una suspensión excesiva por un agente de la distribuidora también es una interrupción, pero la ley la saca del derecho penal y la deja a las multas administrativas. Ni la ley ni autoridad alguna pueden establecer diferencias arbitrarias (CPR:II.P3). La diferencia es razonable si descansa en que el agente actúa bajo una facultad legal de suspender que solo excedió; no lo es si el agente obra con la misma malicia. Q.E.D."
+ },
+ "V.P13": {
+  "statement": "El autor de los hechos que produjeron el accidente debe reparar los daños del concesionario y de terceros; pero la reposición del suministro y los materiales para ella son siempre de cargo del concesionario, que solo puede repetir contra el autor; durante la interrupción no se devengan contra los usuarios los cargos fijos ni el arriendo o mantención del medidor, y lo cobrado por ellos debe restituirse.",
+  "proof": "Solo la ley puede imponer a la propiedad las obligaciones que derivan de su función social (CPR:II.P25), que comprenden lo que exige la utilidad pública (CPR:II.D2). El concesionario de un servicio público debe reponerlo, quienquiera haya causado la falla; la ley le impone esa carga y conserva su acción contra el autor, de modo que regula la propiedad sin privar de ella. Q.E.D."
+ },
+ "V.P14": {
+  "statement": "El que sustrajere energía eléctrica, directa o indirectamente, mediante conexiones clandestinas o fraudulentas incurre en las penas del artículo 446° del Código Penal, y en caso de reiteración se procede conforme al artículo 451°.",
+  "proof": "La energía es un bien, corporal o no, sobre el cual se protege el dominio (CPR:II.D4). La ley describe la conducta (sustraerla mediante conexiones clandestinas o fraudulentas) y toma la pena del hurto de una ley anterior; es lo que exigen la legalidad y la tipicidad penal (CPR:II.P5). Q.E.D."
+ },
+ "V.P15": {
+  "statement": "Toda infracción de las disposiciones de esta ley que no tenga expresamente señalada una sanción se castiga con multa aplicada por la Superintendencia conforme al artículo 16 A de la ley 18.410.",
+  "proof": "Una cláusula residual sanciona cualquier infracción de cualquier disposición de la ley. La legalidad penal exige que la conducta esté expresamente descrita (CPR:II.P5); la pregunta es si esa garantía alcanza, y cuánto, a las sanciones administrativas. Y la multa la impone la Superintendencia, no un tribunal establecido por la ley (CPR:IV.A1); vale como sanción administrativa sujeta a revisión judicial, no como jurisdicción. Q.E.D.",
+  "scholium": "Todas las líneas del art. 216 llevan una nota marginal en lgse.txt, por lo que la cita es forzosamente breve. La tesis de que las garantías del art. 19 N° 3 se aplican a las sanciones administrativas «con matices» es la posición habitual del Tribunal Constitucional (conocimiento general, no verificado contra una fuente)."
+ },
+ "V.P16": {
+  "statement": "Los propietarios de toda clase de instalaciones eléctricas deben cumplir las normas técnicas y reglamentos dictados en virtud de esta ley, y la Superintendencia puede sancionar el incumplimiento con multas y/o desconexión de las instalaciones, conforme a lo que establezcan los reglamentos.",
+  "proof": "La cláusula residual ya da a la Superintendencia la potestad de multar (V.P15). Aquí la conducta sancionada la definen normas técnicas y reglamentos, y la sanción misma, incluida la desconexión, se aplica «conforme a lo que establezcan los reglamentos». La conducta sancionada debe estar expresamente descrita en la ley (CPR:II.P5), y las bases esenciales de un ordenamiento jurídico son materia de ley (CPR:III.D4). Q.E.D."
+ },
+ "V.A6": {
+  "statement": "Se derogan todas las disposiciones legales que tratan sobre las materias de esta ley, y todas las disposiciones reglamentarias que le sean contrarias o incompatibles.",
+  "proof": null,
+  "scholium": "La cláusula proviene del DFL 1 de 1982 (Minería). En un texto refundido (DFL 4/20.018 de 2006) reproduce la derogación, no la dispone de nuevo."
+ },
+ "V.P17": {
+  "statement": "Se deroga la facultad de las empresas en que el Estado posee más del cincuenta por ciento de las acciones para aplicar una sobretasa del cincuenta por ciento sobre el interés corriente; cualquier empresa eléctrica puede aplicar el interés corriente en caso de mora.",
+  "proof": "La actividad empresarial del Estado se somete a la legislación común aplicable a los particulares (CPR:II.P22.C1), y el Estado no puede otorgar beneficios arbitrarios en materia económica (CPR:II.P23). Una sobretasa abierta solo a las empresas de mayoría estatal era un privilegio así; la ley la deroga y da a todas las empresas la misma regla sobre la mora. Q.E.D."
+ },
+ "V.P18": {
+  "statement": "En caso de guerra externa o calamidad pública, el Gobierno puede tomar a su cargo el uso de los servicios eléctricos, abonando al concesionario una compensación basada en el término medio de sus utilidades de los últimos tres años, o fijada por peritos si no tiene esa historia; los afectados conservan su derecho de recurrir a la justicia ordinaria, que regulará la indemnización que proceda.",
+  "proof": "La guerra externa y la calamidad pública son las situaciones de los estados de asamblea y de catástrofe (CPR:III.D6), y los derechos solo pueden afectarse bajo un estado de excepción declarado (CPR:III.P10); bajo él se permiten requisiciones, que dan lugar a indemnización, con recurso a los tribunales (CPR:III.P14). Fuera de él, tomar el uso de una concesión priva al dueño de un atributo esencial del dominio, lo que solo permite una ley expropiatoria con pago previo en dinero (CPR:II.P25). El artículo nombra los hechos, no la declaración. Q.E.D.",
+  "scholium": "La norma proviene del DFL 1 de 1982 y es anterior a los actuales arts. 39–45 (reformados en 1989 y 2005)."
+ },
+ "V.P19": {
+  "statement": "Los concesionarios pueden abrir pavimentos de las vías públicas conforme a la reglamentación municipal para ejecutar los trabajos de sus concesiones; el trazado de líneas aéreas por bienes nacionales de uso público debe evitar en lo posible la corta o poda de árboles y, si no hay alternativa, el propietario de la línea debe avisar con diez días de anticipación a Vialidad o a la Municipalidad y a los propietarios afectados, pactándose las indemnizaciones que correspondan según los reglamentos.",
+  "proof": "El Estado debe tutelar la preservación de la naturaleza (CPR:II.P9), por lo que la ley prefiere un trazado que respete los árboles. Si la corta es inevitable, se avisa e indemniza a los propietarios afectados (CPR:II.P25). Q.E.D.",
+  "scholium": "El art. 219 (instalaciones de ferrocarriles eléctricos sujetas a esta ley y a la Superintendencia) es técnico y no se modela por separado."
+ },
+ "V.P20": {
+  "statement": "Las nuevas instalaciones deben comunicarse a la Superintendencia antes de energizarse, y solo pueden ejecutar instalaciones eléctricas y firmar sus planos quienes posean licencia de instalador eléctrico o título en las profesiones que determinen los reglamentos.",
+  "proof": "La libertad de trabajo admite distinciones fundadas en la capacidad o idoneidad (CPR:II.P17), y una licencia para trabajos eléctricos lo es. Pero qué profesiones habilitan queda entregado a los reglamentos, mientras que los requisitos de una profesión son materia de ley (CPR:III.D4). Q.E.D.",
+  "scholium": "El art. 19 N° 16, inciso cuarto («La ley determinará las profesiones que requieren grado o título universitario»), es la norma en juego, pero no está modelado en el catálogo."
+ },
+ "V.A7": {
+  "statement": "Las solicitudes de concesión pendientes al 13 de septiembre de 1982 siguen rigiéndose hasta su otorgamiento por el DFL 4 de 1959, pero los derechos y obligaciones que la concesión origine se rigen por la nueva ley.",
+  "proof": null,
+  "scholium": "El artículo 29° transitorio (de la ley 20.018, 2005) remite a la «letra b) del artículo 225° del decreto con fuerza de ley N° 1, de 1982», citando expresamente la numeración propia del DFL 1/1982, no la del refundido. Está agotado: regía la elección de los directores de las direcciones de los CDEC, y los CDEC fueron reemplazados por el Coordinador."
+ },
+ "V.P21": {
+  "statement": "Por tanto, quien tenía una concesión en trámite en 1982 no adquiere derecho a los términos de la ley antigua: el procedimiento es el antiguo, el contenido del derecho el nuevo.",
+  "proof": "La ley antigua rige el procedimiento y la nueva los derechos que el otorgamiento crea (V.A7). La propiedad se extiende a los bienes incorporales, incluidos los derechos (CPR:II.D4), y solo una ley expropiatoria puede privar de ellos (CPR:II.P25). Pero una solicitud en trámite no es aún un derecho; la concesión nace al otorgarse, ya bajo la nueva ley, de modo que nada adquirido se quita. Q.E.D."
+ },
+ "V.P22": {
+  "statement": "Se respetan los contratos celebrados bajo el régimen anterior: por veinte años, las centrales instaladas antes de 1990 en las Regiones I y II venden a las distribuidoras de esas regiones a los precios pactados en contratos que resultaron de una licitación pública; y los contratos de suministro entre generadoras y distribuidoras suscritos antes del 19 de mayo de 2005 siguen considerándose, junto con los nuevos contratos licitados, en el precio promedio que se traspasa a los clientes regulados.",
+  "proof": "Los derechos emanados de un contrato son bienes incorporales sobre los que hay propiedad (CPR:II.D4), y nadie puede ser privado de ellos sino por ley expropiatoria (CPR:II.P25). Por eso los nuevos regímenes de precios toman los contratos existentes como están e incorporan sus precios al precio regulado, en vez de dejarlos sin efecto. Q.E.D."
+ },
+ "V.P23": {
+  "statement": "La transición de 1982 reconoció lo existente: la zona de concesión mínima de una distribuidora comprendía toda instalación en operación, en construcción o con concesión otorgada o en trámite, aun las que tenía sin concesión; tuvo un año para regularizarlas; y las empresas de sistemas inferiores a 1.500 kilowatts pudieron optar entre concesión de servicio público y permisos municipales por hasta treinta años, sin regulación de precios, entendiéndose optada la concesión en silencio.",
+  "proof": "Solo la ley puede establecer el modo de adquirir la propiedad y sus limitaciones (CPR:II.P25). Los artículos transitorios usan esa potestad para convertir instalaciones existentes en derechos de concesión en lugar de quitarlas, y dan a los sistemas pequeños la elección de régimen. Q.E.D.",
+  "scholium": "El artículo 6° transitorio encargó a la Superintendencia fijar en un año el VNR inicial de las instalaciones de distribución."
+ },
+ "V.P24": {
+  "statement": "Mientras no se fijaran las primeras tarifas conforme a la nueva ley (las primeras fórmulas en octubre de 1984), las tarifas máximas fueron las vigentes al 13 de septiembre de 1982, con los reajustes del Ministerio de Economía, y el Ministerio fijó fórmulas provisorias con informe de la Comisión.",
+  "proof": "El régimen de las distribuidoras quedó resuelto (V.P23), pero aún no existían tarifas bajo él; la ley mantiene las antiguas, reajustadas por decreto, hasta que el nuevo procedimiento las entregue. Ejecutar la ley en el intervalo es tarea de la potestad reglamentaria (CPR:III.P4). Q.E.D."
+ },
+ "V.P25": {
+  "statement": "Los reglamentos y normas técnicas vigentes a la promulgación del DFL 1 de 1982 conservan su vigencia, en tanto no sean contrarios a él, mientras no se dicte la nueva reglamentación.",
+  "proof": "Los órganos del Estado actúan conforme a la Constitución y a las normas dictadas conforme a ella (CPR:I.P6), y los reglamentos ejecutan las leyes (CPR:III.P4). Un reglamento sobrevive a un cambio de ley solo si sigue ejecutando la nueva, que es lo que asegura la condición «no contrarios». Q.E.D."
+ },
+ "V.P26": {
+  "statement": "Los suministros que pasaron de precio fijado a precio libre mantuvieron por un año precios no superiores a los fijados para usuarios de hasta 2.000 kilowatts; y mientras no se coordinó la operación de los sistemas, las transferencias entre generadoras se rigieron por las resoluciones 15 y 16 de 1980 del Ministerio de Economía.",
+  "proof": "La actividad económica es libre, respetando las normas legales que la regulan (CPR:II.P22). Un tope de un año mientras los clientes pasan de precios regulados a libres, y una regla provisoria para las transferencias, son regulación legal de un mercado que se abre, limitada en el tiempo. Q.E.D."
+ },
+ "V.P27": {
+  "statement": "Para efectos de la letra o) del artículo 225°, y mientras la Superintendencia no emita una nueva norma, se entiende por alta tensión de distribución cualquier voltaje superior a 400 volts e inferior o igual a 23.000 volts.",
+  "proof": "El umbral decide qué instalaciones quedan en qué régimen de la ley, de modo que es parte de sus bases (CPR:III.D4). La potestad reglamentaria corresponde al Presidente (CPR:III.P4); aquí un umbral legal puede ser desplazado por una norma de la Superintendencia. Q.E.D."
+ },
+ "V.P28": {
+  "statement": "La transición de 2004 (ley 19.940) enumeró las líneas y subestaciones que formaban el sistema troncal y su área de influencia común para la primera fijación, independientemente de su propiedad; fijó plazos para las primeras fijaciones troncal, de subtransmisión y de sistemas medianos, manteniendo entretanto las reglas antiguas; y, mientras faltara el reglamento, exigió que los plazos se contuvieran previamente en una resolución exenta de la Comisión.",
+  "proof": "Ejecutar una ley mediante normas generales es la potestad reglamentaria del Presidente (CPR:III.P4). Faltando el reglamento, la ley permitió que una resolución exenta de la Comisión, órgano subordinado al Presidente y sin toma de razón, supliera los plazos de un proceso tarifario. Q.E.D.",
+  "scholium": "Las listas troncales del artículo 14° transitorio (49 tramos en el SIC y el SING) son técnicas y no se modelan. El artículo 21° transitorio difirió en dos años la opción de precio libre del art. 147 d)."
+ },
+ "V.P29": {
+  "statement": "El nuevo régimen de peajes troncales rigió desde el 13 de marzo de 2004, con pagos provisorios conforme a las normas antiguas; el primer estudio troncal fijó luego valores de inversión también para el período transcurrido, valorizando las servidumbres de las instalaciones existentes según la cifra de los informes del CDEC vigentes al 6 de mayo de 2002, y los CDEC reliquidaron sobre esa base los pagos pasados.",
+  "proof": "La propiedad solo puede limitarse por ley y no puede privarse de ella sin expropiación (CPR:II.P25), y una ley que regula un derecho no puede afectarlo en su esencia (CPR:II.P29). Aquí la ley recalcula, después de los hechos, lo que los transmisores percibieron desde marzo de 2004, y congela el valor de las servidumbres de sus líneas existentes en una cifra de 2002. Los pagos se declararon provisorios y sujetos a reliquidación desde el inicio, lo que apoya leerlo como un precio regulado y no como una privación; pero la remuneración del período anterior al estudio quedó fijada por una regla posterior. Q.E.D.",
+  "scholium": "El artículo 16° transitorio también graduó el cargo único del art. 102 a) (consumos hasta 45 MW por cuatro años, luego 30 MW)."
+ },
+ "V.P30": {
+  "statement": "Un decreto ministerial dictado «por orden del Presidente» determinó las ampliaciones troncales que requerían construcción inmediata: las líneas nuevas se licitaron, y las ampliaciones de instalaciones existentes fueron de construcción obligatoria para sus propietarios, que debieron licitar las obras; se remuneraron con un V.I. referencial hasta que el Ministro fijó el definitivo, con reliquidación.",
+  "proof": "La función social de la propiedad comprende lo que exigen los intereses generales y la utilidad pública (CPR:II.D2), y la ley puede imponer obligaciones por esa causa (CPR:II.P25); la seguridad del suministro lo es. Pero la actividad económica es libre dentro de las leyes que la regulan (CPR:II.P22), y una obligación de invertir, a un valor que el Ministro fija después, es más que un límite al uso. Q.E.D."
+ },
+ "V.P31": {
+  "statement": "Hasta 2010, los clientes no regulados cuyos retiros correspondieran a contratos suscritos con generadoras antes del 6 de mayo de 2002 pagaron peajes según las normas vigentes al suscribirlos; los peajes así exceptuados se financiaron por todos los generadores del sistema, a prorrata de sus inyecciones.",
+  "proof": "Respetar los términos de contratos ya suscritos protege los derechos de los clientes que emanan de ellos (CPR:II.P25). Pero el costo se traslada a todos los generadores, incluidos los que no fueron parte de esos contratos, y los gravámenes especiales a un sector solo se permiten por ley y sin discriminación arbitraria (CPR:II.P23), así como las cargas públicas deben repartirse con igualdad (CPR:II.P21). Q.E.D."
+ },
+ "V.P32": {
+  "statement": "La transición de 2005 (ley 20.018) entregó las condiciones de las licitaciones de suministro del primer año a una resolución exenta de la Comisión; entre 2005 y 2008 pagó a las generadoras el precio de nudo corregido por la diferencia con el costo marginal, absorbida por todos los consumidores regulados dentro de ±20% y fijada por resolución exenta, plazo que el Ministerio pudo prorrogar una vez hasta por un año; y ordenó reajustar por decreto los precios de nudo a la banda de precios de mercado.",
+  "proof": "Un cargo a todos los consumidores regulados es una carga que debe fijarse y repartirse por ley (CPR:II.P21); sus términos básicos son materia de ley (CPR:III.D4), y la potestad reglamentaria ejecuta la ley pero no la prorroga (CPR:III.P4). Aquí los procedimientos quedaron entregados a resoluciones exentas de la Comisión, y el plazo legal pudo prorrogarlo el Ministerio. Q.E.D."
+ },
+ "V.P33": {
+  "statement": "Lo dispuesto en el inciso quinto del artículo 193, agregado en 2023 por la ley 21.647, se aplica al proceso de fijación de fórmulas tarifarias de distribución del cuadrienio noviembre 2024 – noviembre 2028.",
+  "proof": "Como con las concesiones (V.A7), la ley aplica un contenido nuevo a un proceso en curso: una norma dictada en diciembre de 2023 rige una fijación tarifaria para un período que comienza en 2024. Un concesionario no tiene propiedad sobre una tarifa aún no fijada (CPR:II.P25), pero el proceso había comenzado bajo la regla anterior. Q.E.D.",
+  "scholium": "La frase en cuestión (IV.D4, Parte IV) dispone que los 'derechos que haya concedido el Estado a título gratuito', excluidos del VNR, no consideran las instalaciones de electrificación rural construidas por las distribuidoras y financiadas a través del Fondo Nacional de Desarrollo Regional (FNDR). Los estudios tarifarios de distribución comienzan bastante antes del período que tarifican, de modo que el proceso 2024–2028 probablemente estaba en curso al publicarse la ley 21.647 (conocimiento general, no verificado contra una fuente)."
+ },
+ "V.P34": {
+  "statement": "A lo largo de sus transiciones (1982, 2004, 2005, 2023) la ley aplica de inmediato el nuevo régimen a lo pendiente, sean procedimientos o tarifas, mientras conserva los contratos ya celebrados y las instalaciones ya en servicio; los pagos del intervalo son provisorios hasta su reliquidación.",
+  "proof": "Las solicitudes de concesión pendientes reciben el nuevo contenido (V.P21), y también los procesos tarifarios pendientes (V.P33); los contratos celebrados conservan sus precios (V.P22); los pagos provisorios se recalculan conforme a las nuevas reglas (V.P29). Q.E.D."
+ }
+}

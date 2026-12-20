@@ -1,0 +1,286 @@
+{
+ "III.A4": {
+  "verdict": "compatible",
+  "note": "The tender principles apply Art. 19 No. 22 (no arbitrary discrimination) and Art. 8 (publicity) to the award of transmission works.",
+  "note_es": "Los principios de la licitación aplican el art. 19 N° 22 (no discriminación arbitraria) y el art. 8 (publicidad) a la adjudicación de obras de transmisión.",
+  "against": [
+   "CPR:II.P23",
+   "CPR:I.P8"
+  ]
+ },
+ "III.P2": {
+  "verdict": "tension",
+  "note": "Reading 1: a legal limitation of transmission property derived from its social function, imposed by law as Art. 19 No. 24 allows. Reading 2: forcing the owner to invest in extensions and reinforcements for a third party reaches the essential content of property and of free enterprise (Art. 19 No. 26). The cost is not wholly unallocated: Art. 79 inc. 4 has the Coordinador set connection payments from tariffs the Ministry fixes; what the law leaves open is whether those payments must cover the owner's extensions and reinforcements.",
+  "note_es": "Lectura 1: una limitación legal de la propiedad de la transmisión derivada de su función social, impuesta por ley como permite el art. 19 N° 24. Lectura 2: obligar al dueño a invertir en ampliaciones y refuerzos para un tercero alcanza el contenido esencial de la propiedad y de la libertad económica (art. 19 N° 26). El costo no queda del todo sin asignar: el art. 79 inc. 4 encarga al Coordinador fijar los pagos por conexión a partir de tarifas que fija el Ministerio; lo que la ley deja abierto es si esos pagos deben cubrir las ampliaciones y refuerzos del dueño.",
+  "against": [
+   "CPR:II.P25",
+   "CPR:II.P22",
+   "CPR:II.P29"
+  ]
+ },
+ "III.P3": {
+  "verdict": "compatible",
+  "note": "The connection procedure gives both parties a hearing, a reasoned decision and a review, as Art. 19 No. 3 requires.",
+  "note_es": "El procedimiento de conexión da a ambas partes audiencia, decisión fundada y revisión, como exige el art. 19 N° 3.",
+  "against": [
+   "CPR:II.P4"
+  ]
+ },
+ "III.P4": {
+  "verdict": "compatible",
+  "note": "Opening only spare capacity, at the applicant's cost and preserving the owner's contracts and projects, is a social-function limitation set by law (Art. 19 No. 24).",
+  "note_es": "Abrir sólo la capacidad disponible, a costa del solicitante y resguardando los contratos y proyectos del dueño, es una limitación de función social fijada por ley (art. 19 N° 24).",
+  "against": [
+   "CPR:II.D2",
+   "CPR:II.P25"
+  ]
+ },
+ "III.P5": {
+  "verdict": "formal",
+  "note": "The law subjects export and import to a permit and itself frames the suspension ground (a threat to systemic security) and the caducity grounds (breach of the authorization's conditions or a relevant change of circumstances). Art. 19 No. 21 requires economic activity to be regulated by 'normas legales'; the reserva-legal question lies in letting each supreme decree 'definir los aspectos regulatorios aplicables a la energía destinada al intercambio', and in the open-ended 'cambio relevante en las circunstancias'.",
+  "note_es": "La ley sujeta la exportación e importación a un permiso y ella misma enmarca la causal de suspensión (amenaza a la seguridad sistémica) y las de caducidad (incumplimiento de las condiciones de la autorización o un cambio relevante de circunstancias). El art. 19 N° 21 exige que la actividad económica sea regulada por 'normas legales'; la cuestión de reserva legal está en dejar a cada decreto supremo 'definir los aspectos regulatorios aplicables a la energía destinada al intercambio', y en la cláusula abierta 'cambio relevante en las circunstancias'.",
+  "against": [
+   "CPR:II.P22",
+   "CPR:III.P23",
+   "CPR:III.P4"
+  ]
+ },
+ "III.P6": {
+  "verdict": "compatible",
+  "note": "Taking regional plans and citizen participation into account applies Art. 3 (regionalization) and Art. 1 (common good, participation).",
+  "note_es": "Considerar los planes regionales y la participación ciudadana aplica el art. 3 (regionalización) y el art. 1 (bien común, participación).",
+  "against": [
+   "CPR:I.P11",
+   "CPR:I.P1"
+  ]
+ },
+ "III.P7": {
+  "verdict": "compatible",
+  "note": "Identifying poles is indicative planning that obliges no generator, and the strategic environmental assessment serves Art. 19 No. 8.",
+  "note_es": "Identificar polos es planificación indicativa que no obliga a ningún generador, y la evaluación ambiental estratégica sirve al art. 19 N° 8.",
+  "against": [
+   "CPR:II.P22",
+   "CPR:II.P9"
+  ]
+ },
+ "III.P8": {
+  "verdict": "compatible",
+  "note": "The State plans the network for the common good, while building and owning stay with private firms awarded by tender, so no State business activity arises (Art. 19 No. 21).",
+  "note_es": "El Estado planifica la red para el bien común, mientras que construirla y ser dueño de ella queda en empresas privadas adjudicatarias, de modo que no surge actividad empresarial del Estado (art. 19 N° 21).",
+  "against": [
+   "CPR:I.P1",
+   "CPR:II.P22",
+   "CPR:II.P22.C1"
+  ]
+ },
+ "III.P9": {
+  "verdict": "tension",
+  "note": "Reading 1: the law regulates the use of dedicated assets and requires costs and damage to be considered. Reading 2: moving a private dedicated asset by decree into a regulated segment replaces its contractual income and its exclusive use, which may deprive the owner of an essential attribute without expropriation.",
+  "note_es": "Lectura 1: la ley regula el uso de los bienes dedicados y exige considerar costos y daños. Lectura 2: trasladar por decreto un bien dedicado privado a un segmento regulado sustituye su ingreso contractual y su uso exclusivo, lo que puede privar al dueño de un atributo esencial sin expropiación.",
+  "against": [
+   "CPR:II.P25",
+   "CPR:II.P29"
+  ]
+ },
+ "III.P11": {
+  "verdict": "compatible",
+  "note": "Publication, reasoned answers and a non-discriminatory register apply Art. 8, Art. 19 No. 3 and Art. 19 No. 2.",
+  "note_es": "La publicación, las respuestas fundadas y un registro no discriminatorio aplican el art. 8, el art. 19 N° 3 y el art. 19 N° 2.",
+  "against": [
+   "CPR:I.P8",
+   "CPR:II.P4",
+   "CPR:II.P3"
+  ]
+ },
+ "III.P12": {
+  "verdict": "tension",
+  "note": "Reading 1: the Expert Panel settles technical discrepancies inside an administrative procedure, and the courts remain open (Arts. 38 and 20). Reading 2: a binding resolution of disputes between regulated parties and the regulator is jurisdiction, which Art. 76 reserves to the courts. The answer depends on the Panel's regime (Part V).",
+  "note_es": "Lectura 1: el Panel de Expertos resuelve discrepancias técnicas dentro de un procedimiento administrativo, y los tribunales siguen abiertos (arts. 38 y 20). Lectura 2: la resolución vinculante de controversias entre regulados y regulador es jurisdicción, que el art. 76 reserva a los tribunales. La respuesta depende del régimen del Panel (Parte V).",
+  "against": [
+   "CPR:IV.A1",
+   "CPR:III.P9",
+   "CPR:II.P30"
+  ]
+ },
+ "III.P13": {
+  "verdict": "compatible",
+  "note": "The law itself fixes the ground, procedure and cap for urgent works, so the exempt decree only executes it (Arts. 32 No. 6 and 7).",
+  "note_es": "La ley misma fija la causal, el procedimiento y el límite de las obras urgentes, de modo que el decreto exento sólo la ejecuta (arts. 32 N° 6 y 7).",
+  "against": [
+   "CPR:III.P4",
+   "CPR:I.P7"
+  ]
+ },
+ "III.P14": {
+  "verdict": "compatible",
+  "note": "The expansion decree is signed by the Minister (Art. 35) and the law may exempt it from toma de razón (Art. 99).",
+  "note_es": "El decreto de expansión lleva la firma del Ministro (art. 35) y la ley puede eximirlo de toma de razón (art. 99).",
+  "against": [
+   "CPR:III.P6",
+   "CPR:IV.D5"
+  ]
+ },
+ "III.P15": {
+  "verdict": "compatible",
+  "note": "Indigenous consultation under ILO Convention 169 and strategic environmental assessment apply Art. 5 inc. 2 and Art. 19 No. 8.",
+  "note_es": "La consulta indígena del Convenio 169 de la OIT y la evaluación ambiental estratégica aplican el inciso segundo del art. 5 y el art. 19 N° 8.",
+  "against": [
+   "CPR:I.P5",
+   "CPR:II.P9"
+  ]
+ },
+ "III.P16": {
+  "verdict": "compatible",
+  "note": "Temporary entry for a public-utility study is a limitation, not a deprivation, and force requires a judicial order after notice (Art. 67).",
+  "note_es": "El ingreso temporal para un estudio de utilidad pública es una limitación, no una privación, y la fuerza requiere orden judicial previa notificación (art. 67).",
+  "against": [
+   "CPR:II.P25",
+   "CPR:II.D2",
+   "CPR:II.P4"
+  ]
+ },
+ "III.P17": {
+  "verdict": "tension",
+  "note": "Reading 1: announcing a future servitude takes nothing and lapses in five years. Reading 2: a declared, uncompensated burden on land for up to seven years, notified only by publication, restricts the owner's power to dispose of and use the land, raising proportionality and due-process questions (Art. 19 Nos. 3, 24 and 26).",
+  "note_es": "Lectura 1: anunciar una servidumbre futura no priva de nada y caduca en cinco años. Lectura 2: un gravamen declarado y no indemnizado sobre un predio durante hasta siete años, notificado sólo por publicación, restringe la facultad del dueño de disponer y usar, lo que plantea cuestiones de proporcionalidad y de debido proceso (art. 19 N°s 3, 24 y 26).",
+  "against": [
+   "CPR:II.P25",
+   "CPR:II.P4",
+   "CPR:II.P29"
+  ]
+ },
+ "III.P19": {
+  "verdict": "formal",
+  "note": "A reserved act needs a qualified-quorum law on an Art. 8 ground. The ground (proper performance of the Comisión's function) is plausible, but whether Law 21.721 approved this clause with an absolute majority of members in office must be checked in the historia de la ley.",
+  "note_es": "Un acto reservado requiere ley de quórum calificado y una causal del art. 8. La causal (debido cumplimiento de las funciones de la Comisión) es plausible, pero si la Ley 21.721 aprobó esta norma con la mayoría absoluta de los miembros en ejercicio debe verificarse en la historia de la ley.",
+  "against": [
+   "CPR:I.P8",
+   "CPR:III.P24"
+  ]
+ },
+ "III.P20": {
+  "verdict": "tension",
+  "note": "Reading 1: the law regulates transmission as a regulated activity and remunerates the extension through the V.A.T.T. Reading 2: an imposed duty to invest in one's own asset, with a contractor and price set by others and liability for that contractor's default, burdens free enterprise and property beyond what regulation requires.",
+  "note_es": "Lectura 1: la ley regula la transmisión como actividad regulada y remunera la ampliación mediante el V.A.T.T. Lectura 2: un deber impuesto de invertir en el propio bien, con contratista y precio fijados por otros y responsabilidad por el incumplimiento de ese contratista, grava la libertad económica y la propiedad más allá de lo que la regulación requiere.",
+  "against": [
+   "CPR:II.P22",
+   "CPR:II.P25"
+  ]
+ },
+ "III.P21": {
+  "verdict": "compatible",
+  "note": "Award on a single objective variable excludes arbitrary discrimination (Art. 19 No. 22), and the rights it creates are protected as incorporeal property (Art. 19 No. 24).",
+  "note_es": "La adjudicación según una sola variable objetiva excluye la discriminación arbitraria (art. 19 N° 22), y los derechos que crea están protegidos como propiedad incorporal (art. 19 N° 24).",
+  "against": [
+   "CPR:II.P23",
+   "CPR:II.D4"
+  ]
+ },
+ "III.P21.C1": {
+  "verdict": "compatible",
+  "note": "Allowing the rights to be pledged and transferred, with the acquirer meeting the legal requirements, applies Art. 19 No. 23.",
+  "note_es": "Permitir que los derechos se prenden y transfieran, cumpliendo el adquirente los requisitos legales, aplica el art. 19 N° 23.",
+  "against": [
+   "CPR:II.P24"
+  ]
+ },
+ "III.P22": {
+  "verdict": "tension",
+  "note": "Reading 1: the electric servitude is a legal limitation from the social function of property, compensated under Arts. 62 ff. and with possession conditioned on payment (Art. 67). Reading 2: it deprives the owner of an essential attribute of ownership and so is a partial expropriation, which Art. 19 No. 24 allows only with indemnity paid before the taking, while here the servitude is constituted by the decree itself.",
+  "note_es": "Lectura 1: la servidumbre eléctrica es una limitación legal derivada de la función social de la propiedad, indemnizada conforme a los arts. 62 y siguientes y con la posesión condicionada al pago (art. 67). Lectura 2: priva al dueño de un atributo esencial del dominio y es por tanto una expropiación parcial, que el art. 19 N° 24 sólo admite con indemnización pagada antes de la toma de posesión, mientras que aquí la servidumbre se constituye por el decreto mismo.",
+  "against": [
+   "CPR:II.P25",
+   "CPR:II.D2",
+   "CPR:II.P29"
+  ]
+ },
+ "III.P23": {
+  "verdict": "compatible",
+  "note": "Interconnections follow the President's conduct of foreign relations (Art. 32 No. 15), and charging exporters their share avoids an arbitrary subsidy (Art. 19 No. 22).",
+  "note_es": "Las interconexiones siguen la conducción de las relaciones exteriores por el Presidente (art. 32 N° 15), y cobrar a los exportadores su proporción evita un subsidio arbitrario (art. 19 N° 22).",
+  "against": [
+   "CPR:III.P7",
+   "CPR:II.P23"
+  ]
+ },
+ "III.P24": {
+  "verdict": "tension",
+  "note": "Reading 1: the classification only applies the segment definitions the law sets. Reading 2: an exempt resolution that changes the legal regime of a private asset, and may order its disconnection, regulates the use of property by an act below law (Arts. 19 No. 24 and 63).",
+  "note_es": "Lectura 1: la calificación sólo aplica las definiciones de segmentos fijadas por la ley. Lectura 2: una resolución exenta que cambia el régimen jurídico de un bien privado, y puede ordenar su desconexión, regula el uso de la propiedad mediante un acto inferior a la ley (arts. 19 N° 24 y 63).",
+  "against": [
+   "CPR:II.P25",
+   "CPR:III.P23"
+  ]
+ },
+ "III.P25": {
+  "verdict": "tension",
+  "note": "Reading 1: setting a monopoly's price at an efficient-firm value is a legitimate regulation of economic activity, with a 7% rate floor. Reading 2: valuing an owner's actual investment at a model firm's lower cost may expropriate part of its value without indemnity and affect the essence of the right (Art. 19 No. 26). Proportionality, so undecidable from the text.",
+  "note_es": "Lectura 1: fijar el precio de un monopolio en un valor de empresa eficiente es una regulación legítima de la actividad económica, con un piso de 7% para la tasa. Lectura 2: valorar la inversión real del dueño al costo menor de una empresa modelo puede expropiar parte de su valor sin indemnización y afectar la esencia del derecho (art. 19 N° 26). Es una cuestión de proporcionalidad, que el texto no decide.",
+  "against": [
+   "CPR:II.P25",
+   "CPR:II.P29",
+   "CPR:II.P22"
+  ]
+ },
+ "III.P26": {
+  "verdict": "compatible",
+  "note": "Public hearing, publication, reasoned answers and review apply Art. 8 and Art. 19 No. 3.",
+  "note_es": "La audiencia pública, la publicación, las respuestas fundadas y la revisión aplican el art. 8 y el art. 19 N° 3.",
+  "against": [
+   "CPR:I.P8",
+   "CPR:II.P4"
+  ]
+ },
+ "III.P27": {
+  "verdict": "compatible",
+  "note": "The law itself fixes, ex ante, the continuation of tariffs and the reliquidation, so no acquired right is taken by a later act: the law in force when the service was billed already declared the old values provisional and subject to reliquidation. Constitutional non-retroactivity is only penal.",
+  "note_es": "La ley misma fija de antemano la continuidad de las tarifas y la reliquidación, de modo que ningún derecho adquirido es afectado por un acto posterior: la ley vigente al facturarse ya declaraba provisionales los valores antiguos y sujetos a reliquidación. La irretroactividad constitucional es sólo penal.",
+  "against": [
+   "CPR:II.P25"
+  ]
+ },
+ "III.P28": {
+  "verdict": "formal",
+  "note": "Art. 19 No. 22 allows special burdens on a sector only 'en virtud de una ley'. Here the law states general criteria but the regulation fixes the proportion of zonal expansion costs borne by distributed generators and storage versus customers; a reserva-legal question.",
+  "note_es": "El art. 19 N° 22 permite gravámenes especiales sobre un sector sólo 'en virtud de una ley'. Aquí la ley enuncia criterios generales pero el reglamento fija la proporción de los costos de expansión zonal que soportan la generación distribuida y el almacenamiento frente a los clientes; una cuestión de reserva legal.",
+  "against": [
+   "CPR:II.P23",
+   "CPR:III.P23",
+   "CPR:III.P4"
+  ]
+ },
+ "III.P29": {
+  "verdict": "tension",
+  "note": "Reading 1: a reasonable, law-based benefit for efficient renewable development. Reading 2: consumers pay for idle capacity to benefit future generators in a zone chosen by exempt decree, which may be an arbitrary benefit to a sector and zone, and Art. 19 No. 22 wants such benefits set 'en virtud de una ley'.",
+  "note_es": "Lectura 1: un beneficio razonable, fundado en la ley, para un desarrollo renovable eficiente. Lectura 2: los consumidores pagan capacidad ociosa en beneficio de futuros generadores de una zona elegida por decreto exento, lo que puede ser un beneficio arbitrario a un sector y zona, y el art. 19 N° 22 exige que esos beneficios se establezcan 'en virtud de una ley'.",
+  "against": [
+   "CPR:II.P23",
+   "CPR:II.P3"
+  ]
+ },
+ "III.P31": {
+  "verdict": "compatible",
+  "note": "A floor on the regulated return, fixed in the law, protects the economic content of the owner's right (Art. 19 No. 26).",
+  "note_es": "Un piso de la rentabilidad regulada, fijado en la ley, protege el contenido económico del derecho del dueño (art. 19 N° 26).",
+  "against": [
+   "CPR:II.P29"
+  ]
+ },
+ "III.P32": {
+  "verdict": "compatible",
+  "note": "Access to distribution networks against a regulated toll is a social-function obligation of concession property set by law (Art. 19 No. 24).",
+  "note_es": "El acceso a las redes de distribución contra un peaje regulado es una obligación de función social de la propiedad concesionada, fijada por ley (art. 19 N° 24).",
+  "against": [
+   "CPR:II.D2",
+   "CPR:II.P25"
+  ]
+ },
+ "III.P33": {
+  "verdict": "compatible",
+  "note": "Giving invoices executive force shortens but does not remove judicial process; the debtor keeps the executive-trial defences (Art. 19 No. 3).",
+  "note_es": "Dar mérito ejecutivo a las facturas abrevia el proceso judicial pero no lo suprime; el deudor conserva las excepciones del juicio ejecutivo (art. 19 N° 3).",
+  "against": [
+   "CPR:II.P4"
+  ]
+ }
+}
